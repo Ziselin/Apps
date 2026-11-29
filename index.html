@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" class="project-schola">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -481,7 +481,8 @@
       text-transform: uppercase;
     }
 
-    .collection-heading[data-schola-heading="mini-apps"] {
+    .collection-heading[data-app-heading="office-apps"],
+    .collection-heading[data-app-heading="mini-apps"] {
       margin-top: 34px;
     }
 
@@ -590,7 +591,7 @@
       display: none;
     }
 
-    [data-schola-heading][hidden] { display: none; }
+    [data-app-heading][hidden] { display: none; }
 
     @media (max-width: 960px) {
       .topbar {
@@ -672,7 +673,7 @@
     }
   </style>
 </head>
-<body>
+<body class="project-schola">
   <header class="topbar">
     <div class="brand-plate" aria-label="Ziselin">
       <button type="button" id="homeMenuButton" class="home-menu-button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="homeSideMenu">
@@ -691,7 +692,6 @@
         <option value="TimeMap"></option>
         <option value="TypeMap"></option>
         <option value="EarthMap"></option>
-        <option value="Sourcerer"></option>
         <option value="Notenrechner"></option>
       </datalist>
     </div>
@@ -708,15 +708,13 @@
         <button type="button" id="homeMenuCloseButton" class="home-menu-close" aria-label="Menü schließen">×</button>
       </div>
       <div class="home-menu-list">
-        <button type="button" class="home-menu-item" data-home-menu-panel="projects" aria-expanded="false">
+        <button type="button" class="home-menu-item" data-home-menu-panel="links" aria-expanded="false">
           <img class="home-menu-icon" src="https://api.iconify.design/mdi/folder-multiple-outline.svg?color=%23213633" alt="" aria-hidden="true">
-          <span>Projekte</span>
+          <span>Links</span>
         </button>
-        <div class="home-menu-panel" data-home-menu-popup="projects" hidden>
-          <div class="project-choice-list" aria-label="Projekt auswählen">
-            <button type="button" class="project-choice" data-project-select="atlas">Atlas</button>
-            <button type="button" class="project-choice" data-project-select="schola">Schola</button>
-            <a class="project-choice" href="https://neon-v.com">Neon V</a>
+        <div class="home-menu-panel" data-home-menu-popup="links" hidden>
+          <div class="project-choice-list" aria-label="Externe Links">
+            <a class="project-choice" href="https://neon-v.com">Neon-V</a>
           </div>
         </div>
         <button type="button" class="home-menu-item" data-home-menu-panel="imprint" aria-expanded="false">
@@ -740,11 +738,11 @@
             <strong>Verantwortlich für den Inhalt</strong>
             <p>Martin Graupner<br>Ribnitz-Damgarten<br>Deutschland</p>
           </div>
-          <div class="home-menu-block" data-schola-only hidden>
+          <div class="home-menu-block">
             <strong>Hinweis zu Bewertungsinformationen und Berechnungen</strong>
-            <p>Die in Schola bereitgestellten Bewertungsgrundlagen, Prozentgrenzen und Berechnungsergebnisse dienen als Arbeits- und Orientierungshilfe. Trotz sorgfältiger Erstellung wird keine Gewähr für ihre Richtigkeit, Vollständigkeit oder Aktualität übernommen. Maßgeblich bleiben die jeweils geltenden Rechts- und Verwaltungsvorschriften, schulischen Regelungen und verbindlichen Festlegungen. Ergebnisse sind vor ihrer Verwendung, insbesondere im Rahmen einer Leistungsbewertung, eigenständig zu prüfen.</p>
+            <p>Die auf Ziselin bereitgestellten Bewertungsgrundlagen, Prozentgrenzen und Berechnungsergebnisse dienen als Arbeits- und Orientierungshilfe. Trotz sorgfältiger Erstellung wird keine Gewähr für ihre Richtigkeit, Vollständigkeit oder Aktualität übernommen. Maßgeblich bleiben die jeweils geltenden Rechts- und Verwaltungsvorschriften, schulischen Regelungen und verbindlichen Festlegungen. Ergebnisse sind vor ihrer Verwendung, insbesondere im Rahmen einer Leistungsbewertung, eigenständig zu prüfen.</p>
           </div>
-          <div class="home-menu-block" data-schola-only hidden>
+          <div class="home-menu-block">
             <strong>Haftungsausschluss</strong>
             <p>Eine Haftung für Schäden, die aus der Nutzung fehlerhafter oder unvollständiger Informationen oder Berechnungen entstehen, ist soweit gesetzlich zulässig ausgeschlossen.</p>
           </div>
@@ -755,93 +753,71 @@
 
   <main class="page-shell">
     <section class="hero">
-      <h1 class="claim-text" id="homeClaim">Atlas</h1>
+      <h1 class="claim-text" id="homeClaim">Ziselin</h1>
     </section>
 
     <section class="app-section" aria-label="App-Sammlungen">
       <div class="collection-grid">
-        <a class="app-tile" href="./atlas/timemap/index.html" data-search-card data-app-link data-atlas-app data-search-text="timemap atlas zeitstrahl timeline quellen charts kalender maps">
-          <img class="app-icon" src="./assets/timemap-favicon.svg" alt="" aria-hidden="true">
+        <h2 class="collection-heading" data-app-heading="main-apps">Haupt-Apps</h2>
+        <a class="app-tile" href="./schola/noten/index.html" data-search-card data-app-link data-main-app data-search-text="notenrechner noten punkte prozent bewertung">
+          <img class="app-icon" src="./assets/notenrechner-icon.svg?v=20260621b" alt="" aria-hidden="true">
+          <span class="app-copy"><span class="app-title">Notenrechner</span><span class="app-description">(experimentell)</span></span>
+        </a>
+        <a class="app-tile" href="./schola/stundenplan/index.html" data-search-card data-app-link data-main-app data-search-text="stundenplan lehrer kalender schuljahr unterricht">
+          <img class="app-icon" src="./assets/stundenplan-icon.svg?v=20260727a" alt="" aria-hidden="true">
+          <span class="app-copy"><span class="app-title">Stundenplan</span><span class="app-description">v1.0</span></span>
+        </a>
+        <a class="app-tile" href="./schola/fokus/index.html" data-search-card data-app-link data-main-app data-search-text="fokus aufgaben text editor schreiben prüfung bewertungseinheiten wortgrenze">
+          <img class="app-icon" src="./assets/fokus-icon.svg?v=20260825a" alt="" aria-hidden="true">
+          <span class="app-copy"><span class="app-title">Fokus</span><span class="app-description">Aufgabenspaces erstellen und bearbeiten</span></span>
+        </a>
+        <a class="app-tile" href="./schola/classroom/index.html" data-search-card data-app-link data-main-app data-search-text="classroom screen unterricht präsentation browser editor">
+          <img class="app-icon" src="./assets/classroom-icon.svg?v=20260811a" alt="" aria-hidden="true"><span class="app-copy"><span class="app-title">Classroom Screen</span><span class="app-description">(in Vorbereitung)</span></span>
+        </a>
+        <h2 class="collection-heading" data-app-heading="office-apps">Office-Apps</h2>
+        <a class="app-tile" href="./atlas/timemap/index.html" data-search-card data-app-link data-office-app data-search-text="timemap zeitstrahl timeline quellen charts kalender maps">
+          <img class="app-icon" src="./assets/timemap-icon.svg" alt="" aria-hidden="true">
           <span class="app-copy">
             <span class="app-title">TimeMap</span>
             <span class="app-description">Interaktive Zeitstrahlen und Quellenräume</span>
           </span>
         </a>
-        <a class="app-tile" href="./atlas/typemap/index.html" data-search-card data-app-link data-atlas-app data-search-text="typemap text satz typografie typesetting schreiben layout präsentation">
-          <img class="app-icon" src="./assets/typemap-favicon.svg" alt="" aria-hidden="true">
+        <a class="app-tile" href="./atlas/typemap/index.html" data-search-card data-app-link data-office-app data-search-text="typemap text satz typografie typesetting schreiben layout präsentation">
+          <img class="app-icon" src="./assets/typemap-icon.svg" alt="" aria-hidden="true">
           <span class="app-copy">
             <span class="app-title">TypeMap</span>
             <span class="app-description">Textsetzung (experimentell)</span>
           </span>
         </a>
-        <a class="app-tile" href="./atlas/earthmap/index.html" data-search-card data-app-link data-atlas-app data-search-text="earth map earthmap globus karte grenzen geodaten statistik choropleth daten visualisierung atlas">
-          <img class="app-icon" src="./assets/earthmap-favicon.svg?v=20260628a" alt="" aria-hidden="true">
+        <a class="app-tile" href="./atlas/earthmap/index.html" data-search-card data-app-link data-office-app data-search-text="earth map earthmap globus karte grenzen geodaten statistik choropleth daten visualisierung">
+          <img class="app-icon" src="./assets/earthmap-icon.svg" alt="" aria-hidden="true">
           <span class="app-copy">
             <span class="app-title">EarthMap</span>
             <span class="app-description">(in Vorbereitung)</span>
           </span>
         </a>
-        <a class="app-tile" href="https://neon-v.com" data-search-card data-app-link data-atlas-app data-search-text="videothek neon v film datenbank streaming kino medien links projekte">
-          <img class="app-icon" src="./videothek.com/assets/videothek-neon-v-favicon.png" alt="" aria-hidden="true">
-          <span class="app-copy">
-            <span class="app-title">Videothek</span>
-            <span class="app-description">Filmprojekte und Speicherverweise</span>
-          </span>
-        </a>
-        <div class="app-tile app-placeholder" data-search-card data-atlas-app data-search-text="sourcerer quellen recherche source">
-          <img class="app-icon" src="./assets/sourcerer-favicon.svg" alt="" aria-hidden="true">
-          <span class="app-copy">
-            <span class="app-title">Sourcerer</span>
-            <span class="app-description">(in Vorbereitung)</span>
-          </span>
-        </div>
-        <h2 class="collection-heading" data-schola-heading="apps" hidden>Haupt-Apps</h2>
-        <a class="app-tile" href="./schola/noten/index.html" data-search-card data-app-link data-schola-app data-search-text="notenrechner schola noten punkte prozent bewertung" hidden>
-          <img class="app-icon" src="./assets/notenrechner-icon.svg?v=20260621b" alt="" aria-hidden="true">
-          <span class="app-copy">
-            <span class="app-title">Notenrechner</span>
-            <span class="app-description">(experimentell)</span>
-          </span>
-        </a>
-        <a class="app-tile" href="./schola/stundenplan/index.html" data-search-card data-app-link data-schola-app data-search-text="stundenplan schola lehrer kalender schuljahr unterricht" hidden>
-          <img class="app-icon" src="./assets/stundenplan-icon.svg?v=20260727a" alt="" aria-hidden="true">
-          <span class="app-copy">
-            <span class="app-title">Stundenplan</span>
-            <span class="app-description">v1.0</span>
-          </span>
-        </a>
-        <a class="app-tile" href="./schola/fokus/index.html" data-search-card data-app-link data-schola-app data-search-text="fokus schola aufgaben text editor schreiben prüfung bewertungseinheiten wortgrenze" hidden>
-          <img class="app-icon" src="./assets/fokus-icon.svg?v=20260825a" alt="" aria-hidden="true">
-          <span class="app-copy">
-            <span class="app-title">Fokus</span>
-            <span class="app-description">Aufgabenspaces erstellen und bearbeiten</span>
-          </span>
-        </a>
-        <a class="app-tile" href="./schola/classroom/index.html" data-search-card data-app-link data-schola-app data-search-text="classroom schola screen unterricht präsentation browser editor" hidden>
-          <img class="app-icon" src="./assets/classroom-icon.svg?v=20260811a" alt="" aria-hidden="true"><span class="app-copy"><span class="app-title">Classroom Screen</span><span class="app-description">(in Vorbereitung)</span></span>
-        </a>
-        <h2 class="collection-heading" data-schola-heading="mini-apps" hidden>Mini-Apps</h2>
-        <a class="app-tile" href="./schola/mini-apps/timer/index.html" data-search-card data-app-link data-schola-mini-app data-search-text="timer mini-app fokuszeit phasen nta countdown" hidden>
+        <h2 class="collection-heading" data-app-heading="mini-apps">Mini-Apps</h2>
+        <a class="app-tile" href="./schola/mini-apps/timer/index.html" data-search-card data-app-link data-mini-app data-search-text="timer mini-app fokuszeit phasen nta countdown">
           <img class="app-icon" src="./assets/timer-icon.svg?v=20260814a" alt="" aria-hidden="true">
           <span class="app-copy"><span class="app-title">Timer</span><span class="app-description">Fokuszeit, Phasen und NTA</span></span>
         </a>
-        <a class="app-tile" href="./schola/mini-apps/pse/index.html" data-search-card data-app-link data-schola-mini-app data-search-text="pse periodensystem chemie elemente mini-app" hidden>
+        <a class="app-tile" href="./schola/mini-apps/pse/index.html" data-search-card data-app-link data-mini-app data-search-text="pse periodensystem chemie elemente mini-app">
           <img class="app-icon" src="./assets/pse-icon.svg?v=20260815b" alt="" aria-hidden="true">
           <span class="app-copy"><span class="app-title">Periodensystem</span><span class="app-description">Elemente auswählen und darstellen</span></span>
         </a>
-        <a class="app-tile" href="./schola/mini-apps/dna/index.html" data-search-card data-app-link data-schola-mini-app data-search-text="dna doppelhelix basenpaare molekularbiologie mini-app" hidden>
+        <a class="app-tile" href="./schola/mini-apps/dna/index.html" data-search-card data-app-link data-mini-app data-search-text="dna doppelhelix basenpaare molekularbiologie mini-app">
           <img class="app-icon" src="./assets/dna-icon.svg?v=20260829d" alt="" aria-hidden="true">
           <span class="app-copy"><span class="app-title">DNA</span><span class="app-description">Doppelhelix und Basenpaare</span></span>
         </a>
-        <a class="app-tile" href="./schola/mini-apps/klassensprecher-wahl/index.html" data-search-card data-app-link data-schola-mini-app data-search-text="klassensprecher wahl klassensprecherwahl demokratie abstimmung stichwahl mini-app" hidden>
+        <a class="app-tile" href="./schola/mini-apps/klassensprecher-wahl/index.html" data-search-card data-app-link data-mini-app data-search-text="klassensprecher wahl klassensprecherwahl demokratie abstimmung stichwahl mini-app">
           <img class="app-icon" src="./assets/klassensprecher-wahl-icon.svg?v=20260829a" alt="" aria-hidden="true">
           <span class="app-copy"><span class="app-title">Klassensprecher-Wahl</span><span class="app-description">Vorbereiten, wählen und auszählen</span></span>
         </a>
-        <a class="app-tile" href="./schola/mini-apps/sitzverteilungslabor/index.html" data-search-card data-app-link data-schola-mini-app data-search-text="sitzverteilung sitzverteilungslabor parlament demokratie wahl mathematik sainte-lague dhondt hare niemeyer mini-app" hidden>
+        <a class="app-tile" href="./schola/mini-apps/sitzverteilungslabor/index.html" data-search-card data-app-link data-mini-app data-search-text="sitzverteilung sitzverteilungslabor parlament demokratie wahl mathematik sainte-lague dhondt hare niemeyer mini-app">
           <img class="app-icon" src="./assets/sitzverteilungslabor-icon.svg?v=20260830d" alt="" aria-hidden="true">
           <span class="app-copy"><span class="app-title">Parlament</span><span class="app-description">Stimmen in Sitze umrechnen und vergleichen</span></span>
         </a>
-        <a class="app-tile" href="./schola/mini-apps/staatsbaukasten/index.html" data-search-card data-app-link data-schola-mini-app data-search-text="staatsbaukasten staatsaufbau politik institutionen beziehungen graph modell mini-app" hidden>
+        <a class="app-tile" href="./schola/mini-apps/staatsbaukasten/index.html" data-search-card data-app-link data-mini-app data-search-text="staatsbaukasten staatsaufbau politik institutionen beziehungen graph modell mini-app">
           <img class="app-icon" src="./assets/staatsbaukasten-icon.svg?v=20260904a" alt="" aria-hidden="true">
           <span class="app-copy"><span class="app-title">Staatsbaukasten</span><span class="app-description">Politische Ordnungen modellieren</span></span>
         </a>
@@ -858,42 +834,8 @@
     const appSearch = document.querySelector(".app-search");
     const collectionGrid = document.querySelector(".collection-grid");
     const collectionCards = [...document.querySelectorAll("[data-search-card]")];
-    const scholaHeadings = [...document.querySelectorAll("[data-schola-heading]")];
-    const homeClaim = document.getElementById("homeClaim");
+    const appHeadings = [...document.querySelectorAll("[data-app-heading]")];
     const emptyState = document.querySelector("[data-empty-state]");
-    let activeHomeProject = "atlas";
-
-    function setHomeProject(projectName, options = {}) {
-      activeHomeProject = projectName === "schola" ? "schola" : "atlas";
-      const isSchola = activeHomeProject === "schola";
-      document.documentElement.classList.toggle("project-schola", isSchola);
-      document.body.classList.toggle("project-schola", isSchola);
-      document.title = isSchola ? "Schola · Ziselin" : "Ziselin";
-      if (homeClaim) homeClaim.textContent = isSchola ? "Schola" : "Atlas";
-      if (appSearch) {
-        appSearch.value = "";
-        appSearch.disabled = false;
-        appSearch.placeholder = "Apps durchsuchen";
-      }
-      if (emptyState) {
-        emptyState.textContent = "Keine passende App gefunden.";
-      }
-      document.querySelectorAll("[data-project-select]").forEach((button) => {
-        const isCurrent = button.dataset.projectSelect === activeHomeProject;
-        if (isCurrent) button.setAttribute("aria-current", "page");
-        else button.removeAttribute("aria-current");
-      });
-      document.querySelectorAll("[data-schola-only]").forEach((element) => {
-        element.hidden = !isSchola;
-      });
-      runSearch();
-      if (options.updateHistory !== false) {
-        const url = new URL(window.location.href);
-        if (isSchola) url.searchParams.set("project", "schola");
-        else url.searchParams.delete("project");
-        window.history.pushState({ project: activeHomeProject }, "", url);
-      }
-    }
 
     function setHomeMenuOpen(isOpen) {
       homeSideMenu?.classList.toggle("is-open", isOpen);
@@ -950,20 +892,22 @@
 
       collectionCards.forEach((card) => {
         const text = normalizeSearch(card.dataset.searchText ?? card.textContent ?? "");
-        const belongsToProject = activeHomeProject === "schola"
-          ? (card.hasAttribute("data-schola-app") || card.hasAttribute("data-schola-mini-app"))
-          : card.hasAttribute("data-atlas-app");
-        const isVisible = belongsToProject && (!query || text.includes(query));
+        const isVisible = !query || text.includes(query);
         card.hidden = !isVisible;
         if (isVisible) {
           visibleCount += 1;
         }
       });
 
-      scholaHeadings.forEach((heading) => {
-        const attribute = heading.dataset.scholaHeading === "mini-apps" ? "data-schola-mini-app" : "data-schola-app";
+      const headingAttributes = {
+        "main-apps": "data-main-app",
+        "office-apps": "data-office-app",
+        "mini-apps": "data-mini-app"
+      };
+      appHeadings.forEach((heading) => {
+        const attribute = headingAttributes[heading.dataset.appHeading];
         const hasVisibleCards = collectionCards.some((card) => card.hasAttribute(attribute) && !card.hidden);
-        heading.hidden = activeHomeProject !== "schola" || !hasVisibleCards;
+        heading.hidden = !hasVisibleCards;
       });
 
       collectionGrid?.classList.toggle("has-no-results", visibleCount === 0);
@@ -971,19 +915,7 @@
 
     appSearch?.addEventListener("input", runSearch);
 
-    document.querySelectorAll("[data-project-select]").forEach((button) => {
-      button.addEventListener("click", () => {
-        setHomeProject(button.dataset.projectSelect);
-        setHomeMenuOpen(false);
-      });
-    });
-
-    window.addEventListener("popstate", () => {
-      const projectName = new URL(window.location.href).searchParams.get("project");
-      setHomeProject(projectName, { updateHistory: false });
-    });
-
-    setHomeProject(new URL(window.location.href).searchParams.get("project"), { updateHistory: false });
+    runSearch();
 
     function openApp(link) {
       const href = link?.getAttribute("href");

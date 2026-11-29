@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="EarthMap">
+  <rect width="128" height="128" rx="28" fill="#eeeee7"/>
+  <g stroke="#213633" stroke-width="4" fill="none" stroke-linecap="round">
+    <circle cx="64" cy="64" r="37" fill="#f8f8f3"/>
+    <ellipse cx="64" cy="64" rx="17" ry="37"/>
+    <path d="M27 64h74M35 42q29 15 58 0M35 86q29-15 58 0"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="TimeMap">
+  <rect width="128" height="128" rx="28" fill="#eeeee7"/>
+  <g fill="#f8f8f3" stroke="#213633" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 81h78m-9-9 9 9-9 9M60 79V64" fill="none"/>
+    <rect x="41" y="35" width="38" height="29" rx="7"/>
+    <path d="M51 46h18m-18 8h11" fill="none"/>
+    <circle cx="34" cy="81" r="6"/>
+    <circle cx="60" cy="81" r="6"/>
+    <circle cx="85" cy="81" r="6"/>
+  </g>
+</svg>
