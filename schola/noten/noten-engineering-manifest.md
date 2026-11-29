@@ -16,3 +16,11 @@ Noten verantwortet seine fachliche Bewertungs-, Berechnungs- und Darstellungslog
 - Appübergreifende UI-Vorlagen werden aus `assets/ui` eingebunden und nicht lokal dupliziert.
 - Neue fachliche oder organisatorische Noten-Regeln werden in diesem Manifest dokumentiert.
 - Erkannte Konflikte mit übergeordneten Manifesten werden vor einer Implementierungsänderung gemeinsam geklärt.
+
+## Fachmodell
+
+- Bewertungslogik wird in unabhängigen Einzelprojekten gespeichert.
+- Der Geltungsbereich eines Einzelprojekts besteht aus Schulart, einer oder mehreren Klassen und einer Leistungsart.
+- Staaten, Länder, Regionen und andere Gebietshierarchien sind kein Bestandteil des Fachmodells.
+- Jedes Einzelprojekt enthält allgemeine Prozentgrenzen und kann zusätzlich Detailtabellen für konkrete Gesamtpunktzahlen enthalten.
+- Existiert für eine Berechnung eine Detailtabelle mit passender Gesamtpunktzahl, ist sie verbindlich und hat Vorrang vor den allgemeinen Prozentgrenzen.
