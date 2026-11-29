@@ -24,3 +24,4 @@ Noten verantwortet seine fachliche Bewertungs-, Berechnungs- und Darstellungslog
 - Staaten, Länder, Regionen und andere Gebietshierarchien sind kein Bestandteil des Fachmodells.
 - Jedes Einzelprojekt enthält allgemeine Prozentgrenzen und kann zusätzlich Detailtabellen für konkrete Gesamtpunktzahlen enthalten.
 - Existiert für eine Berechnung eine Detailtabelle mit passender Gesamtpunktzahl, ist sie verbindlich und hat Vorrang vor den allgemeinen Prozentgrenzen.
+- Ein QR-Link für eine Leistungsüberprüfung enthält eine feste Gesamtpunktzahl und ausschließlich die dafür benötigten Notengrenzen. Beim Öffnen werden keine Profile importiert und keine Schülerdaten gespeichert.

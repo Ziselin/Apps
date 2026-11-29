@@ -103,6 +103,14 @@ button { touch-action: manipulation; }
 .header-icon-button:hover,
 .header-icon-button:focus-visible,
 .header-icon-button[aria-expanded="true"] { outline: none; border-color: var(--line); background: rgba(255,255,252,.56); }
+#copyExamQrButton:disabled { opacity: .4; cursor: default; }
+.header-icon-button[hidden], .selection-menu[hidden], .workspace-strip[hidden] { display: none; }
+.exam-qr-status {
+  position: absolute; top: calc(100% - 8px); right: 12px; z-index: 40;
+  max-width: calc(100% - 24px); margin: 0; padding: 10px 14px;
+  border: 1px solid var(--line); border-radius: 10px; background: #f7f7f0;
+  color: var(--ink); font-size: .85rem;
+}
 .menu-lines,
 .menu-lines::before,
 .menu-lines::after { display: block; width: 22px; height: 2px; border-radius: 2px; background: var(--ink); }
@@ -675,6 +683,7 @@ textarea:focus { border-color: var(--line-strong); box-shadow: 0 0 0 3px rgba(33
 }
 
 @media (max-width: 620px) {
+  .topbar-actions .header-icon-button { width: 44px; height: 44px; }
   .topbar { height: 82px; min-height: 82px; padding: 18px 10px 10px 12px; }
   .brand-plate { padding: 0 5px; gap: 8px; }
   .brand-home-link, .brand-bird { width: 44px; height: 44px; }

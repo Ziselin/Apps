@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#eeeee7">
   <title>Notenrechner · Ziselin</title>
   <link rel="icon" type="image/svg+xml" href="../../assets/notenrechner-icon.svg?v=20260621b">
-  <link rel="stylesheet" href="noten.css?v=20261129s">
+  <link rel="stylesheet" href="noten.css?v=20261129u">
   <link rel="stylesheet" href="../../assets/ui/app-menu.css?v=20260824b">
 </head>
 <body>
@@ -25,10 +25,14 @@
           </div>
         </div>
         <div class="topbar-actions">
+          <button type="button" id="copyExamQrButton" class="header-icon-button" aria-label="QR-Code für die Leistungsüberprüfung kopieren" title="QR-Code für die Leistungsüberprüfung kopieren" disabled>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM12 12h3v3h3v-3h3M12 18h3v3h-3m6 0h3v-6"/></svg>
+          </button>
           <button type="button" id="resetScoreButton" class="header-icon-button" aria-label="Eingabe zurücksetzen" title="Eingabe zurücksetzen">
             <span class="reset-icon" aria-hidden="true"></span>
           </button>
         </div>
+        <p id="examQrStatus" class="exam-qr-status" role="status" hidden></p>
       </header>
 
       <div id="menuOverlay" class="menu-overlay" hidden></div>
@@ -187,7 +191,8 @@
       </main>
     </section>
   </div>
-  <script src="noten.js?v=20261129t"></script>
+  <script src="qrcode.js?v=1.4.4"></script>
+  <script src="noten.js?v=20261129u"></script>
   <script src="../../assets/ui/app-menu.js?v=20260824a"></script>
 </body>
 </html>

@@ -1,5 +1,7 @@
 const STORAGE_KEY = "schola-grade-projects-v1";
 const SESSION_KEY = "schola-grade-project-session-v1";
+const EXAM_URL = "https://ziselin.com/schola/noten/";
+const EXAM_HASH_PREFIX = "#pruefung=";
 const DEFAULT_THRESHOLDS = [
   { grade: "1", minPercent: 92 }, { grade: "2", minPercent: 81 },
   { grade: "3", minPercent: 67 }, { grade: "4", minPercent: 50 },
@@ -7,7 +9,7 @@ const DEFAULT_THRESHOLDS = [
 ];
 
 const ids = [
-  "gradeApp", "menuButton", "menuCloseButton", "menuOverlay", "sideMenu", "resetScoreButton",
+  "gradeApp", "menuButton", "menuCloseButton", "menuOverlay", "sideMenu", "resetScoreButton", "copyExamQrButton", "examQrStatus",
   "openEngineButton", "returnBridgeButton", "schoolTypeMenuButton", "schoolTypeMenu",
   "classLevelMenuButton", "classLevelMenu", "performanceMenuButton", "performanceMenu",
   "selectionSummary", "earnedInput", "totalInput", "percentageOutput", "scoreTrackFill",
@@ -19,6 +21,7 @@ const ids = [
   "pointRangeForm", "pointRangeStart", "pointRangeEnd", "pointRangeMessage", "pointTables",
 ];
 const ui = Object.fromEntries(ids.map((id) => [id, document.getElementById(id)]));
+const sharedExam = readSharedExam(location.hash);
 
 function clone(value) { return JSON.parse(JSON.stringify(value)); }
 function uid(prefix = "item") { return `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`; }
@@ -91,7 +94,7 @@ if (!state.projects.some((p) => p.id === state.activeProjectId)) state.activePro
 if (!state.projects.some((p) => p.id === state.bridgeProjectId)) state.bridgeProjectId = state.projects[0]?.id || "";
 
 function activeProject() { return state.projects.find((p) => p.id === state.activeProjectId) || null; }
-function bridgeProject() { return state.projects.find((p) => p.id === state.bridgeProjectId) || null; }
+function bridgeProject() { return sharedExam?.project || state.projects.find((p) => p.id === state.bridgeProjectId) || null; }
 function encodeStoredProject(project) {
   const grades = [...new Set(project.pointTables.flatMap((column) => column.rows.map((row) => row.grade)))];
   const gradeIndices = new Map(grades.map((grade, index) => [grade, index]));
@@ -116,6 +119,7 @@ function decodeStoredProject({ grades, columns, ...details }) {
   return { ...details, pointTables };
 }
 function save() {
+  if (sharedExam) return;
   localStorage.setItem(SESSION_KEY, JSON.stringify({ activeProjectId: state.activeProjectId, bridgeProjectId: state.bridgeProjectId, className: state.className, earned: state.earned, total: state.total }));
   localStorage.setItem(STORAGE_KEY, JSON.stringify({
     version: 2,
@@ -194,29 +198,123 @@ function nextWorseResult(project, result, earned, total) {
   return { grade: lowerResult.grade, distance: earned - lowerScore };
 }
 const pointDistanceFormat = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 6 });
+function readSharedExam(hash) {
+  if (!hash.startsWith(EXAM_HASH_PREFIX)) return null;
+  try {
+    const [version, title, total, mode, thresholds] = JSON.parse(decodeURIComponent(hash.slice(EXAM_HASH_PREFIX.length)));
+    if (version !== 1 || typeof title !== "string" || !Number.isFinite(total) || total <= 0 ||
+        !["points", "percent"].includes(mode) || !Array.isArray(thresholds) || !thresholds.length) return null;
+    if (!thresholds.every((row) => Array.isArray(row) && typeof row[0] === "string" && row[0].trim() &&
+        Number.isFinite(row[1]) && row[1] >= 0 && row[1] <= (mode === "points" ? total : 100))) return null;
+    const rows = thresholds.map(([grade, minimum]) =>
+      mode === "points" ? { grade, minPoints: minimum } : { grade, minPercent: minimum }
+    );
+    return {
+      total,
+      project: {
+        name: title || "Leistungsüberprüfung",
+        thresholds: mode === "percent" ? rows : [],
+        pointTables: mode === "points" ? [{ totalPoints: total, rows }] : [],
+      },
+    };
+  } catch {
+    return null;
+  }
+}
+
+function examLink(project, total) {
+  const { mode, rows } = calculationRows(project, total);
+  const thresholds = rows.map((row) => [row.grade, mode === "points" ? row.minPoints : row.minPercent]);
+  const hash = EXAM_HASH_PREFIX + encodeURIComponent(JSON.stringify([1, project.name, total, mode, thresholds]));
+  return readSharedExam(hash) ? EXAM_URL + hash : null;
+}
+
+function renderQrPng(link) {
+  const code = qrcode(0, "M");
+  code.addData(link);
+  code.make();
+  const modules = code.getModuleCount();
+  const margin = 4;
+  const scale = 8;
+  const canvas = document.createElement("canvas");
+  canvas.width = canvas.height = (modules + margin * 2) * scale;
+  const context = canvas.getContext("2d");
+  context.fillStyle = "#fff";
+  context.fillRect(0, 0, canvas.width, canvas.height);
+  context.fillStyle = "#000";
+  for (let row = 0; row < modules; row++) {
+    for (let column = 0; column < modules; column++) {
+      if (code.isDark(row, column)) context.fillRect((column + margin) * scale, (row + margin) * scale, scale, scale);
+    }
+  }
+  return canvas;
+}
+
+function showQrStatus(message) {
+  ui.examQrStatus.textContent = message;
+  ui.examQrStatus.hidden = false;
+}
+
+async function copyExamQr() {
+  const link = examLink(bridgeProject(), numberFrom(state.total));
+  if (!link) return;
+  let canvas;
+  try {
+    canvas = renderQrPng(link);
+  } catch {
+    showQrStatus("Für diese Notengrenzen konnte kein QR-Code erzeugt werden.");
+    return;
+  }
+  try {
+    if (!navigator.clipboard?.write || typeof ClipboardItem !== "function") throw new Error();
+    const png = new Promise((resolve, reject) => {
+      canvas.toBlob((blob) => blob ? resolve(blob) : reject(new Error()), "image/png");
+    });
+    await navigator.clipboard.write([new ClipboardItem({ "image/png": png })]);
+    showQrStatus("QR-Code kopiert.");
+  } catch {
+    const download = document.createElement("a");
+    download.href = canvas.toDataURL("image/png");
+    download.download = "notenrechner-qr.png";
+    download.textContent = "QR-Code als PNG herunterladen";
+    showQrStatus("Kopieren nicht verfügbar. ");
+    ui.examQrStatus.append(download);
+  }
+}
+
 function renderBridge() {
-  renderMenus(); ui.earnedInput.value = state.earned; ui.totalInput.value = state.total;
+  if (!sharedExam) renderMenus();
+  ui.earnedInput.value = state.earned; ui.totalInput.value = state.total;
   const project = bridgeProject(), earned = numberFrom(state.earned), total = numberFrom(state.total);
+  ui.copyExamQrButton.disabled = !project || !Number.isFinite(total) || total <= 0 || !examLink(project, total);
   const valid = project && Number.isFinite(earned) && Number.isFinite(total) && total > 0 && earned >= 0 && earned <= total;
   const percent = valid ? earned / total * 100 : 0;
   ui.percentageOutput.textContent = `${formatNumber(percent)} %`; ui.scoreTrackFill.style.width = `${Math.max(0, Math.min(100, percent))}%`;
-  ui.inputMessage.textContent = !project ? "Legen Sie zuerst ein Projekt in den Einstellungen an." : !valid ? "Bitte gültige Punktwerte eingeben." : "";
-  ui.selectionSummary.textContent = project ? [project.schoolType, state.className, project.performance].filter(Boolean).join(" · ") : "Kein Profil ausgewählt";
+  ui.inputMessage.textContent = !project ? "Legen Sie zuerst ein Projekt in den Einstellungen an." : sharedExam && !state.earned ? "Gib deine erreichten Punkte ein." : !valid ? "Bitte gültige Punktwerte eingeben." : "";
+  ui.selectionSummary.textContent = sharedExam ? project.name : project ? [project.schoolType, state.className, project.performance].filter(Boolean).join(" · ") : "Kein Profil ausgewählt";
   ui.boundaryList.replaceChildren();
   if (!valid) {
     ui.resultPrimary.textContent = "–"; ui.resultSecondary.textContent = project ? "Keine Berechnung" : "Kein Projekt";
-    [ui.betterGradeOutput, ui.worseGradeOutput, ui.pointsNeededOutput, ui.pointsToWorseOutput].forEach((node) => { node.textContent = "–"; }); return;
+    [ui.betterGradeOutput, ui.worseGradeOutput, ui.pointsNeededOutput, ui.pointsToWorseOutput].forEach((node) => { node.textContent = "–"; });
   }
-  const result = evaluate(project, earned, total); ui.resultPrimary.textContent = result.grade;
-  ui.resultSecondary.textContent = result.mode === "points" ? `Punktetabelle für ${formatNumber(total, Number.isInteger(total) ? 0 : 2)} Gesamtpunkte` : "Allgemeine Prozentgrenzen";
-  const better = result.rows[result.index - 1];
-  const worse = nextWorseResult(project, result, earned, total);
-  ui.betterGradeOutput.textContent = better?.grade || "–";
-  ui.pointsNeededOutput.textContent = better
-    ? `${pointDistanceFormat.format(Math.max(0, requiredPoints(better, result.mode, total) - earned))} P.`
-    : "–";
-  ui.worseGradeOutput.textContent = worse?.grade || "–";
-  ui.pointsToWorseOutput.textContent = worse ? `${pointDistanceFormat.format(worse.distance)} P.` : "–";
+  const result = valid ? evaluate(project, earned, total) : calculationRows(project, total);
+  if (valid || sharedExam) {
+    ui.resultSecondary.textContent = result.mode === "points"
+      ? `Punktetabelle für ${formatNumber(total, Number.isInteger(total) ? 0 : 2)} Gesamtpunkte`
+      : "Allgemeine Prozentgrenzen";
+  }
+  if (!valid && !sharedExam) return;
+  if (valid) {
+    ui.resultPrimary.textContent = result.grade;
+    const better = result.rows[result.index - 1];
+    const worse = nextWorseResult(project, result, earned, total);
+    ui.betterGradeOutput.textContent = better?.grade || "–";
+    ui.pointsNeededOutput.textContent = better
+      ? `${pointDistanceFormat.format(Math.max(0, requiredPoints(better, result.mode, total) - earned))} P.`
+      : "–";
+    ui.worseGradeOutput.textContent = worse?.grade || "–";
+    ui.pointsToWorseOutput.textContent = worse ? `${pointDistanceFormat.format(worse.distance)} P.` : "–";
+  }
   result.rows.forEach((row) => {
     const item = document.createElement("div"); item.className = "boundary-item";
     const threshold = requiredPoints(row, result.mode, total); item.innerHTML = `<strong>${escapeHtml(row.grade)}</strong><span>ab ${formatNumber(threshold, Number.isInteger(threshold) ? 0 : 2)} Punkten</span>`;
@@ -590,8 +688,21 @@ ui.importProjectsButton.addEventListener("click", () => ui.projectImportInput.cl
 ui.schoolTypeMenuButton.addEventListener("click", () => toggleMenu(ui.schoolTypeMenuButton, ui.schoolTypeMenu)); ui.classLevelMenuButton.addEventListener("click", () => toggleMenu(ui.classLevelMenuButton, ui.classLevelMenu)); ui.performanceMenuButton.addEventListener("click", () => toggleMenu(ui.performanceMenuButton, ui.performanceMenu));
 document.addEventListener("click", (event) => { if (!event.target.closest(".selection-menu-shell")) closeSelectionMenus(); });
 ui.earnedInput.addEventListener("input", () => { state.earned = ui.earnedInput.value; save(); renderBridge(); }); ui.totalInput.addEventListener("input", () => { state.total = ui.totalInput.value; save(); renderBridge(); });
-ui.resetScoreButton.addEventListener("click", () => { state.earned = ""; state.total = ""; save(); renderBridge(); ui.earnedInput.focus(); });
+ui.copyExamQrButton.addEventListener("click", copyExamQr);
+ui.resetScoreButton.addEventListener("click", () => { state.earned = ""; state.total = sharedExam ? pointLabel(sharedExam.total) : ""; save(); renderBridge(); ui.earnedInput.focus(); });
 function setMenu(open) { ui.sideMenu.setAttribute("aria-hidden", String(!open)); ui.sideMenu.inert = !open; ui.menuOverlay.hidden = !open; ui.menuButton.setAttribute("aria-expanded", String(open)); }
 ui.menuButton.addEventListener("click", () => setMenu(ui.sideMenu.getAttribute("aria-hidden") === "true")); ui.menuCloseButton.addEventListener("click", () => setMenu(false)); ui.menuOverlay.addEventListener("click", () => setMenu(false));
 document.addEventListener("keydown", (event) => { if (event.key === "Escape") { setMenu(false); closeSelectionMenus(); } });
-renderEngine(); renderBridge(); setWorkspace("bridge");
+if (sharedExam) {
+  state.earned = "";
+  state.total = pointLabel(sharedExam.total);
+  ui.totalInput.readOnly = true;
+  document.querySelector(".selection-menu").hidden = true;
+  ui.menuButton.hidden = true;
+  ui.openEngineButton.hidden = true;
+  ui.copyExamQrButton.hidden = true;
+} else {
+  renderEngine();
+  if (location.hash.startsWith(EXAM_HASH_PREFIX)) showQrStatus("Dieser QR-Link enthält kein gültiges Notenprofil.");
+}
+setWorkspace("bridge");
