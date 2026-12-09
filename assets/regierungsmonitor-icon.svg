@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Wachsames Auge">
+  <rect width="128" height="128" rx="28" fill="#eeeee7"/>
+  <g stroke="#213633" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 69c13-19 29-29 45-29s32 10 45 29c-13 19-29 29-45 29S32 88 19 69Z" fill="#f8f8f3"/>
+    <circle cx="64" cy="69" r="15" fill="none"/>
+    <path d="M64 22v8M40 27l4 5m44-5-4 5" fill="none"/>
+  </g>
+  <circle cx="64" cy="69" r="6" fill="#213633"/>
+</svg>

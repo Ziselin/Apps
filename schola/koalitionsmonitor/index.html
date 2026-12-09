@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regierungsmonitor · Ziselin</title>
+  <link rel="icon" href="../../assets/regierungsmonitor-icon.svg">
+  <link rel="stylesheet" href="monitor.css">
+  <script defer src="vorhaben.js"></script>
+  <script defer src="monitor.js"></script>
+</head>
+<body>
+  <header><nav aria-label="Hauptnavigation">
+    <a class="brand" href="../../">ziselin</a>
+    <a href="#vorhaben">Vorhaben</a><a href="#methodik">Methodik</a><a href="#redaktion">Redaktion</a>
+  </nav></header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div><p class="eyebrow">MECKLENBURG-VORPOMMERN · 2026–2031</p>
+        <h1 id="title">Regierungs&shy;monitor</h1>
+        <p>Was hat sich die Landesregierung vorgenommen? Verfolge ausgewählte Vorhaben aus dem Koalitionsvertrag anhand ihrer Quellen.</p>
+        <a class="button" href="#vorhaben">Vorhaben entdecken</a>
+      </div>
+      <aside class="clock">
+        <h2>Voraussichtliches Ende der 9. Wahlperiode</h2>
+        <div class="digits" id="clock" role="timer" aria-live="off"><span><strong id="days">–</strong>Tage</span><span><strong id="hours">–</strong>Std.</span><span><strong id="minutes">–</strong>Min.</span><span><strong id="seconds">–</strong>Sek.</span></div>
+        <p><strong>Richtdatum: 20. Oktober 2031</strong></p>
+        <p>Die Wahlperiode endet mit dem Zusammentritt des nächsten Landtags. Der tatsächliche Termin kann abweichen.</p>
+        <a href="https://www.landtag-mv.de/fileadmin/user_upload/Verfassung_Neuauflage_April25.pdf#page=34">Landesverfassung, Art. 27</a>
+      </aside>
+    </section>
+    <section id="vorhaben" aria-labelledby="list-title">
+      <div class="section-head"><div><p class="eyebrow">PILOTAUSWAHL</p><h2 id="list-title">Vorhaben im Überblick</h2></div><p id="coverage"></p></div>
+      <div id="counts" class="counts" aria-label="Statusverteilung"></div>
+      <div class="filters">
+        <label>Suche<input id="search" type="search" placeholder="z. B. Schulbau"></label>
+        <label>Thema<select id="topic"><option value="">Alle Themen</option></select></label>
+        <label>Status<select id="status"><option value="">Alle Status</option></select></label>
+      </div>
+      <p id="result-count" role="status"></p><div id="cards" class="cards"></div>
+    </section>
+    <section id="detail" class="panel" hidden></section>
+    <section id="entwicklungen" class="panel">
+      <h2>Neueste Entwicklungen</h2><div id="news"></div>
+    </section>
+    <section id="methodik" class="panel">
+      <h2>So bewerten wir</h2>
+      <p>Jedes Vorhaben hat eine Vertragsfundstelle und ein Kriterium für die Umsetzung. Die Auswahl deckt Bildung, Jugend und Familie ab. Die Statuszahlen beziehen sich auf diese Auswahl.</p>
+      <dl id="status-guide"></dl>
+      <p>Wir bevorzugen Landtagsdrucksachen, amtliche Beschlüsse, Haushaltsunterlagen und veröffentlichte Prüfungsergebnisse. Bei jedem Ereignis steht, was die Quelle belegt. Der Haushaltsvorbehalt steht auf Seite 150 des Vertrags.</p>
+    </section>
+    <section id="redaktion" class="panel">
+      <p class="eyebrow">LOKALER TEST</p><h2>Redaktion ausprobieren</h2>
+      <p>Entwürfe und Freigaben werden in diesem Browser gespeichert. Verwende Testdaten ohne persönliche Angaben. Die Vorschau zeigt lokale Freigaben im Monitor.</p>
+      <label>Rolle für den Test<select id="role"><option value="student">Schülerredaktion · Bildung und Jugend</option><option value="reviewer">Lehrkraft · Prüfung und Freigabe</option></select></label>
+      <div id="editor"></div><p id="notice" role="status"></p>
+    </section>
+  </main>
+  <footer><a href="../../">Ziselin</a> · Redaktioneller Pilot zum Koalitionsvertrag MV</footer>
+</body>
+</html>
