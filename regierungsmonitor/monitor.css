@@ -62,12 +62,13 @@ strong, .chapter-total, .timeline-date { font-variant-numeric: tabular-nums; }
   content: "";
   position: absolute;
   z-index: -1;
-  inset: 0 clamp(0rem, 8vw, 7rem) 0 auto;
-  width: min(55%, 32rem);
+  inset: -2.5rem -1rem -3.1rem auto;
+  width: min(67%, 48rem);
   /* Kleines Landeswappen M-V, Originaldatei von Wikimedia Commons. */
-  background: url("landeswappen-mv-klein.svg") center 48% / 100% auto no-repeat;
+  background: url("landeswappen-mv-klein.svg") right 42% / 100% auto no-repeat;
   filter: grayscale(1);
-  opacity: .13;
+  mask-image: linear-gradient(to bottom, transparent, #000 19% 73%, transparent);
+  opacity: .14;
   pointer-events: none;
 }
 .hero h1 {
@@ -342,7 +343,7 @@ footer a:last-child { margin-left: auto; }
   .nav-links a { font-size: .83rem; }
   main { padding-top: .75rem; }
   .hero { display: block; margin-bottom: 1.05rem; padding-block: .42rem .65rem; }
-  .hero::before { right: 0; width: min(64%, 18rem); background-position: right 15%; opacity: .07; }
+  .hero::before { inset: -1.05rem -.75rem -1.8rem auto; width: min(96%, 27rem); background-position: right 10%; opacity: .09; }
   .hero h1 { font-size: clamp(2.15rem, 9.9vw, 3.4rem); }
   .register-summary { gap: .4rem .8rem; align-items: center; margin-top: 1rem; padding: .65rem; transform: none; box-shadow: .2rem .23rem 0 #bacdc1; }
   .register-summary strong { font-size: 1.8rem; }
