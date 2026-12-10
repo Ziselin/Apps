@@ -60,7 +60,7 @@ const chapterTexts = {
   ...kitaTexts, ...schoolTexts, ...scienceTexts, ...healthTexts,
   ...socialTexts, ...equalityTexts, ...housingTexts, ...transportTexts,
   ...agricultureTexts, ...environmentTexts, ...stateTexts, ...municipalTexts,
-  ...integrationTexts, ...cultureTexts
+  ...integrationTexts, ...cultureTexts, ...mediaTexts, ...faithTexts
 };
 
 function editorialText(id) {
