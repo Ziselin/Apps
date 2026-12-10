@@ -35,37 +35,58 @@
 <body>
   <header><nav aria-label="Hauptnavigation">
     <a class="brand" href="../../">ziselin</a>
-    <a href="#vorhaben">Vorhaben</a><a href="#methodik">Methodik</a><a href="#redaktion">Redaktion</a>
+    <div class="nav-links"><a href="#kapitelvergleich">Kapitel</a><a href="#vorhaben">Vorhaben</a><a href="#entwicklungen">Zeitachse</a><a href="#methodik">Methodik</a></div>
   </nav></header>
   <main>
     <section class="hero" aria-labelledby="title" data-overview>
-      <div><p class="eyebrow">MECKLENBURG-VORPOMMERN · 2026–2031</p>
+      <div><p class="eyebrow">Mecklenburg-Vorpommern · 2026–2031</p>
         <h1 id="title">Regierungs&shy;monitor</h1>
-        <p>Was hat sich die Landesregierung vorgenommen? Erkunde ihre Zusagen aus dem Koalitionsvertrag und sieh, woran sich ihre Erfüllung erkennen lässt.</p>
-        <a class="button" href="#vorhaben">Vorhaben entdecken</a>
+        <p class="hero-intro">Was hat die Landesregierung zugesagt? Entdecke die Vorhaben aus dem Koalitionsvertrag und prüfe, woran man ihre Umsetzung erkennt.</p>
       </div>
-      <aside class="clock">
-        <h2>Voraussichtliches Ende der 9. Wahlperiode</h2>
-        <div class="digits" id="clock" role="timer" aria-live="off"><span><strong id="days">–</strong>Tage</span><span><strong id="hours">–</strong>Std.</span><span><strong id="minutes">–</strong>Min.</span><span><strong id="seconds">–</strong>Sek.</span></div>
-        <p><strong>Richtdatum: 20. Oktober 2031</strong></p>
-        <p>Die Wahlperiode endet mit dem Zusammentritt des nächsten Landtags. Der tatsächliche Termin kann abweichen.</p>
-        <a href="https://www.landtag-mv.de/fileadmin/user_upload/Verfassung_Neuauflage_April25.pdf#page=34">Landesverfassung, Art. 27</a>
+      <aside class="register-summary" aria-label="Umfang des Registers">
+        <div><strong id="hero-total"></strong><span>Einträge im Vertrag</span></div>
+        <div><strong id="hero-core"></strong><span>konkrete Vorhaben</span></div>
+        <p>Ende der Wahlperiode voraussichtlich <a href="https://www.landtag-mv.de/fileadmin/user_upload/Verfassung_Neuauflage_April25.pdf#page=34">Oktober 2031</a></p>
       </aside>
     </section>
-    <section id="vorhaben" aria-labelledby="list-title" data-overview>
-      <div class="section-head"><h2 id="list-title" tabindex="-1">Vorhaben im Überblick</h2><p id="coverage"></p></div>
-      <div id="counts" class="counts" role="group" aria-label="Kategorien des Vertragsregisters"></div>
+    <section id="kapitelvergleich" class="chapter-sheet" aria-labelledby="chapter-title" data-overview>
+      <div class="section-head">
+        <h2 id="chapter-title">Kapitel im Vergleich</h2>
+        <button type="button" class="text-button" id="toggle-chapter-table" aria-controls="chapter-table" aria-expanded="false">Als Tabelle anzeigen</button>
+      </div>
+      <p class="section-note" id="chapter-description">Die Länge zeigt die Anzahl der Einträge, die Farben die Art der Zusagen. Wähle ein Kapitel, eine Kategorie oder ein Segment, um das Register zu filtern.</p>
+      <ul id="chapter-legend" class="chapter-legend" aria-label="Arten von Zusagen"></ul>
+      <div id="chapter-chart" class="chapter-chart" aria-describedby="chapter-description"></div>
+      <div id="chapter-table" hidden></div>
+      <button type="button" class="text-button" id="toggle-chapters" aria-controls="chapter-chart" aria-expanded="false">Alle Kapitel anzeigen</button>
+    </section>
+    <section id="vorhaben" class="register" aria-labelledby="list-title" data-overview>
+      <div class="section-head"><h2 id="list-title" tabindex="-1">Das Register</h2><p id="coverage" class="meta"></p></div>
       <div class="filters">
         <label>Suche in der Auswahl<input id="search" type="search" placeholder="z. B. Schulbau"></label>
         <label>Kapitel<select id="topic"><option value="">Alle Kapitel</option></select></label>
         <label>Status<select id="status"><option value="">Alle Status</option></select></label>
       </div>
+      <div id="counts" class="counts" role="group" aria-label="Art der Zusage"></div>
+      <button type="button" class="text-button" id="clear-filters" hidden>Filter zurücksetzen</button>
       <p id="result-count" role="status"></p><div id="cards"></div>
       <div class="actions" id="list-actions" hidden><button type="button" id="more">Weitere Einträge anzeigen</button></div>
     </section>
     <section id="detail" class="panel" aria-labelledby="detail-title" hidden></section>
-    <section id="entwicklungen" class="panel" data-overview>
-      <h2>Neueste Entwicklungen</h2><div id="news"></div>
+    <section id="entwicklungen" class="timeline" aria-labelledby="timeline-title" data-overview>
+      <h2 id="timeline-title">Was steht wann an?</h2>
+      <div class="timeline-tracks">
+        <section aria-labelledby="deadlines-title">
+          <h3 id="deadlines-title">Fristen und Termine im Vertrag</h3>
+          <p class="section-note">Ausgewählte Zusagen mit ausdrücklichem Termin.</p>
+          <ol id="deadlines" class="timeline-list"></ol>
+        </section>
+        <section aria-labelledby="evidence-title">
+          <h3 id="evidence-title">Belegte Entwicklungen</h3>
+          <p>Für die öffentliche Chronik sind noch keine redaktionellen Prüfungen veröffentlicht.</p>
+          <section id="local-news" hidden><h4>Lokale Vorschau</h4><div id="news"></div></section>
+        </section>
+      </div>
     </section>
     <section id="methodik" class="panel" data-overview>
       <h2>So bewerten wir</h2>
@@ -81,6 +102,6 @@
       <div id="editor"></div><p id="notice" role="status"></p>
     </section>
   </main>
-  <footer><a href="../../">Ziselin</a> · Koalitionsvertrag MV 2026–2031</footer>
+  <footer><a href="../../">Ziselin</a> <span>Koalitionsvertrag MV 2026–2031</span> <a href="#redaktion">Redaktion ausprobieren</a></footer>
 </body>
 </html>

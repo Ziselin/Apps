@@ -19,10 +19,31 @@ const searchText = value => value.trim().toLocaleLowerCase("de");
 const searchIndex = new Map(project.items.map(item => [item.id, searchText([
   item.id, item.title, item.promise, item.explanation, item.section, contractChapters[item.chapter], item.criterion
 ].join(" "))]));
+const formatNumber = new Intl.NumberFormat("de-DE");
+const shortChapters = [
+  "Präambel", "Wirtschaft & Arbeit", "Kita", "Schule", "Wissenschaft & Forschung",
+  "Gesundheit & Pflege", "Soziales, Jugend, Sport & Ehrenamt", "Gleichstellung",
+  "Bauen & Wohnen", "Mobilität & Verkehr", "Landwirtschaft & ländliche Räume",
+  "Umwelt, Natur & Klima", "Moderner Staat", "Kommunen", "Flucht, Migration & Integration",
+  "Kultur", "Medien & Medienkompetenz", "Glaubensgemeinschaften & jüdisches Leben",
+  "Ostdeutschland", "Europa & internationale Beziehungen", "Demokratie",
+  "Finanzen & Digitalisierung", "Zusammenarbeit & Organisation"
+];
+const deadlines = [
+  ["2027", "MV26-02-002", "1. Januar 2027"],
+  ["2027", "MV26-21-110-B", "Im Jahr 2027"],
+  ["2028", "MV26-02-004", "1. Januar 2028"],
+  ["2030", "MV26-11-050", "Bis 2030"],
+  ["2031", "MV26-03-077", "Schuljahr 2031/32"],
+  ["2035", "MV26-05-014", "Bis 2035"],
+  ["2037", "MV26-01-213", "Bis 2037"],
+  ["2045", "MV26-11-024", "Spätestens 2045"]
+];
 const pageSize = 24;
 let group = "core";
 let limit = pageSize;
 let lastDetailId;
+let listScroll;
 const storageKey = "ziselin-monitor-" + project.id;
 let state = {drafts: {}, events: []};
 try {
@@ -106,11 +127,49 @@ function showEvents(container, events, showItem) {
   }
 }
 
+function detailGraphic(item) {
+  const graphic = element("figure", "", "detail-graphic");
+  if (item.id === "MV26-05-014") {
+    graphic.append(element("figcaption", "420 Mio. Euro bis 2035 · zugesagte Mittel"));
+    const bar = element("div", "", "funding-bar");
+    const segments = [
+      [250, "aus dem Sondervermögen des Bundes"],
+      [170, "übrige Mittel innerhalb der Zusage"]
+    ];
+    for (const [amount, label] of segments) {
+      const segment = element("div", "", "funding-segment");
+      segment.style.flexGrow = String(amount);
+      segment.append(element("strong", amount + " Mio. €"), element("span", label));
+      bar.append(segment);
+    }
+    graphic.append(bar, element("p", "Die Grafik zeigt die zugesagte Finanzierung. Der Mittelabruf und die Auszahlungen werden anhand der Belege geprüft.", "meta"));
+    return graphic;
+  }
+  if (item.id === "MV26-03-077" || item.id === "MV26-01-213") {
+    const conditional = item.id === "MV26-03-077";
+    graphic.append(element("figcaption", conditional ? "Zwei Dinge müssen zusammenkommen" : "Zwei Termine im Vergleich"));
+    const steps = element("ol", "", "graphic-steps");
+    const labels = conditional
+      ? [["Bedingung", "Die Unterrichtsversorgung darf sich rechnerisch nicht verschlechtern."],
+         ["Schuljahr 2031/32", "Eine wirksame Regelung senkt die Pflichtstunden zunächst in einer Schulart."]]
+      : [["Oktober 2031", "Voraussichtliches Ende der Wahlperiode"],
+         ["Bis 2037", "Insgesamt 250 Mio. Euro für berufliche Schulen und handwerkliche Bildungszentren"]];
+    for (const [label, description] of labels) {
+      const step = element("li");
+      step.append(element("strong", label), element("p", description));
+      steps.append(step);
+    }
+    graphic.append(steps);
+    return graphic;
+  }
+}
+
 function renderDetail(id) {
   const panel = $("detail");
   panel.replaceChildren();
   const item = byId.get(legacyIds[id] ?? id);
-  const back = link("← Zurück zur Übersicht", "#vorhaben");
+  const back = link("← Zurück zum Register", "#vorhaben");
+  back.className = "detail-back";
   panel.append(back);
   const heading = element("h1", item?.title ?? "Ziel nicht gefunden");
   heading.id = "detail-title";
@@ -123,6 +182,14 @@ function renderDetail(id) {
   const status = current(item);
   const events = state.events.filter(event => event.item === item.id);
   const reviewed = events.filter(event => !event.pilot).map(event => event.reviewed).sort().at(-1);
+  const evidence = element("section", "", "detail-evidence");
+  evidence.append(element("h2", "Was ist bisher belegt?"));
+  if (item.type === "L") {
+    evidence.append(element("p", "Leitbilder geben eine politische Richtung vor."));
+  } else {
+    evidence.append(badge(status.status, item), element("p", status.reason),
+      element("p", reviewed ? "Zuletzt geprüft am " + formatDate(reviewed) : "Noch kein Prüfdatum.", "meta"));
+  }
   const measurement = element("section", "", "measurement");
   const [level, meaning] = measurements[item.measurement];
   measurement.append(element("h2", "Messbarkeit"), element("p", item.measurement + " · " + level, "measure-level"),
@@ -135,7 +202,7 @@ function renderDetail(id) {
   if (item.note.startsWith("Bedingung") && !item.explanation) {
     measurement.append(element("p", "Die Zusage ist an eine Bedingung geknüpft. Maßgeblich ist der Wortlaut an der Vertragsfundstelle.", "meta"));
   }
-  const source = element("section");
+  const source = element("section", "", "detail-sources");
   const sourceList = element("ul", "", "source-list");
   for (const pages of item.pages) {
     const row = element("li");
@@ -152,31 +219,29 @@ function renderDetail(id) {
     }
     source.append(element("h3", "Ergänzende Quellen"), additionalSources);
   }
-  const chronology = element("div");
+  const chronology = element("div", "", "detail-history");
   showEvents(chronology, events.sort(byDate), false);
-  panel.append(element("p", contractChapters[item.chapter], "meta"), heading,
-    element("p", types[item.type].name + " · " + item.id, "meta"),
-    element("h2", "Worum geht es?"), element("p", item.explanation ?? item.promise),
+  const intro = element("div", "", "detail-intro");
+  intro.append(element("p", contractChapters[item.chapter], "eyebrow"), heading,
+    element("p", types[item.type].name + " · " + item.id, "meta"));
+  const content = element("div", "", "detail-content");
+  content.append(element("h2", "Worum geht es?"), element("p", item.explanation ?? item.promise),
     element("p", types[item.type].meaning, "type-context"));
   const terms = glossaryFor(item);
   if (terms.length) {
     const definitions = element("dl", "", "glossary");
     for (const [, term, definition] of terms) definitions.append(element("dt", term), element("dd", definition));
-    panel.append(definitions);
+    content.append(definitions);
   }
   if (item.explanation) {
     const register = element("details", "", "register-text");
     register.append(element("summary", "Zusage laut Zielregister"), element("p", item.promise));
-    panel.append(register);
+    content.append(register);
   }
-  panel.append(measurement, source, element("h2", "Was ist bisher belegt?"));
-  if (item.type === "L") {
-    panel.append(element("p", "Leitbilder werden zur Einordnung gezeigt und erhalten keinen Umsetzungsstatus."));
-  } else {
-    panel.append(badge(status.status, item), element("p", status.reason),
-      element("p", reviewed ? "Zuletzt geprüft am " + formatDate(reviewed) : "Noch kein Prüfdatum.", "meta"));
-  }
-  panel.append(element("h2", "Entwicklungen und Belege"), chronology);
+  const graphic = detailGraphic(item);
+  if (graphic) content.append(graphic);
+  content.append(measurement, source, element("h2", "Entwicklungen und Belege"), chronology);
+  panel.append(intro, evidence, content);
   return heading;
 }
 
@@ -190,6 +255,7 @@ function renderCard(item) {
   title.id = "title-" + item.id;
   card.setAttribute("aria-labelledby", title.id);
   card.append(element("p", types[item.type].name + " · " + item.measurement, "meta"), title);
+  card.dataset.kind = ["U", "Z"].includes(item.type) ? "core" : item.type;
   if (item.type !== "L") card.append(badge(current(item).status, item));
   return card;
 }
@@ -221,6 +287,7 @@ function renderPublic(focusNew = false) {
   $("cards").replaceChildren(...Array.from(sections.values(), entry => entry.section));
   $("list-actions").hidden = visible.length >= filtered.length;
   if (focusNew) $("card-" + visible[limit - pageSize]?.id)?.focus({preventScroll: true});
+  $("local-news").hidden = state.events.length === 0;
   showEvents($("news"), [...state.events].sort(byDate).slice(0, 5), true);
 }
 
@@ -389,24 +456,106 @@ function renderEditor() {
   else showReviewer(container);
 }
 
-function tick() {
-  const remaining = Math.max(0, Math.ceil((Date.parse(project.target) - Date.now()) / 1000));
-  const units = {days: Math.floor(remaining / 86400), hours: Math.floor(remaining / 3600) % 24, minutes: Math.floor(remaining / 60) % 60, seconds: remaining % 60};
-  for (const [id, value] of Object.entries(units)) $(id).textContent = String(value).padStart(2, "0");
+function renderChapterComparison() {
+  const categories = groups.filter(([id]) => id !== "all");
+  const chapterRows = shortChapters.map((title, chapter) => {
+    const entries = project.items.filter(item => item.chapter === chapter);
+    return {title, chapter, total: entries.length, counts: categories.map(([, , matches]) => entries.filter(matches).length)};
+  });
+  const maximum = Math.max(...chapterRows.map(row => row.total));
+  const chart = $("chapter-chart");
+  const table = element("table");
+  table.append(element("caption", "Einträge pro Kapitel und Art der Zusage"));
+  const head = table.createTHead().insertRow();
+  for (const label of ["Kapitel", "Gesamt", ...categories.map(([, label]) => label)]) {
+    const heading = element("th", label);
+    heading.scope = "col";
+    head.append(heading);
+  }
+  const body = table.createTBody();
+  for (const [kind, label] of categories) {
+    const key = element("li");
+    key.dataset.kind = kind;
+    key.append(button(label, () => filterChapter("", kind)));
+    $("chapter-legend").append(key);
+  }
+  for (const {title, chapter, total, counts} of chapterRows) {
+    const row = element("div", "", "chapter-row");
+    row.classList.toggle("extra-chapter", chapter < 1 || chapter > 5);
+    const name = button(title, () => filterChapter(chapter, "all"));
+    name.className = "chapter-name";
+    const bar = element("div", "", "chapter-bar");
+    bar.style.setProperty("--bar-length", (100 * total / maximum) + "%");
+    const chartTotal = element("span", formatNumber.format(total), "chapter-total");
+    row.append(name, bar, chartTotal);
+    chart.append(row);
+    const tableRow = body.insertRow();
+    const rowHeading = element("th", title);
+    rowHeading.scope = "row";
+    tableRow.append(rowHeading);
+    const totalButton = button(formatNumber.format(total), () => filterChapter(chapter, "all"));
+    totalButton.setAttribute("aria-label", title + ": " + total + " Einträge");
+    tableRow.insertCell().append(totalButton);
+    for (const [position, [kind, label]] of categories.entries()) {
+      const count = counts[position];
+      const cell = tableRow.insertCell();
+      if (!count) {
+        cell.textContent = "0";
+        continue;
+      }
+      const description = title + " · " + label + ": " + count;
+      const segment = button("", () => filterChapter(chapter, kind));
+      segment.className = "chapter-segment";
+      segment.dataset.kind = kind;
+      segment.style.flexGrow = String(count);
+      segment.title = description;
+      segment.setAttribute("aria-label", description);
+      bar.append(segment);
+      const number = button(formatNumber.format(count), () => filterChapter(chapter, kind));
+      number.setAttribute("aria-label", description);
+      cell.append(number);
+    }
+  }
+  $("chapter-table").append(table);
+  $("toggle-chapters").addEventListener("click", event => {
+    const expanded = chart.classList.toggle("show-all");
+    event.currentTarget.setAttribute("aria-expanded", String(expanded));
+    event.currentTarget.textContent = expanded ? "Weniger Kapitel anzeigen" : "Alle Kapitel anzeigen";
+  });
+  $("toggle-chapter-table").addEventListener("click", event => {
+    const tableVisible = $("chapter-table").hidden;
+    $("chapter-table").hidden = !tableVisible;
+    chart.hidden = $("toggle-chapters").hidden = tableVisible;
+    event.currentTarget.setAttribute("aria-expanded", String(tableVisible));
+    event.currentTarget.textContent = tableVisible ? "Als Grafik anzeigen" : "Als Tabelle anzeigen";
+  });
+}
+
+function filterChapter(chapter, kind) {
+  $("topic").value = String(chapter);
+  $("search").value = $("status").value = "";
+  selectGroup(kind);
+  if (location.hash !== "#vorhaben") location.hash = "#vorhaben";
+  $("list-title").focus({preventScroll: true});
+  $("vorhaben").scrollIntoView();
+}
+
+function renderDeadlines() {
+  for (const [year, id, label] of deadlines) {
+    const row = element("li");
+    row.classList.toggle("beyond-term", Number(year) > 2031);
+    row.append(element("span", label, "timeline-date"), link(byId.get(id).title, "#vorhaben/" + id));
+    $("deadlines").append(row);
+  }
 }
 
 contractChapters.forEach((chapter, i) => option($("topic"), chapter, String(i)));
-$("coverage").textContent = project.items.length.toLocaleString("de-DE") + " Einträge im Zielregister V2";
+$("coverage").textContent = formatNumber.format(project.items.length) + " Einträge im Vertragsregister";
+$("hero-total").textContent = formatNumber.format(project.items.length);
+$("hero-core").textContent = formatNumber.format(project.items.filter(groups[0][2]).length);
 const groupButtons = new Map(groups.map(([id, title, matches]) => {
-  const count = project.items.filter(matches).length.toLocaleString("de-DE");
-  const control = button(title + " · " + count, () => {
-    group = id;
-    for (const [key, control] of groupButtons) control.setAttribute("aria-pressed", String(key === group));
-    if (group === "L") $("status").value = "";
-    $("status").disabled = group === "L";
-    resetList();
-  });
-  control.setAttribute("aria-pressed", String(id === group));
+  const count = formatNumber.format(project.items.filter(matches).length);
+  const control = button(title + " · " + count, () => selectGroup(id));
   $("counts").append(control);
   return [id, control];
 }));
@@ -414,11 +563,45 @@ for (const [value, [title, description]] of Object.entries(statuses)) {
   option($("status"), title, value);
   $("status-guide").append(element("dt", title), element("dd", description));
 }
+function selectGroup(kind) {
+  group = groupButtons.has(kind) ? kind : "core";
+  for (const [key, control] of groupButtons) control.setAttribute("aria-pressed", String(key === group));
+  if (group === "L") $("status").value = "";
+  $("status").disabled = group === "L";
+  resetList();
+}
+
+function syncFilters() {
+  const active = group !== "core" || $("search").value || $("topic").value || $("status").value;
+  $("clear-filters").hidden = !active;
+  const url = new URL(location.href);
+  for (const [key, value] of [["art", group === "core" ? "" : group], ["kapitel", $("topic").value],
+    ["status", $("status").value], ["suche", $("search").value.trim()]]) {
+    if (value) url.searchParams.set(key, value);
+    else url.searchParams.delete(key);
+  }
+  if (url.href !== location.href) {
+    try { history.replaceState(history.state, "", url); }
+    catch { /* Local file URLs can restrict changing the query. */ }
+  }
+}
+
 function resetList() {
   limit = pageSize;
+  syncFilters();
   renderPublic();
 }
 for (const id of ["search", "topic", "status"]) $(id).addEventListener("input", resetList);
+$("clear-filters").addEventListener("click", () => {
+  $("search").value = $("topic").value = $("status").value = "";
+  selectGroup("core");
+  $("search").focus();
+});
+$("cards").addEventListener("click", event => {
+  if (event.target.closest(".card") && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    listScroll = window.scrollY;
+  }
+});
 $("more").addEventListener("click", () => {
   limit += pageSize;
   renderPublic(true);
@@ -440,17 +623,25 @@ function route() {
   }
   document.title = "Regierungsmonitor · Ziselin";
   if (lastDetailId) {
-    const target = hash === "#vorhaben" || hash === ""
+    const backToList = hash === "#vorhaben" || hash === "";
+    const target = backToList
       ? $("card-" + lastDetailId) ?? $("list-title")
       : document.getElementById(hash.slice(1));
     if (target?.matches("a, h2")) target.focus({preventScroll: true});
-    target?.scrollIntoView({block: "nearest"});
+    if (backToList && listScroll !== undefined) window.scrollTo(0, listScroll);
+    else target?.scrollIntoView({block: "nearest"});
     lastDetailId = undefined;
+    listScroll = undefined;
   }
 }
 window.addEventListener("hashchange", route);
-renderPublic();
+const initialFilters = new URLSearchParams(location.search);
+for (const [key, id] of [["kapitel", "topic"], ["status", "status"], ["suche", "search"]]) {
+  $(id).value = initialFilters.get(key) ?? "";
+  if ($(id).tagName === "SELECT" && $(id).selectedIndex === -1) $(id).value = "";
+}
+selectGroup(initialFilters.get("art"));
+renderChapterComparison();
+renderDeadlines();
 route();
 renderEditor();
-tick();
-setInterval(tick, 1000);
