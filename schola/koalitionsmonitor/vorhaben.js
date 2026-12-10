@@ -57,49 +57,10 @@ const glossary = [
 ];
 
 const explanations = {
-  "MV26-02-001": {
-    title: "Beitragsfreie Kindertagesförderung erhalten",
-    explanation: "Eltern sollen auch weiterhin keine regulären Elternbeiträge für die Kindertagesförderung zahlen. Der Monitor prüft für den jeweiligen Zeitraum, ob die Beitragsfreiheit weiter gilt."
-  },
-  "MV26-02-002": {
-    title: "Betreuungsschlüssel in der Krippe auf 1:5 verbessern",
-    explanation: "Der Betreuungsschlüssel gibt an, wie viele Kinder rechnerisch auf eine pädagogische Fachkraft kommen. In der Krippe sollen es ab dem 1. Januar 2027 fünf Kinder je Fachkraft sein."
-  },
-  "MV26-02-036": {
-    title: "Ganztagsbetreuung evaluieren und weiterentwickeln",
-    explanation: "Das Land will bis zur Mitte der Wahlperiode auswerten, wie die Einführung der Ganztagsbetreuung läuft. Auf Basis dieser Erkenntnisse will es das Angebot weiterentwickeln.",
-    criterion: "Ein dokumentiertes Ergebnis belegt den Abschluss der Evaluation bis Mitte der Wahlperiode. Die anschließende Weiterentwicklung wird als eigener Schritt dokumentiert.",
-    steps: ["Evaluation der Einführung des Ganztags abschließen.", "Weiterentwicklung anhand der Ergebnisse dokumentieren."]
-  },
-  "MV26-03-073": {
-    title: "Bildungspakt für Gute Schule 2036 in Kraft setzen",
-    explanation: "Land, Gewerkschaften und Verbände sollen sich auf Maßnahmen für bessere Arbeitsbedingungen und eine bessere Personalausstattung an Schulen verständigen.",
-    steps: ["Der Bildungspakt ist nachweislich in Kraft.", "Die Durchführung der vereinbarten Maßnahmen ist dokumentiert."]
-  },
-  "MV26-03-077": {
-    title: "Pflichtstunden für Lehrkräfte einer Schulart senken",
-    explanation: "Pflichtstunden sind die Unterrichtsstunden, die eine Lehrkraft regulär pro Woche erteilen muss. Ab dem Schuljahr 2031/32 soll die Pflichtstundenzahl zunächst in einer Schulart sinken. Voraussetzung ist, dass sich die Unterrichtsversorgung rechnerisch nicht verschlechtert."
-  },
-  "MV26-03-079": {
-    title: "Teams aus mehreren pädagogischen Berufen an Schulen aufbauen",
-    explanation: "Lehrkräfte sollen stärker mit Fachkräften etwa aus Schulsozialarbeit, Sonderpädagogik und Schulpsychologie zusammenarbeiten. Die Teams sollen schrittweise aufgebaut werden. Ein landesweiter Sozialindex soll helfen, den Unterstützungsbedarf der Schulen einzuordnen.",
-    criterion: "Belege zeigen, an welchen allgemein- und berufsbildenden Schulen die vorgesehenen Teams entsprechend dem Sozialindex tatsächlich arbeiten. Einzelne Startschulen belegen eine Teilumsetzung."
-  },
   "MV26-04-032": {
     title: "Reform der Lehrkräftebildung 2028 evaluieren",
     explanation: "Das Land will überprüfen, wie sich die Reform der Lehrkräftebildung bewährt. Die Prüfung umfasst das Studium und die zweite Ausbildungsphase, also den Vorbereitungsdienst.",
     criterion: "Eine für 2028 dokumentierte, abgeschlossene Evaluation deckt das Lehramtsstudium und die zweite Ausbildungsphase ab."
-  },
-  "MV26-03-095": {
-    title: "Einen einheitlichen digitalen Arbeitsplatz für Lehrkräfte einführen",
-    explanation: "Alle Lehrkräfte sollen einen einheitlichen digitalen Arbeitsplatz nutzen können. Dazu soll das Land zunächst erproben, wie der Arbeitsplatz im Schulalltag funktioniert, und ihn anschließend bereitstellen.",
-    criterion: "Die Erprobung beginnt im Schuljahr 2027/28. Die vollständige Umsetzung ist belegt, sobald alle Lehrkräfte Zugang zu einem funktionsfähigen Arbeitsplatz haben.",
-    steps: ["Erprobung im Schuljahr 2027/28 gestartet.", "Funktionsfähiger Arbeitsplatz für alle Lehrkräfte bereitgestellt."]
-  },
-  "MV26-03-102": {
-    title: "600 Millionen Euro für Schulbau einsetzen",
-    explanation: "Das Land will Schulen bauen und sanieren. Von den 600 Millionen Euro sind 60 Millionen für Schulen in freier Trägerschaft und 540 Millionen für Landkreise und kreisfreie Städte eingeplant.",
-    criterion: "Programm- oder Haushaltsberichte belegen den Einsatz der Mittel für beide Empfängergruppen. Bewilligte und ausgezahlte Beträge werden getrennt festgehalten."
   },
   "MV26-06-057": {
     title: "Koordinierungsstelle Schulsozialarbeit und Digital Streetwork prüfen",
@@ -124,6 +85,15 @@ const explanations = {
   }
 };
 
+const chapterTexts = {...kitaTexts, ...schoolTexts};
+
+function editorialText(id) {
+  const text = chapterTexts[id];
+  if (!text) return explanations[id];
+  const [title, explanation, criterion, steps] = text;
+  return {title, explanation, criterion, steps};
+}
+
 function registerTitle(promise) {
   const heading = promise.replace(/^(?:Wir|Die Koalitionspartner|Die Koalition) (?:werden|wollen) /u, "");
   const sentence = heading.match(/^.*?[.!?](?=\s+\p{Lu})/u)?.[0] ?? heading;
@@ -140,6 +110,6 @@ const project = {
   target: "2031-10-20T00:00:00+02:00",
   items: registerEntries.map(([id, chapter, section, promise, type, measurement, criterion, pages, references, note]) => ({
     id, chapter, section, promise, type, measurement, pages, references, note,
-    title: registerTitle(promise), criterion, ...explanations[id]
+    title: registerTitle(promise), criterion, ...editorialText(id)
   }))
 };
