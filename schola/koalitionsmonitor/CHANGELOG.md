@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- 183 Einträge aus Landwirtschaft und ländliche Räume, Verbraucherschutz sowie Umwelt-, Natur- und Klimaschutz mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 98 Einträge aus Bezahlbares Bauen und Wohnen sowie Mobilität und Verkehr mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 121 Einträge aus Soziales, Jugend, Sport und Ehrenamt sowie Gleichstellung mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 171 Zusagen aus Wissenschaft und Forschung sowie Gesundheit und Pflege mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
