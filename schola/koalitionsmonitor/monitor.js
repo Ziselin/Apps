@@ -143,6 +143,15 @@ function renderDetail(id) {
     sourceList.append(row);
   }
   source.append(element("h2", "Vertragsfundstellen"), sourceList);
+  if (item.sources?.length) {
+    const additionalSources = element("ul", "", "source-list");
+    for (const [label, url] of item.sources) {
+      const row = element("li");
+      row.append(link(label, url));
+      additionalSources.append(row);
+    }
+    source.append(element("h3", "Ergänzende Quellen"), additionalSources);
+  }
   const chronology = element("div");
   showEvents(chronology, events.sort(byDate), false);
   panel.append(element("p", contractChapters[item.chapter], "meta"), heading,

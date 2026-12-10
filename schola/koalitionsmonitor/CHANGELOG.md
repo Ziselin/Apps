@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Neun Erklärtexte und Prüfkriterien aus der kapitelübergreifenden Prüfung präzisiert. Das Zielbild Geburtshilfe und Pädiatrie 2030 und der Bund-Länder-Beschluss zu Sozialleistungen vom 25. Juni 2026 sind direkt in den jeweiligen Karten verlinkt.
 - Die letzten 206 Einträge aus der Präambel und dem Wirtschaftskapitel mit verständlichen Titeln, eigenen Erklärungen und individuellen Prüfkriterien ergänzt. Die Zusage zu Solarenergie an Gebäuden am Vollzug der EU-Vorgaben ausgerichtet und die Frist bis 2035 im Prüfkriterium zur Krankenhausfinanzierung ergänzt.
 - 20 Einträge aus Zusammenarbeit und Organisation mit eigenen Erklärtexten und konkreten Nachweisen zur fortlaufenden Einhaltung überarbeitet.
 - 177 Einträge aus Gemeinsam Demokratie vermitteln, fördern und verteidigen sowie Finanzen, Staatsmodernisierung und Digitalisierung mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.

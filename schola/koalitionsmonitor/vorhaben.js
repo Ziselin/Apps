@@ -69,8 +69,8 @@ const chapterTexts = {
 function editorialText(id) {
   const text = chapterTexts[id];
   if (!text) return;
-  const [title, explanation, criterion, steps] = text;
-  return {title, explanation, criterion, steps};
+  const [title, explanation, criterion, steps, sources] = text;
+  return {title, explanation, criterion, steps, sources};
 }
 
 function registerTitle(promise) {
