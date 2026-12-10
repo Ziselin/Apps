@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Das kleine Landeswappen Mecklenburg-Vorpommerns erscheint als graues Wasserzeichen im Einstiegsbereich.
 - Kapitelvergleich, Suche und Detailnavigation verfeinert. Die Grafik hat eine Skala und lesbare Segmentwerte. Die Suche bietet passende Treffer außerhalb der aktuellen Kategorie an. Detailseiten führen beim Zurückgehen zur ursprünglichen Stelle im Register oder in der Zeitachse.
 - Kompakten Countdown zum Richtdatum für das Ende der Wahlperiode in den Überblick aufgenommen.
 - App und Dokumentation unter `regierungsmonitor/` zusammengeführt. Die frühere Adresse leitet Filter und Zielansichten an die neue Adresse weiter.
