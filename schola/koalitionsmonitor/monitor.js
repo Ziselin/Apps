@@ -3,17 +3,43 @@
 const $ = id => document.getElementById(id);
 const statuses = {
   unchecked: ["Noch nicht geprüft", "Die Redaktion hat den Stand noch nicht bewertet."],
-  noEvidence: ["Kein Umsetzungsschritt belegt", "Eine dokumentierte Prüfung hat bisher keinen Umsetzungsschritt ergeben."],
-  active: ["In Arbeit", "Ein konkreter Umsetzungsschritt ist belegt."],
-  partial: ["Teilweise umgesetzt", "Ein abgrenzbarer Teil ist nachweislich erfüllt."],
-  done: ["Umgesetzt", "Das vorab formulierte Prüfkriterium ist belegt."],
+  noEvidence: ["Kein Schritt belegt", "Bei der letzten redaktionellen Prüfung lag kein Beleg für einen konkreten Schritt vor."],
+  active: ["In Arbeit", "Ein konkreter Schritt ist belegt."],
+  partial: ["Teilweise erfüllt", "Ein abgrenzbarer Teil ist nachweislich erfüllt."],
+  done: ["Kriterium erfüllt", "Der Beleg erfüllt das Prüfkriterium der jeweiligen Zusage."],
   withdrawn: ["Aufgegeben oder zurückgenommen", "Eine Quelle belegt die Aufgabe oder Rücknahme."]
 };
+const byId = new Map(project.items.map(item => [item.id, item]));
+const groups = [
+  ["core", "Konkrete Vorhaben", item => ["U", "Z"].includes(item.type) && ["M3", "M4"].includes(item.measurement)],
+  ...["B", "P", "I", "E", "L"].map(type => [type, types[type].group, item => item.type === type]),
+  ["all", "Alle Einträge", () => true]
+];
+const searchText = value => value.trim().toLocaleLowerCase("de");
+const searchIndex = new Map(project.items.map(item => [item.id, searchText([
+  item.id, item.title, item.promise, item.explanation, item.section, contractChapters[item.chapter], item.criterion
+].join(" "))]));
+const pageSize = 24;
+let group = "core";
+let limit = pageSize;
+let lastDetailId;
 const storageKey = "ziselin-monitor-" + project.id;
 let state = {drafts: {}, events: []};
 try {
   const saved = JSON.parse(localStorage.getItem(storageKey));
-  if (saved?.drafts && Array.isArray(saved.events)) state = saved;
+  if (saved?.drafts && Array.isArray(saved.events)) {
+    state = {
+      drafts: Object.fromEntries(Object.entries(saved.drafts).map(([key, draft]) => [
+        key, legacyIds[draft.item]
+          ? {...draft, item: legacyIds[draft.item], submitted: false, status: "", reason: "",
+            note: [draft.note, "Entwurf aus dem Pilot. Bitte prüfe ihn anhand des aktuellen V2-Kriteriums."].filter(Boolean).join(" ")}
+          : draft
+      ])),
+      events: saved.events.map(event => legacyIds[event.item] ?
+        {...event, item: legacyIds[event.item], pilot: event.item} : event)
+        .filter(event => byId.has(event.item))
+    };
+  }
 } catch { /* The demo can run in memory if storage is unavailable. */ }
 
 function save() {
@@ -43,74 +69,150 @@ function formatDate(value) {
 }
 
 function current(item) {
-  const events = state.events.filter(event => event.item === item.id);
-  return events.findLast(event => event.status) || {status: "unchecked", reason: "Die erste Prüfung steht aus."};
+  return state.events.findLast(event => event.item === item.id && !event.pilot && event.status) ||
+    {status: "unchecked", reason: "Die erste Prüfung nach dem Kriterium des Zielregisters V2 steht aus."};
 }
 
-function badge(status) {
-  return element("span", statuses[status][0], "badge " + status);
+function statusLabel(status, item) {
+  if (status === "done") {
+    const done = {U: "Umgesetzt", Z: "Zielwert erreicht", B: "Bestand zum Prüfdatum belegt",
+      P: "Prüfung abgeschlossen", I: "Schritt des Landes belegt"};
+    return done[item.type] ?? statuses.done[0];
+  }
+  if (status === "partial" && item.type === "U") return "Teilweise umgesetzt";
+  return statuses[status][0];
+}
+
+function badge(status, item) {
+  return element("span", statusLabel(status, item), "badge " + status);
 }
 
 function showEvents(container, events, showItem) {
   container.replaceChildren();
-  if (!events.length) container.append(element("p", "Es liegen noch keine veröffentlichten Entwicklungen vor."));
+  if (!events.length) container.append(element("p", "Zu diesem Stand liegen noch keine erfassten Belege vor."));
   for (const event of events) {
     const article = element("article", "", "event");
-    const item = project.items.find(item => item.id === event.item);
+    const item = byId.get(event.item);
     article.append(element("p", formatDate(event.date) + " · " + event.type, "meta"));
     if (showItem) article.append(link(item.title, "#vorhaben/" + item.id));
     article.append(element("p", event.text), link("Quelle · " + event.sourceTitle, event.url), element("p", event.evidence, "meta"));
-    if (event.status) article.append(badge(event.status), element("p", event.reason));
+    if (event.pilot) {
+      article.append(element("p", "Lokaler Beleg aus dem Pilot · Bewertung nach V2 steht aus.", "meta"));
+      if (event.status) article.append(element("p", "Frühere Begründung: " + event.reason));
+    } else if (event.status) {
+      article.append(badge(event.status, item), element("p", event.reason));
+    }
     container.append(article);
   }
 }
 
-function renderDetail(item) {
+function renderDetail(id) {
   const panel = $("detail");
-  panel.hidden = !item;
   panel.replaceChildren();
-  if (!item) return;
-  const status = current(item);
-  const heading = element("h2", item.title);
+  const item = byId.get(legacyIds[id] ?? id);
+  const back = link("← Zurück zur Übersicht", "#vorhaben");
+  panel.append(back);
+  const heading = element("h1", item?.title ?? "Ziel nicht gefunden");
+  heading.id = "detail-title";
   heading.tabIndex = -1;
-  const events = state.events.filter(event => event.item === item.id).sort(byDate);
+  if (!item) {
+    panel.append(heading, element("p", "Der Link verweist auf keinen Eintrag im aktuellen Zielregister."));
+    return heading;
+  }
+  lastDetailId = item.id;
+  const status = current(item);
+  const events = state.events.filter(event => event.item === item.id);
+  const reviewed = events.filter(event => !event.pilot).map(event => event.reviewed).sort().at(-1);
+  const measurement = element("section", "", "measurement");
+  const [level, meaning] = measurements[item.measurement];
+  measurement.append(element("h2", "Messbarkeit"), element("p", item.measurement + " · " + level, "measure-level"),
+    element("p", meaning, "meta"), element("h3", types[item.type].question), element("p", item.criterion));
+  if (item.steps) {
+    const list = element("ul");
+    for (const step of item.steps) list.append(element("li", step));
+    measurement.append(list);
+  }
+  if (item.note.startsWith("Bedingung") && !item.explanation) {
+    measurement.append(element("p", "Die Zusage ist an eine Bedingung geknüpft. Maßgeblich ist der Wortlaut an der Vertragsfundstelle.", "meta"));
+  }
+  const source = element("section");
+  const sourceList = element("ul", "", "source-list");
+  for (const pages of item.pages) {
+    const row = element("li");
+    row.append(link("Koalitionsvertrag · S. " + pages, contractUrl + "#page=" + pages.match(/^\d+/)[0]));
+    sourceList.append(row);
+  }
+  source.append(element("h2", "Vertragsfundstellen"), sourceList);
   const chronology = element("div");
-  showEvents(chronology, events, false);
-  panel.append(link("Zur Übersicht", "#vorhaben"), heading,
-    element("h3", "Was wurde vereinbart?"), element("p", item.summary),
-    link("Koalitionsvertrag · Seite " + item.page, contractUrl + "#page=" + item.page),
-    element("h3", "Wo steht das Vorhaben?"), badge(status.status), element("p", status.reason),
-    element("p", "Prüfkriterium: " + item.criterion),
-    element("p", events.length ? "Zuletzt geprüft am " + formatDate(events.reduce((a, b) => a.reviewed > b.reviewed ? a : b).reviewed) : "Noch kein Prüfdatum.", "meta"),
-    element("h3", "Was ist passiert?"), chronology);
+  showEvents(chronology, events.sort(byDate), false);
+  panel.append(element("p", contractChapters[item.chapter], "meta"), heading,
+    element("p", types[item.type].name + " · " + item.id, "meta"),
+    element("h2", "Worum geht es?"), element("p", item.explanation ?? item.promise),
+    element("p", types[item.type].meaning, "type-context"));
+  const terms = glossaryFor(item);
+  if (terms.length) {
+    const definitions = element("dl", "", "glossary");
+    for (const [, term, definition] of terms) definitions.append(element("dt", term), element("dd", definition));
+    panel.append(definitions);
+  }
+  if (item.explanation) {
+    const register = element("details", "", "register-text");
+    register.append(element("summary", "Zusage laut Zielregister"), element("p", item.promise));
+    panel.append(register);
+  }
+  panel.append(measurement, source, element("h2", "Was ist bisher belegt?"));
+  if (item.type === "L") {
+    panel.append(element("p", "Leitbilder werden zur Einordnung gezeigt und erhalten keinen Umsetzungsstatus."));
+  } else {
+    panel.append(badge(status.status, item), element("p", status.reason),
+      element("p", reviewed ? "Zuletzt geprüft am " + formatDate(reviewed) : "Noch kein Prüfdatum.", "meta"));
+  }
+  panel.append(element("h2", "Entwicklungen und Belege"), chronology);
+  return heading;
 }
 
 function byDate(a, b) { return b.date.localeCompare(a.date); }
 
-function renderPublic() {
-  const query = $("search").value.trim().toLocaleLowerCase("de");
-  const filtered = project.items.filter(item =>
-    (!$("topic").value || item.topic === $("topic").value) &&
-    (!$("status").value || current(item).status === $("status").value) &&
-    [item.title, item.summary].join(" ").toLocaleLowerCase("de").includes(query));
-  $("coverage").textContent = project.items.length + " ausgewählte Vorhaben";
-  $("result-count").textContent = filtered.length ? filtered.length + " Treffer" : "Keine passenden Vorhaben.";
-  $("counts").replaceChildren(...Object.keys(statuses).map(status => {
-    const count = project.items.filter(item => current(item).status === status).length;
-    return element("span", count + " " + statuses[status][0], "badge " + status);
-  }));
-  $("cards").replaceChildren(...filtered.map(item => {
-    const card = element("article", "", "card");
-    const title = element("h3");
-    title.append(link(item.title, "#vorhaben/" + item.id));
-    const latest = state.events.filter(event => event.item === item.id).at(-1);
-    card.append(element("p", item.topic + " · Vertrag S. " + item.page, "meta"), title,
-      element("p", item.summary), badge(current(item).status),
-      element("p", latest ? "Geprüft am " + formatDate(latest.reviewed) : "Prüfung steht aus", "meta"));
-    return card;
-  }));
+function renderCard(item) {
+  const card = link("", "#vorhaben/" + item.id);
+  card.id = "card-" + item.id;
+  card.className = "card";
+  const title = element("h4", item.title, "card-title");
+  title.id = "title-" + item.id;
+  card.setAttribute("aria-labelledby", title.id);
+  card.append(element("p", types[item.type].name + " · " + item.measurement, "meta"), title);
+  if (item.type !== "L") card.append(badge(current(item).status, item));
+  return card;
+}
+
+function renderPublic(focusNew = false) {
+  const query = searchText($("search").value).split(/\s+/).filter(Boolean);
+  const chapter = $("topic").value;
+  const status = $("status").value;
+  const matchesGroup = groups.find(([id]) => id === group)[2];
+  const filtered = project.items.filter(item => matchesGroup(item) &&
+    (chapter === "" || chapter === String(item.chapter)) &&
+    (!status || (item.type !== "L" && current(item).status === status)) &&
+    query.every(token => searchIndex.get(item.id).includes(token)));
+  const visible = filtered.slice(0, limit);
+  const count = filtered.length.toLocaleString("de-DE");
+  $("result-count").textContent = filtered.length
+    ? `${visible.length} von ${count} ${filtered.length === 1 ? "Eintrag" : "Einträgen"} angezeigt`
+    : "Keine passenden Einträge. Prüfe die Filter oder wähle „Alle Einträge“.";
+  const sections = new Map();
+  for (const item of visible) {
+    if (!sections.has(item.chapter)) {
+      const section = element("section", "", "chapter");
+      const cards = element("div", "", "cards");
+      section.append(element("h3", contractChapters[item.chapter]), cards);
+      sections.set(item.chapter, {section, cards});
+    }
+    sections.get(item.chapter).cards.append(renderCard(item));
+  }
+  $("cards").replaceChildren(...Array.from(sections.values(), entry => entry.section));
+  $("list-actions").hidden = visible.length >= filtered.length;
+  if (focusNew) $("card-" + visible[limit - pageSize]?.id)?.focus({preventScroll: true});
   showEvents($("news"), [...state.events].sort(byDate).slice(0, 5), true);
-  renderDetail(project.items.find(item => location.hash === "#vorhaben/" + item.id));
 }
 
 function field(form, label, name, tag, type, required = true) {
@@ -135,19 +237,23 @@ function button(name, action) {
 
 function showStudent(container) {
   container.append(element("h3", "Meine Themen"), element("p", "Bildung und Jugend"));
-  const items = project.items.filter(item => item.topic !== "Familie");
+  const keys = [...pilotTopics, ...Object.keys(legacyIds)
+    .filter(key => state.drafts[key] && pilotTopics.includes(legacyIds[key]))];
   const pick = field(container, "Vorhaben", "item", "select");
-  for (const item of items) {
-    const draft = state.drafts[item.id];
-    option(pick, item.title + (draft ? " · " + (draft.submitted ? "Eingereicht" : "Entwurf") : ""), item.id);
+  for (const key of keys) {
+    const item = byId.get(legacyIds[key] ?? key);
+    const draft = state.drafts[key];
+    const title = legacyIds[key] ? item.title + " · Pilotentwurf (" + key + ")" : item.title;
+    option(pick, title + (draft ? " · " + (draft.submitted ? "Eingereicht" : "Entwurf") : ""), key);
   }
   const form = element("form");
   pick.addEventListener("change", () => edit());
   container.append(form);
 
   function edit() {
-    const item = items.find(item => item.id === pick.value);
-    const draft = state.drafts[item.id];
+    const key = pick.value;
+    const item = byId.get(legacyIds[key] ?? key);
+    const draft = state.drafts[key];
     form.replaceChildren(element("h3", "Entwicklung hinzufügen"));
     if (draft?.submitted) {
       form.append(element("p", "Dein Entwurf wartet auf die Prüfung."));
@@ -164,8 +270,8 @@ function showStudent(container) {
     field(form, "Was belegt die Quelle?", "evidence", "textarea").maxLength = 1000;
     const status = field(form, "Ändert sich dadurch der Stand?", "status", "select", null, false);
     option(status, "Stand bleibt", "");
-    for (const [value, [label]] of Object.entries(statuses)) {
-      if (value !== current(item).status) option(status, label, value);
+    for (const value of Object.keys(statuses)) {
+      if (value !== current(item).status) option(status, statusLabel(value, item), value);
     }
     const criterion = element("p", "Prüfkriterium: " + item.criterion, "callout");
     form.append(criterion);
@@ -214,7 +320,7 @@ function showStudent(container) {
     form.oninput = () => {
       sync();
       preview.hidden = true;
-      state.drafts[item.id] = read();
+      state.drafts[key] = read();
       pick.selectedOptions[0].textContent = item.title + " · Entwurf";
       feedback(save() ? "Entwurf gespeichert." : "Entwurf bleibt bis zum Schließen der Seite im Speicher.");
     };
@@ -222,7 +328,7 @@ function showStudent(container) {
       event.preventDefault();
       const draft = validate();
       if (!draft) return;
-      state.drafts[item.id] = {...draft, submitted: true};
+      state.drafts[key] = {...draft, submitted: true};
       const saved = save();
       pick.selectedOptions[0].textContent = item.title + " · Eingereicht";
       edit();
@@ -236,10 +342,10 @@ function showStudent(container) {
 
 function showReviewer(container) {
   container.append(element("h3", "Eingereichte Entwicklungen"));
-  const submissions = Object.values(state.drafts).filter(draft => draft.submitted);
+  const submissions = Object.entries(state.drafts).filter(([, draft]) => draft.submitted && byId.has(draft.item));
   if (!submissions.length) container.append(element("p", "Zurzeit wartet keine Entwicklung auf Prüfung."));
-  for (const draft of submissions) {
-    const item = project.items.find(item => item.id === draft.item);
+  for (const [key, draft] of submissions) {
+    const item = byId.get(draft.item);
     const card = element("article", "", "event");
     const preview = element("div");
     showEvents(preview, [draft], false);
@@ -250,14 +356,14 @@ function showReviewer(container) {
     actions.append(button("Lokal freigeben", () => {
       const {note, submitted, ...event} = draft;
       state.events.push({...event, reviewed: new Date().toISOString()});
-      delete state.drafts[item.id];
+      delete state.drafts[key];
       const saved = save();
       renderPublic();
       renderEditor();
       feedback(saved ? "In der lokalen öffentlichen Ansicht freigegeben." : "Für diese Sitzung lokal freigegeben.");
     }), button("Mit Hinweis zurückgeben", () => {
       if (!note.value.trim()) { feedback("Bitte beschreibe kurz, was überarbeitet werden soll."); note.focus(); return; }
-      state.drafts[item.id] = {...draft, submitted: false, note: note.value.trim()};
+      state.drafts[key] = {...draft, submitted: false, note: note.value.trim()};
       const saved = save();
       renderEditor();
       feedback(saved ? "Zur Überarbeitung zurückgegeben." : "Für diese Sitzung zur Überarbeitung zurückgegeben.");
@@ -280,18 +386,61 @@ function tick() {
   for (const [id, value] of Object.entries(units)) $(id).textContent = String(value).padStart(2, "0");
 }
 
-for (const topic of new Set(project.items.map(item => item.topic))) option($("topic"), topic, topic);
+contractChapters.forEach((chapter, i) => option($("topic"), chapter, String(i)));
+$("coverage").textContent = project.items.length.toLocaleString("de-DE") + " Einträge im Zielregister V2";
+const groupButtons = new Map(groups.map(([id, title, matches]) => {
+  const count = project.items.filter(matches).length.toLocaleString("de-DE");
+  const control = button(title + " · " + count, () => {
+    group = id;
+    for (const [key, control] of groupButtons) control.setAttribute("aria-pressed", String(key === group));
+    if (group === "L") $("status").value = "";
+    $("status").disabled = group === "L";
+    resetList();
+  });
+  control.setAttribute("aria-pressed", String(id === group));
+  $("counts").append(control);
+  return [id, control];
+}));
 for (const [value, [title, description]] of Object.entries(statuses)) {
   option($("status"), title, value);
   $("status-guide").append(element("dt", title), element("dd", description));
 }
-for (const id of ["search", "topic", "status"]) $(id).addEventListener("input", renderPublic);
-$("role").addEventListener("change", () => { feedback(""); renderEditor(); });
-function route() {
+function resetList() {
+  limit = pageSize;
   renderPublic();
-  if (!$("detail").hidden) $("detail").querySelector("h2").focus();
+}
+for (const id of ["search", "topic", "status"]) $(id).addEventListener("input", resetList);
+$("more").addEventListener("click", () => {
+  limit += pageSize;
+  renderPublic(true);
+});
+$("role").addEventListener("change", () => { feedback(""); renderEditor(); });
+
+const overview = document.querySelectorAll("[data-overview]");
+function route() {
+  const hash = location.hash;
+  const showingDetail = hash.startsWith("#vorhaben/");
+  for (const section of overview) section.hidden = showingDetail;
+  $("detail").hidden = !showingDetail;
+  if (showingDetail) {
+    const heading = renderDetail(hash.slice("#vorhaben/".length));
+    document.title = heading.textContent + " · Regierungsmonitor";
+    heading.focus({preventScroll: true});
+    $("detail").scrollIntoView();
+    return;
+  }
+  document.title = "Regierungsmonitor · Ziselin";
+  if (lastDetailId) {
+    const target = hash === "#vorhaben" || hash === ""
+      ? $("card-" + lastDetailId) ?? $("list-title")
+      : document.getElementById(hash.slice(1));
+    if (target?.matches("a, h2")) target.focus({preventScroll: true});
+    target?.scrollIntoView({block: "nearest"});
+    lastDetailId = undefined;
+  }
 }
 window.addEventListener("hashchange", route);
+renderPublic();
 route();
 renderEditor();
 tick();

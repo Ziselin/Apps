@@ -6,6 +6,7 @@
   <title>Regierungsmonitor · Ziselin</title>
   <link rel="icon" href="../../assets/regierungsmonitor-icon.svg">
   <link rel="stylesheet" href="monitor.css">
+  <script defer src="zielregister.js"></script>
   <script defer src="vorhaben.js"></script>
   <script defer src="monitor.js"></script>
 </head>
@@ -15,10 +16,10 @@
     <a href="#vorhaben">Vorhaben</a><a href="#methodik">Methodik</a><a href="#redaktion">Redaktion</a>
   </nav></header>
   <main>
-    <section class="hero" aria-labelledby="title">
+    <section class="hero" aria-labelledby="title" data-overview>
       <div><p class="eyebrow">MECKLENBURG-VORPOMMERN · 2026–2031</p>
         <h1 id="title">Regierungs&shy;monitor</h1>
-        <p>Was hat sich die Landesregierung vorgenommen? Verfolge ausgewählte Vorhaben aus dem Koalitionsvertrag anhand ihrer Quellen.</p>
+        <p>Was hat sich die Landesregierung vorgenommen? Erkunde ihre Zusagen aus dem Koalitionsvertrag und sieh, woran sich ihre Erfüllung erkennen lässt.</p>
         <a class="button" href="#vorhaben">Vorhaben entdecken</a>
       </div>
       <aside class="clock">
@@ -29,33 +30,35 @@
         <a href="https://www.landtag-mv.de/fileadmin/user_upload/Verfassung_Neuauflage_April25.pdf#page=34">Landesverfassung, Art. 27</a>
       </aside>
     </section>
-    <section id="vorhaben" aria-labelledby="list-title">
-      <div class="section-head"><div><p class="eyebrow">PILOTAUSWAHL</p><h2 id="list-title">Vorhaben im Überblick</h2></div><p id="coverage"></p></div>
-      <div id="counts" class="counts" aria-label="Statusverteilung"></div>
+    <section id="vorhaben" aria-labelledby="list-title" data-overview>
+      <div class="section-head"><h2 id="list-title" tabindex="-1">Vorhaben im Überblick</h2><p id="coverage"></p></div>
+      <div id="counts" class="counts" role="group" aria-label="Kategorien des Vertragsregisters"></div>
       <div class="filters">
-        <label>Suche<input id="search" type="search" placeholder="z. B. Schulbau"></label>
-        <label>Thema<select id="topic"><option value="">Alle Themen</option></select></label>
+        <label>Suche in der Auswahl<input id="search" type="search" placeholder="z. B. Schulbau"></label>
+        <label>Kapitel<select id="topic"><option value="">Alle Kapitel</option></select></label>
         <label>Status<select id="status"><option value="">Alle Status</option></select></label>
       </div>
-      <p id="result-count" role="status"></p><div id="cards" class="cards"></div>
+      <p id="result-count" role="status"></p><div id="cards"></div>
+      <div class="actions" id="list-actions" hidden><button type="button" id="more">Weitere Einträge anzeigen</button></div>
     </section>
-    <section id="detail" class="panel" hidden></section>
-    <section id="entwicklungen" class="panel">
+    <section id="detail" class="panel" aria-labelledby="detail-title" hidden></section>
+    <section id="entwicklungen" class="panel" data-overview>
       <h2>Neueste Entwicklungen</h2><div id="news"></div>
     </section>
-    <section id="methodik" class="panel">
+    <section id="methodik" class="panel" data-overview>
       <h2>So bewerten wir</h2>
-      <p>Jedes Vorhaben hat eine Vertragsfundstelle und ein Kriterium für die Umsetzung. Die Auswahl deckt Bildung, Jugend und Familie ab. Die Statuszahlen beziehen sich auf diese Auswahl.</p>
+      <p>Das Zielregister V2 ordnet die Vertragspunkte nach Kapiteln. Zum Kernbestand zählen konkrete Umsetzungs- und Zielwertzusagen mit hoher oder sehr hoher Messbarkeit. Die Zähler zeigen erfasste Vertragspunkte pro Kategorie.</p>
+      <p>Die Messbarkeit beschreibt, wie klar sich eine Zusage überprüfen lässt. Der Status zeigt den durch Quellen belegten Stand. Die Redaktion schlägt Prüfkriterien und Indikatoren vor. Welche Verpflichtung gilt, steht im Vertrag.</p>
       <dl id="status-guide"></dl>
       <p>Wir bevorzugen Landtagsdrucksachen, amtliche Beschlüsse, Haushaltsunterlagen und veröffentlichte Prüfungsergebnisse. Bei jedem Ereignis steht, was die Quelle belegt. Der Haushaltsvorbehalt steht auf Seite 150 des Vertrags.</p>
     </section>
-    <section id="redaktion" class="panel">
+    <section id="redaktion" class="panel" data-overview>
       <p class="eyebrow">LOKALER TEST</p><h2>Redaktion ausprobieren</h2>
       <p>Entwürfe und Freigaben werden in diesem Browser gespeichert. Verwende Testdaten ohne persönliche Angaben. Die Vorschau zeigt lokale Freigaben im Monitor.</p>
       <label>Rolle für den Test<select id="role"><option value="student">Schülerredaktion · Bildung und Jugend</option><option value="reviewer">Lehrkraft · Prüfung und Freigabe</option></select></label>
       <div id="editor"></div><p id="notice" role="status"></p>
     </section>
   </main>
-  <footer><a href="../../">Ziselin</a> · Redaktioneller Pilot zum Koalitionsvertrag MV</footer>
+  <footer><a href="../../">Ziselin</a> · Koalitionsvertrag MV 2026–2031</footer>
 </body>
 </html>
