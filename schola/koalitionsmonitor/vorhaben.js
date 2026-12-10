@@ -57,11 +57,6 @@ const glossary = [
 ];
 
 const explanations = {
-  "MV26-04-032": {
-    title: "Reform der Lehrkräftebildung 2028 evaluieren",
-    explanation: "Das Land will überprüfen, wie sich die Reform der Lehrkräftebildung bewährt. Die Prüfung umfasst das Studium und die zweite Ausbildungsphase, also den Vorbereitungsdienst.",
-    criterion: "Eine für 2028 dokumentierte, abgeschlossene Evaluation deckt das Lehramtsstudium und die zweite Ausbildungsphase ab."
-  },
   "MV26-06-057": {
     title: "Koordinierungsstelle Schulsozialarbeit und Digital Streetwork prüfen",
     explanation: "Das Land prüft zwei Ansätze in den vorhandenen Strukturen. Eine Koordinierungsstelle könnte die Schulsozialarbeit besser abstimmen. Digital Streetwork soll junge Menschen in digitalen Räumen erreichen.",
@@ -85,7 +80,7 @@ const explanations = {
   }
 };
 
-const chapterTexts = {...kitaTexts, ...schoolTexts};
+const chapterTexts = {...kitaTexts, ...schoolTexts, ...scienceTexts, ...healthTexts};
 
 function editorialText(id) {
   const text = chapterTexts[id];

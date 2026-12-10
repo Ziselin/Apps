@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- 171 Zusagen aus Wissenschaft und Forschung sowie Gesundheit und Pflege mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 138 Kita- und Schulziele mit verständlichen Kartentiteln, individuellen Erklärungen und konkreten Prüfkriterien überarbeitet.
 - Zielregister V2 mit 1.426 Einträgen und 239 konkreten Vorhaben als Standardansicht. Kategoriefilter, Kapitelgruppen und verlinkbare Zielansichten mit Erläuterung, Messbarkeit, Prüfkriterien und Vertragsfundstellen.
 - Pilotlinks bleiben gültig. Lokale Belege und Entwürfe aus dem Pilot stehen zur erneuten Prüfung nach V2 bereit.
