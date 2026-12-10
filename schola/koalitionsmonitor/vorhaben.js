@@ -56,35 +56,11 @@ const glossary = [
   [/kommunale Familie/iu, "Kommunale Familie", "Damit sind die Kommunen und ihre Vertretungen gemeint, etwa Gemeinden, Städte und Landkreise."]
 ];
 
-const explanations = {
-  "MV26-06-057": {
-    title: "Koordinierungsstelle Schulsozialarbeit und Digital Streetwork prüfen",
-    explanation: "Das Land prüft zwei Ansätze in den vorhandenen Strukturen. Eine Koordinierungsstelle könnte die Schulsozialarbeit besser abstimmen. Digital Streetwork soll junge Menschen in digitalen Räumen erreichen.",
-    criterion: "Für beide Prüfgegenstände liegt ein nachvollziehbar dokumentiertes Ergebnis vor. Ein Bericht kann beide Gegenstände abdecken. Die Gründung einer Stelle oder der Start des Projekts wäre eine eigene Entwicklung.",
-    steps: ["Prüfergebnis zur Koordinierungsstelle Schulsozialarbeit.", "Prüfergebnis zum Projekt Digital Streetwork."]
-  },
-  "MV26-06-062": {
-    title: "Eine Kinderschutzeinrichtung nach dem Childhood-Haus-Modell in Vorpommern schaffen",
-    explanation: "Eine weitere Kinderschutzeinrichtung soll nach dem Vorbild des Childhood-Hauses Schwerin entstehen. In einer solchen Einrichtung arbeiten Fachleute verschiedener Stellen für betroffene Kinder zusammen.",
-    criterion: "Eine vergleichbare Einrichtung in Vorpommern ist nachweislich eingerichtet. Ein Standortvorschlag oder Beschluss belegt einen Zwischenschritt."
-  },
-  "MV26-06-069-B": {
-    title: "Wirksamkeit des Jugendbeteiligungsgesetzes evaluieren",
-    explanation: "Das Land will untersuchen, wie gut die gesetzlich vorgesehene Beteiligung junger Menschen in der Praxis funktioniert. Je nach Ergebnis kann das Gesetz weiterentwickelt werden.",
-    criterion: "Eine dokumentierte Evaluation bewertet die Wirkung des Gesetzes. Eine mögliche Gesetzesänderung wird anschließend als eigener Schritt dokumentiert."
-  },
-  "MV26-06-070": {
-    title: "Eine Kinder- und Jugendstrategie mit jungen Menschen entwickeln",
-    explanation: "Mehrere Ministerien sollen sich auf eine gemeinsame Strategie für Kinder und Jugendliche einigen. Darin soll stehen, welche Ziele gelten und wer wofür zuständig ist. Junge Menschen und ihre Interessenvertretungen sollen daran mitarbeiten.",
-    criterion: "Die Strategie liegt mit verbindlichen Zielen und klaren Zuständigkeiten vor. Die Mitgestaltung junger Menschen und ihrer Interessenvertretungen ist dokumentiert."
-  }
-};
-
-const chapterTexts = {...kitaTexts, ...schoolTexts, ...scienceTexts, ...healthTexts};
+const chapterTexts = {...kitaTexts, ...schoolTexts, ...scienceTexts, ...healthTexts, ...socialTexts, ...equalityTexts};
 
 function editorialText(id) {
   const text = chapterTexts[id];
-  if (!text) return explanations[id];
+  if (!text) return;
   const [title, explanation, criterion, steps] = text;
   return {title, explanation, criterion, steps};
 }
