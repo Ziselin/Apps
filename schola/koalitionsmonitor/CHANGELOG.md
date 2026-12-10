@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- 98 Einträge aus Bezahlbares Bauen und Wohnen sowie Mobilität und Verkehr mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 121 Einträge aus Soziales, Jugend, Sport und Ehrenamt sowie Gleichstellung mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 171 Zusagen aus Wissenschaft und Forschung sowie Gesundheit und Pflege mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 138 Kita- und Schulziele mit verständlichen Kartentiteln, individuellen Erklärungen und konkreten Prüfkriterien überarbeitet.

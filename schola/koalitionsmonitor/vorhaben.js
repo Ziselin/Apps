@@ -56,7 +56,10 @@ const glossary = [
   [/kommunale Familie/iu, "Kommunale Familie", "Damit sind die Kommunen und ihre Vertretungen gemeint, etwa Gemeinden, Städte und Landkreise."]
 ];
 
-const chapterTexts = {...kitaTexts, ...schoolTexts, ...scienceTexts, ...healthTexts, ...socialTexts, ...equalityTexts};
+const chapterTexts = {
+  ...kitaTexts, ...schoolTexts, ...scienceTexts, ...healthTexts,
+  ...socialTexts, ...equalityTexts, ...housingTexts, ...transportTexts
+};
 
 function editorialText(id) {
   const text = chapterTexts[id];
