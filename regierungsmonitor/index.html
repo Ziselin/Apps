@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regierungsmonitor · Ziselin</title>
+  <link rel="canonical" href="https://ziselin.com/regierungsmonitor/">
+  <link rel="icon" href="../assets/regierungsmonitor-icon.svg">
+  <link rel="stylesheet" href="monitor.css">
+  <script defer src="zielregister.js"></script>
+  <script defer src="erklaertexte-praeambel-wirtschaft.js"></script>
+  <script defer src="erklaertexte-kita.js"></script>
+  <script defer src="erklaertexte-schule.js"></script>
+  <script defer src="erklaertexte-wissenschaft.js"></script>
+  <script defer src="erklaertexte-gesundheit.js"></script>
+  <script defer src="erklaertexte-soziales.js"></script>
+  <script defer src="erklaertexte-gleichstellung.js"></script>
+  <script defer src="erklaertexte-wohnen.js"></script>
+  <script defer src="erklaertexte-verkehr.js"></script>
+  <script defer src="erklaertexte-landwirtschaft.js"></script>
+  <script defer src="erklaertexte-umwelt.js"></script>
+  <script defer src="erklaertexte-staat.js"></script>
+  <script defer src="erklaertexte-kommunen.js"></script>
+  <script defer src="erklaertexte-integration.js"></script>
+  <script defer src="erklaertexte-kultur.js"></script>
+  <script defer src="erklaertexte-medien.js"></script>
+  <script defer src="erklaertexte-glaubensgemeinschaften.js"></script>
+  <script defer src="erklaertexte-ostdeutschland.js"></script>
+  <script defer src="erklaertexte-europa.js"></script>
+  <script defer src="erklaertexte-demokratie.js"></script>
+  <script defer src="erklaertexte-finanzen.js"></script>
+  <script defer src="erklaertexte-zusammenarbeit.js"></script>
+  <script defer src="vorhaben.js"></script>
+  <script defer src="monitor.js"></script>
+</head>
+<body>
+  <header><nav aria-label="Hauptnavigation">
+    <a class="brand" href="../index.html">ziselin</a>
+    <div class="nav-links"><a href="#kapitelvergleich">Kapitel</a><a href="#vorhaben">Vorhaben</a><a href="#entwicklungen">Zeitachse</a><a href="#methodik">Methodik</a></div>
+  </nav></header>
+  <main>
+    <section class="hero" aria-labelledby="title" data-overview>
+      <div><p class="eyebrow">Mecklenburg-Vorpommern · 2026–2031</p>
+        <h1 id="title">Regierungs&shy;monitor</h1>
+        <p class="hero-intro">Was hat die Landesregierung zugesagt? Entdecke die Vorhaben aus dem Koalitionsvertrag und prüfe, woran man ihre Umsetzung erkennt.</p>
+      </div>
+      <aside class="register-summary" aria-label="Umfang des Registers">
+        <div><strong id="hero-total"></strong><span>Einträge im Vertrag</span></div>
+        <div><strong id="hero-core"></strong><span>konkrete Vorhaben</span></div>
+        <p>Ende der Wahlperiode voraussichtlich <a href="https://www.landtag-mv.de/fileadmin/user_upload/Verfassung_Neuauflage_April25.pdf#page=34">Oktober 2031</a></p>
+      </aside>
+    </section>
+    <section id="kapitelvergleich" class="chapter-sheet" aria-labelledby="chapter-title" data-overview>
+      <div class="section-head">
+        <h2 id="chapter-title">Kapitel im Vergleich</h2>
+        <button type="button" class="text-button" id="toggle-chapter-table" aria-controls="chapter-table" aria-expanded="false">Als Tabelle anzeigen</button>
+      </div>
+      <p class="section-note" id="chapter-description">Die Länge zeigt die Anzahl der Einträge, die Farben die Art der Zusagen. Wähle ein Kapitel, eine Kategorie oder ein Segment, um das Register zu filtern.</p>
+      <ul id="chapter-legend" class="chapter-legend" aria-label="Arten von Zusagen"></ul>
+      <div id="chapter-chart" class="chapter-chart" aria-describedby="chapter-description"></div>
+      <div id="chapter-table" hidden></div>
+      <button type="button" class="text-button" id="toggle-chapters" aria-controls="chapter-chart" aria-expanded="false">Alle Kapitel anzeigen</button>
+    </section>
+    <section id="vorhaben" class="register" aria-labelledby="list-title" data-overview>
+      <div class="section-head"><h2 id="list-title" tabindex="-1">Das Register</h2><p id="coverage" class="meta"></p></div>
+      <div class="filters">
+        <label>Suche in der Auswahl<input id="search" type="search" placeholder="z. B. Schulbau"></label>
+        <label>Kapitel<select id="topic"><option value="">Alle Kapitel</option></select></label>
+        <label>Status<select id="status"><option value="">Alle Status</option></select></label>
+      </div>
+      <div id="counts" class="counts" role="group" aria-label="Art der Zusage"></div>
+      <button type="button" class="text-button" id="clear-filters" hidden>Filter zurücksetzen</button>
+      <p id="result-count" role="status"></p><div id="cards"></div>
+      <div class="actions" id="list-actions" hidden><button type="button" id="more">Weitere Einträge anzeigen</button></div>
+    </section>
+    <section id="detail" class="panel" aria-labelledby="detail-title" hidden></section>
+    <section id="entwicklungen" class="timeline" aria-labelledby="timeline-title" data-overview>
+      <h2 id="timeline-title">Was steht wann an?</h2>
+      <div class="timeline-tracks">
+        <section aria-labelledby="deadlines-title">
+          <h3 id="deadlines-title">Fristen und Termine im Vertrag</h3>
+          <p class="section-note">Ausgewählte Zusagen mit ausdrücklichem Termin.</p>
+          <ol id="deadlines" class="timeline-list"></ol>
+        </section>
+        <section aria-labelledby="evidence-title">
+          <h3 id="evidence-title">Belegte Entwicklungen</h3>
+          <p>Für die öffentliche Chronik sind noch keine redaktionellen Prüfungen veröffentlicht.</p>
+          <section id="local-news" hidden><h4>Lokale Vorschau</h4><div id="news"></div></section>
+        </section>
+      </div>
+    </section>
+    <section id="methodik" class="panel" data-overview>
+      <h2>So bewerten wir</h2>
+      <p>Das Zielregister V2 ordnet die Vertragspunkte nach Kapiteln. Zum Kernbestand zählen konkrete Umsetzungs- und Zielwertzusagen mit hoher oder sehr hoher Messbarkeit. Die Zähler zeigen erfasste Vertragspunkte pro Kategorie.</p>
+      <p>Die Messbarkeit beschreibt, wie klar sich eine Zusage überprüfen lässt. Der Status zeigt den durch Quellen belegten Stand. Die Redaktion schlägt Prüfkriterien und Indikatoren vor. Welche Verpflichtung gilt, steht im Vertrag.</p>
+      <dl id="status-guide"></dl>
+      <p>Wir bevorzugen Landtagsdrucksachen, amtliche Beschlüsse, Haushaltsunterlagen und veröffentlichte Prüfungsergebnisse. Bei jedem Ereignis steht, was die Quelle belegt. Der Haushaltsvorbehalt steht auf Seite 150 des Vertrags.</p>
+    </section>
+    <section id="redaktion" class="panel" data-overview>
+      <p class="eyebrow">LOKALER TEST</p><h2>Redaktion ausprobieren</h2>
+      <p>Entwürfe und Freigaben werden in diesem Browser gespeichert. Verwende Testdaten ohne persönliche Angaben. Die Vorschau zeigt lokale Freigaben im Monitor.</p>
+      <label>Rolle für den Test<select id="role"><option value="student">Schülerredaktion · Bildung und Jugend</option><option value="reviewer">Lehrkraft · Prüfung und Freigabe</option></select></label>
+      <div id="editor"></div><p id="notice" role="status"></p>
+    </section>
+  </main>
+  <footer><a href="../index.html">Ziselin</a> <span>Koalitionsvertrag MV 2026–2031</span> <a href="#redaktion">Redaktion ausprobieren</a></footer>
+</body>
+</html>

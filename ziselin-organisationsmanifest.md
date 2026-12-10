@@ -37,8 +37,8 @@ Dieses Manifest beschreibt verbindliche organisatorische Regeln für das gesamte
 9. **Manifeste ergänzen sich.**
    Spezifische Engineering-Manifeste einzelner Apps oder Teilprojekte bleiben gültig. Bei organisatorischen Widersprüchen gilt dieses Manifest für die projektweite Ablagestruktur.
 
-10. **Projekte besitzen einen gemeinsamen Projektordner.**
-    Die Apps eines Projekts werden als Unterordner in dessen Projektordner geführt. Das Projektmanifest liegt direkt im Projektordner. Für Atlas gilt `atlas/{earthmap,sourcerer,timemap,typemap}` mit `atlas/atlas-engineering-manifest.md`; für Schola gilt `schola/{classroom,noten,stundenplan}` sowie `schola/mini-apps/{…}` für eigenständig nutzbare Mini-Apps. App-spezifische Hilfsprogramme liegen bei ihrer App. Ein allgemeiner Sammelordner `docs` wird nicht für Projektmanifeste verwendet.
+10. **App-Ordner und öffentliche Adressen beginnen auf der obersten Ebene.**
+    Apps und Mini-Apps liegen jeweils in einem eigenen Ordner direkt im Repository und sind unter `ziselin.com/<app-name>/` erreichbar. Der Bereich `andere/` führt seine Apps weiterhin unter `ziselin.com/andere/<app-name>/`. Die fachlichen Manifeste für Atlas und Schola liegen auf der obersten Ebene. Bisherige App-Adressen leiten einschließlich URL-Parametern und Sprungmarken weiter. App-spezifische Hilfsprogramme liegen bei ihrer App.
 
 11. **Jede Einzelapp führt ein eigenes Changelog.**
     Im Stammordner jeder App liegt eine Markdown-Datei `CHANGELOG.md`. Sie protokolliert funktionale, gestalterische, technische und organisatorische Änderungen in knapper, chronologischer Form. Zusammengehörige Änderungen eines Funktionsbereichs werden in einem gemeinsamen Eintrag gebündelt; einzelne Arbeitsschritte und kleinteilige Korrekturfolgen werden nicht separat aufgelistet. Neue Einträge werden im selben Arbeitszusammenhang wie die Änderung ergänzt.
@@ -136,14 +136,16 @@ Dieses Manifest beschreibt verbindliche organisatorische Regeln für das gesamte
 
 ## Manifestbestand
 
-- `atlas/atlas-engineering-manifest.md` – Projekt Atlas
-- `atlas/earthmap/earthmap-engineering-manifest.md` – EarthMap
-- `atlas/sourcerer/sourcerer-engineering-manifest.md` – Sourcerer
-- `atlas/timemap/timemap-engineering-manifest.md` – TimeMap
-- `atlas/typemap/typemap-engineering-manifest.md` – TypeMap
-- `schola/schola-engineering-manifest.md` – Projekt Schola
-- `schola/classroom/classroom-engineering-manifest.md` – Classroom Screen
-- `schola/noten/noten-engineering-manifest.md` – Noten
-- `schola/stundenplan/stundenplan-engineering-manifest.md` – Stundenplan
-- `schola/mini-apps/timer/timer-engineering-manifest.md` – Timer
-- `schola/mini-apps/pse/pse-engineering-manifest.md` – Periodensystem
+- `atlas-engineering-manifest.md` – Projekt Atlas
+- `earthmap/earthmap-engineering-manifest.md` – EarthMap
+- `sourcerer/sourcerer-engineering-manifest.md` – Sourcerer
+- `timemap/timemap-engineering-manifest.md` – TimeMap
+- `typemap/typemap-engineering-manifest.md` – TypeMap
+- `schola-engineering-manifest.md` – Projekt Schola
+- `classroom/classroom-engineering-manifest.md` – Classroom Screen
+- `fokus/fokus-engineering-manifest.md` – Fokus
+- `noten/noten-engineering-manifest.md` – Noten
+- `regierungsmonitor/regierungsmonitor-engineering-manifest.md` – Regierungsmonitor
+- `stundenplan/stundenplan-engineering-manifest.md` – Stundenplan
+- `timer/timer-engineering-manifest.md` – Timer
+- `pse/pse-engineering-manifest.md` – Periodensystem

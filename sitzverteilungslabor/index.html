@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#eeeee7">
+  <title>Parlament · Ziselin</title>
+  <link rel="icon" href="../assets/sitzverteilungslabor-icon.svg?v=20260830d">
+  <link rel="stylesheet" href="sitzverteilungslabor.css?v=20260830a">
+  <link rel="stylesheet" href="seat-layout-fixes.css?v=20260920q">
+</head>
+<body>
+  <main id="labView" class="lab-app">
+    <header class="app-head">
+      <a class="brand" href="../index.html" aria-label="Zur Ziselin-Startseite"><img src="../assets/ziselin-bild-flach.svg" alt=""></a>
+      <div class="title-block"><span class="eyebrow">Schola MiniApp</span><h1>Parlament</h1></div>
+      <div class="head-actions"><button id="openLibraryButton" class="quiet library-open-button" type="button"><span class="library-button-icon" aria-hidden="true"></span>Wahlergebnisse</button></div>
+    </header>
+
+    <section class="intro intro-compact" aria-labelledby="labQuestion">
+      <h2 id="labQuestion">Wie werden aus Stimmen Sitze?</h2>
+    </section>
+
+    <section class="workspace">
+      <aside class="control-panel" aria-label="Wahldaten und Einstellungen">
+        <div class="section-head"><div><span class="eyebrow">1 · Wahlergebnis</span><h2>Parteien und Stimmen</h2></div><div class="party-head-actions"><button id="addPartyButton" class="secondary compact add-party-button" type="button">+ Partei</button><button id="newViewButton" class="secondary compact" type="button">Neu</button></div></div>
+        <div id="partyEditor" class="party-editor"></div>
+        <p id="shareHint" class="soft-note" aria-live="polite"></p>
+
+        <div class="control-grid">
+          <fieldset><legend>Stimmen als</legend><div class="segmented"><label><input type="radio" name="mode" value="percent" checked><span>Prozent</span></label><label><input type="radio" name="mode" value="absolute"><span>Anzahl</span></label></div></fieldset>
+          <div class="compact-number-fields"><label class="field"><span>Sitze im Parlament</span><input id="seatInput" type="number" min="1" max="10000" step="1" inputmode="numeric"></label><label class="field"><span>Sperrklausel</span><span class="input-suffix"><input id="thresholdInput" type="number" min="0" max="100" step="0.1" inputmode="decimal"><b>%</b></span></label></div>
+        </div>
+        <div id="validation" class="validation" role="status"></div>
+      </aside>
+
+      <section class="results" aria-live="polite">
+        <article id="resultCard" class="parliament-card">
+          <div class="section-head"><div><span class="eyebrow">2 · Ergebnis</span><h2 id="resultTitle">Das neue Parlament</h2></div><div class="parliament-head-actions"><div class="result-method-bar"><label id="methodField" class="field" for="methodSelect"><span>Sitzverteilung nach</span><select id="methodSelect"><option value="sainte-lague">Sainte-Laguë/Schepers</option><option value="dhondt">D’Hondt</option><option value="hare">Hare/Niemeyer</option></select></label></div><div id="gallagherBadge" class="metric-badge"></div><div id="chartSeatSelection" class="chart-seat-selection" aria-live="polite" hidden><b>0,0 %</b><span>der Sitze</span></div></div></div>
+          <div id="parliamentView" class="result-view">
+            <div id="parliament" class="parliament" role="img"></div>
+            <div id="legend" class="legend"></div>
+          </div>
+          <div id="voteChartView" class="result-view" hidden>
+            <div id="voteChart"></div>
+          </div>
+          <div class="result-view-nav">
+            <span id="resultViewLabel">Sitzverteilung</span>
+            <button id="resultViewToggle" class="result-view-toggle" type="button" aria-label="Stimmenanteile als Säulendiagramm zeigen" title="Zum Säulendiagramm">
+              <svg class="view-icon view-icon-chart" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27V16h5v11M14 27V10h5v17M23 27V5h5v22M3 27.5h27"/></svg>
+              <svg class="view-icon view-icon-parliament" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26a12 12 0 0 1 24 0" pathLength="100" stroke-dasharray="29 6 29 6 30"/><path d="M8 26a8 8 0 0 1 16 0" pathLength="100" stroke-dasharray="29 6 29 6 30"/><path d="M12 26a4 4 0 0 1 8 0" pathLength="100" stroke-dasharray="29 6 29 6 30"/></svg>
+            </button>
+          </div>
+        </article>
+        <article id="comparisonCard" class="analysis-card"><div class="section-head"><div><span class="eyebrow">3 · Vergleichen</span><h2>Wo unterscheiden sich die Verfahren?</h2></div></div><div id="comparison"></div></article>
+        <article class="analysis-card"><div class="section-head"><div><span class="eyebrow">4 · Genau hinsehen</span><h2>Stimmen und Sitze</h2></div></div><div id="resultTable" class="table-wrap"></div></article>
+        <details class="calculation-card"><summary><span><span class="eyebrow">5 · Nachvollziehen</span><b>Rechenweg anzeigen</b></span><span aria-hidden="true">+</span></summary><div id="calculation"></div></details>
+        <details class="reality-card">
+          <summary><span><span class="eyebrow">6 · Realitätscheck</span><b>Wie entsteht der Deutsche Bundestag?</b></span><span aria-hidden="true">+</span></summary>
+          <div class="reality-content">
+            <p class="reality-lead"><strong>Unser Labor zeigt nur den mathematischen Kern.</strong> Bei der Bundestagswahl muss diese Sitzverteilung zusätzlich mit Bundesländern, Landeslisten und Wahlkreisgewinnern verbunden werden. Genau diese Verknüpfung macht das reale Verfahren kompliziert.</p>
+            <ol class="reality-steps">
+              <li><span>1</span><div><h3>Zwei Stimmen erfüllen verschiedene Aufgaben</h3><p>Mit der <strong>Erststimme</strong> wird eine Person im Wahlkreis gewählt. Mit der <strong>Zweitstimme</strong> wird die Landesliste einer Partei gewählt. Für das Kräfteverhältnis der Parteien ist vor allem die Zweitstimme maßgebend.</p></div></li>
+              <li><span>2</span><div><h3>Nicht jede Partei nimmt an der Verteilung teil</h3><p>Grundsätzlich gilt die Fünf-Prozent-Hürde. Derzeit wird eine Partei mit weniger als fünf Prozent trotzdem berücksichtigt, wenn sie mindestens drei Wahlkreise gewinnt. Parteien nationaler Minderheiten sind von der Sperrklausel ausgenommen.</p></div></li>
+              <li class="is-lab-step"><span>3</span><div><h3>Hier arbeitet unser Labor</h3><p>Die <strong>630 Sitze</strong> werden nach den bundesweiten Zweitstimmen auf die zugelassenen Parteien verteilt. Der Bundestag verwendet dafür <strong>Sainte-Laguë/Schepers</strong>. D’Hondt und Hare/Niemeyer dienen in dieser App dem mathematischen Vergleich.</p></div></li>
+              <li><span>4</span><div><h3>Die Parteisitze werden auf 16 Länder verteilt</h3><p>Die bundesweite Sitzzahl einer Partei wird nach ihren Zweitstimmen auf ihre Landeslisten verteilt. Deshalb reicht eine einzige bundesweite Rechnung noch nicht aus.</p></div></li>
+              <li><span>5</span><div><h3>Wahlkreissieg allein garantiert keinen Sitz</h3><p>Innerhalb eines Landes werden zuerst die Wahlkreisgewinner einer Partei berücksichtigt – aber nur so viele, wie durch deren Zweitstimmen gedeckt sind. Übrige Sitze werden über die Landesliste besetzt.</p></div></li>
+            </ol>
+            <aside class="reality-example"><span class="eyebrow">Warum das kompliziert wird</span><h3>Ein Beispiel</h3><p>Eine Partei gewinnt in einem Bundesland <strong>30 Wahlkreise</strong>, ihr stehen dort nach den Zweitstimmen aber nur <strong>28 Sitze</strong> zu. Dann ziehen nur die 28 Wahlkreisgewinner mit den höchsten Erststimmenanteilen ein. Zwei Wahlkreissieger erhalten keinen Sitz. Hat die Partei umgekehrt mehr Sitze als Wahlkreissieger, werden die übrigen Plätze aus der Landesliste besetzt.</p></aside>
+            <p class="reality-boundary"><strong>Merksatz:</strong> Die Zweitstimme bestimmt, wie viele Sitze eine Partei erhält. Die Erststimme wirkt daran mit, welche Personen diese Sitze besetzen.</p>
+            <p class="reality-sources">Stand: Bundestagswahlrecht zur Wahl 2025. Quellen: <a href="https://www.bundestag.de/parlament/bundestagswahl/erst-zweit-stimme-1043134" target="_blank" rel="noopener">Deutscher Bundestag: Erst- und Zweitstimme</a> · <a href="https://www.bundestag.de/services/glossar/glossar/Z/zweitstimmendeckung-1050890" target="_blank" rel="noopener">Zweitstimmendeckung</a> · <a href="https://www.bundeswahlleiterin.de/service/glossar/s/sainte-lague-schepers.html" target="_blank" rel="noopener">Bundeswahlleiterin: Sainte-Laguë/Schepers</a></p>
+          </div>
+        </details>
+      </section>
+    </section>
+  </main>
+
+  <section id="resultLibraryView" class="result-library-view" aria-label="Wahlergebnis-Explorer" hidden>
+    <button type="button" id="returnLabButton" class="workspace-strip workspace-strip-top" aria-label="Zum Parlament zurückkehren"><span>Parlament</span></button>
+    <main class="library-stage">
+      <section class="library-panel library-browser-panel" aria-labelledby="resultBrowserTitle">
+        <div class="library-panel-head">
+          <div><span class="eyebrow">Browser</span><h2 id="resultBrowserTitle">Wahlergebnisse</h2></div>
+          <div class="browser-actions-menu-shell">
+            <button type="button" id="libraryActionsButton" class="browser-actions-button" aria-label="Aktionen für Wahlergebnisse" aria-expanded="false" aria-controls="libraryActionsMenu"><span class="browser-actions-dots" aria-hidden="true"></span></button>
+            <div id="libraryActionsMenu" class="browser-actions-menu" role="menu" hidden>
+              <button type="button" id="createResultButton" role="menuitem">Neues Wahlergebnis</button>
+              <button type="button" id="newResultButton" role="menuitem">Aktuelles Ergebnis speichern</button>
+              <button type="button" id="importResultButton" role="menuitem">Importieren</button>
+            </div>
+          </div>
+        </div>
+        <div id="resultBrowserList" class="result-browser-list" aria-label="Gespeicherte Wahlergebnisse"></div>
+      </section>
+      <section class="library-panel" aria-labelledby="resultDetailTitle">
+        <div class="library-panel-head"><div><span id="resultDetailLabel" class="eyebrow">Editor</span><h2 id="resultDetailTitle">Wahlergebnis</h2></div></div>
+        <div id="resultDetail" class="result-detail"><p class="library-empty">Wähle links ein Wahlergebnis aus oder speichere zunächst den aktuellen Stand.</p></div>
+      </section>
+    </main>
+  </section>
+
+  <dialog id="newResultDialog" class="library-dialog" aria-labelledby="newResultTitle">
+    <form id="newResultForm" method="dialog">
+      <div><span class="eyebrow">Wahlergebnisse</span><h2 id="newResultTitle">Aktuellen Stand speichern</h2></div>
+      <label class="library-dialog-field"><span>Name</span><input id="newResultName" type="text" maxlength="80" autocomplete="off" required placeholder="z. B. Bundestagswahl 2025"></label>
+      <div class="library-dialog-actions"><button type="button" id="cancelNewResultButton" class="secondary">Abbrechen</button><button id="confirmNewResultButton" type="submit" class="secondary library-primary-action">Speichern</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="importResultDialog" class="library-dialog" aria-labelledby="importResultTitle">
+    <form id="importResultForm" method="dialog">
+      <div><span class="eyebrow">Wahlergebnisse</span><h2 id="importResultTitle">Wahlergebnis importieren</h2><p class="library-dialog-intro">Wähle eine zuvor aus Parlament exportierte JSON-Datei.</p></div>
+      <label class="library-dialog-field"><span>JSON-Datei</span><input id="importResultFile" type="file" accept=".json,application/json" required></label>
+      <p id="importResultStatus" class="library-status" role="status" aria-live="polite"></p>
+      <div class="library-dialog-actions"><button type="button" id="cancelImportResultButton" class="secondary">Abbrechen</button><button type="submit" class="secondary library-primary-action">Importieren</button></div>
+    </form>
+  </dialog>
+  <script src="allocation-engine.js?v=20260920b"></script>
+  <script src="sitzverteilungslabor.js?v=20260920o"></script>
+</body>
+</html>
