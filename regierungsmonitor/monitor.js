@@ -119,7 +119,18 @@ function showEvents(container, events, showItem) {
     const item = byId.get(event.item);
     article.append(element("p", formatDate(event.date) + " · " + event.type, "meta"));
     if (showItem) article.append(link(item.title, "#vorhaben/" + item.id));
-    article.append(element("p", event.text), link("Quelle · " + event.sourceTitle, event.url), element("p", event.evidence, "meta"));
+    const sourceLabel = event.status === "noEvidence" ? "Geprüfte Quelle" : "Quelle";
+    article.append(element("p", event.text), link(sourceLabel + " · " + event.sourceTitle, event.url),
+      element("p", event.evidence, "meta"));
+    if (event.relatedSources?.length) {
+      const sources = element("ul", "", "source-list");
+      for (const [title, url] of event.relatedSources) {
+        const row = element("li");
+        row.append(link(title, url));
+        sources.append(row);
+      }
+      article.append(sources);
+    }
     if (event.pilot) {
       article.append(element("p", "Lokaler Beleg aus dem Pilot · Bewertung nach V2 steht aus.", "meta"));
       if (event.status) article.append(element("p", "Frühere Begründung: " + event.reason));
@@ -194,7 +205,10 @@ function renderDetail(id) {
   } else {
     evidence.append(badge(status.status, item), element("p", status.reason),
       element("p", reviewed ? "Zuletzt geprüft am " + formatDate(reviewed) : "Noch kein Prüfdatum.", "meta"));
-    if (status.url) evidence.append(link("Beleg · " + status.sourceTitle, status.url));
+    if (status.url) {
+      const sourceLabel = status.status === "noEvidence" ? "Geprüfte Quelle" : "Beleg";
+      evidence.append(link(sourceLabel + " · " + status.sourceTitle, status.url));
+    }
     if (status.open) evidence.append(element("h3", "Was fehlt noch?"), element("p", status.open));
   }
   const measurement = element("section", "", "measurement");
@@ -900,7 +914,8 @@ restoreFilters();
 renderProgress();
 renderChapterComparison();
 renderDeadlines();
-showEvents($("published-news"), [...publishedEvents].sort(byDate).slice(0, 5), true);
+showEvents($("published-news"), publishedEvents.filter(event => event.status !== "noEvidence" &&
+  event.type !== "Dokumentenprüfung").sort(byDate).slice(0, 5), true);
 route();
 renderEditor();
 $("term-date").dateTime = project.target;
