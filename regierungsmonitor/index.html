@@ -34,6 +34,7 @@
   <script defer src="monitor.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#vorhaben">Zum Register springen</a>
   <header><nav aria-label="Hauptnavigation">
     <a class="brand" href="../index.html">ziselin</a>
     <div class="nav-links"><a href="#kapitelvergleich">Kapitel</a><a href="#vorhaben">Vorhaben</a><a href="#entwicklungen">Zeitachse</a><a href="#methodik">Methodik</a></div>
@@ -44,38 +45,49 @@
         <h1 id="title">Regierungs&shy;monitor</h1>
         <p class="hero-intro">Was hat die Landesregierung zugesagt? Entdecke die Vorhaben aus dem Koalitionsvertrag und prüfe, woran man ihre Umsetzung erkennt.</p>
       </div>
-      <aside class="register-summary" aria-label="Umfang des Registers">
+      <aside class="register-summary" aria-label="Register und Wahlperiode">
         <div><strong id="hero-total"></strong><span>Einträge im Vertrag</span></div>
         <div><strong id="hero-core"></strong><span>konkrete Vorhaben</span></div>
-        <p>Ende der Wahlperiode voraussichtlich <a href="https://www.landtag-mv.de/fileadmin/user_upload/Verfassung_Neuauflage_April25.pdf#page=34">Oktober 2031</a></p>
+        <div class="term-countdown">
+          <p>Bis zum Richtdatum <a href="https://www.landtag-mv.de/fileadmin/user_upload/Verfassung_Neuauflage_April25.pdf#page=34"><time id="term-date">20. Oktober 2031</time></a></p>
+          <div id="term-timer" role="timer" aria-label="Voraussichtliches Ende der Wahlperiode" aria-live="off"></div>
+        </div>
       </aside>
     </section>
     <section id="kapitelvergleich" class="chapter-sheet" aria-labelledby="chapter-title" data-overview>
       <div class="section-head">
-        <h2 id="chapter-title">Kapitel im Vergleich</h2>
+        <h2 id="chapter-title" tabindex="-1">Kapitel im Vergleich</h2>
         <button type="button" class="text-button" id="toggle-chapter-table" aria-controls="chapter-table" aria-expanded="false">Als Tabelle anzeigen</button>
       </div>
-      <p class="section-note" id="chapter-description">Die Länge zeigt die Anzahl der Einträge, die Farben die Art der Zusagen. Wähle ein Kapitel, eine Kategorie oder ein Segment, um das Register zu filtern.</p>
+      <p class="section-note" id="chapter-description">Die Länge zeigt die Anzahl der Zusagen. Die Farben unterscheiden die Zusagetypen.</p>
       <ul id="chapter-legend" class="chapter-legend" aria-label="Arten von Zusagen"></ul>
       <div id="chapter-chart" class="chapter-chart" aria-describedby="chapter-description"></div>
-      <div id="chapter-table" hidden></div>
+      <div id="chapter-table" class="chapter-table" role="region" aria-label="Kapitelvergleich als Tabelle" tabindex="0" hidden></div>
       <button type="button" class="text-button" id="toggle-chapters" aria-controls="chapter-chart" aria-expanded="false">Alle Kapitel anzeigen</button>
     </section>
-    <section id="vorhaben" class="register" aria-labelledby="list-title" data-overview>
+    <section id="vorhaben" class="register" aria-labelledby="list-title" tabindex="-1" data-overview>
       <div class="section-head"><h2 id="list-title" tabindex="-1">Das Register</h2><p id="coverage" class="meta"></p></div>
       <div class="filters">
-        <label>Suche in der Auswahl<input id="search" type="search" placeholder="z. B. Schulbau"></label>
+        <label>Suche in der Auswahl<input id="search" type="search" placeholder="Schulbau, Wohngeld, MV26-…" autocomplete="off"></label>
         <label>Kapitel<select id="topic"><option value="">Alle Kapitel</option></select></label>
         <label>Status<select id="status"><option value="">Alle Status</option></select></label>
       </div>
       <div id="counts" class="counts" role="group" aria-label="Art der Zusage"></div>
-      <button type="button" class="text-button" id="clear-filters" hidden>Filter zurücksetzen</button>
-      <p id="result-count" role="status"></p><div id="cards"></div>
+      <div class="register-result">
+        <p id="result-count" role="status"></p>
+        <button type="button" class="text-button" id="clear-filters" hidden>Filter zurücksetzen</button>
+      </div>
+      <div id="empty-results" class="empty-results" hidden>
+        <h3>Keine passenden Einträge</h3>
+        <p>Prüfe den Suchbegriff oder ändere Kapitel, Status oder Art der Zusage.</p>
+        <button type="button" id="search-all" hidden></button>
+      </div>
+      <div id="cards"></div>
       <div class="actions" id="list-actions" hidden><button type="button" id="more">Weitere Einträge anzeigen</button></div>
     </section>
     <section id="detail" class="panel" aria-labelledby="detail-title" hidden></section>
     <section id="entwicklungen" class="timeline" aria-labelledby="timeline-title" data-overview>
-      <h2 id="timeline-title">Was steht wann an?</h2>
+      <h2 id="timeline-title" tabindex="-1">Was steht wann an?</h2>
       <div class="timeline-tracks">
         <section aria-labelledby="deadlines-title">
           <h3 id="deadlines-title">Fristen und Termine im Vertrag</h3>
@@ -90,14 +102,14 @@
       </div>
     </section>
     <section id="methodik" class="panel" data-overview>
-      <h2>So bewerten wir</h2>
+      <h2 tabindex="-1">So bewerten wir</h2>
       <p>Das Zielregister V2 ordnet die Vertragspunkte nach Kapiteln. Zum Kernbestand zählen konkrete Umsetzungs- und Zielwertzusagen mit hoher oder sehr hoher Messbarkeit. Die Zähler zeigen erfasste Vertragspunkte pro Kategorie.</p>
       <p>Die Messbarkeit beschreibt, wie klar sich eine Zusage überprüfen lässt. Der Status zeigt den durch Quellen belegten Stand. Die Redaktion schlägt Prüfkriterien und Indikatoren vor. Welche Verpflichtung gilt, steht im Vertrag.</p>
       <dl id="status-guide"></dl>
       <p>Wir bevorzugen Landtagsdrucksachen, amtliche Beschlüsse, Haushaltsunterlagen und veröffentlichte Prüfungsergebnisse. Bei jedem Ereignis steht, was die Quelle belegt. Der Haushaltsvorbehalt steht auf Seite 150 des Vertrags.</p>
     </section>
     <section id="redaktion" class="panel" data-overview>
-      <p class="eyebrow">LOKALER TEST</p><h2>Redaktion ausprobieren</h2>
+      <p class="eyebrow">Lokaler Test</p><h2 tabindex="-1">Redaktion ausprobieren</h2>
       <p>Entwürfe und Freigaben werden in diesem Browser gespeichert. Verwende Testdaten ohne persönliche Angaben. Die Vorschau zeigt lokale Freigaben im Monitor.</p>
       <label>Rolle für den Test<select id="role"><option value="student">Schülerredaktion · Bildung und Jugend</option><option value="reviewer">Lehrkraft · Prüfung und Freigabe</option></select></label>
       <div id="editor"></div><p id="notice" role="status"></p>

@@ -2,6 +2,8 @@
 
 ## Unveröffentlicht
 
+- Kapitelvergleich, Suche und Detailnavigation verfeinert. Die Grafik hat eine Skala und lesbare Segmentwerte. Die Suche bietet passende Treffer außerhalb der aktuellen Kategorie an. Detailseiten führen beim Zurückgehen zur ursprünglichen Stelle im Register oder in der Zeitachse.
+- Kompakten Countdown zum Richtdatum für das Ende der Wahlperiode in den Überblick aufgenommen.
 - App und Dokumentation unter `regierungsmonitor/` zusammengeführt. Die frühere Adresse leitet Filter und Zielansichten an die neue Adresse weiter.
 
 - Startseite und Detailansichten neu gestaltet. Ein interaktiver Kapitelvergleich mit Tabellenansicht filtert das Register. Die Zeitachse zeigt ausgewählte Vertragsfristen und die lokale Vorschau auf Belege. Drei Detailgrafiken erläutern Finanzierung, eine bedingte Zusage und den Unterschied zwischen Wahlperiode und Vertragsfrist.

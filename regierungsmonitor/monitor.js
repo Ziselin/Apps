@@ -43,7 +43,8 @@ const pageSize = 24;
 let group = "core";
 let limit = pageSize;
 let lastDetailId;
-let listScroll;
+let returnView;
+let filterSearch;
 const storageKey = "ziselin-monitor-" + project.id;
 let state = {drafts: {}, events: []};
 try {
@@ -168,7 +169,8 @@ function renderDetail(id) {
   const panel = $("detail");
   panel.replaceChildren();
   const item = byId.get(legacyIds[id] ?? id);
-  const back = link("← Zurück zum Register", "#vorhaben");
+  const fromTimeline = returnView?.hash === "#entwicklungen";
+  const back = link(fromTimeline ? "← Zurück zur Zeitachse" : "← Zurück zum Register", returnView?.hash ?? "#vorhaben");
   back.className = "detail-back";
   panel.append(back);
   const heading = element("h1", item?.title ?? "Ziel nicht gefunden");
@@ -251,12 +253,23 @@ function renderCard(item) {
   const card = link("", "#vorhaben/" + item.id);
   card.id = "card-" + item.id;
   card.className = "card";
+  const type = element("p", types[item.type].name + " · " + item.measurement, "meta");
+  type.id = "type-" + item.id;
   const title = element("h4", item.title, "card-title");
   title.id = "title-" + item.id;
   card.setAttribute("aria-labelledby", title.id);
-  card.append(element("p", types[item.type].name + " · " + item.measurement, "meta"), title);
+  const arrow = element("span", "↗", "card-arrow");
+  arrow.setAttribute("aria-hidden", "true");
+  card.append(type, title, arrow);
   card.dataset.kind = ["U", "Z"].includes(item.type) ? "core" : item.type;
-  if (item.type !== "L") card.append(badge(current(item).status, item));
+  const descriptions = [type.id];
+  if (item.type !== "L") {
+    const stateBadge = badge(current(item).status, item);
+    stateBadge.id = "status-" + item.id;
+    descriptions.push(stateBadge.id);
+    card.append(stateBadge);
+  }
+  card.setAttribute("aria-describedby", descriptions.join(" "));
   return card;
 }
 
@@ -264,16 +277,19 @@ function renderPublic(focusNew = false) {
   const query = searchText($("search").value).split(/\s+/).filter(Boolean);
   const chapter = $("topic").value;
   const status = $("status").value;
-  const matchesGroup = groups.find(([id]) => id === group)[2];
-  const filtered = project.items.filter(item => matchesGroup(item) &&
-    (chapter === "" || chapter === String(item.chapter)) &&
+  const [, groupLabel, matchesGroup] = groups.find(([id]) => id === group);
+  const matching = project.items.filter(item => (chapter === "" || chapter === String(item.chapter)) &&
     (!status || (item.type !== "L" && current(item).status === status)) &&
     query.every(token => searchIndex.get(item.id).includes(token)));
+  const filtered = matching.filter(matchesGroup);
   const visible = filtered.slice(0, limit);
-  const count = filtered.length.toLocaleString("de-DE");
-  $("result-count").textContent = filtered.length
-    ? `${visible.length} von ${count} ${filtered.length === 1 ? "Eintrag" : "Einträgen"} angezeigt`
-    : "Keine passenden Einträge. Prüfe die Filter oder wähle „Alle Einträge“.";
+  const count = formatNumber.format(filtered.length);
+  $("result-count").textContent = filtered.length > limit
+    ? `${groupLabel} · ${formatNumber.format(visible.length)} von ${count} angezeigt`
+    : `${groupLabel} · ${count} Treffer`;
+  $("empty-results").hidden = filtered.length > 0;
+  $("search-all").hidden = group === "all" || matching.length === 0;
+  $("search-all").textContent = `In allen Einträgen suchen · ${formatNumber.format(matching.length)} Treffer`;
   const sections = new Map();
   for (const item of visible) {
     if (!sections.has(item.chapter)) {
@@ -462,8 +478,20 @@ function renderChapterComparison() {
     const entries = project.items.filter(item => item.chapter === chapter);
     return {title, chapter, total: entries.length, counts: categories.map(([, , matches]) => entries.filter(matches).length)};
   });
-  const maximum = Math.max(...chapterRows.map(row => row.total));
+  const maximum = Math.ceil(Math.max(...chapterRows.map(row => row.total)) / 50) * 50;
   const chart = $("chapter-chart");
+  const scale = element("div", "", "chapter-scale");
+  scale.setAttribute("aria-hidden", "true");
+  const ticks = element("div", "", "chapter-ticks");
+  for (let count = 0; count <= maximum; count += 50) {
+    const mark = element("span", formatNumber.format(count));
+    mark.style.setProperty("--tick", 100 * count / maximum + "%");
+    ticks.append(mark);
+  }
+  scale.append(ticks, element("span", "Gesamt"));
+  chart.append(scale);
+  const guide = "Ein Segment öffnet die zugehörigen Einträge.";
+  const readout = element("p", guide, "chapter-readout");
   const table = element("table");
   table.append(element("caption", "Einträge pro Kapitel und Art der Zusage"));
   const head = table.createTHead().insertRow();
@@ -484,6 +512,7 @@ function renderChapterComparison() {
     row.classList.toggle("extra-chapter", chapter < 1 || chapter > 5);
     const name = button(title, () => filterChapter(chapter, "all"));
     name.className = "chapter-name";
+    name.dataset.description = title + " · " + formatNumber.format(total) + " Einträge";
     const bar = element("div", "", "chapter-bar");
     bar.style.setProperty("--bar-length", (100 * total / maximum) + "%");
     const chartTotal = element("span", formatNumber.format(total), "chapter-total");
@@ -508,7 +537,7 @@ function renderChapterComparison() {
       segment.className = "chapter-segment";
       segment.dataset.kind = kind;
       segment.style.flexGrow = String(count);
-      segment.title = description;
+      segment.dataset.description = description;
       segment.setAttribute("aria-label", description);
       bar.append(segment);
       const number = button(formatNumber.format(count), () => filterChapter(chapter, kind));
@@ -516,11 +545,25 @@ function renderChapterComparison() {
       cell.append(number);
     }
   }
-  $("chapter-table").append(table);
+  chart.append(readout);
+  for (const type of ["pointerover", "focusin"]) {
+    chart.addEventListener(type, event => {
+      readout.textContent = event.target.closest("[data-description]")?.dataset.description ?? guide;
+    });
+  }
+  chart.addEventListener("pointerleave", () => {
+    readout.textContent = chart.contains(document.activeElement)
+      ? document.activeElement.dataset.description ?? guide : guide;
+  });
+  chart.addEventListener("focusout", event => {
+    if (!chart.contains(event.relatedTarget)) readout.textContent = guide;
+  });
+  $("chapter-table").append(element("p", "Seitlich scrollen, um alle Zusagetypen zu sehen.", "table-hint"), table);
   $("toggle-chapters").addEventListener("click", event => {
     const expanded = chart.classList.toggle("show-all");
     event.currentTarget.setAttribute("aria-expanded", String(expanded));
     event.currentTarget.textContent = expanded ? "Weniger Kapitel anzeigen" : "Alle Kapitel anzeigen";
+    if (expanded) chart.querySelector(".chapter-row:not(.extra-chapter) + .extra-chapter .chapter-name")?.focus();
   });
   $("toggle-chapter-table").addEventListener("click", event => {
     const tableVisible = $("chapter-table").hidden;
@@ -541,12 +584,37 @@ function filterChapter(chapter, kind) {
 }
 
 function renderDeadlines() {
+  const termYear = new Date(project.target).getFullYear();
+  let afterTerm = false;
   for (const [year, id, label] of deadlines) {
+    const beyond = Number(year) > termYear;
+    if (beyond && !afterTerm) {
+      $("deadlines").append(element("li", "Nach dem Richtdatum der Wahlperiode", "timeline-divider"));
+      afterTerm = true;
+    }
     const row = element("li");
-    row.classList.toggle("beyond-term", Number(year) > 2031);
-    row.append(element("span", label, "timeline-date"), link(byId.get(id).title, "#vorhaben/" + id));
+    row.classList.toggle("beyond-term", beyond);
+    const detail = link(byId.get(id).title, "#vorhaben/" + id);
+    detail.id = "frist-" + id;
+    row.append(element("span", label, "timeline-date"), detail);
     $("deadlines").append(row);
   }
+}
+
+function updateTermCountdown() {
+  const remaining = Math.ceil((Date.parse(project.target) - Date.now()) / 1000);
+  if (remaining <= 0) {
+    $("term-timer").textContent = "Richtdatum erreicht";
+    return false;
+  }
+  const days = Math.floor(remaining / 86400);
+  const hours = Math.floor(remaining / 3600) % 24;
+  const minutes = Math.floor(remaining / 60) % 60;
+  const seconds = remaining % 60;
+  const pad = number => String(number).padStart(2, "0");
+  $("term-timer").textContent = formatNumber.format(days) + (days === 1 ? " Tag" : " Tage") +
+    " · " + pad(hours) + " Std. " + pad(minutes) + " Min. " + pad(seconds) + " Sek.";
+  return true;
 }
 
 contractChapters.forEach((chapter, i) => option($("topic"), chapter, String(i)));
@@ -584,6 +652,7 @@ function syncFilters() {
     try { history.replaceState(history.state, "", url); }
     catch { /* Local file URLs can restrict changing the query. */ }
   }
+  filterSearch = location.search;
 }
 
 function resetList() {
@@ -597,10 +666,20 @@ $("clear-filters").addEventListener("click", () => {
   selectGroup("core");
   $("search").focus();
 });
-$("cards").addEventListener("click", event => {
-  if (event.target.closest(".card") && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
-    listScroll = window.scrollY;
-  }
+$("search-all").addEventListener("click", () => {
+  selectGroup("all");
+  $("list-title").focus();
+});
+document.addEventListener("click", event => {
+  const trigger = event.target.closest("#cards .card, #deadlines a, #news a[href^='#vorhaben/']");
+  if (!trigger || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  returnView = {
+    itemId: trigger.hash.slice("#vorhaben/".length),
+    hash: trigger.closest("#cards") ? "#vorhaben" : "#entwicklungen",
+    sourceHash: location.hash,
+    scroll: window.scrollY,
+    trigger
+  };
 });
 $("more").addEventListener("click", () => {
   limit += pageSize;
@@ -610,38 +689,57 @@ $("role").addEventListener("change", () => { feedback(""); renderEditor(); });
 
 const overview = document.querySelectorAll("[data-overview]");
 function route() {
+  if (location.search !== filterSearch) restoreFilters();
   const hash = location.hash;
   const showingDetail = hash.startsWith("#vorhaben/");
   for (const section of overview) section.hidden = showingDetail;
   $("detail").hidden = !showingDetail;
   if (showingDetail) {
-    const heading = renderDetail(hash.slice("#vorhaben/".length));
+    const itemId = hash.slice("#vorhaben/".length);
+    if (returnView?.itemId !== itemId) returnView = undefined;
+    const heading = renderDetail(itemId);
     document.title = heading.textContent + " · Regierungsmonitor";
     heading.focus({preventScroll: true});
     $("detail").scrollIntoView();
     return;
   }
   document.title = "Regierungsmonitor · Ziselin";
-  if (lastDetailId) {
-    const backToList = hash === "#vorhaben" || hash === "";
-    const target = backToList
-      ? $("card-" + lastDetailId) ?? $("list-title")
-      : document.getElementById(hash.slice(1));
-    if (target?.matches("a, h2")) target.focus({preventScroll: true});
-    if (backToList && listScroll !== undefined) window.scrollTo(0, listScroll);
-    else target?.scrollIntoView({block: "nearest"});
-    lastDetailId = undefined;
-    listScroll = undefined;
+  const section = hash && document.getElementById(hash.slice(1));
+  const backToOrigin = returnView && (hash === returnView.hash || hash === returnView.sourceHash);
+  if (backToOrigin) {
+    const trigger = returnView.trigger.isConnected ? returnView.trigger : $("card-" + lastDetailId);
+    (trigger ?? section?.querySelector("h2") ?? $("list-title")).focus({preventScroll: true});
+    window.scrollTo(0, returnView.scroll);
+  } else if (section) {
+    const target = hash === "#vorhaben" && lastDetailId ? $("card-" + lastDetailId) : undefined;
+    (target ?? section.querySelector("h2"))?.focus({preventScroll: true});
+    (target ?? section).scrollIntoView({block: target ? "nearest" : "start"});
   }
+  lastDetailId = undefined;
+  returnView = undefined;
 }
+
+function restoreFilters() {
+  const filters = new URLSearchParams(location.search);
+  for (const [key, id] of [["kapitel", "topic"], ["status", "status"], ["suche", "search"]]) {
+    $(id).value = filters.get(key) ?? "";
+    if ($(id).tagName === "SELECT" && $(id).selectedIndex === -1) $(id).value = "";
+  }
+  selectGroup(filters.get("art"));
+}
+window.addEventListener("popstate", () => {
+  if (location.search !== filterSearch) restoreFilters();
+});
 window.addEventListener("hashchange", route);
-const initialFilters = new URLSearchParams(location.search);
-for (const [key, id] of [["kapitel", "topic"], ["status", "status"], ["suche", "search"]]) {
-  $(id).value = initialFilters.get(key) ?? "";
-  if ($(id).tagName === "SELECT" && $(id).selectedIndex === -1) $(id).value = "";
-}
-selectGroup(initialFilters.get("art"));
+restoreFilters();
 renderChapterComparison();
 renderDeadlines();
 route();
 renderEditor();
+$("term-date").dateTime = project.target;
+$("term-date").textContent = formatDate(project.target);
+if (updateTermCountdown()) {
+  const termInterval = setInterval(() => {
+    if (!updateTermCountdown()) clearInterval(termInterval);
+  }, 1000);
+}
