@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- 53 Einträge aus Ostdeutschland im Blick sowie Europa und internationale Beziehungen mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 28 Einträge aus Freie und unabhängige Medien, Medienkompetenz sowie Kirche, Glaubensgemeinschaften und jüdisches Leben mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 87 Einträge aus Flucht, Migration und Integration sowie Kultur verbindet und gestaltet unser Land mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 144 Einträge aus Ein moderner Staat, der unterstützt und schützt sowie Kommunen als Fundament mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
