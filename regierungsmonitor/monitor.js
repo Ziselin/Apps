@@ -10,6 +10,8 @@ const statuses = {
   withdrawn: ["Aufgegeben oder zurückgenommen", "Eine Quelle belegt die Aufgabe oder Rücknahme."]
 };
 const byId = new Map(project.items.map(item => [item.id, item]));
+const publishedEvents = Object.entries(publishedReviews).flatMap(([item, reviews]) =>
+  reviews.map(review => ({...review, item})));
 const groups = [
   ["core", "Konkrete Vorhaben", item => ["U", "Z"].includes(item.type) && ["M3", "M4"].includes(item.measurement)],
   ...["B", "P", "I", "E", "L"].map(type => [type, types[type].group, item => item.type === type]),
@@ -91,7 +93,7 @@ function formatDate(value) {
 }
 
 function current(item) {
-  return state.events.findLast(event => event.item === item.id && !event.pilot && event.status) ||
+  return publishedReviews[item.id]?.findLast(event => event.status) ||
     {status: "unchecked", reason: "Die erste Prüfung nach dem Kriterium des Zielregisters V2 steht aus."};
 }
 
@@ -169,8 +171,8 @@ function renderDetail(id) {
   const panel = $("detail");
   panel.replaceChildren();
   const item = byId.get(legacyIds[id] ?? id);
-  const fromTimeline = returnView?.hash === "#entwicklungen";
-  const back = link(fromTimeline ? "← Zurück zur Zeitachse" : "← Zurück zum Register", returnView?.hash ?? "#vorhaben");
+  const backLabels = {"#entwicklungen": "← Zurück zur Zeitachse", "#umsetzungsstand": "← Zurück zum Statusraster"};
+  const back = link(backLabels[returnView?.hash] ?? "← Zurück zum Register", returnView?.hash ?? "#vorhaben");
   back.className = "detail-back";
   panel.append(back);
   const heading = element("h1", item?.title ?? "Ziel nicht gefunden");
@@ -182,8 +184,9 @@ function renderDetail(id) {
   }
   lastDetailId = item.id;
   const status = current(item);
-  const events = state.events.filter(event => event.item === item.id);
-  const reviewed = events.filter(event => !event.pilot).map(event => event.reviewed).sort().at(-1);
+  const events = publishedEvents.filter(event => event.item === item.id);
+  const localEvents = state.events.filter(event => event.item === item.id);
+  const reviewed = status.reviewed;
   const evidence = element("section", "", "detail-evidence");
   evidence.append(element("h2", "Was ist bisher belegt?"));
   if (item.type === "L") {
@@ -191,6 +194,8 @@ function renderDetail(id) {
   } else {
     evidence.append(badge(status.status, item), element("p", status.reason),
       element("p", reviewed ? "Zuletzt geprüft am " + formatDate(reviewed) : "Noch kein Prüfdatum.", "meta"));
+    if (status.url) evidence.append(link("Beleg · " + status.sourceTitle, status.url));
+    if (status.open) evidence.append(element("h3", "Was fehlt noch?"), element("p", status.open));
   }
   const measurement = element("section", "", "measurement");
   const [level, meaning] = measurements[item.measurement];
@@ -223,6 +228,13 @@ function renderDetail(id) {
   }
   const chronology = element("div", "", "detail-history");
   showEvents(chronology, events.sort(byDate), false);
+  if (localEvents.length) {
+    const preview = element("details");
+    const localHistory = element("div");
+    showEvents(localHistory, localEvents.sort(byDate), false);
+    preview.append(element("summary", "Lokale Vorschau"), localHistory);
+    chronology.append(preview);
+  }
   const intro = element("div", "", "detail-intro");
   intro.append(element("p", contractChapters[item.chapter], "eyebrow"), heading,
     element("p", types[item.type].name + " · " + item.id, "meta"));
@@ -264,10 +276,12 @@ function renderCard(item) {
   card.dataset.kind = ["U", "Z"].includes(item.type) ? "core" : item.type;
   const descriptions = [type.id];
   if (item.type !== "L") {
-    const stateBadge = badge(current(item).status, item);
+    const review = current(item);
+    const stateBadge = badge(review.status, item);
     stateBadge.id = "status-" + item.id;
     descriptions.push(stateBadge.id);
     card.append(stateBadge);
+    if (review.reviewed) card.append(element("span", "Geprüft am " + formatDate(review.reviewed), "meta"));
   }
   card.setAttribute("aria-describedby", descriptions.join(" "));
   return card;
@@ -276,6 +290,7 @@ function renderCard(item) {
 function renderPublic(focusNew = false) {
   const query = searchText($("search").value).split(/\s+/).filter(Boolean);
   const chapter = $("topic").value;
+  renderRegisterChapter(chapter);
   const status = $("status").value;
   const [, groupLabel, matchesGroup] = groups.find(([id]) => id === group);
   const matching = project.items.filter(item => (chapter === "" || chapter === String(item.chapter)) &&
@@ -295,7 +310,8 @@ function renderPublic(focusNew = false) {
     if (!sections.has(item.chapter)) {
       const section = element("section", "", "chapter");
       const cards = element("div", "", "cards");
-      section.append(element("h3", contractChapters[item.chapter]), cards);
+      if (chapter === "") section.append(element("h3", contractChapters[item.chapter]));
+      section.append(cards);
       sections.set(item.chapter, {section, cards});
     }
     sections.get(item.chapter).cards.append(renderCard(item));
@@ -362,8 +378,9 @@ function showStudent(container) {
     field(form, "Was belegt die Quelle?", "evidence", "textarea").maxLength = 1000;
     const status = field(form, "Ändert sich dadurch der Stand?", "status", "select", null, false);
     option(status, "Stand bleibt", "");
+    const local = state.events.findLast(event => event.item === item.id && !event.pilot && event.status);
     for (const value of Object.keys(statuses)) {
-      if (value !== current(item).status) option(status, statusLabel(value, item), value);
+      if (value !== (local ?? current(item)).status) option(status, statusLabel(value, item), value);
     }
     const criterion = element("p", "Prüfkriterium: " + item.criterion, "callout");
     form.append(criterion);
@@ -452,7 +469,7 @@ function showReviewer(container) {
       const saved = save();
       renderPublic();
       renderEditor();
-      feedback(saved ? "In der lokalen öffentlichen Ansicht freigegeben." : "Für diese Sitzung lokal freigegeben.");
+      feedback(saved ? "In der lokalen Vorschau freigegeben." : "Für diese Sitzung lokal freigegeben.");
     }), button("Mit Hinweis zurückgeben", () => {
       if (!note.value.trim()) { feedback("Bitte beschreibe kurz, was überarbeitet werden soll."); note.focus(); return; }
       state.drafts[key] = {...draft, submitted: false, note: note.value.trim()};
@@ -472,12 +489,177 @@ function renderEditor() {
   else showReviewer(container);
 }
 
-function renderChapterComparison() {
-  const categories = groups.filter(([id]) => id !== "all");
-  const chapterRows = shortChapters.map((title, chapter) => {
-    const entries = project.items.filter(item => item.chapter === chapter);
-    return {title, chapter, total: entries.length, counts: categories.map(([, , matches]) => entries.filter(matches).length)};
+function renderProgress() {
+  const entries = project.items.filter(groups[0][2]);
+  const order = ["done", "partial", "active", "withdrawn", "noEvidence", "unchecked"];
+  const labels = {done: "Umgesetzt oder Zielwert erreicht", partial: "Teilweise erfüllt"};
+  const grid = $("progress-grid");
+  const readout = $("progress-readout");
+  const cells = [];
+  const idle = "Mit den Pfeiltasten kannst du durch die Kacheln navigieren.";
+  for (const status of order) {
+    const items = entries.filter(item => current(item).status === status);
+    const label = labels[status] ?? statuses[status][0];
+    const key = button(label + " · " + formatNumber.format(items.length),
+      () => filterChapter("", "core", status));
+    key.className = "badge " + status;
+    key.disabled = items.length === 0;
+    const legendItem = element("li");
+    legendItem.append(key);
+    $("progress-legend").append(legendItem);
+
+    for (const item of items) {
+      const description = item.title + " · " + statusLabel(status, item);
+      const cell = link("", "#vorhaben/" + item.id);
+      cell.className = "progress-cell " + status;
+      cell.setAttribute("aria-label", description);
+      cell.tabIndex = cells.length === 0 ? 0 : -1;
+      cell.addEventListener("pointerenter", () => { readout.textContent = description; });
+      cell.addEventListener("focus", () => {
+        grid.querySelector('[tabindex="0"]').tabIndex = -1;
+        cell.tabIndex = 0;
+        readout.textContent = description;
+      });
+      grid.append(cell);
+      cells.push(cell);
+    }
+  }
+  const checked = entries.filter(item => current(item).status !== "unchecked").length;
+  $("progress-coverage").textContent = formatNumber.format(checked) + " von " +
+    formatNumber.format(entries.length) + " redaktionell geprüft";
+  readout.textContent = idle;
+  grid.addEventListener("pointerleave", () => {
+    readout.textContent = grid.contains(document.activeElement)
+      ? document.activeElement.getAttribute("aria-label") : idle;
   });
+  grid.addEventListener("focusout", event => {
+    if (!grid.contains(event.relatedTarget)) readout.textContent = idle;
+  });
+  grid.addEventListener("keydown", event => {
+    const columns = getComputedStyle(grid).gridTemplateColumns.split(" ").length;
+    const index = cells.indexOf(event.target);
+    const offsets = {ArrowLeft: -1, ArrowRight: 1, ArrowUp: -columns, ArrowDown: columns,
+      Home: -index, End: cells.length - index - 1};
+    if (!Object.hasOwn(offsets, event.key)) return;
+    event.preventDefault();
+    cells[index + offsets[event.key]]?.focus();
+  });
+}
+
+function createChapterSegmentRenderer() {
+  const tooltip = $("chapter-tooltip");
+  let touchSegment;
+  let tooltipAnchor;
+  const hideTooltip = () => {
+    tooltip.hidden = true;
+    touchSegment = undefined;
+    tooltipAnchor = undefined;
+  };
+  function positionTooltip() {
+    if (!tooltipAnchor) return;
+    const anchor = tooltipAnchor.getBoundingClientRect();
+    if (anchor.height === 0 || anchor.bottom <= 0 || anchor.top >= window.innerHeight) {
+      hideTooltip();
+      return;
+    }
+    const {width, height} = tooltip.getBoundingClientRect();
+    const left = Math.max(8, Math.min(anchor.left, document.documentElement.clientWidth - width - 8));
+    const top = anchor.bottom + height + 8 < window.innerHeight
+      ? anchor.bottom + 5 : Math.max(8, anchor.top - height - 5);
+    tooltip.style.left = left + "px";
+    tooltip.style.top = top + "px";
+  }
+  function showTooltip(segment, touch = false) {
+    tooltipAnchor = segment;
+    tooltip.replaceChildren(element("strong", segment.dataset.heading),
+      element("span", segment.dataset.description));
+    if (touch) tooltip.append(element("span", "Erneut tippen, um die Einträge zu öffnen."));
+    tooltip.hidden = false;
+    positionTooltip();
+  }
+  document.addEventListener("pointerdown", event => {
+    if (!event.target.closest(".chapter-segment")) hideTooltip();
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && !tooltip.hidden) hideTooltip();
+  });
+  window.addEventListener("scroll", positionTooltip, {passive: true});
+  window.addEventListener("resize", positionTooltip);
+  return function renderSegment(segmentData, action) {
+    const {count, kind, heading, description} = segmentData;
+    const segment = button("", event => {
+      if (event.pointerType === "touch" && touchSegment !== segment) {
+        touchSegment = segment;
+        showTooltip(segment, true);
+        return;
+      }
+      hideTooltip();
+      action();
+    });
+    segment.className = "chapter-segment";
+    segment.dataset.kind = kind;
+    segment.style.flexGrow = String(count);
+    segment.dataset.description = description;
+    segment.dataset.heading = heading;
+    segment.setAttribute("aria-label", heading + ". " + description);
+    segment.addEventListener("pointerenter", event => {
+      if (event.pointerType !== "touch") showTooltip(segment);
+    });
+    segment.addEventListener("pointerleave", () => {
+      if (touchSegment !== segment && !segment.matches(":focus-visible")) hideTooltip();
+    });
+    segment.addEventListener("focus", () => {
+      if (segment.matches(":focus-visible")) showTooltip(segment);
+    });
+    segment.addEventListener("blur", hideTooltip);
+    return segment;
+  };
+}
+
+function summarizeChapter(title, chapter) {
+  const entries = project.items.filter(item => item.chapter === chapter);
+  const segments = chapterCategories.map(([kind, label, matches]) => {
+    const items = entries.filter(matches);
+    const count = items.length;
+    const checked = items.filter(item => current(item).status !== "unchecked").length;
+    const fulfilled = items.filter(item => current(item).status === "done").length;
+    const result = {core: "umgesetzt oder Zielwert erreicht", B: "für den Prüfzeitraum belegt",
+      P: "Prüfungen abgeschlossen", I: "Schritte des Landes belegt"}[kind];
+    const outcome = result ? formatNumber.format(fulfilled) + "/" + formatNumber.format(count) + " " + result : "";
+    const heading = title + " · " + label;
+    const description = formatNumber.format(count) + (count === 1 ? " Eintrag" : " Einträge") +
+      " · " + (outcome || (kind === "L" ? "Leitbild" : "Entwicklung ohne festen Zielwert")) +
+      (kind !== "L" ? " · " + formatNumber.format(checked) + " geprüft" : "");
+    return {count, checked, kind, heading, description, outcome};
+  });
+  return {title, chapter, total: entries.length, segments};
+}
+
+function renderRegisterChapter(chapter) {
+  const bar = $("register-chapter-bar");
+  if (bar.dataset.chapter !== chapter) {
+    bar.dataset.chapter = chapter;
+    const summary = chapter === "" ? undefined : chapterRows[Number(chapter)];
+    $("list-title").textContent = summary?.title ?? "Das Register";
+    $("coverage").textContent = summary
+      ? formatNumber.format(summary.total) + (summary.total === 1 ? " Eintrag im Kapitel" : " Einträge im Kapitel")
+      : formatNumber.format(project.items.length) + " Einträge im Vertragsregister";
+    const segments = summary?.segments.filter(segment => segment.count) ?? [];
+    bar.hidden = !segments.length;
+    bar.replaceChildren(...segments.map(segment =>
+      renderChapterSegment(segment, () => selectGroup(segment.kind))));
+    for (const [kind, title] of groups) {
+      const control = groupButtons.get(kind);
+      const count = kind === "all" ? summary?.total : summary?.segments.find(segment => segment.kind === kind)?.count;
+      control.textContent = title + " · " + formatNumber.format(count ?? Number(control.dataset.total));
+    }
+  }
+  for (const segment of bar.children) {
+    segment.setAttribute("aria-pressed", String(group === segment.dataset.kind));
+  }
+}
+
+function renderChapterComparison() {
   const maximum = Math.ceil(Math.max(...chapterRows.map(row => row.total)) / 50) * 50;
   const chart = $("chapter-chart");
   const scale = element("div", "", "chapter-scale");
@@ -490,29 +672,26 @@ function renderChapterComparison() {
   }
   scale.append(ticks, element("span", "Gesamt"));
   chart.append(scale);
-  const guide = "Ein Segment öffnet die zugehörigen Einträge.";
-  const readout = element("p", guide, "chapter-readout");
   const table = element("table");
   table.append(element("caption", "Einträge pro Kapitel und Art der Zusage"));
   const head = table.createTHead().insertRow();
-  for (const label of ["Kapitel", "Gesamt", ...categories.map(([, label]) => label)]) {
+  for (const label of ["Kapitel", "Gesamt", ...chapterCategories.map(([, label]) => label)]) {
     const heading = element("th", label);
     heading.scope = "col";
     head.append(heading);
   }
   const body = table.createTBody();
-  for (const [kind, label] of categories) {
+  for (const [kind, label] of chapterCategories) {
     const key = element("li");
     key.dataset.kind = kind;
     key.append(button(label, () => filterChapter("", kind)));
     $("chapter-legend").append(key);
   }
-  for (const {title, chapter, total, counts} of chapterRows) {
+  for (const {title, chapter, total, segments} of chapterRows) {
     const row = element("div", "", "chapter-row");
     row.classList.toggle("extra-chapter", chapter < 1 || chapter > 5);
     const name = button(title, () => filterChapter(chapter, "all"));
     name.className = "chapter-name";
-    name.dataset.description = title + " · " + formatNumber.format(total) + " Einträge";
     const bar = element("div", "", "chapter-bar");
     bar.style.setProperty("--bar-length", (100 * total / maximum) + "%");
     const chartTotal = element("span", formatNumber.format(total), "chapter-total");
@@ -525,39 +704,21 @@ function renderChapterComparison() {
     const totalButton = button(formatNumber.format(total), () => filterChapter(chapter, "all"));
     totalButton.setAttribute("aria-label", title + ": " + total + " Einträge");
     tableRow.insertCell().append(totalButton);
-    for (const [position, [kind, label]] of categories.entries()) {
-      const count = counts[position];
+    for (const data of segments) {
+      const {count, checked, kind, heading, description, outcome} = data;
       const cell = tableRow.insertCell();
       if (!count) {
         cell.textContent = "0";
         continue;
       }
-      const description = title + " · " + label + ": " + count;
-      const segment = button("", () => filterChapter(chapter, kind));
-      segment.className = "chapter-segment";
-      segment.dataset.kind = kind;
-      segment.style.flexGrow = String(count);
-      segment.dataset.description = description;
-      segment.setAttribute("aria-label", description);
-      bar.append(segment);
+      bar.append(renderChapterSegment(data, () => filterChapter(chapter, kind)));
       const number = button(formatNumber.format(count), () => filterChapter(chapter, kind));
-      number.setAttribute("aria-label", description);
+      number.setAttribute("aria-label", heading + ". " + description);
       cell.append(number);
+      if (outcome) cell.append(element("small", outcome, "chapter-table-status"));
+      if (kind !== "L") cell.append(element("small", formatNumber.format(checked) + " geprüft", "chapter-table-status"));
     }
   }
-  chart.append(readout);
-  for (const type of ["pointerover", "focusin"]) {
-    chart.addEventListener(type, event => {
-      readout.textContent = event.target.closest("[data-description]")?.dataset.description ?? guide;
-    });
-  }
-  chart.addEventListener("pointerleave", () => {
-    readout.textContent = chart.contains(document.activeElement)
-      ? document.activeElement.dataset.description ?? guide : guide;
-  });
-  chart.addEventListener("focusout", event => {
-    if (!chart.contains(event.relatedTarget)) readout.textContent = guide;
-  });
   $("chapter-table").append(element("p", "Seitlich scrollen, um alle Zusagetypen zu sehen.", "table-hint"), table);
   $("toggle-chapters").addEventListener("click", event => {
     const expanded = chart.classList.toggle("show-all");
@@ -574,9 +735,10 @@ function renderChapterComparison() {
   });
 }
 
-function filterChapter(chapter, kind) {
+function filterChapter(chapter, kind, status = "") {
   $("topic").value = String(chapter);
-  $("search").value = $("status").value = "";
+  $("search").value = "";
+  $("status").value = status;
   selectGroup(kind);
   if (location.hash !== "#vorhaben") location.hash = "#vorhaben";
   $("list-title").focus({preventScroll: true});
@@ -618,12 +780,12 @@ function updateTermCountdown() {
 }
 
 contractChapters.forEach((chapter, i) => option($("topic"), chapter, String(i)));
-$("coverage").textContent = formatNumber.format(project.items.length) + " Einträge im Vertragsregister";
 $("hero-total").textContent = formatNumber.format(project.items.length);
 $("hero-core").textContent = formatNumber.format(project.items.filter(groups[0][2]).length);
 const groupButtons = new Map(groups.map(([id, title, matches]) => {
-  const count = formatNumber.format(project.items.filter(matches).length);
-  const control = button(title + " · " + count, () => selectGroup(id));
+  const control = button(title, () => selectGroup(id));
+  control.dataset.total = project.items.filter(matches).length;
+  control.dataset.kind = id;
   $("counts").append(control);
   return [id, control];
 }));
@@ -671,11 +833,11 @@ $("search-all").addEventListener("click", () => {
   $("list-title").focus();
 });
 document.addEventListener("click", event => {
-  const trigger = event.target.closest("#cards .card, #deadlines a, #news a[href^='#vorhaben/']");
+  const trigger = event.target.closest("#cards .card, .progress-cell, #deadlines a, #published-news a[href^='#vorhaben/'], #news a[href^='#vorhaben/']");
   if (!trigger || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   returnView = {
     itemId: trigger.hash.slice("#vorhaben/".length),
-    hash: trigger.closest("#cards") ? "#vorhaben" : "#entwicklungen",
+    hash: trigger.closest("#cards") ? "#vorhaben" : trigger.closest("#progress-grid") ? "#umsetzungsstand" : "#entwicklungen",
     sourceHash: location.hash,
     scroll: window.scrollY,
     trigger
@@ -731,9 +893,14 @@ window.addEventListener("popstate", () => {
   if (location.search !== filterSearch) restoreFilters();
 });
 window.addEventListener("hashchange", route);
+const chapterCategories = groups.filter(([id]) => id !== "all");
+const chapterRows = shortChapters.map(summarizeChapter);
+const renderChapterSegment = createChapterSegmentRenderer();
 restoreFilters();
+renderProgress();
 renderChapterComparison();
 renderDeadlines();
+showEvents($("published-news"), [...publishedEvents].sort(byDate).slice(0, 5), true);
 route();
 renderEditor();
 $("term-date").dateTime = project.target;

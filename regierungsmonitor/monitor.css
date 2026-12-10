@@ -165,7 +165,21 @@ strong, .chapter-total, .timeline-date { font-variant-numeric: tabular-nums; }
 .chapter-ticks span { position: absolute; left: var(--tick); transform: translateX(-50%); }
 .chapter-ticks span:first-child { transform: none; }
 .chapter-ticks span:last-child { transform: translateX(-100%); }
-.chapter-readout { margin: 0; padding-block: .48rem .1rem; border-top: 1px solid #e6e1d6; color: var(--muted); font-size: .81rem; }
+.chapter-tooltip {
+  position: fixed;
+  z-index: 4;
+  width: max-content;
+  max-width: min(23rem, calc(100vw - 1rem));
+  padding: .5rem .75rem;
+  background: var(--ink);
+  color: white;
+  border-radius: 2px;
+  box-shadow: .2rem .25rem 0 #c9c4b8;
+  font-size: .82rem;
+  pointer-events: none;
+}
+.chapter-tooltip > *, .chapter-table-status { display: block; }
+.chapter-table-status { color: var(--muted); min-width: 7ch; }
 .chapter-bar {
   display: flex;
   width: var(--bar-length);
@@ -198,6 +212,26 @@ strong, .chapter-total, .timeline-date { font-variant-numeric: tabular-nums; }
 #toggle-chapters { margin-top: .6rem; }
 
 .register { border-top: 1px solid var(--ink); padding-top: 1.15rem; }
+.register-chapter-bar {
+  width: 100%;
+  margin-top: .75rem;
+  padding: .18rem;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--sheet);
+}
+.register-chapter-bar .chapter-segment { height: 1.75rem; }
+.register-chapter-bar .chapter-segment[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--ink); }
+.register:has(.register-chapter-bar:not([hidden])) .counts button[data-kind]:not([data-kind="all"])::before {
+  content: "";
+  display: inline-block;
+  width: .66rem;
+  height: .66rem;
+  margin-right: .38rem;
+  border: 1px solid #fff9;
+  border-radius: 2px;
+  background: var(--kind);
+}
 .register-result { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; column-gap: 1rem; padding-block: .45rem; }
 .register-result #result-count { margin: 0; }
 .empty-results { padding: .95rem 1rem; margin-block: .6rem; border-left: 3px solid var(--accent); background: var(--sheet); }
@@ -294,6 +328,40 @@ textarea { min-height: 5rem; resize: vertical; }
 .badge.noEvidence { background: #f6e6c6; color: #6a4612; }
 .badge.noEvidence::before { content: "–"; }
 
+.progress-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  list-style: none;
+  margin: .8rem 0 1rem;
+  padding: 0;
+}
+.progress-legend button { border: 1px solid currentColor; border-radius: 2px; min-height: 2rem; }
+.progress-legend button:disabled { cursor: default; opacity: .8; }
+.progress-legend button:not(:disabled):hover { filter: brightness(.92); }
+.progress-grid {
+  display: grid;
+  grid-template-columns: repeat(24, minmax(0, 1fr));
+  max-width: 49rem;
+  gap: clamp(.18rem, .45vw, .36rem);
+}
+.progress-cell {
+  aspect-ratio: 1;
+  border: 1px solid #96968c;
+  border-radius: 2px;
+  background: #e7e5df;
+}
+.progress-cell:hover { box-shadow: inset 0 0 0 2px var(--ink); }
+.progress-cell.done { background: #167257; border-color: #125942; }
+.progress-cell.active { background: repeating-linear-gradient(130deg, #305b99 0 4px, #466eaa 4px 6px); border-color: #254681; }
+.progress-cell.partial { background: linear-gradient(135deg, #654b96 50%, #e0d4f1 50%); border-color: #654b96; }
+.progress-cell.withdrawn { background: #ab4b43; border-color: #842e24; }
+.progress-cell.noEvidence { background: #f0d7a1; border-color: #8d6320; }
+.progress-readout { min-height: 1.6em; margin: .5rem 0 0; }
+@media (max-width: 620px) {
+  .progress-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+}
+
 .timeline-tracks { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.6rem; }
 .timeline-tracks > section { padding: 1rem; background: var(--sheet); border-top: .23rem solid var(--rust); }
 .timeline-tracks > section + section { border-color: var(--violet); }
@@ -313,7 +381,7 @@ textarea { min-height: 5rem; resize: vertical; }
 dt { font-weight: 700; }
 dd { color: var(--muted); margin: 0 0 .6rem; }
 button, a.button { border: 1px solid transparent; border-radius: .2rem; padding: .57rem .85rem; background: var(--accent); color: white; font: inherit; font-weight: 650; cursor: pointer; display: inline-block; text-decoration: none; }
-button:hover { background: #004e49; }
+button:hover:where(:not(.badge)) { background: #004e49; }
 button.text-button, button.chapter-name {
   background: transparent;
   color: var(--accent);

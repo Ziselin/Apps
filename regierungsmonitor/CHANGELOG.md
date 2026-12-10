@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Umsetzungsstand als interaktives Kachelraster ergänzt. Der Segmentbalken zeigt im Kapitelvergleich und im geöffneten Kapitel Umfang, belegte Erfüllung und Prüfstand. Zwei erste Kita-Prüfungen mit amtlichen Nachweisen sind in der Vorschau enthalten.
 - Das graue Landeswappen größer und weiter rechts im Einstiegsbereich angeordnet. Weich auslaufende Bildränder lassen es in den Papiergrund übergehen.
 - Das kleine Landeswappen Mecklenburg-Vorpommerns erscheint als graues Wasserzeichen im Einstiegsbereich.
 - Kapitelvergleich, Suche und Detailnavigation verfeinert. Die Grafik hat eine Skala und lesbare Segmentwerte. Die Suche bietet passende Treffer außerhalb der aktuellen Kategorie an. Detailseiten führen beim Zurückgehen zur ursprünglichen Stelle im Register oder in der Zeitachse.

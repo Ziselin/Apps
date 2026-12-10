@@ -31,6 +31,7 @@
   <script defer src="erklaertexte-finanzen.js"></script>
   <script defer src="erklaertexte-zusammenarbeit.js"></script>
   <script defer src="vorhaben.js"></script>
+  <script defer src="umsetzungsstand.js"></script>
   <script defer src="monitor.js"></script>
 </head>
 <body>
@@ -54,12 +55,22 @@
         </div>
       </aside>
     </section>
+    <section id="umsetzungsstand" class="chapter-sheet progress-sheet" aria-labelledby="progress-title" data-overview>
+      <div class="section-head">
+        <h2 id="progress-title" tabindex="-1">Umsetzungsstand</h2>
+        <p id="progress-coverage" class="meta"></p>
+      </div>
+      <p class="section-note" id="progress-guide">Jede Kachel steht für ein konkretes Vorhaben. Kacheln öffnen die Details, die Legende filtert das Register.</p>
+      <ul id="progress-legend" class="progress-legend" aria-label="Status mit Anzahl"></ul>
+      <div id="progress-grid" class="progress-grid" role="group" aria-labelledby="progress-title" aria-describedby="progress-guide"></div>
+      <p id="progress-readout" class="progress-readout meta"></p>
+    </section>
     <section id="kapitelvergleich" class="chapter-sheet" aria-labelledby="chapter-title" data-overview>
       <div class="section-head">
         <h2 id="chapter-title" tabindex="-1">Kapitel im Vergleich</h2>
         <button type="button" class="text-button" id="toggle-chapter-table" aria-controls="chapter-table" aria-expanded="false">Als Tabelle anzeigen</button>
       </div>
-      <p class="section-note" id="chapter-description">Die Länge zeigt die Anzahl der Zusagen. Die Farben unterscheiden die Zusagetypen.</p>
+      <p class="section-note" id="chapter-description">Die Länge zeigt die Anzahl der Zusagen. Die Farben unterscheiden die Zusagetypen. Mit Maus, Tastatur oder Antippen siehst du die Zahlen je Segment.</p>
       <ul id="chapter-legend" class="chapter-legend" aria-label="Arten von Zusagen"></ul>
       <div id="chapter-chart" class="chapter-chart" aria-describedby="chapter-description"></div>
       <div id="chapter-table" class="chapter-table" role="region" aria-label="Kapitelvergleich als Tabelle" tabindex="0" hidden></div>
@@ -67,6 +78,7 @@
     </section>
     <section id="vorhaben" class="register" aria-labelledby="list-title" tabindex="-1" data-overview>
       <div class="section-head"><h2 id="list-title" tabindex="-1">Das Register</h2><p id="coverage" class="meta"></p></div>
+      <div id="register-chapter-bar" class="chapter-bar register-chapter-bar" role="group" aria-label="Zusagetypen im Kapitel" hidden></div>
       <div class="filters">
         <label>Suche in der Auswahl<input id="search" type="search" placeholder="Schulbau, Wohngeld, MV26-…" autocomplete="off"></label>
         <label>Kapitel<select id="topic"><option value="">Alle Kapitel</option></select></label>
@@ -96,7 +108,7 @@
         </section>
         <section aria-labelledby="evidence-title">
           <h3 id="evidence-title">Belegte Entwicklungen</h3>
-          <p>Für die öffentliche Chronik sind noch keine redaktionellen Prüfungen veröffentlicht.</p>
+          <div id="published-news"></div>
           <section id="local-news" hidden><h4>Lokale Vorschau</h4><div id="news"></div></section>
         </section>
       </div>
@@ -115,6 +127,7 @@
       <div id="editor"></div><p id="notice" role="status"></p>
     </section>
   </main>
+  <div id="chapter-tooltip" class="chapter-tooltip" aria-hidden="true" hidden></div>
   <footer><a href="../index.html">Ziselin</a> <span>Koalitionsvertrag MV 2026–2031</span> <a href="#redaktion">Redaktion ausprobieren</a></footer>
 </body>
 </html>
