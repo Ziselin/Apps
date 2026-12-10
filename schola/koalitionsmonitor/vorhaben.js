@@ -61,7 +61,8 @@ const chapterTexts = {
   ...socialTexts, ...equalityTexts, ...housingTexts, ...transportTexts,
   ...agricultureTexts, ...environmentTexts, ...stateTexts, ...municipalTexts,
   ...integrationTexts, ...cultureTexts, ...mediaTexts, ...faithTexts,
-  ...eastGermanyTexts, ...europeTexts
+  ...eastGermanyTexts, ...europeTexts,
+  ...democracyTexts, ...financeTexts
 };
 
 function editorialText(id) {

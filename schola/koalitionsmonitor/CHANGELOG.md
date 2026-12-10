@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- 177 Einträge aus Gemeinsam Demokratie vermitteln, fördern und verteidigen sowie Finanzen, Staatsmodernisierung und Digitalisierung mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 53 Einträge aus Ostdeutschland im Blick sowie Europa und internationale Beziehungen mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 28 Einträge aus Freie und unabhängige Medien, Medienkompetenz sowie Kirche, Glaubensgemeinschaften und jüdisches Leben mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 87 Einträge aus Flucht, Migration und Integration sowie Kultur verbindet und gestaltet unser Land mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
