@@ -25,7 +25,7 @@ const healthTexts = {
     "Vereinbarungen, gemeinsame Versorgungspfade und Praxisberichte zeigen funktionierende Übergänge. Eine Einführung regionaler Budgets würde getrennt erfasst."],
   "MV26-05-014": ["420 Millionen Euro bis 2035 für den Krankenhausumbau bereitstellen",
     "Bis 2035 sollen für den Umbau der Krankenhausversorgung 420 Millionen Euro bereitstehen. Davon kommen 250 Millionen Euro aus dem Sondervermögen des Bundes.",
-    "Haushalts- und Förderunterlagen belegen die bereitgestellten 420 Millionen Euro einschließlich der 250 Millionen aus dem Sondervermögen. Weitere Bundesmittel und tatsächliche Auszahlungen werden getrennt ausgewiesen."],
+    "Haushalts- und Förderunterlagen belegen, dass bis 2035 insgesamt 420 Millionen Euro für den Krankenhausumbau bereitgestellt wurden, davon 250 Millionen Euro aus dem Sondervermögen des Bundes. Weitere Bundesmittel und tatsächliche Auszahlungen werden getrennt ausgewiesen."],
   "MV26-05-015": ["Bundesfinanzierung an die Bedürfnisse von Flächenländern anpassen",
     "Der Bund soll bei der Finanzierung große Entfernungen und geringere Bevölkerungsdichte berücksichtigen. Tariflich bedingte Personalkosten sollen verlässlich refinanziert werden.",
     "Dokumentierte Stellungnahmen oder Verhandlungen des Landes belegen den Einsatz für beide Anliegen. Neue Finanzierungsregeln des Bundes sind ein separates Ergebnis."],

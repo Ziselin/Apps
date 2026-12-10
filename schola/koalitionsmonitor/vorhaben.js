@@ -57,7 +57,7 @@ const glossary = [
 ];
 
 const chapterTexts = {
-  ...kitaTexts, ...schoolTexts, ...scienceTexts, ...healthTexts,
+  ...economyTexts, ...kitaTexts, ...schoolTexts, ...scienceTexts, ...healthTexts,
   ...socialTexts, ...equalityTexts, ...housingTexts, ...transportTexts,
   ...agricultureTexts, ...environmentTexts, ...stateTexts, ...municipalTexts,
   ...integrationTexts, ...cultureTexts, ...mediaTexts, ...faithTexts,
