@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- 87 Einträge aus Flucht, Migration und Integration sowie Kultur verbindet und gestaltet unser Land mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 144 Einträge aus Ein moderner Staat, der unterstützt und schützt sowie Kommunen als Fundament mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 183 Einträge aus Landwirtschaft und ländliche Räume, Verbraucherschutz sowie Umwelt-, Natur- und Klimaschutz mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.
 - 98 Einträge aus Bezahlbares Bauen und Wohnen sowie Mobilität und Verkehr mit eigenen Erklärtexten und überprüfbaren Nachweisen überarbeitet.

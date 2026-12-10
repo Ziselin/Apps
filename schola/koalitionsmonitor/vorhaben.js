@@ -59,7 +59,8 @@ const glossary = [
 const chapterTexts = {
   ...kitaTexts, ...schoolTexts, ...scienceTexts, ...healthTexts,
   ...socialTexts, ...equalityTexts, ...housingTexts, ...transportTexts,
-  ...agricultureTexts, ...environmentTexts, ...stateTexts, ...municipalTexts
+  ...agricultureTexts, ...environmentTexts, ...stateTexts, ...municipalTexts,
+  ...integrationTexts, ...cultureTexts
 };
 
 function editorialText(id) {
