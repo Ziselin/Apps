@@ -891,7 +891,7 @@ function route() {
     window.scrollTo(0, returnView.scroll);
   } else if (section) {
     const target = hash === "#vorhaben" && lastDetailId ? $("card-" + lastDetailId) : undefined;
-    (target ?? section.querySelector("h2"))?.focus({preventScroll: true});
+    (target ?? section.querySelector("h1, h2"))?.focus({preventScroll: true});
     (target ?? section).scrollIntoView({block: target ? "nearest" : "start"});
   }
   lastDetailId = undefined;

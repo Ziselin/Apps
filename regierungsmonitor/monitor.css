@@ -390,6 +390,7 @@ button.text-button, button.chapter-name {
 }
 button.chapter-name { font-size: .86rem; text-decoration: none; }
 button.chapter-name:hover { text-decoration: underline; }
+.editor-back { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; margin-bottom: .65rem; font-weight: 700; }
 #redaktion label, #redaktion form { max-width: 42rem; }
 #redaktion form { display: grid; gap: .8rem; }
 #redaktion form h3 { margin-bottom: 0; }

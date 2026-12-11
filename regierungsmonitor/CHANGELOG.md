@@ -2,7 +2,7 @@
 
 ## Unveröffentlicht
 
-- Die Redaktion ist über einen Link in der Fußzeile erreichbar und öffnet sich in einer eigenen Ansicht.
+- Die Redaktion öffnet sich über einen Fußzeilenlink in einer eigenen Ansicht mit direktem Rücklink zur Hauptseite.
 - Violett und Blau im Statusraster unterscheiden sich deutlicher. Der Hinweis unter dem Raster entfällt, die Tastaturnavigation bleibt verfügbar.
 - Die Statuskacheln verwenden die hellen Farben der Legende. „Noch nicht geprüft“ steht am jeweiligen Vorhaben und im Statusfilter des Registers.
 - Umsetzungsbewertungen nach der kapitelübergreifenden Prüfung überarbeitet. Status, Belege und offene Nachweise präzisiert und umgezogene Quellen durch direkte Fundstellen ersetzt.
