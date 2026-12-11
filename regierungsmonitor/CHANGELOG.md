@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Die 32 konkreten Vorhaben im Wirtschaftskapitel mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.
 - Die 46 konkreten Vorhaben in Gemeinsam Demokratie vermitteln, fördern und verteidigen sowie Finanzen, Staatsmodernisierung und Digitalisierung mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.
 - Die vier konkreten Vorhaben in Europa und internationale Beziehungen mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.
 - Die beiden konkreten Vorhaben zu ressortübergreifenden Medienstrategien mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.

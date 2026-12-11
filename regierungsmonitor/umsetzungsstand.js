@@ -3011,5 +3011,473 @@ const publishedReviews = {
     relatedSources: [
       ["Karriereportal M-V · Übersicht der Finanzämter und Außenstellen", "https://karriere-in-mv.de/files/studienplatz/149/flyer2026-rz-2.pdf#page=2"]
     ]
+  }],
+  "MV26-01-001": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land hat bereits Konzepte für Industrie und maritime Wirtschaft veröffentlicht. Die Koalition will sie zu einer gemeinsamen Strategie bis 2035 zusammenführen.",
+    sourceTitle: "Investorenportal M-V · Strategien und Branchenkonzepte",
+    url: "https://www.investorenportal-mv.de/de/aktuelle-broschueren/index.html",
+    evidence: "Die vorhandenen Konzepte bilden den Ausgangspunkt. In den geprüften Quellen ist kein Arbeitsschritt zur ressortübergreifenden Zusammenführung dokumentiert.",
+    status: "noEvidence",
+    reason: "Der gemeinsame Beschluss und die Abdeckung der im Vertrag genannten Branchen und Querschnittsthemen lassen sich noch nicht prüfen.",
+    open: "Ein Entwurf oder Auftrag zur Zusammenführung und schließlich der Beschluss mit veröffentlichter Standort- und Industriestrategie 2035.",
+    relatedSources: [
+      ["SPD Mecklenburg-Vorpommern · Koalitionsvertrag und industriepolitisches Vorhaben", "https://spd-mv.de/koalitionsvertrag-mv-2026-rot-rot-gruen"]
+    ]
+  }],
+  "MV26-01-002": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Clusterplattform beschreibt bestehende Netzwerke und Unterstützungsstrukturen im Land.",
+    sourceTitle: "Clusterplattform Deutschland · Netzwerke in Mecklenburg-Vorpommern",
+    url: "https://www.clusterplattform.de/CLUSTER/Redaktion/DE/Standardartikel/Cluster_Laender/mecklenburg-vorpommern_lang.html",
+    evidence: "Die Darstellung belegt die Ausgangslage. Ein gemeinsames Organisationskonzept zur Bündelung der Branchennetzwerke ist in den geprüften Quellen nicht dokumentiert.",
+    status: "noEvidence",
+    reason: "Aus der Übersicht geht keine verbindliche Aufteilung gemeinsamer Aufgaben zwischen den Netzwerken hervor.",
+    open: "Ein landesseitig beschlossenes Konzept, das die beteiligten Netzwerke, gemeinsame Aufgaben und Zuständigkeiten benennt."
+  }],
+  "MV26-01-019": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Bund und Land arbeiten an der Verwaltungsdigitalisierung. Der NOOTS-Staatsvertrag schafft eine Grundlage für den behördenübergreifenden Abruf von Nachweisen.",
+    sourceTitle: "Bundesdigitalministerium · Digitalisierungsvereinbarung mit Mecklenburg-Vorpommern",
+    url: "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/bmds-und-mecklenburg-vorpommern-beschleunigen-verwaltungsdigitalisierung-gemeinsam",
+    evidence: "Der Staatsvertrag und die Zusammenarbeit sind belegt. Der Jahresbericht des IT-Planungsrats dokumentiert Arbeiten am Nachweisabruf.",
+    status: "active",
+    reason: "Die Grundlagen für den Datenaustausch sind in Arbeit. Für Unternehmen in Mecklenburg-Vorpommern fehlt ein belegter Anwendungsfall, in dem eine erneute Einreichung entfällt.",
+    open: "Eine Liste der eingeführten Landesverfahren und Betriebsnachweise, aus denen hervorgeht, welche Unternehmensdaten Behörden rechtmäßig erneut nutzen.",
+    relatedSources: [
+      ["Bundesrecht · NOOTS-Staatsvertrag", "https://www.gesetze-im-internet.de/nootsstvtr/BJNR1450B0025.html"],
+      ["IT-Planungsrat · Jahresbericht 2025/26", "https://www.it-planungsrat.de/fileadmin/it-planungsrat/der-it-planungsrat/IT-PLR_Jahresbericht_2025-26_barrierefrei.pdf"]
+    ]
+  }],
+  "MV26-01-020": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das MV-Serviceportal bündelt Informationen und Online-Dienste. Baurechtliche Anträge sind ein Beispiel für Leistungen mit digitalem Antragsweg.",
+    sourceTitle: "Landesregierung M-V · Neustart des MV-Serviceportals",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/mv-serviceportal-startet-mit-neuem-design-moderner",
+    evidence: "Der im November gemeldete Neustart und konkrete digitale Antragswege sind belegt.",
+    status: "partial",
+    reason: "Ein gemeinsamer digitaler Zugang besteht für einen Teil der Leistungen. Eine durchgehende Zuständigkeit derselben Ansprechperson ist bei Verfahren mit mehreren Behörden noch nicht nachgewiesen.",
+    open: "Ein Abgleich mit dem vollständigen Leistungsverzeichnis sowie dokumentierte, behördenübergreifende Fälle mit derselben Ansprechperson während des gesamten Vorgangs.",
+    relatedSources: [
+      ["Landesregierung M-V · Bauformulare und digitale Antragstellung", "https://land-mv.de/seite/bauformulare"]
+    ]
+  }],
+  "MV26-01-028": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Kammern sammeln Rückmeldungen zum Abbau von Pflichten. Ein erstes Bürokratieentlastungsgesetz wurde im Juli verkündet.",
+    sourceTitle: "IHK zu Schwerin · Rückmeldungen zur Reduzierung von Pflichten im Landesrecht",
+    url: "https://www.ihk.de/schwerin/recht/aktuelles/bab-rueckmeldung-zur-pflichtenreduzierung-im-landesrecht-7176178",
+    evidence: "Die Beteiligung zur weiteren Entlastung ist dokumentiert. Das Juli-Gesetz ist der Bezugspunkt für zusätzliche Streichungen.",
+    status: "active",
+    reason: "Die Prüfung weiterer Pflichten läuft. Ein zusätzliches in Kraft getretenes Gesetz mit nachweisbarem Abbau der Berichtspflichten ist noch offen.",
+    open: "Fundstelle und Inkrafttreten des weiteren Gesetzes sowie ein Vergleich, der die aufgehobenen Berichts-, Dokumentations- und Nachweispflichten einzeln nennt.",
+    relatedSources: [
+      ["Gesetz- und Verordnungsblatt M-V · Erstes Bürokratieentlastungsgesetz", "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=39"]
+    ]
+  }],
+  "MV26-01-032": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die bisherige Bioökonomiestrategie legt Maßnahmen für die Nutzung biologischer Rohstoffe fest.",
+    sourceTitle: "Landtag M-V · Bioökonomiestrategie, Drucksache 8/3820",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/60997/biooekonomiestrategie_fuer_mecklenburg_vorpommern.pdf#page=2",
+    evidence: "Die vorhandene Strategie und Aktivitäten zur Bioökonomie sind dokumentiert. Daraus geht kein Auftrag für die zugesagte Folgestrategie hervor.",
+    status: "noEvidence",
+    reason: "Für die Fortentwicklung zur Kohlenstoff- und Kreislaufwirtschaft fehlt ein konkreter öffentlicher Nachweis.",
+    open: "Ein Auftrag oder Entwurf zur Fortschreibung und die beschlossene, veröffentlichte Folgestrategie mit konkreten Maßnahmen für beide Bereiche.",
+    relatedSources: [
+      ["Bioökonomie.de · Länderüberblick Mecklenburg-Vorpommern", "https://biooekonomie.de/beitraege/mecklenburg-vorpommern"]
+    ]
+  }],
+  "MV26-01-035": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Technologie-Beratungs-Institut dokumentiert die laufende Innovationsstrategie und ihren Transfer in die Praxis.",
+    sourceTitle: "Technologie-Beratungs-Institut M-V · Regionale Innovationsstrategie 2021–2027",
+    url: "https://www.tbi-mv.de/kommunikationsplattform-und-transfer/regionale-innovationsstrategie.html",
+    evidence: "Instrumente für die Umsetzung der laufenden Strategie sind öffentlich beschrieben. Der Bericht zum Umsetzungsstand und eine Nachfolgestrategie für 2028 bis 2034 waren in den geprüften Quellen noch nicht auffindbar.",
+    status: "active",
+    reason: "Die bestehende Strategie wird bearbeitet. Die beiden für das Prüfkriterium erforderlichen Veröffentlichungen sind noch nicht belegt.",
+    open: "Ein Bericht über Maßnahmen und Ergebnisse der laufenden Strategie und die veröffentlichte Fortschreibung für 2028 bis 2034.",
+    relatedSources: [
+      ["Landesregierung M-V · Innovation und Transfer", "https://land-mv.de/thema/innovation-und-transfer"]
+    ]
+  }],
+  "MV26-01-053": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "BioCon Valley dokumentiert den bestehenden Masterplan und seine Handlungsfelder für die Gesundheitswirtschaft.",
+    sourceTitle: "BioCon Valley · Masterplan Gesundheitswirtschaft M-V 2030",
+    url: "https://www.bioconvalley.org/gesundheitsland-mecklenburg-vorpommern/masterplan-gesundheitswirtschaft-mv-2030",
+    evidence: "Der bisherige Masterplan ist veröffentlicht. Ein konkretes Verfahren zur angekündigten Fortschreibung ist in den geprüften Quellen nicht dokumentiert.",
+    status: "noEvidence",
+    reason: "Der vorhandene Plan belegt die Ausgangslage. Ein Beschluss über aktualisierte Schwerpunkte und Maßnahmen fehlt.",
+    open: "Ein dokumentierter Fortschreibungsauftrag oder Entwurf und der Beschluss über den aktualisierten Masterplan."
+  }],
+  "MV26-01-071": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die bisherige energiepolitische Konzeption des Landes ist veröffentlicht. Der Bund arbeitet mit eigenen Szenarien für die künftige Stromversorgung.",
+    sourceTitle: "Landtag M-V · Energiepolitische Konzeption des Landes",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/35742/energiepolitische_konzeption_fuer_mecklenburg_vorpommern.pdf#page=1",
+    evidence: "Das bisherige Landeskonzept und die bundesweiten Planungsgrundlagen sind dokumentiert.",
+    status: "noEvidence",
+    reason: "Eine veröffentlichte Arbeit an einer Landesfortschreibung, die die neue bundesweite Bedarfs- und Erzeugungsanalyse übernimmt, ist in den geprüften Quellen nicht belegt.",
+    open: "Eine veröffentlichte Fortschreibung, die die zugrunde gelegte Bundesanalyse nennt und ihre Folgen für die Landesplanung erklärt."
+  }],
+  "MV26-01-077": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Regionalplanung in Vorpommern dokumentiert den zweiten Entwurf. Das Land stellt öffentliche Beteiligungsverfahren zu Regionalplänen bereit.",
+    sourceTitle: "Regionaler Planungsverband Vorpommern · Stand der Regionalplanung",
+    url: "https://www.rpv-vorpommern.de/regionalplanung",
+    evidence: "Formelle Beteiligung und die zugrunde liegenden Planungsunterlagen sind belegt. Für Bürgerforen vor wesentlichen Entscheidungen fehlen konkrete Nachweise in den geprüften Verfahrensunterlagen.",
+    status: "active",
+    reason: "Die Öffentlichkeit kann sich an den laufenden Verfahren beteiligen. Ob die zugesagten Bürgerforen früh genug stattfinden, bleibt offen.",
+    open: "Termine und Protokolle von Bürgerforen mit Bezug zur jeweiligen Planfortschreibung sowie ein Abgleich mit den Zeitpunkten wesentlicher Entscheidungen.",
+    relatedSources: [
+      ["Beteiligungsserver M-V · Öffentliche Planungsverfahren", "https://mv.beteiligung-bonline.de/"]
+    ]
+  }],
+  "MV26-01-099": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land hat im April die Kriterien für Zielabweichungen bei Freiflächen-Solarvorhaben angepasst. Die Fortschreibung des Landesraumentwicklungsprogramms läuft.",
+    sourceTitle: "Investorenportal M-V · Landesweite Kriterien für Freiflächen-Photovoltaik",
+    url: "https://www.investorenportal-mv.de/de/aktuelle-meldungen/2026/staerkung-der-solarenergie/index.html",
+    evidence: "Landesweit veröffentlichte Kriterien ermöglichen in bestimmten Fällen Abweichungen vom gültigen Programm. Das Land führt weiterhin den geltenden Plan von 2016.",
+    status: "partial",
+    reason: "Für einen Teil der Solarvorhaben liegen bereits landesweit nutzbare Regeln vor. Der neue Landesplan und ein einheitlicher Solarenergieerlass sind noch nicht belegt.",
+    open: "Das wirksame fortgeschriebene Landesraumentwicklungsprogramm und der landesweite Erlass mit den Regeln für die Planung von Solarvorhaben.",
+    relatedSources: [
+      ["Landesregierung M-V · Landesraumentwicklungsprogramm und Fortschreibung", "https://land-mv.de/landesregierung/WM/lep"]
+    ]
+  }],
+  "MV26-01-101": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung verwies 2025 für Artikel 10 auf den Bund. Das 2026 in Kraft getretene Klimaverträglichkeitsgesetz des Landes gibt Dach- und Gebäudeflächen für Solaranlagen Vorrang.",
+    sourceTitle: "Landtag M-V · Photovoltaik auf Landesliegenschaften und Artikel 10, Drucksache 8/4833",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/64360/8_4833_photovoltaik_auf_liegenschaften_des_landes_und_umsetzung_artikel_10_eu_richtlinie_2024_1275#page=2",
+    evidence: "Die EU-Vorgaben und die allgemeine Priorität im Landesgesetz sind dokumentiert. Die geprüften Landesunterlagen weisen keine verbindliche Umsetzung der gebäudebezogenen Anforderungen aus Artikel 10 aus.",
+    status: "noEvidence",
+    reason: "Eine allgemeine Priorität für Dachflächen regelt noch nicht, welche Gebäude ab wann mit Solaranlagen ausgestattet werden müssen.",
+    open: "Eine wirksame Umsetzungsregelung oder verbindliche Vollzugsvorgabe mit betroffenen Gebäuden, Fristen, Ausnahmen und zuständigen Stellen.",
+    relatedSources: [
+      ["EUR-Lex · Richtlinie (EU) 2024/1275, Artikel 10", "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32024L1275"],
+      ["Landesrecht M-V · § 10 des Klimaverträglichkeitsgesetzes", "https://www.landesrecht-mv.de/bsmv/document/jlr-NNLMV0000B5FB"]
+    ]
+  }],
+  "MV26-01-102": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Bundesgesetz regelt Lade- und Leitungsinfrastruktur für Stellplätze in oder an Gebäuden. Die EU-Richtlinie sieht auch Solaranlagen auf bestimmten neuen überdachten Parkplätzen vor.",
+    sourceTitle: "Bundesrecht · Gebäude-Elektromobilitätsinfrastruktur-Gesetz",
+    url: "https://www.gesetze-im-internet.de/geig/GEIG.pdf#page=4",
+    evidence: "Für einen Teil der Stellflächen gelten bundesrechtliche Ladeanforderungen. Eine wirksame Regelung im Zuständigkeitsbereich des Landes, die auch den einschlägigen Solarstandard abdeckt, ist in den geprüften Unterlagen nicht belegt.",
+    status: "partial",
+    reason: "Der Teil zur Ladeinfrastruktur ist für die vom Bundesgesetz erfassten Fälle geregelt. Für den Solarteil und die Verbindung beider Anforderungen fehlt der Nachweis.",
+    open: "Eine verbindliche Zuordnung von Solar- und Ladeanforderungen zu den betroffenen großen Parkflächen einschließlich Schwellen, Fristen und Vollzug.",
+    relatedSources: [
+      ["EUR-Lex · Richtlinie (EU) 2024/1275, Artikel 10 und 14", "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32024L1275"]
+    ]
+  }],
+  "MV26-01-105": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung weist für 2021 bis 2025 rund 758 Hektar für neu errichtete Freiflächenanlagen mit gemeldeter Fläche aus. Das Statistische Amt erfasst außerdem landwirtschaftliche Flächen.",
+    sourceTitle: "Landtag M-V · Flächenangaben zu errichteten Freiflächenanlagen, Drucksache 8/6223",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70197#page=6",
+    evidence: "Die Landtagsangabe ist eine Teilmenge mit Flächenmeldungen und betrifft Zubauten. Sie weist den vollständigen Bestand auf landwirtschaftlicher Nutzfläche nicht aus.",
+    status: "noEvidence",
+    reason: "Mit den Daten lässt sich nicht belastbar berechnen, ob der Anteil zum Prüfdatum höchstens 1,5 Prozent beträgt.",
+    open: "Eine landesweite Bestandszahl für Freiflächen-Photovoltaik auf landwirtschaftlicher Nutzfläche und die gesamte landwirtschaftliche Nutzfläche mit einheitlichem Bezugsjahr und gleicher Flächendefinition.",
+    relatedSources: [
+      ["Statistisches Amt M-V · Flächenerhebung nach Art der tatsächlichen Nutzung", "https://www.laiv-mv.de/Statistik/Presse-und-Service/Pressemitteilungen/?id=224991&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-01-108": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Förderbank ist Gegenstand politischer Planung. Die Landesenergie- und Klimaschutzagentur berät bereits zur Beteiligung an Energievorhaben.",
+    sourceTitle: "NDR · Geplante Landesförderbank und Zeitplan",
+    url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/neue-foerderbank-in-mv-mehr-wunsch-als-wirklichkeit,mvlandtag-138.html",
+    evidence: "Die Quellen dokumentieren den Aufbau der Bank als Vorhaben und bestehende Beratung. Ein konkretes zinsverbilligtes Darlehen für Bürgerbeteiligungen ist darin nicht beschrieben.",
+    status: "noEvidence",
+    reason: "Für das zugesagte Darlehensprodukt sind weder veröffentlichte Konditionen noch ein Antragsweg belegt.",
+    open: "Ein verfügbares Produkt der Förderbank mit Zinsvergünstigung, förderfähigen Bürgerbeteiligungen, Antragsbedingungen und geöffnetem Antragsweg.",
+    relatedSources: [
+      ["LEKA M-V · Beratung zu Beteiligung und erneuerbaren Energien", "https://www.leka-mv.de/kommunalberatung/"]
+    ]
+  }],
+  "MV26-01-136": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "§ 14d EnWG verpflichtet erfasste Verteilernetzbetreiber, Netzausbaupläne vorzulegen. Für das Netz der WEMAG ist ein Plan öffentlich abrufbar.",
+    sourceTitle: "Bundesrecht · § 14d Energiewirtschaftsgesetz zu Verteilernetzausbauplänen",
+    url: "https://www.gesetze-im-internet.de/enwg_2005/__14d.html",
+    evidence: "Planungspflichten und die Veröffentlichung konkreter Pläne sind belegt. Aus der bundesrechtlichen Vorlagepflicht ergibt sich kein Nachweis einer Genehmigung der Pläne durch das Land.",
+    status: "partial",
+    reason: "Der Teil zu Ausbauanforderungen und vorgelegten Plänen ist vorhanden. Die im Prüfkriterium geforderte Landesgenehmigung ist noch offen.",
+    open: "Eine wirksame Regelung zur Genehmigung durch das Land und nach dieser Regelung tatsächlich genehmigte Ausbaupläne.",
+    relatedSources: [
+      ["VNBdigital · Netzbetreiberprofil und Netzausbauplan WEMAG Netz", "https://www.vnbdigital.de/vnb/719"]
+    ]
+  }],
+  "MV26-01-159": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land fördert einen Hafenentwicklungsplan für Rostock und eine Offshore-Studie mit Bezug zu Rostock und Mukran. Daneben gibt es einzelne gemeinsame betriebliche Vereinbarungen.",
+    sourceTitle: "Rostock Port · Geförderter Hafenentwicklungsplan 2050 und Offshore-Studie",
+    url: "https://www.rostock-port.de/aktuelles/aktuelle-meldungen/news/rostock-land-foerdert-hafenentwicklungsplan-und-studie-zur-offshore-windindustrie",
+    evidence: "Die Förderung und die Arbeit an einzelnen Hafenprojekten sind dokumentiert. Für die landesweite Strategie mit Rollen und Zusammenarbeit aller erfassten Häfen fehlt ein eigener Beleg.",
+    status: "noEvidence",
+    reason: "Die örtlichen und thematischen Vorarbeiten sind sichtbar. Eine daraus abgeleitete Landesstrategie mit gemeinsamen Maßnahmen ist noch nicht belegt.",
+    open: "Eine beschlossene Landesstrategie mit Profilen und gemeinsamen Maßnahmen sowie Projektberichte, die erste Schritte aus ihr belegen.",
+    relatedSources: [
+      ["Koalitionsvertrag · Landeshafenstrategie", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=25"]
+    ]
+  }],
+  "MV26-01-177-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Breitbandkompetenzzentrum verweist auf das bundesweite Portal für digitale Anträge zur Nutzung öffentlicher Verkehrswege.",
+    sourceTitle: "Breitbandkompetenzzentrum M-V · Breitbandportal für Mecklenburg-Vorpommern",
+    url: "https://www.breitband-mv.de/breitbandportal-mv",
+    evidence: "Der Portalzugang und der elektronische Antragsweg sind dokumentiert. Die FAQ beschreiben Grenzen bei Bearbeitung und Bescheiden im Portal.",
+    status: "partial",
+    reason: "Ein Teil des vorgesehenen digitalen Ablaufs steht zur Verfügung. Für die landesweite Nutzung und den vollständigen vorgesehenen Anwendungsbereich fehlen dokumentierte Fälle.",
+    open: "Eine Übersicht der angeschlossenen Stellen und tatsächlich bearbeitete Fälle für die vorgesehenen Breitband- und Mobilfunkverfahren einschließlich der Genehmigungsschritte.",
+    relatedSources: [
+      ["Breitband-Portal · FAQ zum Antrag und zur Bearbeitung", "https://www.breitband-portal.de/faqs/"]
+    ]
+  }],
+  "MV26-01-202": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Der Tourismusverband veröffentlicht die bestehende Landestourismuskonzeption und dokumentiert ihre Entwicklung.",
+    sourceTitle: "Tourismusverband M-V · Landestourismuskonzeption",
+    url: "https://strategie.tourismus.mv/landestourismuskonzeption",
+    evidence: "Die bisherige Konzeption und ihre Beteiligungsverfahren sind belegt. Ein neuer Fortschreibungsprozess für die aktuelle Zusage ist in den geprüften Quellen nicht dokumentiert.",
+    status: "noEvidence",
+    reason: "Der Ausgangsstand ist sichtbar. Ein neuer Beschluss mit Beteiligungsnachweisen ist noch offen.",
+    open: "Eine verabschiedete Fortschreibung und Dialogunterlagen zur Beteiligung von Tourismuswirtschaft, Sozialpartnern, Verbänden und Kommunen."
+  }],
+  "MV26-01-206": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Satzungsunterlagen fassen die beteiligten Orte auf Usedom und Wolgast zu einem gemeinsamen Erhebungsgebiet zusammen. Die Abgabepflicht knüpft dort an den gewöhnlichen Aufenthalt im gesamten Erhebungsgebiet an.",
+    sourceTitle: "Gemeinde Koserow · Satzungsunterlagen zur gemeinsamen Kurabgabe, §§ 1–3",
+    url: "https://sessionnet.wolgast.de/sessionnet/buergerinfo/getfile.php?id=116572&type=do#page=1",
+    evidence: "Wer im erfassten Verbund wohnt, gilt nach dieser Regelung auch in anderen erfassten Orten grundsätzlich als ansässig. Wolgast erläutert die Anwendung der gemeinsamen Abgabe und der UsedomCard.",
+    status: "partial",
+    reason: "Für den Verbund Usedom und Wolgast ist eine ortsübergreifende Lösung dokumentiert. Außerhalb des Verbunds fehlt ein entsprechender Nachweis.",
+    open: "Weitere wirksame kommunale Satzungen und Hinweise zur Anwendung für Einwohner in den übrigen betroffenen Nachbarorten.",
+    relatedSources: [
+      ["Stadt Wolgast · Einführung und Anwendung der gemeinsamen Kurabgabe", "https://www.wolgast.de/fileadmin/Dateien/Tourismus/Kurabgabe/Einf%C3%BChrung_der_Kurabgabe_2025.pdf#page=1"]
+    ]
+  }],
+  "MV26-01-209": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Fachkräftestrategie beschreibt mehrere Handlungsfelder. Für die Gewinnung von Fachkräften aus dem Ausland gibt es eine eigene Strategie und eine zentrale Ausländerbehörde.",
+    sourceTitle: "Landesregierung M-V · Fachkräftestrategie des Landes",
+    url: "https://land-mv.de/seite/fachkraeftestrategie-mecklenburg-vorpommern",
+    evidence: "Die Strategien und die zuständige Stelle für das beschleunigte Fachkräfteverfahren sind dokumentiert. Arbeitgebervertreter haben ein Handout zur Zuwanderungsstrategie veröffentlicht.",
+    status: "partial",
+    reason: "Eine Reihe von Maßnahmen und Partnerbeiträgen ist belegt. Die umfassende Fortschreibung mit einer nachvollziehbaren Bilanz über alle vereinbarten Handlungsfelder fehlt noch.",
+    open: "Eine fortgeschriebene Strategie mit Zuwanderung, Ausbildung, Weiterbildung, Berufseinstieg und Erwerbsbeteiligung sowie ein Bericht, der die umgesetzten Maßnahmen und Partner je Handlungsfeld zuordnet.",
+    relatedSources: [
+      ["Landesamt für innere Verwaltung · Zentrale Ausländerbehörde für Fachkräfteeinwanderung", "https://www.laiv-mv.de/Migration/FKE/"],
+      ["Unternehmerverband M-V · Handout zur Fachkräftezuwanderungsstrategie", "https://www.vumv.de/aktuelles/artikel/unternehmenshandout-zur-fachkraeftezuwanderungsstrategie-fuer-das-land-mecklenburg-vorpommern.html"]
+    ]
+  }],
+  "MV26-01-213": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "In Schwerin hat ein Bauabschnitt der Neuen Mitte begonnen. Das Land nennt für den Bildungsstandort ein Investitionsvolumen von rund 140 Millionen Euro und weist die vorgesehenen Landesmittel gesondert aus.",
+    sourceTitle: "Landesregierung M-V · Spatenstich und geplante Investitionen in Schwerin",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/140-millionen-euro-fuer-die-zukunft-der-fachkraefteausbildung",
+    evidence: "Der Spatenstich und die Projektfinanzierung sind dokumentiert. Die Pressemitteilung weist kein landesweites Abrechnungsergebnis aus.",
+    status: "active",
+    reason: "Ein einschlägiges Vorhaben läuft. Aus geplanten Projektkosten lässt sich die Summe der tatsächlich getätigten Investitionen noch nicht ableiten.",
+    open: "Eine landesweite Liste abgerechneter Investitionen in berufliche Schulen und handwerkliche Bildungszentren, mit Finanzierungsanteilen und einmaliger Zählung je Projekt bis 2037."
+  }],
+  "MV26-01-215": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Bundesagentur führt Standorte in Mecklenburg-Vorpommern auf. Eine Landtagsantwort beschreibt die Zusammenarbeit beim Übergang von der Schule in den Beruf.",
+    sourceTitle: "Bundesagentur für Arbeit · Standorte der Jugendberufsagenturen im Norden",
+    url: "https://www.arbeitsagentur.de/vor-ort/datei/jugendberufsagenturen-rd-nord_ba267688.pdf#page=2",
+    evidence: "Agenturen und die Kooperation der beteiligten Stellen sind dokumentiert. Die Standortliste alleine weist keine jeweils erbrachte Landesunterstützung aus.",
+    status: "partial",
+    reason: "Der Angebotsbestand ist nachvollziehbar. Der Beitrag des Landes für alle sechs Landkreise und zwei kreisfreien Städte ist noch nicht lückenlos belegt.",
+    open: "Eine Kreis-für-Kreis-Übersicht über die Unterstützung des Landes zur Einrichtung, mit Art der Leistung und Zuordnung zur tatsächlich arbeitenden Agentur.",
+    relatedSources: [
+      ["Landtag M-V · Übergang von Schule in Beruf, Drucksache 8/4189", "https://www.dokumentation.landtag-mv.de/parldok/dokument/62733/junge_menschen_am_uebergang_von_der_schule_in_das_berufsleben.pdf#page=3"]
+    ]
+  }],
+  "MV26-01-216": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land informiert über Berufsorientierung an Schulen. Die Arbeitsagentur dokumentiert Angebote wie die betriebliche Einstiegsqualifizierung.",
+    sourceTitle: "Landesregierung M-V · Bestehende Angebote zur beruflichen Orientierung",
+    url: "https://land-mv.de/seite/berufliche-orientierung",
+    evidence: "Angebote für praktische Erfahrungen bestehen bereits. Die geprüften Quellen weisen kein gemeinsam eingerichtetes freiwilliges berufliches Orientierungsjahr aus.",
+    status: "noEvidence",
+    reason: "Für das eigene Jahresangebot sind noch keine Plätze oder Teilnahmen belegt.",
+    open: "Ein mit Handwerk, Kammern, Betrieben und Arbeitsagentur eingerichtetes Angebot sowie dokumentierte Plätze und erste Teilnahmen.",
+    relatedSources: [
+      ["Bundesagentur für Arbeit · Überblicksheft Mecklenburg-Vorpommern", "https://www.arbeitsagentur.de/bildung/datei/ueberblicksheft-mecklenburg-vorpommern-2025_ba023884.pdf#page=37"]
+    ]
+  }],
+  "MV26-01-217": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Handwerkskammer bietet die Prämie für freiwillige Ferienpraktika im Handwerk an. Eine Landtagsantwort erklärt die bisherige Eingrenzung.",
+    sourceTitle: "Handwerkskammer Ostmecklenburg-Vorpommern · Antrag auf Praktikumsprämie",
+    url: "https://www.hwk-omv.de/artikel/ferienpraktikum-18%2C0%2C2529.html",
+    evidence: "Für Handwerksberufe gibt es einen Antragsweg und bewilligte Prämien. Die geprüften Förderbedingungen weisen keine Öffnung für andere duale Berufe aus.",
+    status: "noEvidence",
+    reason: "Der Nachweis zum bestehenden Handwerksprogramm liegt vor. Für die zugesagte Erweiterung fehlen geänderte Förderbedingungen und Fälle.",
+    open: "Wirksame Förderbedingungen für weitere duale Ausbildungsberufe sowie erste Anträge oder Bewilligungen in diesen Berufen.",
+    relatedSources: [
+      ["Landtag M-V · Umsetzung der Handwerksprämie, Drucksache 8/4602", "https://www.dokumentation.landtag-mv.de/parldok/dokument/63835/praktikumspraemie_im_handwerk_einfuehrung_umsetzung_und_akzeptanz.pdf#page=4"]
+    ]
+  }],
+  "MV26-01-218": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Zukunftsbündnis hat sich mit beruflicher Orientierung und dem Übergang in Ausbildung befasst. Für das Handwerk bestehen Förderbedingungen für Ferienpraktika.",
+    sourceTitle: "Landtag M-V · Vereinbarungen des Zukunftsbündnisses zur Berufsorientierung, Drucksache 8/3638",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/60397/vereinbarungen_des_zukunftsbuendnisses_am_5_april_2024.pdf#page=6",
+    evidence: "Die bisherigen Vereinbarungen und das Handwerksprogramm bilden die Grundlage. In den geprüften Unterlagen ist kein landesweit einheitliches, mit dem Bündnis erarbeitetes Modell dokumentiert.",
+    status: "noEvidence",
+    reason: "Eine gemeinsame Regelung der Fördervoraussetzungen für das zugesagte Modell ist noch nicht nachweisbar.",
+    open: "Eine öffentliche Vereinbarung oder ein fertiges Modell mit landesweit einheitlichen Fördervoraussetzungen und dokumentierter Mitwirkung des Zukunftsbündnisses.",
+    relatedSources: [
+      ["Handwerkskammer Ostmecklenburg-Vorpommern · Bedingungen der bestehenden Prämie", "https://www.hwk-omv.de/artikel/ferienpraktikum-18%2C0%2C2529.html"]
+    ]
+  }],
+  "MV26-01-220": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Der Koalitionsvertrag kündigt ein zinsloses Darlehen von 1.000 Euro für den Beginn der ersten Ausbildung an.",
+    sourceTitle: "Koalitionsvertrag · Starthilfe zum Beginn der ersten Ausbildung",
+    url: "https://uv-mv.de/wp-content/uploads/2026/11/Koalitionsvertrag_2026-2031.pdf#page=26",
+    evidence: "Die Zusage ist veröffentlicht. Im geprüften Förderangebot des Landes waren keine Konditionen oder Antragsunterlagen für dieses Darlehen auffindbar.",
+    status: "noEvidence",
+    reason: "Die tatsächliche Verfügbarkeit der Starthilfe ist noch nicht belegt.",
+    open: "Ein geöffnetes Antragsangebot mit 1.000 Euro Darlehensbetrag, Zinsfreiheit, Voraussetzungen zur ersten Ausbildung und Rückzahlungsbedingungen.",
+    relatedSources: [
+      ["Landesförderinstitut M-V · Förderfinder", "https://www.lfi-mv.de/foerderfinder"]
+    ]
+  }],
+  "MV26-01-224": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Der Ideenaufruf von MV works dokumentiert Projekte, in denen Betriebe den Einsatz von KI und damit verbundene Lernbedarfe bearbeiten.",
+    sourceTitle: "MV works · Projektbeispiele aus dem Ideenaufruf zu KI",
+    url: "https://www.mv-works.de/projekte-im-betrieb/ki",
+    evidence: "Erste arbeitsbezogene Projekte sind dokumentiert. Die geprüfte Fachkräftestrategie weist die zugesagte Fortschreibung mit systematischen KI-Qualifizierungsmaßnahmen noch nicht aus.",
+    status: "partial",
+    reason: "Praxisbausteine sind vorhanden. Ihre verbindliche Verankerung in der Fachkräftestrategie und den Arbeitsmarktkonzepten mit Beteiligung der Sozialpartner bleibt offen.",
+    open: "Fortgeschriebene Strategie- und Konzeptfassungen mit konkreten KI-Qualifizierungsmaßnahmen und dokumentierter Beteiligung der Sozialpartner.",
+    relatedSources: [
+      ["Landesregierung M-V · Fachkräftestrategie", "https://land-mv.de/seite/fachkraeftestrategie-mecklenburg-vorpommern"]
+    ]
+  }],
+  "MV26-01-226": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Zentrum ist in Rostock erreichbar. Es veröffentlicht Informationen zu Erstgesprächen, vertiefter Beratung und Projekten, in denen Unternehmen gemeinsam mit Forschenden an ihren Daten arbeiten.",
+    sourceTitle: "Zentrum für Künstliche Intelligenz in M-V · Leistungen und Kontakt in Rostock",
+    url: "https://www.ki-mv.de/leistungen/",
+    evidence: "Leistungsangebot und Kontakt sind veröffentlicht. Rückblicke belegen durchgeführte Workshops mit Betrieben und Branchenpartnern.",
+    status: "partial",
+    reason: "Der Zugang und ein Teil der praktischen Arbeit sind belegt. Für tatsächlich durchgeführte betriebliche Einzelberatungen oder Projektbegleitungen fehlen in den geprüften Unterlagen belastbare Fallnachweise.",
+    open: "Ein Tätigkeitsbericht oder konkrete, bei Bedarf anonymisierte Beispiele durchgeführter Unternehmensberatungen und Begleitungen.",
+    relatedSources: [
+      ["KI MV · Workshop-Rückblicke und Veranstaltungen", "https://www.ki-mv.de/aktuelles/"],
+      ["Universität Rostock · Angekündigte dauerhafte Finanzierung des Zentrums", "https://www.uni-rostock.de/universitaet/kommunikation-und-aktuelles/medieninformationen/detailansicht/n/rostocker-ki-zentrum-bekommt-eine-dauerhafte-perspektive-286723/"]
+    ]
+  }],
+  "MV26-01-255-C": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht die derzeit geltenden Vergaberegeln und Anwendungshilfen. Ein früherer Gesetzentwurf zu höheren Anwendungsgrenzen erreichte keine wirksame Neuregelung.",
+    sourceTitle: "Landesregierung M-V · Vergaberecht und aktuelle Anwendungshinweise",
+    url: "https://land-mv.de/seite/oeffentliches-auftragswesen",
+    evidence: "Aktuelle Vergabeunterlagen und ein älterer Gesetzesvorschlag sind dokumentiert. Ein wirksamer Gesetzeswechsel im Sinne der aktuellen Zusage ist in den geprüften Quellen nicht belegt.",
+    status: "noEvidence",
+    reason: "Eine Prüfung der Vereinfachungen und des Erhalts der Standards setzt eine geltende Neufassung mit Begründung voraus.",
+    open: "Eine verkündete und in Kraft getretene Neuregelung mit Synopse und Begründung, die Änderungen bei Verfahren, Tariftreue und weiteren Standards ausweist.",
+    relatedSources: [
+      ["Landtag M-V · Früherer Entwurf zur Änderung des Tariftreue- und Vergabegesetzes", "https://www.dokumentation.landtag-mv.de/parldok/dokument/66610#page=3"]
+    ]
+  }],
+  "MV26-01-275": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung beschreibt die laufende Fortschreibung. Der bislang geltende Plan stammt von 2016.",
+    sourceTitle: "Landesregierung M-V · Landesraumentwicklungsprogramm und Fortschreibung",
+    url: "https://land-mv.de/landesregierung/WM/lep",
+    evidence: "Der formale Fortschreibungsprozess ist öffentlich dokumentiert. Das Land hat noch kein verbindliches neues Programm mit abschließender Abwägung veröffentlicht.",
+    status: "active",
+    reason: "Die Fortschreibung befindet sich im Verfahren. Die Beschlussfassung und der Nachweis, welche Beiträge in das Ergebnis eingegangen sind, stehen noch aus.",
+    open: "Das verbindliche neue Landesraumentwicklungsprogramm mit Beteiligungsunterlagen und Abwägung zu eingegangenen Stellungnahmen."
+  }],
+  "MV26-01-278": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land hat Änderungen der Landesbauordnung verkündet. Beteiligungsverfahren und ein Förderportal sind online zugänglich.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Bürokratieentlastung und Änderungen der Landesbauordnung",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=52",
+    evidence: "Rechtsänderungen und genutzte digitale Beteiligungswege sind belegt. Das Förderportal dokumentiert einen digitalen Antragsweg. Eine inhaltliche Anpassung der Förderung an gemeinsame Planungsziele und vergleichbare Zeitdaten gehen daraus noch nicht hervor.",
+    status: "partial",
+    reason: "Die Modernisierung umfasst bereits rechtliche und digitale Bausteine. Die Veränderung der Förderpraxis und die Beschleunigungswirkung sind noch nicht vollständig belegt.",
+    open: "Dokumentierte Änderungen der Förderverfahren mit Bezug zu gemeinsamen Planungszielen, Nutzungsdaten zu digitalen Planungswegen und vergleichbare Bearbeitungszeiten.",
+    relatedSources: [
+      ["Beteiligungsserver M-V · Digitale Planungsverfahren", "https://mv.beteiligung-bonline.de/"],
+      ["Landesförderinstitut M-V · Förderportal und Online-Antrag", "https://www.lfi-mv.de/faq-foerderportal/"],
+      ["Landesregierung M-V · Digitale Antragstellung für Bauvorhaben", "https://land-mv.de/seite/bauformulare"]
+    ]
   }]
 };
