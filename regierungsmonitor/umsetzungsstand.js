@@ -366,5 +366,455 @@ const publishedReviews = {
     reason: "Es gibt konkrete Vorhaben und einen belegten Ausgangsstand. Die vor dem Vertrag eröffneten Plätze werden ohne eine veröffentlichte Zuordnung nicht auf die neue 1.000er-Zusage angerechnet.",
     open: "Eine projektbezogene Landesbilanz mit Bezugszeitraum, Zuordnung zur Zusage und Abnahmen für insgesamt mindestens 1.000 neue oder sanierte Plätze. Jeder Platz zählt einmal.",
     relatedSources: [["Landtag · Drucksache 8/5858 zu Projekten aus Junges Wohnen","https://www.dokumentation.landtag-mv.de/parldok/dokument/68952/8_5858_junges_wohnen_in_mecklenburg_vorpommern#page=1"]]
+  }],
+  "MV26-04-003-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land arbeitet mit Eckwerten, Zielvereinbarungen und Hochschulentwicklungsplänen.",
+    sourceTitle: "Wissenschaftsrat · Landesstrukturbegutachtungen",
+    url: "https://www.wissenschaftsrat.de/DE/Aufgabenfelder/Evaluation/Landesstrukturbegutachtungen/landesstrukturbegutachtungen",
+    evidence: "Die Landesübersicht beschreibt das reguläre Verfahren der Hochschulentwicklung. Die veröffentlichte Übersicht des Wissenschaftsrats weist für dieses Vorhaben kein neues Gutachten zu Mecklenburg-Vorpommern aus.",
+    status: "noEvidence",
+    reason: "Die bestehende Planung bildet den Ausgangspunkt. Eine darauf aufbauende neue Strategie mit dokumentiertem Bezug zu der angekündigten Begutachtung ist in den geprüften Unterlagen nicht belegt.",
+    open: "Das Gutachten, die veröffentlichte überarbeitete Strategie und eine Dokumentation, welche Beteiligten und Empfehlungen eingeflossen sind.",
+    relatedSources: [
+      ["Landesregierung · Hochschulentwicklung", "https://www.land-mv.de/seite/hochschulentwicklung"]
+    ]
+  }],
+  "MV26-04-015": [{
+    date: "2026-07-20",
+    reviewed: "2026-12-11",
+    type: "Qualifizierungsangebot dokumentiert",
+    text: "Die Universität Rostock bietet Lehrenden ein hochschuldidaktisches Zertifikatsprogramm an.",
+    sourceTitle: "Universität Rostock · Hochschuldidaktisches Zertifikat",
+    url: "https://www.uni-rostock.de/weiterbildung/hochschuldidaktik/startseite/neuigkeiten-aus-der-hochschuldidaktik/detailansicht-der-neuigkeit/n/das-hochschuldidaktische-zertifikat-der-universitaet-rostock-265941/",
+    evidence: "Die Universität beschreibt praxisnahe Module zur Verbesserung der Lehre. Das Angebot zeigt, dass an einer Hochschule eine Qualifizierungsstruktur vorhanden ist.",
+    status: "active",
+    reason: "Das bestehende Angebot belegt Qualifizierung. Eine verbindliche Einarbeitung für neu einsteigendes Lehrpersonal nach einer Vereinbarung des Landes mit den Hochschulen ist noch nicht belegt.",
+    open: "Vereinbarte Programme mit Zielgruppen, Pflichtmodulen und Geltungsbereich sowie Kurs- oder Teilnahmebelege, auch zu Führung, Konfliktmanagement und Studierendenbetreuung."
+  }],
+  "MV26-04-028": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Landesregierung beschreibt eine Neuentwicklung des BAföG-Fachverfahrens mit integrierter elektronischer Akte bis Ende 2029.",
+    sourceTitle: "Landtag · Drucksache 8/5262, Fragen 3, 4 und 7 zur BAföG-E-Akte",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/66116/8_5262_bafoeg_antragstellung_fuer_studenten_in_mecklenburg_vorpommern_stand_der_digitalisierung#page=3",
+    evidence: "Die Landtagsantwort nennt die Federführung und die geplante Zusammenarbeit im BAföG-EDV-Verbund. Bei beiden Studierendenwerken wurden die Akten zum Zeitpunkt der Antwort noch auf Papier geführt.",
+    status: "active",
+    reason: "Die Einführung ist konkret geplant. Die Möglichkeit, einen Antrag online einzureichen, belegt keinen gemeinsamen Aktenbetrieb in den Ämtern.",
+    open: "Eine Betriebsfreigabe und Nachweise über die Nutzung an den zuständigen Stellen sowie Vergleichsdaten zu Bearbeitungszeit und Aufwand.",
+    relatedSources: [
+      ["Studierendenwerk Rostock-Wismar · BAföG-Antragstellung", "https://www.stw-rw.de/de/studienfinanzierung/antragstellung/antragstellung.html"]
+    ]
+  }],
+  "MV26-04-033": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Universität Rostock hat die neuen Lehramtsstudiengänge zum Wintersemester 2026/27 aufgenommen.",
+    sourceTitle: "Universität Rostock · Erste Jahrgänge in den neuen Lehramtsstudiengängen",
+    url: "https://www.uni-rostock.de/universitaet/kommunikation-und-aktuelles/presse-und-kommunikationsstelle/medieninformationen/detailansicht/n/neue-wege-in-der-lehrkraeftebildung-560-erstsemester-starten-an-der-universitaet-rostock-291445/",
+    evidence: "Die Universität berichtet über 560 Erstsemester und beschreibt die neuen Studienstrukturen als Teil der laufenden Reformphase.",
+    status: "active",
+    reason: "Die Maßnahmen, die später bewertet werden können, sind angelaufen. Eine auf Evaluation gestützte dauerhafte Übernahme ab 2031 ist damit noch nicht entschieden.",
+    open: "Ein veröffentlichter Evaluationsbefund und ab 2031 wirksame Regelungen, Studienprogramme oder Finanzierung für die ausgewählten Maßnahmen.",
+    relatedSources: [
+      ["Universität Rostock · Neue Lehramtsstudiengänge", "https://www.zlb.uni-rostock.de/studium-an-der-universitaet/studium-an-der-universitaet-rostock/neue-lehramtsstudiengaenge-ab-wise-2026/27/"]
+    ]
+  }],
+  "MV26-04-042": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung erläutert, wie sich das Urteil auf die Beurteilung einer Beschäftigung auswirken kann.",
+    sourceTitle: "Landtag · Drucksache 8/4996 zu Lehrbeauftragten und dem Herrenberg-Urteil",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/64744/8_4996_situation_der_lehrbeauftragten_an_den_hochschulen_in_mecklenburg_vorpommern#page=1",
+    evidence: "Die Landtagsantwort beschreibt die rechtliche Ausgangslage und die Bedeutung der konkreten Eingliederung in die Hochschule. Sie weist keine neu eingeführten einheitlichen Landesstandards aus.",
+    status: "noEvidence",
+    reason: "Die Folgen des Urteils sind für die Hochschulen eingeordnet. Ein konkreter Schritt zu gemeinsam eingeführten Standards in Mecklenburg-Vorpommern ist in den geprüften Unterlagen nicht belegt.",
+    open: "Abgestimmte Standards des Landes und Unterlagen der Hochschulen zu ihrer Anwendung, etwa bei der Prüfung oder Gestaltung von Lehraufträgen."
+  }],
+  "MV26-04-047": [{
+    date: "2026-06-18",
+    reviewed: "2026-12-11",
+    type: "Institut gegründet",
+    text: "Universität Rostock und HZDR haben HEDI im Juni 2026 gegründet. Das Institut am Standort Rostock befand sich laut Mitteilung im Aufbau.",
+    sourceTitle: "Universität Rostock und HZDR · Gemeinsame Mitteilung zur Gründung von HEDI",
+    url: "https://www.physik.uni-rostock.de/neuigkeiten-und-highlights/detailansicht-der-news/n/gemeinsame-pressemitteilung-der-universitaet-rostock-und-des-helmholtz-zentrums-dresden-rossendorf-hzdr-millionen-investition-fuer-die-zukunft-der-energie-universitaet-rostock-und-hzdr-gruenden-hedi-279592/",
+    evidence: "Die Partner dokumentieren Gründung, Standort und Finanzierung. Mecklenburg-Vorpommern unterstützt den Aufbau mit 20 Millionen Euro.",
+    status: "partial",
+    reason: "Die Gründung und die Finanzierung erfüllen einen Teil des Prüfkriteriums. Bestehende Forschung der Universität belegt noch nicht den Betrieb des neuen Helmholtz-Instituts.",
+    open: "Nachweise über Personal am neuen Institut, nutzbare Infrastruktur und Forschungsarbeit, die dem Institut zugeordnet ist."
+  }],
+  "MV26-04-049": [{
+    date: "2026-11-23",
+    reviewed: "2026-12-11",
+    type: "Gründungsförderung dokumentiert",
+    text: "Das Land dokumentiert laufende Beratung und Förderung für Gründungen, auch im Hochschulumfeld.",
+    sourceTitle: "Wirtschaftsministerium · Businessplanwettbewerb in Greifswald und Gründungsförderung",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/mirass-wuerdigt-geschaeftsideen-beim-businessplanwettbewerb-mv",
+    evidence: "Das Wirtschaftsministerium dokumentiert den Wettbewerb und das Gründungsstipendium. Eine Landtagsantwort nennt weitere Programme für Hochschulausgründungen.",
+    status: "active",
+    reason: "Gründungs- und Transferangebote sind vorhanden. Eine veröffentlichte landesweite Strategie, die beide Bereiche verbindet und ihre Umsetzung zuordnet, liegt in den geprüften Quellen nicht vor.",
+    open: "Eine veröffentlichte Transfer- und Startupstrategie und dokumentierte Angebote, die erkennbar aus ihr umgesetzt werden.",
+    relatedSources: [
+      ["Landtag · Drucksache 8/5469, Programme für Ausgründungen aus der Wissenschaft", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68044#page=2"]
+    ]
+  }],
+  "MV26-04-058": [{
+    date: "2026-08-31",
+    reviewed: "2026-12-11",
+    type: "Regionales Kapitel in Vorbereitung",
+    text: "Das Land hat Unterstützung für die Erarbeitung seines regionalen Kapitels zum Partnerschaftsplan 2028–2034 ausgeschrieben.",
+    sourceTitle: "Vergabebekanntmachung des Landesamts für innere Verwaltung · Regionales Kapitel zum Partnerschaftsplan",
+    url: "https://auftrag-select.com/notices/erstellung-regionales-kapitel-mecklenburg-vorpommern-nrppx-x01m1c1dp987p296pettxchca7f",
+    evidence: "Die wiedergegebene Bekanntmachung beschreibt ein fondsübergreifendes Kapitel und Abstimmung mit Bund, EU und regionalen Partnern. Konkrete Forschungsschwerpunkte stehen darin noch nicht.",
+    status: "active",
+    reason: "Das Verfahren zur Planerstellung läuft. Die Ausschreibung belegt noch keine eingereichten Forschungs- und Innovationsvorschläge oder verabschiedeten Fördermöglichkeiten.",
+    open: "Eingereichte Vorschläge des Landes für Forschung und Innovation und schließlich verabschiedete Pläne mit konkreten Schwerpunkten oder Fördermöglichkeiten."
+  }],
+  "MV26-04-061": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Landesbibliothek erläutert die bestehende Pflichtablieferung für Druckwerke.",
+    sourceTitle: "Landesbibliothek Mecklenburg-Vorpommern · Pflichtablieferung",
+    url: "https://www.kulturwerte-mv.de/Landesbibliothek/Wir-%C3%BCber-uns/Pflichtexemplar/",
+    evidence: "Die Landesinformationen bezeichnen die Landesbibliothek als Annahmestelle für in Mecklenburg-Vorpommern verlegte Druckwerke. Die Deutsche Nationalbibliothek sammelt auf Bundesebene.",
+    status: "noEvidence",
+    reason: "Die bestehende Pflichtablieferung belegt keinen neuen digitalen Abgabeweg an die Hochschulbibliotheken des Landes.",
+    open: "Eine wirksame Regelung zur digitalen Ablieferung an Hochschulbibliotheken sowie ein nutzbares Verfahren und dokumentierte digitale Eingänge."
+  }],
+  "MV26-04-062": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Mit dem Datenkompass M-V arbeiten Hochschulen am gemeinsamen Umgang mit Forschungsdaten.",
+    sourceTitle: "Universität Greifswald · Datenkompass M-V",
+    url: "https://ub.uni-greifswald.de/bibliothek/information/projekte/datenkompass-m-v/",
+    evidence: "Das Vorhaben geht fachlich über den freien Zugang zu wissenschaftlichen Publikationen hinaus. Das Land veröffentlicht weiterhin seine Open-Access-Strategie als eigenen Rahmen.",
+    status: "active",
+    reason: "Für Forschungsdaten gibt es einen konkreten Baustein. Eine veröffentlichte umfassende Open-Science-Landesstrategie ist in den geprüften Quellen noch nicht belegt.",
+    open: "Eine verabschiedete Landesstrategie, die über Publikationen hinausgeht und konkrete Schritte und Zuständigkeiten etwa für offene Forschungsdaten oder Methoden festlegt.",
+    relatedSources: [
+      ["Landesregierung · Open-Access-Strategie", "https://land-mv.de/seite/open-access-strategie-wissenschaft-und-forschung-mv"]
+    ]
+  }],
+  "MV26-04-072-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Universität beschreibt den Wandel vom Kurs- und Exkursionsstandort zur Tagungsstätte.",
+    sourceTitle: "Universität Greifswald · Tagungsstätte Hiddensee",
+    url: "https://www.uni-greifswald.de/universitaet/einrichtungen/tagungsstaette-hiddensee/",
+    evidence: "Sie dokumentiert Seminar- und Arbeitsmöglichkeiten und regelmäßig stattfindende internationale Workshops sowie die Nutzung durch Gastforschende aus dem In- und Ausland.",
+    status: "partial",
+    reason: "Räume und internationale Begegnungen sind bereits im Bestand belegt. Die Unterlagen zeigen bislang keinen eigenständigen weiteren Ausbauschritt zum angekündigten Begegnungscampus.",
+    open: "Ein dokumentierter Ausbau- oder Entwicklungsschritt und ein Veranstaltungs- oder Forschungsbericht, der die Nutzung der neu oder erweitert bereitgestellten Infrastruktur belegt."
+  }],
+  "MV26-04-077-B": [{
+    date: "2026-06-28",
+    reviewed: "2026-12-11",
+    type: "Datenaustausch im Pilot belegt",
+    text: "In einem Pilotprojekt wurden erstmals klinische Datensätze aus beiden Universitätsmedizinen für einen Forschungsantrag bereitgestellt.",
+    sourceTitle: "Krankenhaus-IT Journal · Gemeinsame Nutzung klinischer Datensätze in Greifswald und Rostock",
+    url: "https://www.krankenhaus-it.de/item.5618/greifswald-und-rostock-buendeln-klinische-daten-fuer-die-forschung.html",
+    evidence: "Der Bericht dokumentiert die Zusammenarbeit der beiden Datenintegrationszentren. Die Universitätsmedizin Greifswald beschreibt außerdem ihre bereits vorhandene Infrastruktur zur pseudonymisierten Datennutzung.",
+    status: "partial",
+    reason: "Der institutionsübergreifende Pilot belegt einen Teil der Umsetzung. Der dauerhafte Betrieb einer gemeinsamen Landesplattform ist damit noch nicht belegt.",
+    open: "Ein nachgewiesener Plattformbetrieb mit beteiligten Einrichtungen, betrieblicher Verantwortung und dokumentierten Zugriffs- und Datenschutzverfahren.",
+    relatedSources: [
+      ["Universitätsmedizin Greifswald · Infrastruktur und Plan für eine landesweite Plattform", "https://www.unimedizin-greifswald.de/fileadmin/user_extern_upload/Wissenschaftskommunikation/2026/PM_Gesundheitsdaten-Plattform.pdf#page=1"]
+    ]
+  }],
+  "MV26-04-N002": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Öffentliches Material zu Stipendien und zur Bewerbung ist vorhanden.",
+    sourceTitle: "Studienstiftung des deutschen Volkes · Informationsmaterial",
+    url: "https://www.studienstiftung.de/publikationen/informationsmaterial",
+    evidence: "Die Studienstiftung bietet Informationsmaterial an. Einzelne Informationsangebote der Förderwerke belegen für sich noch keine gemeinsame Landesaktion in Schulen und Hochschulen.",
+    status: "noEvidence",
+    reason: "In den geprüften Quellen ist keine Durchführung der zugesagten Kampagne an beiden Arten von Einrichtungen belegt.",
+    open: "Veröffentlichte Kampagnenmaterialien und Termine, Verteilnachweise oder Berichte für Schulen und Hochschulen in Mecklenburg-Vorpommern."
+  }],
+  "MV26-05-014": [{
+    date: "2026-10-26",
+    reviewed: "2026-12-11",
+    type: "Förderverfahren läuft",
+    text: "Das Land arbeitet an der Krankenhausreform und hat ein Verfahren für Förderungen aus dem Transformationsfonds eingerichtet.",
+    sourceTitle: "Gesundheitsministerium · Krankenhausreform und laufende Verfahren",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/krankenhausreform-mv-versorgung-der-flaeche-sichern-qualitaet",
+    evidence: "Das Landesportal erläutert den Förderweg und nennt für den Fonds einen jährlichen Gesamtrahmen aus Bundes- und Landesmitteln bis 2035. Der Haushaltsentwurf erläutert zusätzlich Finanzierungswege über das Sondervermögen.",
+    status: "active",
+    reason: "Die Förderstruktur ist eingerichtet. Angaben zum gesamten Fonds oder zur Krankenhausplanung belegen für sich noch nicht, dass die konkret zugesagten 420 Millionen Euro in der vorgesehenen Zusammensetzung bereitgestellt sind.",
+    open: "Verbindliche Haushalts- und Förderunterlagen über insgesamt 420 Millionen Euro bis 2035, darin gesondert 250 Millionen Euro aus dem Sondervermögen des Bundes. Weitere Bundesmittel und Auszahlungen sind getrennt auszuweisen.",
+    relatedSources: [
+      ["Landesregierung · Krankenhauswesen und Verfahrensablauf des Transformationsfonds", "https://land-mv.de/seite/krankenhauswesen"],
+      ["Landtag · Haushaltsentwurf 2026/27, Einzelplan 10, Erläuterungen zum Transformationsfonds", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP10-Soziales.pdf#page=185"]
+    ]
+  }],
+  "MV26-05-N001": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Gesundheitsministerkonferenz fordert einstimmig, die Planung der Plätze für Kinder und Jugendliche von der Planung für Erwachsene zu trennen.",
+    sourceTitle: "Gesundheitsministerkonferenz · Beschluss 2026, TOP 15.3",
+    url: "https://www.gmkonline.de/beschluesse.html?id=1883&jahr=2026",
+    evidence: "Die Länder haben den Bund und die zuständigen Stellen der gemeinsamen Selbstverwaltung ausdrücklich aufgefordert, die Trennung einzuleiten. Der G-BA dokumentiert bislang eine Quotenregelung für die Versorgung von Kindern und Jugendlichen.",
+    status: "active",
+    reason: "Der gemeinsame Länderbeschluss ist ein belegter politischer Schritt. Die Quote ersetzt keine eigenständige Bedarfsplanung.",
+    open: "Ein wirksamer Beschluss der zuständigen Selbstverwaltung mit einer eigenen Planungsgrundlage und darauf basierenden regionalen Bedarfszahlen.",
+    relatedSources: [
+      ["Gemeinsamer Bundesausschuss · Quotenregelung", "https://www.g-ba.de/beschluesse/1452/"]
+    ]
+  }],
+  "MV26-05-041": [{
+    date: "2026-12-01",
+    reviewed: "2026-12-11",
+    type: "Regionales Lotsenprojekt angelaufen",
+    text: "Die Pflegestützpunkte arbeiten in einem bestehenden Beratungsverbund. In Vorpommern-Greifswald wird außerdem ein dezentrales Lotsenmodell erprobt.",
+    sourceTitle: "Bundesgesundheitsministerium · Projekt DigiKom-VG, Laufzeit ab Dezember 2026",
+    url: "https://www.bundesgesundheitsministerium.de/ministerium/ressortforschung/suche-projektsteckbriefe/digikom-vg",
+    evidence: "Das Landesportal beschreibt die trägerübergreifende Pflegeberatung. Der Bund dokumentiert ein regionales Modell zur digitalen Gesundheitskompetenz mit bürgernahen Kontaktpunkten.",
+    status: "active",
+    reason: "Beratung und einzelne Kooperationsbausteine sind vorhanden. Ein gemeinsamer Vermittlungsweg zwischen Pflegestützpunkten, Gemeindeschwestern und Gesundheitslotsen ist in den geprüften Unterlagen noch nicht belegt.",
+    open: "Regionale Vereinbarungen und Praxisberichte, die gemeinsame Zuständigkeiten und tatsächliche Weitervermittlungen zwischen allen drei Stellen zeigen.",
+    relatedSources: [
+      ["Landesregierung · Pflegestützpunkte und Beratung", "https://www.land-mv.de/seite/pflegestuetzpunkte"]
+    ]
+  }],
+  "MV26-05-049-B": [{
+    date: "2026-01-01",
+    reviewed: "2026-12-11",
+    type: "Wohnformen- und Teilhabegesetz in Kraft",
+    text: "Das Wohnformen- und Teilhabegesetz regelt seit Januar 2026 unter anderem Tagespflegeangebote und ambulant betreute Wohnformen in Anbieterverantwortung.",
+    sourceTitle: "GVOBl. M-V 2025, Nr. 26 · Wohnformen- und Teilhabegesetz",
+    url: "https://www.paritaet-mv.de/fileadmin/user_upload/Fachbereiche/Altenhilfe_und_Pflege/Gesetzgebung_MV/WoTG/Wohnformen-_und_Teilhabegesetz_M-V_-_GVBl._M-V_vom_30.12.2025.pdf#page=2",
+    evidence: "Der vor dem Koalitionsvertrag verkündete Rechtsrahmen erfasst teilstationäre Angebote und bestimmte Pflegewohngemeinschaften. Er regelt Schutz, Beratung und Aufsicht in diesen Wohn- und Angebotsformen.",
+    status: "partial",
+    reason: "Ein Teil des rechtlichen Rahmens für wohnortnahe Pflege wurde bereits angepasst. Eine weitergehende Änderung für ehrenamtliche Nachbarschaftshilfe, Unterstützungsangebote im Alltag und lokale Netzwerke bleibt offen.",
+    open: "Eine wirksame Regelung, aus der hervorgeht, welche weiteren Angebote für die Pflege zu Hause rechtlich erleichtert oder gestärkt werden."
+  }],
+  "MV26-05-050": [{
+    date: "2026-03-26",
+    reviewed: "2026-12-11",
+    type: "Förderbudget ausgewiesen",
+    text: "Das Bundesamt weist für Mecklenburg-Vorpommern für die erfassten Unterstützungsangebote 2026 insgesamt 987.522,50 Euro aus, einschließlich Übertrag.",
+    sourceTitle: "Bundesamt für Soziale Sicherung · Förderbudget 2026 nach § 45c SGB XI",
+    url: "https://www.bundesamtsozialesicherung.de/fileadmin/redaktion/Pflegeversicherung/Foerdergelder/20260326_Budget_2026_zur_Foerderung_nach____45c_SGB_XI_Unterstuetzungsangebote.pdf#page=1",
+    evidence: "Das LAGuS stellt Anträge für Unterstützungsangebote, Modellvorhaben und Pflege-Selbsthilfe bereit. Die Budgetübersicht zeigt verfügbare Mittel, aber keine Endabrechnung.",
+    status: "active",
+    reason: "Ein Förderrahmen und Antragswege sind belegt. Daraus geht nicht hervor, welcher Anteil tatsächlich abgerufen und kofinanziert wurde.",
+    open: "Abrechnungen je Förderbereich und Berichtszeitraum über das verfügbare und abgerufene Budget, die tatsächlich bereitgestellte Kofinanzierung und die geförderten Leistungen für pflegende Angehörige.",
+    relatedSources: [
+      ["LAGuS · Fördergrundlagen und Anträge", "https://www.lagus.mv-regierung.de/Foerderungen/MV"]
+    ]
+  }],
+  "MV26-05-051": [{
+    date: "2025-10-26",
+    reviewed: "2026-12-11",
+    type: "Kurzzeitpflegeprogramm angelaufen",
+    text: "Das Land hat bereits vor dem neuen Koalitionsvertrag ein Investitionsprogramm für die Kurzzeitpflege mit 4,4 Millionen Euro aufgelegt.",
+    sourceTitle: "Sozialministerium · 4,4 Millionen Euro für Kurzzeitpflege",
+    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/land-investiert-entlastung-fuer-pflegende-angehoerige-44",
+    evidence: "Das Sozialministerium dokumentiert das Budget. Das LAGuS veröffentlicht Fördergrundlagen und Antragsunterlagen. Eine Landtagsanfrage nennt Ende 2026 als Ende des bisherigen Förderzeitraums.",
+    status: "partial",
+    reason: "Für die Kurzzeitpflege ist der Programmstart nachweisbar. Ein weiteres oder ausdrücklich fortgeführtes Investitionsprogramm für die neue Zusage ist in den geprüften Unterlagen noch nicht belegt.",
+    open: "Eine verbindliche Zuordnung des bestehenden Programms zur Zusage oder eine finanzierte Fortführung beziehungsweise ein neues Programm mit Förderregeln und Antragsverfahren. Die Entlastungswirkung ist getrennt zu prüfen.",
+    relatedSources: [
+      ["LAGuS · Fördergrundlagen und Anträge zur Kurzzeitpflege", "https://www.lagus.mv-regierung.de/Foerderungen/MV"],
+      ["Landtag · Drucksache 9/50, Anfrage zum Programmstand", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72370#page=1"]
+    ]
+  }],
+  "MV26-05-058": [{
+    date: "2026-08-11",
+    reviewed: "2026-12-11",
+    type: "Erster Landes-Demenzplan vorgestellt",
+    text: "Das Land hat vor Abschluss des Koalitionsvertrags seinen ersten Demenzplan vorgestellt.",
+    sourceTitle: "Sozialministerium · Erster Landes-Demenzplan",
+    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/erster-landes-demenzplan-fuer-mecklenburg-vorpommern-vorgestellt",
+    evidence: "Der Plan umfasst zehn Handlungsfelder, darunter Beratung, Entlastung Nahestehender und regionale Netzwerke. Ein eigener Abschnitt beschreibt Umsetzung und Auswertung.",
+    status: "active",
+    reason: "Der Ausgangsplan und der Aufbau seiner Umsetzung sind dokumentiert. Eine veröffentlichte fortgeschriebene Fassung mit Nachweisen aus den Regionen liegt in den geprüften Quellen noch nicht vor.",
+    open: "Eine aktuelle Fortschreibung mit Maßnahmen und Zuständigkeiten sowie regionale Angebots- oder Förderberichte zu ihrer Umsetzung.",
+    relatedSources: [
+      ["Landes-Demenzplan · Umsetzung und Evaluation", "https://land-mv.de/sites/default/files/documents/SM_Demenzplan_final_.pdf#page=41"]
+    ]
+  }],
+  "MV26-05-062": [{
+    date: "2026-11-20",
+    reviewed: "2026-12-11",
+    type: "Bundesreform hat Bundesrat passiert",
+    text: "Die Bundesreform zur Notfallversorgung hat den Bundesrat passiert. Mecklenburg-Vorpommern hat laut Gesundheitsministerium an den Vorarbeiten mitgewirkt.",
+    sourceTitle: "Bundesrat · Reform der Notfallversorgung, Sitzung vom 20. November 2026",
+    url: "https://bundesrat.de/DE/plenum/bundesrat-kompakt/26/1070/1070-pk.html",
+    evidence: "Das Bundesverfahren sieht die digitale Vernetzung der Rettungsleitstellen und der Akutleitstellen des Bereitschaftsdienstes vor. Die Landesregierung beschreibt ihren Beitrag zur Reform.",
+    status: "active",
+    reason: "Die bundesrechtliche Grundlage und vorbereitende Mitwirkung sind belegt. Das zugesagte novellierte Landesrettungsdienstgesetz und der Betrieb neuer Übergabeabläufe sind noch nicht belegt.",
+    open: "Ein in Kraft getretenes Änderungsgesetz des Landes und dokumentierte Abläufe oder Betriebsberichte, die die Übergabe zwischen Rettungsdienst, Leitstellen und 116117 zeigen.",
+    relatedSources: [
+      ["Gesundheitsministerium MV · Beitrag des Landes zur Notfallreform", "https://land-mv.de/aktuelles/presse/pressemitteilung/drese-notfallreform-ist-ueberfaellig-mv-hat-wichtige-weichen"]
+    ]
+  }],
+  "MV26-05-063": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die bestehenden Rechtsgrundlagen und die Organisation des Rettungsdienstes sind dokumentiert.",
+    sourceTitle: "vdek Mecklenburg-Vorpommern · Öffentlicher Rettungsdienst und geltende Grundlagen",
+    url: "https://www.vdek.com/LVen/MVP/Vertragspartner/Rettungsdienst_und_Krankentransport_in_Mecklenburg-Vorpommern/Oeffentlicher_Rettungsdienst_Mecklenburg-Vorpommern.html",
+    evidence: "Die Rettungsdienstplanverordnung und die Umsetzung im Land bilden den Ausgangspunkt. Die geprüften Unterlagen weisen keine neuen, verbindlich eingeführten landesweiten Krisenstandards mit Übungsnachweisen aus.",
+    status: "noEvidence",
+    reason: "Die geltenden Strukturen belegen für sich noch keinen konkreten Schritt zu den zusätzlich zugesagten einheitlichen und krisenfesten Leitstellenstandards.",
+    open: "Ein veröffentlichter verbindlicher Landesstandard und Betriebs- oder Übungsberichte, die seine Anwendung in den Leitstellen nachweisen."
+  }],
+  "MV26-05-064": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "In Vorpommern-Greifswald bindet der Rettungsdienst freiwillige Ersthelfende per Leitstellenalarmierung ein. Vorpommern-Rügen dokumentiert den Telenotarzt im Rettungsdienst.",
+    sourceTitle: "Landkreis Vorpommern-Greifswald · Land|Retter",
+    url: "https://www.kreis-vg.de/B%C3%BCrgerservice/Dienstleistungen/Land-Retter.php?FID=3079.490.1&ModID=10",
+    evidence: "Die Landkreise dokumentieren zwei Bausteine im Betrieb. Der ASB führt ein öffentliches Defibrillator-Verzeichnis für Mecklenburg-Vorpommern.",
+    status: "partial",
+    reason: "Telenotarzt und App-Anbindung sind regional belegt. Für das AED-Verzeichnis steht der Nachweis aus, wie es in Leitstellen oder Rettungsabläufen praktisch genutzt wird.",
+    open: "Betriebsberichte je Baustein mit Verbreitung, Anbindung an Leitstellen oder Rettungsabläufe und tatsächlicher Nutzung, besonders für das AED-Verzeichnis.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Rügen · Telemedizinische Anbindung des Rettungsdienstes", "https://www.lk-vr.de/Willkommen/Aktuelles/Rettungsdienst-des-Landkreises-jetzt-komplett-telemedizinisch-angebunden.php?FID=3034.40188.1&ModID=255"],
+      ["ASB · Defibrillator-Verzeichnis Mecklenburg-Vorpommern", "https://www.asb-schockt.de/standorte/mecklenburg-vorpommern-schockt/"]
+    ]
+  }],
+  "MV26-05-065": [{
+    date: "2026-12-07",
+    reviewed: "2026-12-11",
+    type: "Erster Schweriner Standort in Betrieb",
+    text: "Der erste Standort des Schweriner Projekts am Platz der Freiheit wurde in Betrieb genommen. Ein weiterer öffentlich zugänglicher Standort ist in Wismar dokumentiert.",
+    sourceTitle: "NDR · Öffentliche Defibrillatoren in Schwerin",
+    url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/schwerin-will-leben-retten-mit-defibrillatoren,mvregioschwerin-6828.html",
+    evidence: "Für Schwerin sind 50 Geräte bis Mitte 2027 geplant. NOFiAS dokumentiert den Aufbau als Teil des Vorhabens für Mecklenburg-Vorpommern.",
+    status: "partial",
+    reason: "Einzelne öffentlich nutzbare Geräte sind in Betrieb. Ein funktionsfähiges Flächennetz mit einem gemeinsamen Verzeichnis verlässlicher Zugangszeiten ist damit noch nicht belegt.",
+    open: "Eine Übersicht, die für das Netz die in Betrieb genommenen Standorte, ihre Zugangszeiten und die Abdeckung der vorgesehenen Gebiete nachvollziehbar macht.",
+    relatedSources: [
+      ["phanTECHNIKUM Wismar · Öffentlich zugänglicher Standort seit 26. November 2026", "https://tlm-mv.de/nachrichten/ein-lebensretter-vor-unserer-tuer"],
+      ["NOFiAS · Planung des öffentlichen Schweriner AED-Netzes", "https://www.nofias.de/aktuelles/landeshauptstadt-schwerin-startet-mit-der-planung-fuer-ein-oeffentliches-aed-netz"]
+    ]
+  }],
+  "MV26-05-071": [{
+    date: "2026-01-01",
+    reviewed: "2026-12-11",
+    type: "Bundesgesetz in Kraft",
+    text: "Das Bundesgesetz zur Befugniserweiterung und Entbürokratisierung in der Pflege ist in Kraft. Das Land hat die Umsetzung als nächsten Schritt benannt.",
+    sourceTitle: "Landesgesundheitsministerium · Erweiterte Befugnisse für Pflegefachkräfte",
+    url: "https://www.mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/neues-gesetz-mehr-befugnisse-fuer-pflegefachkraefte",
+    evidence: "Das Landesministerium erläutert, dass qualifizierte Pflegefachkräfte künftig Leistungen übernehmen können, die bisher Ärztinnen und Ärzten vorbehalten waren.",
+    status: "active",
+    reason: "Die bundesrechtliche Grundlage steht. Die Mitteilung zeigt noch nicht, welche Befugnisse Einrichtungen in Mecklenburg-Vorpommern tatsächlich übertragen haben.",
+    open: "Wirksame Regelungen oder Vereinbarungen für Mecklenburg-Vorpommern und dokumentierte Abläufe aus Einrichtungen, die den tatsächlichen Einsatz der erweiterten Befugnisse zeigen.",
+    relatedSources: [
+      ["Bundesgesundheitsministerium · Gesetz zur Befugniserweiterung und Entbürokratisierung", "https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/gesetz-befugniserweiterung-entbuerokratisierung-pflege"]
+    ]
+  }],
+  "MV26-05-077-A": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Zielbild ist veröffentlicht. Der Krankenhausplan 2026 enthält Anforderungen für die Kinder- und Jugendmedizin und für die Verbindung mit der Geburtshilfe.",
+    sourceTitle: "Landesregierung · Krankenhausplan Mecklenburg-Vorpommern 2026",
+    url: "https://land-mv.de/sites/default/files/2026-10/Krankenhausplan%20Mecklenburg-Vorpommern%202026.pdf#page=49",
+    evidence: "Der Krankenhausplan nennt fachliche Strukturmerkmale, darunter Zertifizierungen, Kinderintensivmedizin und Netzwerkbildung. Das Zielbild beschreibt darüber hinaus die regionale Versorgung und Zusammenarbeit.",
+    status: "active",
+    reason: "Planung und Anforderungen sind dokumentiert. Welche einzelnen Verbesserungen des Zielbilds für Familien bereits nutzbar sind, geht daraus noch nicht vollständig hervor.",
+    open: "Ein öffentlicher Soll-Ist-Abgleich je Versorgungsziel mit Karten und Betriebsnachweisen, die zeigen, welche Leistungen tatsächlich erreichbar sind.",
+    relatedSources: [
+      ["Landesregierung · Zielbild Geburtshilfe und Pädiatrie 2030, Gesamtfassung", "https://land-mv.de/aktuelles/publikationen-downloads/publikation/zielbild-geburtshilfe-und-paediatrie"]
+    ]
+  }],
+  "MV26-05-078": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Gesundheitskommission beschreibt eine Amtshebamme als mögliches Modell und skizziert Aufgaben.",
+    sourceTitle: "Gesundheitskommission MV · Zielbild 2030, Abschnitt Amtshebamme",
+    url: "https://land-mv.de/sites/default/files/2026-10/Zielbild%20Geburtshilfe%20und%20P%C3%A4diatrie%202030.pdf#page=15",
+    evidence: "Das Zielbild nennt etwa Aufgaben in der Vernetzung, der Aufsicht und der Versorgung rund um Geburt und Wochenbett. Es dokumentiert keinen Betriebsstart in Mecklenburg-Vorpommern.",
+    status: "noEvidence",
+    reason: "Die fachliche Vorarbeit ist veröffentlicht. Ein konkret eingerichteter oder angelaufener Pilot ist in den geprüften Quellen nicht belegt.",
+    open: "Ein bestätigter Pilotstart mit Trägerschaft, Einsatzgebiet, Aufgaben und einem Nachweis der tatsächlichen Tätigkeit."
+  }],
+  "MV26-05-092": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land hat bereits Regeln zum Nichtraucherschutz in öffentlichen Einrichtungen.",
+    sourceTitle: "Nichtraucherschutzgesetz Mecklenburg-Vorpommern · Gesetzestext",
+    url: "https://www.lexaris.eu/book/version/documentflat/head/1353324",
+    evidence: "Der geprüfte Gesetzestext und die amtliche Verkündungsübersicht liefern keinen Beleg für eine neue landesrechtliche Regelung zu E-Zigaretten oder anderen neuartigen Nikotinprodukten.",
+    status: "noEvidence",
+    reason: "Die bisherige Regelung bildet den Ausgangspunkt. Ein Entwurf oder eine in Kraft getretene Novelle zum angekündigten Gegenstand ist in den geprüften Quellen nicht belegt.",
+    open: "Ein Gesetzentwurf als nächster belegbarer Schritt. Für die Erfüllung zählt eine verkündete und in Kraft getretene Novelle mit Vorschriften zu neuartigen Nikotinprodukten.",
+    relatedSources: [
+      ["Justizministerium · Amtliche Gesetz- und Verordnungsblätter", "https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter"]
+    ]
+  }],
+  "MV26-05-098": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Der Krankenhausplan 2026 dokumentiert die stationäre und teilstationäre psychiatrische Versorgung und enthält eine Bedarfsprognose.",
+    sourceTitle: "Landesregierung · Krankenhausplan 2026, Psychiatrie und Psychosomatik",
+    url: "https://land-mv.de/sites/default/files/2026-10/Krankenhausplan%20Mecklenburg-Vorpommern%202026.pdf#page=108",
+    evidence: "Der Plan weist Psychiatrie, Psychosomatik und Kinder- und Jugendpsychiatrie gesondert aus. Diese Daten liefern eine Grundlage für die fachliche Abstimmung.",
+    status: "active",
+    reason: "Die Klinikseite der Planung ist dokumentiert. Ein eigenständig fortgeschriebener Psychiatrieplan und die Abstimmung beider Pläne sind in den geprüften Unterlagen noch nicht nachgewiesen.",
+    open: "Ein beschlossener fortgeschriebener Psychiatrieplan und Unterlagen, die den Abgleich von Angeboten und Kapazitäten mit der Krankenhausplanung nachvollziehbar machen."
+  }],
+  "MV26-05-101": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Für Hilfen und Schutzmaßnahmen besteht bereits ein Psychischkrankengesetz des Landes.",
+    sourceTitle: "Psychischkrankengesetz Mecklenburg-Vorpommern · Gesetzestext",
+    url: "https://www.lexaris.eu/book/version/documentflat/head/1351977",
+    evidence: "Das geltende Regelwerk enthält Vorgaben zu Hilfen und Unterbringung. In den geprüften Gesetzesunterlagen ist die zugesagte umfassende Anpassung an neuere Rechtsprechung und Praxiserfahrungen nicht dokumentiert.",
+    status: "noEvidence",
+    reason: "Der bestehende Rechtsrahmen ist belegt. Ein konkreter Novellierungsschritt zur zugesagten Anpassung ist in den geprüften Unterlagen nicht belegt.",
+    open: "Ein konkreter Entwurf mit Begründung als Zwischenschritt. Für die Erfüllung braucht es eine verkündete und wirksame Novelle samt nachvollziehbarer Bezugnahme auf Rechtsprechung und Praxis.",
+    relatedSources: [
+      ["Justizministerium · Amtliche Gesetz- und Verordnungsblätter", "https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter"],
+      ["Amtliches Fundstellenverzeichnis des Landes · Psychischkrankengesetz", "https://land-mv.de/sites/default/files/2026-10/1-System%20%C3%9Cbersicht%20Stand%2030_2026_0.pdf#page=114"]
+    ]
+  }],
+  "MV26-05-105": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land hat einen gesundheitsbezogenen Hitzeschutzplan veröffentlicht. Im Impressum ist Juli 2025 als Stand angegeben.",
+    sourceTitle: "Gesundheitsministerium · Gesundheitsbezogener Hitzeschutzplan, Impressum und Stand",
+    url: "https://land-mv.de/sites/default/files/2026-10/Hitzeschutzplan%20des%20Landes_Gesundheit_Brosch%C3%BCre.pdf#page=2",
+    evidence: "Der Plan enthält Handreichungen für Land, Kommunen und Einrichtungen. Der neuere Ablagepfad der Datei ändert ihren ausgewiesenen Bearbeitungsstand nicht.",
+    status: "noEvidence",
+    reason: "Die Ausgangsfassung ist belegt. In den geprüften Unterlagen liegt keine veröffentlichte Fortschreibung mit neuerem Bearbeitungsstand vor.",
+    open: "Eine datierte neue Fassung, die aktualisierte Maßnahmen, Zuständigkeiten und Schutzangebote nennt."
+  }],
+  "MV26-05-N002": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Für Pflegeeinrichtungen liegen bundesweite Empfehlungen vor. Für Krankenhäuser stellt das Bundesgesundheitsministerium einen Musterhitzeschutzplan bereit.",
+    sourceTitle: "Qualitätsausschuss Pflege · Empfehlungen nach § 113b Abs. 4 SGB XI",
+    url: "https://gs-qsa-pflege.de/wp-content/uploads/2025/12/20251202_Bundeseinheitliche-Empfehlung-Hitzeschutzplaene-gem.-%C2%A7113b-Abs.-4-Satz-3-SGB-XI_akt.pdf#page=3",
+    evidence: "Die Materialien beschreiben verantwortliche Personen, Maßnahmen und praktische Vorbereitung. Der Landes-Hitzeschutzplan enthält außerdem Handreichungen für Gesundheitseinrichtungen.",
+    status: "active",
+    reason: "Praxisgrundlagen stehen zur Verfügung. Die Unterlagen belegen für sich keine flächendeckend verbindliche Vorgabe und Anwendung für beide Einrichtungsarten in Mecklenburg-Vorpommern.",
+    open: "Die verbindliche Grundlage für Krankenhäuser und Pflegeeinrichtungen sowie dokumentierte nutzbare Pläne und Abläufe in den betroffenen Einrichtungen.",
+    relatedSources: [
+      ["Bundesgesundheitsministerium · Musterhitzeschutzplan für Krankenhäuser", "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/H/Hitzeschutzplan/Musterhitzeschutzplan_Krankenhaeuser_BF.pdf#page=2"],
+      ["Landesgesundheitsministerium · Gesundheitsbezogener Hitzeschutzplan", "https://land-mv.de/sites/default/files/2026-10/Hitzeschutzplan%20des%20Landes_Gesundheit_Brosch%C3%BCre.pdf#page=6"]
+    ]
   }]
 };
