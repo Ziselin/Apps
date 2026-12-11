@@ -1143,5 +1143,192 @@ const publishedReviews = {
       ["Landesregierung · Handlungsfeld Schutz und Unterstützung", "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=31"],
       ["LAGuS · Förderrichtlinie für Investitionen im Hilfenetz", "https://www.lagus.mv-regierung.de/static/LAGUS/Inhalte/Seiten/F%C3%B6rderungen/MV/Bauinvestitionen/Einrichtungen%20des%20Beratungs-%20und%20Hilfenetzes/Dokumente/04.09.2026/Hilfenetzinvestitionsf%C3%B6rderrichtlinie.pdf#page=1"]
     ]
+  }],
+  "MV26-08-003": [{
+    date: "2026-09-15",
+    reviewed: "2026-12-11",
+    type: "Förderrichtlinie",
+    text: "Seit dem 15. September 2026 gilt eine neue Richtlinie für den sozialen Wohnungsbau. Sie ersetzt die bisherigen zwei Förderwege durch einen einheitlichen Förderweg, der auch mittlere Einkommen einbezieht.",
+    sourceTitle: "Bauministerium · Neue Regelungen für den sozialen Wohnungsbau",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/wohnungsbau-sozial-neue-regelungen-fuer-mecklenburg-vorpommern",
+    evidence: "Förderfähig sind miet- und belegungsgebundene Wohnungen. Das Land nennt eine Höchstmiete von 6,75 Euro pro Quadratmeter. Das Landesförderinstitut nimmt Anträge entgegen.",
+    status: "partial",
+    reason: "Förderung für Haushalte mit kleinen und mittleren Einkommen ist vorgesehen. Der ausdrücklich zugesagte Ausbau auf mehrere Förderwege ist mit der geltenden Richtlinie noch nicht erreicht.",
+    open: "Eine wirksame Richtlinie mit mehreren Förderwegen, die je Förderweg Einkommensgrenzen und Bindungen festlegt, sowie Bewilligungen nach diesen Förderwegen.",
+    relatedSources: [
+      ["Landesförderinstitut · Geltende Richtlinie Wohnungsbau Sozial", "https://www.lfi-mv.de/export/sites/lfi/.galleries/wohnungsbau-sozial/richtlinie-wohnungsbau-sozial.pdf"],
+      ["Landesförderinstitut · Programm und Antrag", "https://www.lfi-mv.de/foerderfinder/wohnungsbau-sozial/"]
+    ]
+  }],
+  "MV26-08-005": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Programm „Wohnungsbau Sozial“ stützt sich auf eine Landesrichtlinie und verweist bei der Bestimmung der förderfähigen Vorhaben auf das Wohnraumförderungsgesetz des Bundes.",
+    sourceTitle: "Landesförderinstitut · Rechtsgrundlagen für Wohnungsbau Sozial",
+    url: "https://www.lfi-mv.de/foerderfinder/wohnungsbau-sozial/",
+    evidence: "Das Landesförderinstitut ermöglicht seit September 2026 digitale Anträge. Damit ist eine veränderte Antragspraxis dokumentiert.",
+    status: "noEvidence",
+    reason: "Für ein eigenes Wohnraumförderungsgesetz des Landes liegt in den geprüften Unterlagen kein Beleg vor. Die Digitalisierung des Antrags erfolgte bereits auf der bestehenden Grundlage.",
+    open: "Ein verkündetes und in Kraft getretenes Landesgesetz sowie Regelungen, aus denen sich die konkreten Verfahrensvereinfachungen ergeben.",
+    relatedSources: [
+      ["Bundesrecht · Wohnraumförderungsgesetz", "https://www.gesetze-im-internet.de/wofg/"],
+      ["Landesförderinstitut · Digitaler Antrag seit dem 15. September 2026", "https://www.lfi-mv.de/meldungen/wohnungsbau-sozial-darlehen-jetzt-im-foerderportal-verfuegbar/"]
+    ]
+  }],
+  "MV26-08-011": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die KfW bietet Familien bundesweit einen Förderkredit für Neubau und Ersterwerb klimafreundlicher Neubauten an. Das bestehende Landesdarlehen betrifft die Modernisierung von Wohnraum.",
+    sourceTitle: "KfW · Förderkredit Wohneigentum für Familien, Programm 300",
+    url: "https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-%28Inlandsf%C3%B6rderung%29/PDF-Dokumente/6000005060_M_300_WEF.pdf#page=2",
+    evidence: "Die Kreditbedingungen des Bundesprogramms und der Zweck der bestehenden Landesförderung sind öffentlich. Die Staatskanzlei hat die Einrichtung einer Landesförderbank angekündigt.",
+    status: "noEvidence",
+    reason: "Ein eigenes Darlehensangebot für das erste Eigenheim von Familien über die künftige Landesförderbank in Kooperation mit der KfW ist noch nicht belegt.",
+    open: "Ein beantragbares Förderangebot mit Zinskonditionen, Angaben zu berechtigten Familien und den beteiligten Banken sowie Nachweise über erste Bewilligungen.",
+    relatedSources: [
+      ["Landesförderinstitut · Modernisierungsdarlehen", "https://www.lfi-mv.de/foerderfinder/modernisierung/"],
+      ["Staatskanzlei · Ankündigung einer Landesförderbank", "https://land-mv.de/aktuelles/presse/pressemitteilung/schwesig-wir-brauchen-einen-wirksamen-tankpreisdeckel"]
+    ]
+  }],
+  "MV26-08-056-A": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Bürokratieentlastungsgesetz von Juli 2026 änderte bereits einzelne Abläufe im Architekten- und Ingenieurrecht.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Artikel 16 des Ersten Bürokratieentlastungsgesetzes",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=53",
+    evidence: "Bei den betroffenen Eintragungsunterlagen entfiel eine Beglaubigungspflicht. Verpflichtende Erklärungen der Kammer können auch in der gesetzlich vorgesehenen elektronischen Form abgegeben werden.",
+    status: "partial",
+    reason: "Einzelne Modernisierungen sind schon vor der neuen Wahlperiode in Kraft getreten. Die vom Innenausschuss ausdrücklich zur weiteren Bearbeitung genannten Fragen der Berufsausübung und der Handlungsfähigkeit der Kammern bleiben offen.",
+    open: "Eine weitere verkündete und in Kraft getretene Änderung, die zeigt, wie die Rechtsgrundlagen für die Kammern an heutige Berufsformen und Aufgaben angepasst werden.",
+    relatedSources: [
+      ["Landtag · Beschlussempfehlung und Bericht zur weiteren Modernisierung, Drucksache 8/6500", "https://www.dokumentation.landtag-mv.de/parldok/dokument/71151#page=6"]
+    ]
+  }],
+  "MV26-09-007": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Für geförderte Rufbusse gelten Qualitätskriterien. Die Landesregierung dokumentiert deren Überprüfung und verlangt von Landkreisen mit zu kurzen Betriebszeiten einen Plan, wie sie die Vorgaben erreichen.",
+    sourceTitle: "Landtag · Antwort zum Rufbusverkehr und dessen Qualitätskriterien, Drucksache 8/6361",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70657#page=7",
+    evidence: "Für einen Teil des Angebots sind verbindliche Förderkriterien und ihre Kontrolle belegt. Am Beispiel des Landkreises Rostock berichtet das Land, dass die vorgegebenen Bedienzeiten seit Februar 2026 vollständig erfüllt sind.",
+    status: "active",
+    reason: "Die Überprüfung der bestehenden Standards ist ein konkreter Schritt. Weiterentwickelte gemeinsame Vorgaben für die Angebote der gesamten Marke „MV fährt gut“ sind noch nicht belegt.",
+    open: "Eine verbindliche Vereinbarung mit Kreisen und kreisfreien Städten über Takt, Betriebszeiten, Anschlüsse, Barrierefreiheit, Information und Buchung sowie Verträge und Angebotsdaten, die deren Anwendung zeigen.",
+    relatedSources: [
+      ["VMV · Förderrichtlinie und Qualitätskriterien für Rufbusverkehre", "https://www.vmv-mbh.de/die-vmv/foerderung/investitionsfoerderung-von-rufbusverkehren/"]
+    ]
+  }],
+  "MV26-09-010-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "In Vorpommern-Rügen lässt sich der VVR-Surfer über die App des örtlichen Verkehrsunternehmens oder das Onlineformular bestellen. Die Landes-App „MV fährt gut“ bietet Fahrplanauskunft.",
+    sourceTitle: "Verkehrsgesellschaft Vorpommern-Rügen · Buchungswege für den VVR-Surfer",
+    url: "https://vvr-bus.de/rufbus/",
+    evidence: "Eine regionale digitale Buchung ist nutzbar. Die Landesregierung beschreibt die schrittweise Einbindung der regionalen Rufbussysteme in die Landes-App.",
+    status: "partial",
+    reason: "Die digitale Buchung ist regional belegt. Dass Fahrgäste ihre Fahrt über „MV fährt gut“ verbindlich buchen können, bleibt offen.",
+    open: "Eine freigeschaltete Buchungsfunktion in „MV fährt gut“ und ein Nachweis, dass sie für Rufbusfahrten im vorgesehenen Gebiet eine bestätigte Buchung erzeugt.",
+    relatedSources: [
+      ["Landtag · Landesregierung zur App-Integration, Drucksache 8/6361, Frage 7", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70657#page=7"],
+      ["VMV · Funktionsbeschreibung der Landes-App", "https://mvfaehrtgut.de/fahrplanauskunft/"]
+    ]
+  }],
+  "MV26-09-012": [{
+    date: "2026-09-11",
+    reviewed: "2026-12-11",
+    type: "Erprobungsbericht",
+    text: "Der autonome Rufbus der Verkehrsgesellschaft Ludwigslust-Parchim fährt in Hagenow im öffentlichen Straßenverkehr zur Erprobung. Das Kraftfahrt-Bundesamt genehmigte die Erprobung im Juli 2026.",
+    sourceTitle: "Verkehrsgesellschaft Ludwigslust-Parchim · Technischer Testbetrieb in Hagenow",
+    url: "https://www.vlp-lup.de/autonomer-rufbus-im-testbetrieb-unterwegs/",
+    evidence: "Erlaubnis und Testfahrten mit Sicherheitsfahrer sind dokumentiert. Die Autonome-Fahrzeuge-Genehmigungs-und-Betriebs-Verordnung regelt unter anderem Betriebserlaubnis und Betriebsbereich.",
+    status: "partial",
+    reason: "Erprobung und Genehmigungsvorbereitung laufen. Der nutzbare Genehmigungsweg für den regulären ländlichen Fahrgastbetrieb in Mecklenburg-Vorpommern ist damit noch nicht vollständig belegt.",
+    open: "Dokumentierte Zuständigkeiten und Antragswege im Land. Weitere Meilensteine wären die reguläre Betriebserlaubnis, ein genehmigter Betriebsbereich und nachweisbare regelmäßige Fahrgastfahrten.",
+    relatedSources: [
+      ["Bundesrecht · Autonome-Fahrzeuge-Genehmigungs-und-Betriebs-Verordnung", "https://www.gesetze-im-internet.de/afgbv/"],
+      ["Landtag · Stand des Pilotvorhabens, Drucksache 8/6361, Frage 8", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70657#page=8"]
+    ]
+  }],
+  "MV26-09-020": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das vergünstigte Deutschlandticket für Auszubildende ist bereits bestellbar und gilt auch für Freiwilligendienstleistende. Schülerinnen und Schüler an allgemeinbildenden Schulen können es bisher nicht beziehen.",
+    sourceTitle: "DB Regio Mecklenburg-Vorpommern · Bezugsberechtigung und Bestellung des Deutschlandtickets Azubi",
+    url: "https://www.dbregio-mecklenburg-vorpommern.de/db-regio-mv/tickets-und-tarife/deutschlandticket-azubi",
+    evidence: "Für einen Teil der zugesagten Zielgruppen besteht bereits ein rabattiertes Ticket auf Deutschlandticket-Basis. Die Stadt Rostock dokumentiert seine Verlängerung für 2026/27.",
+    status: "partial",
+    reason: "Der Tarif deckt Auszubildende und Freiwilligendienstleistende ab. Die zugesagte Ausweitung auf Schülerinnen und Schüler ab 14 Jahren sowie die gemeinsame Finanzierung mit den Kommunen sind noch nicht belegt.",
+    open: "Eine wirksame Tarif- und Finanzierungsregel mit den Kommunen und ein Bestellangebot, das die zusätzlichen Berechtigten ab 14 Jahren einschließt.",
+    relatedSources: [
+      ["Hansestadt Rostock · Verlängerung des Azubi-Tickets 2026/27", "https://rathaus.rostock.de/de/rathaus/aktuelles_medien/verlaengerung_des_deutschland_tickets_fuer_azubis_in_mecklenburg_vorpommern/408364"]
+    ]
+  }],
+  "MV26-09-022": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das zinslose Darlehen für den ersten Führerschein ist an die geplante Landesförderbank geknüpft. Ende November wurde die Förderbank weiterhin als Vorhaben beschrieben.",
+    sourceTitle: "NDR · Umsetzungsstand der geplanten Landesförderbank vom 25. November 2026",
+    url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/neue-foerderbank-in-mv-mehr-wunsch-als-wirklichkeit%2Cmvlandtag-138.html",
+    evidence: "Die Staatskanzlei hat eine Landesförderbank für zinsgünstige Darlehen angekündigt. Die geprüften Quellen dokumentieren beim Führerscheindarlehen den politischen Plan.",
+    status: "noEvidence",
+    reason: "Eine umsetzende Richtlinie oder ein freigeschalteter Antrag für das zinslose Führerscheindarlehen ist nicht belegt.",
+    open: "Eine gültige Richtlinie mit Anspruchsvoraussetzungen, Darlehenshöhe und Rückzahlungsregeln, ein nutzbarer Antragsweg und Nachweise über erste Bewilligungen.",
+    relatedSources: [
+      ["Staatskanzlei · Ankündigung einer Landesförderbank", "https://land-mv.de/aktuelles/presse/pressemitteilung/schwesig-wir-brauchen-einen-wirksamen-tankpreisdeckel"],
+      ["Landesregierung · Übersicht der Landesförderungen", "https://www.land-mv.de/thema/landesfoerderungen"]
+    ]
+  }],
+  "MV26-09-045": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Im Juli 2026 änderte das Erste Bürokratieentlastungsgesetz das Straßen- und Wegegesetz und daneben das allgemeine Verwaltungsverfahrensrecht.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Artikel 25 des Ersten Bürokratieentlastungsgesetzes",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=55",
+    evidence: "Artikel 25 betrifft unter anderem die straßenrechtliche Genehmigung nach § 10 und Solaranlagen entlang von Straßen. Die Gesetzesänderung liegt vor dem Koalitionsvertrag.",
+    status: "noEvidence",
+    reason: "Eine einschlägige weitere Änderung des Straßen- und Wegegesetzes, die Planungs- oder Genehmigungsverfahren für Straßenbau und Sanierung wie zugesagt erleichtert, ist in den geprüften Verkündungen nicht belegt.",
+    open: "Eine einschlägige verkündete und in Kraft getretene Änderung, aus der hervorgeht, welche Schritte bei Straßenbau oder Sanierung einfacher werden.",
+    relatedSources: [
+      ["Landesamt für Straßenbau und Verkehr · Planfeststellung für Straßenbauvorhaben", "https://www.strassen-mv.de/de/planfeststellung/verfahren/"]
+    ]
+  }],
+  "MV26-09-046-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Landesamt dokumentiert Bauarbeiten an den Bundesstraßen-Ortsumgehungen Dargun (B 110) und Wolgast (B 111). Beide Vorhaben führt der Bund im vordringlichen Bedarf des Bundesverkehrswegeplans.",
+    sourceTitle: "Landesamt für Straßenbau und Verkehr · B 110, Ortsumgehung Dargun",
+    url: "https://www.strassen-mv.de/de/projekte/bau/ou-dargun/",
+    evidence: "In Dargun begannen 2026 unter anderem Arbeiten an Entwässerung und Leitungen. In Wolgast belegt der Projektbericht Baufortschritt und benennt die Kostenträger.",
+    status: "active",
+    reason: "Für mehrere prioritäre Vorhaben ist die Umsetzung durch die Straßenbauverwaltung belegt. Die Bauarbeiten an den geprüften Beispielen sind noch nicht abgeschlossen. Ein Gesamtstand aller prioritären Landesaufgaben ist in diesen Projektberichten nicht enthalten.",
+    open: "Eine Übersicht je prioritärem Vorhaben mit erledigten Landesaufgaben und offenen Freigaben oder Finanzierungsentscheidungen des Bundes. Abnahmen oder Verkehrsfreigaben belegen den jeweiligen Abschluss.",
+    relatedSources: [
+      ["Landesamt für Straßenbau und Verkehr · B 111, Ortsumgehung Wolgast", "https://www.strassen-mv.de/de/ou-wolgast/ueberblick/"],
+      ["Bundesverkehrsministerium · Bundesverkehrswegeplan 2030, Vorhaben in Mecklenburg-Vorpommern", "https://www.bmv.de/SharedDocs/DE/Publikationen/G/bundesverkehrswegeplan-2030-gesamtplan.pdf?__blob=publicationFile&lang=de#page=125"]
+    ]
+  }],
+  "MV26-09-068": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Landesportal stellt den Integrierten Landesverkehrsplan als bestehendes Mobilitätskonzept vor. Die veröffentlichte Planfassung trägt den Stand November 2018.",
+    sourceTitle: "Landesregierung · Integrierter Landesverkehrsplan und Infrastruktur",
+    url: "https://www.land-mv.de/thema/infrastruktur-und-landesverkehrsplan",
+    evidence: "Der bestehende Plan betrachtet Auto, Bahn, Bus, Rad- und Fußverkehr gemeinsam. Das Land dokumentiert einzelne Projekte zur besseren Verknüpfung von Verkehrsmitteln.",
+    status: "noEvidence",
+    reason: "Eine Fortschreibung des landesweiten Plans ist in den geprüften Quellen nicht belegt. Die dokumentierten Einzelprojekte zeigen Fortschritte an bestimmten Orten.",
+    open: "Ein veröffentlichter, fortgeschriebener Landesverkehrsplan, der die Verkehrsarten verknüpft und gemeinsame Ziele, Maßnahmen sowie Zuständigkeiten benennt.",
+    relatedSources: [
+      ["Landtag · Planfassung von November 2018, Drucksache 7/2846", "https://www.dokumentation.landtag-mv.de/parldok/dokument/42018/integrierter_landesverkehrsplan_mecklenburg_vorpommern_ilvp_m_v.pdf#page=1"]
+    ]
   }]
 };

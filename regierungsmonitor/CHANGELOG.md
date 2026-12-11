@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Die zwölf konkreten Vorhaben in Bezahlbares Bauen und Wohnen sowie Mobilität und Verkehr mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Einstufung, Fundstellen und offene Nachweise.
 - Die 22 konkreten Vorhaben in Soziales, Jugend, Sport und Ehrenamt sowie Gleichstellung mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Einstufung, Fundstellen und offene Nachweise.
 - Die 32 konkreten Vorhaben in Wissenschaft und Forschung sowie Gesundheit und Pflege mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Einstufung, Fundstellen und offene Nachweise.
 - Die 29 konkreten Vorhaben in Kita und Schule mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen den belegten Stand, die Fundstellen und die noch fehlenden Nachweise.
