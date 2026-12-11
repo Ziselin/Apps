@@ -2079,5 +2079,161 @@ const publishedReviews = {
       ["Landesregierung · Rolle der Kommunen in der Rahmenstrategie Digitalisierung und IT", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=27"],
       ["Städte- und Gemeindetag · Stellungnahme zur interkommunalen Zusammenarbeit im Koalitionsvertrag", "https://www.stgt-mv.de/Aktuelles/Meldungen/?id=224704&processor=processor.sa.pressemitteilung"]
     ]
+  }],
+  "MV26-14-017": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Landesübersicht der Verkündungen und die Handreichung der Härtefallkommission dokumentieren die bisherige Verordnung. Der Tätigkeitsbericht 2024 beschreibt, wie sie in der Praxis angewandt wurde.",
+    sourceTitle: "Justizministerium M-V · Gesetz- und Verordnungsblätter mit systematischer Übersicht",
+    url: "https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter",
+    evidence: "Die landesrechtliche Grundlage und das bisherige Verfahren sind dokumentiert. In den geprüften Verkündungen ist keine Neufassung zur Zusage belegt.",
+    status: "noEvidence",
+    reason: "Für die zugesagte Überarbeitung fehlt ein öffentlicher Nachweis. Die veröffentlichten Unterlagen betreffen das bestehende Verfahren.",
+    open: "Die verkündete Änderungsverordnung mit Datum des Inkrafttretens und einer Erläuterung, welche Aufgaben oder Verfahrensregeln geändert wurden.",
+    relatedSources: [
+      ["Innenministerium M-V · Handreichung zur Härtefallkommission", "https://www.regierung-mv.de/serviceassistent/download?id=1672352"],
+      ["Härtefallkommission M-V · Tätigkeitsbericht 2024", "https://www.regierung-mv.de/serviceassistent/download?id=1677007"]
+    ]
+  }],
+  "MV26-14-029": [{
+    date: "2026-06-26",
+    reviewed: "2026-12-11",
+    type: "Modellprojekt",
+    text: "In Schwerin erproben Arbeitsagentur und Jobcenter den Job-Turbo U25. Das Vorhaben entstand im Zukunftsbündnis mit Land, Kommunen und Wirtschaft. Zur Zielgruppe gehören auch junge Geflüchtete und Zugewanderte.",
+    sourceTitle: "Bundesagentur für Arbeit · Zwischenstand zum Job-Turbo U25 in Schwerin",
+    url: "https://www.arbeitsagentur.de/vor-ort/rd-n/presse/2026-20-job-turbo-u25-wirkt-jugendarbeitslosigkeit-in-schwerin-erstmals-seit-fast-drei-jahren-unter-zehn-prozent",
+    evidence: "Die Arbeitsagentur dokumentiert das gemeinsame Projektteam, engere Beratung und knapp 25 Prozent mehr Arbeitsaufnahmen bei jungen Menschen als im Vorjahreszeitraum. Diese Zahl gilt für die gesamte U25-Gruppe in Schwerin.",
+    status: "active",
+    reason: "Ein gemeinsamer Pilot mit einem klaren Ablauf ist belegt. Seine veröffentlichten Ergebnisse geben noch keinen gesonderten Aufschluss über die Vermittlung von Geflüchteten und Zugewanderten in Arbeit und Ausbildung.",
+    open: "Abgestimmte Modelle mit Zielgruppen, Abläufen und Zuständigkeiten sowie getrennt ausgewiesene Ergebnisse zu Übergängen in Ausbildung und Arbeit für die vorgesehenen Zielgruppen.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Rügen · Zusammenarbeit zur Arbeitsmarktintegration internationaler Fach- und Arbeitskräfte", "https://www.lk-vr.de/Willkommen/Aktuelles/ZUSAMMEN-ARBEITEN-Fachtag-zur-Integration-internationaler-Fach-und-Arbeitskr%C3%A4fte-im-Landkreis-Vorpommern-R%C3%BCgen-und-in-der-Hansestadt-Stralsund.php?FID=3034.46681.1&ModID=255"]
+    ]
+  }],
+  "MV26-14-036": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Vorpommern-Rügen meldet sechs Online-Anträge für Aufenthaltsangelegenheiten. Die Anträge gelangen ins Fachverfahren und werden nach der Bearbeitung in der E-Akte abgelegt.",
+    sourceTitle: "Landkreis Vorpommern-Rügen · Online-Anträge und E-Akte im Betrieb",
+    url: "https://www.lk-vr.de/Willkommen/Aktuelles/Antr%C3%A4ge-an-die-Ausl%C3%A4nderbeh%C3%B6rde-des-Landkreises-Vorpommern-R%C3%BCgen-k%C3%B6nnen-online-gestellt-werden.php?FID=3034.20603.1&ModID=255",
+    evidence: "Für diese Verfahren ist die Nutzung einer E-Akte in einer kommunalen Ausländerbehörde belegt. Vorpommern-Greifswald bietet ebenfalls Online-Anträge für Aufenthaltstitel an.",
+    status: "partial",
+    reason: "Ein Teil der Digitalisierung ist im Betrieb nachgewiesen. Die vorliegenden Quellen geben keinen Überblick über den E-Akten-Betrieb aller vorgesehenen Behörden und über deren Anwendung gemeinsamer Entscheidungsregeln.",
+    open: "Eine Übersicht des Landes zum E-Akten-Betrieb je Behörde, verbindliche landesweite Arbeitshinweise und eine zusammengefasste Prüfung ihrer Anwendung auf vergleichbare Fälle.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Greifswald · Online-Antrag für Aufenthaltstitel", "https://www.kreis-vg.de/B%C3%BCrgerservice/Ordnungsamt/Ausl%C3%A4nderangelegenheiten/index.php"]
+    ]
+  }],
+  "MV26-14-041": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Zuwanderungszuständigkeitslandesverordnung überträgt dem Landesamt seit 2024 bestimmte organisatorische Aufgaben bei Rückführungen. Für die Durchführung sind nach dieser Regelung die kommunalen Ausländerbehörden zuständig.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Änderung der Zuwanderungszuständigkeitslandesverordnung, § 3 Absatz 2",
+    url: "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%203%20vom%2031.1.2024.pdf#page=2",
+    evidence: "Die Änderung von 2024 belegt bestehende Zuständigkeiten. Das Landesamt führt die Verordnung in seiner Übersicht der Rechtsgrundlagen.",
+    status: "noEvidence",
+    reason: "Für die zugesagte zusätzliche Möglichkeit, bei besonderem öffentlichem Interesse Aufgaben zentral zu erledigen, liegt in den geprüften Quellen kein eigener Rechtsnachweis vor.",
+    open: "Eine wirksame Rechtsregelung, die die zusätzlichen Aufgaben und die Voraussetzungen ihrer Übernahme bestimmt, sowie ein zusammengefasster Bericht zur Anwendung.",
+    relatedSources: [
+      ["Landesamt für innere Verwaltung · Übersicht der Rechtsgrundlagen", "https://www.laiv-mv.de/Migration/Rechtsvorschriften/"],
+      ["Justizministerium M-V · Aktuelle Verkündungen und systematische Übersicht", "https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter"]
+    ]
+  }],
+  "MV26-15-027": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Kulturförderrichtlinie verpflichtet Träger geförderter Projekte seit 2023 zur Zahlung der einschlägigen Basishonorare oder wenigstens branchenüblicher Mindesthonorare. Die Änderung vom Dezember 2025 regelt das Bewilligungsverfahren.",
+    sourceTitle: "Förderdatenbank des Bundes · Kulturförderrichtlinie des Landes M-V",
+    url: "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/kulturfoerderrichtlinie-mv.html",
+    evidence: "Für geförderte Kulturprojekte gilt bereits eine verbindliche Honoraruntergrenze. Die Richtlinie knüpft die Höhe an Empfehlungen oder branchenübliche Sätze.",
+    status: "partial",
+    reason: "Die Mindesthonorarregel deckt einen Teil der Zusage ab. Welche einzelnen Empfehlungen der Landeskommission damit erfüllt sind und ob die Honorare tatsächlich gezahlt werden, geht aus der Richtlinie nicht hervor.",
+    open: "Eine veröffentlichte Zuordnung der Kommissionsempfehlungen zu den geltenden und geplanten Regeln sowie anonymisierte Abrechnungen oder Prüfberichte über gezahlte Honorare.",
+    relatedSources: [
+      ["Landesförderinstitut M-V · Geltende Fördergrundlagen und Änderungsdokumente", "https://www.lfi-mv.de/foerderfinder/kulturelle-projektfoerderung/"],
+      ["Kulturministerium M-V · Einführung verbindlicher Mindesthonorare", "https://www.regierung-mv.de/Landesregierung/wkm/Presse/Pressemitteilungen/?id=195746&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-15-037": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Museumsverband und Landesfachstelle Museum dokumentieren Projekte zur Herkunft von Sammlungsobjekten. Die Digitale Bibliothek erschließt Bestände aus Archiven, Bibliotheken und Museen.",
+    sourceTitle: "Museumsverband M-V · Projekte zur Herkunftsforschung",
+    url: "https://museumsverband-mv.de/aktivitaeten/provenienzforschung/",
+    evidence: "Herkunftsforschung und digitale Erschließung sind als bestehende Aktivitäten belegt. Aus den geprüften Quellen geht die Einrichtung der zugesagten gemeinsamen Anlaufstelle nicht hervor.",
+    status: "noEvidence",
+    reason: "Für die benannte Anlaufstelle im Kompetenznetzwerk Bestandserhaltung fehlen ein offizieller Auftrag und ein Nachweis des Betriebs.",
+    open: "Eine öffentlich erreichbare Anlaufstelle mit einer Aufgabenbeschreibung und Tätigkeitsnachweisen für Herkunftsforschung, Bestandserfassung, Bestandssicherung und Digitalisierung.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Greifswald · Betrieb der Digitalen Bibliothek M-V", "https://www.kreis-vg.de/B%C3%BCrgerservice/Dienstleistungen/Digitale-Bibliothek-Mecklenburg-Vorpommern-nutzen-und-Dokumente-und-Daten-ver%C3%B6ffentlichen.php?FID=3079.1619.1&ModID=10"]
+    ]
+  }],
+  "MV26-15-039": [{
+    date: "2026-09-28",
+    reviewed: "2026-12-11",
+    type: "Kommunaler Beschluss",
+    text: "Der Kreistag Vorpommern-Greifswald hat sich für eine zehnjährige Verlängerung der Finanzierung der Vorpommerschen Landesbühne ab 2029 ausgesprochen. Wolgast berät über seinen Beitrag.",
+    sourceTitle: "Landkreis Vorpommern-Greifswald · Grundsatzbeschluss zur Fortführung des Theaterpakts",
+    url: "https://www.kreis-vg.de/Landkreis/PM-Archiv/Kreistag-bekennt-sich-zur-Fortf%C3%BChrung-des-Theaterpaktes-und-zur-Unterst%C3%BCtzung-der-Vorpommerschen-Landesb%C3%BChne.php?FID=3079.47135.1&ModID=255",
+    evidence: "Ein kommunaler Grundsatzbeschluss und Beratungen über die weitere Beteiligung sind dokumentiert. Die Landesregierung beschreibt den bestehenden Pakt für den Zeitraum bis 2028.",
+    status: "active",
+    reason: "Kommunale Partner bereiten die Fortsetzung für eine Bühne vor. Eine verbindliche Folgevereinbarung von Land und kommunalen Partnern für den Theaterpakt ist noch nicht belegt.",
+    open: "Die unterzeichnete Folgevereinbarung ab 2029 mit Laufzeit, Finanzierungsbeiträgen, Aufgaben und beteiligten kommunalen Partnern.",
+    relatedSources: [
+      ["Stadt Wolgast · Beratung zur künftigen finanziellen Beteiligung", "https://sessionnet.wolgast.de/sessionnet/buergerinfo/vo0050.php?__kvonr=9380"],
+      ["Landesregierung M-V · Laufzeit und Finanzierung des bestehenden Theaterpakts", "https://land-mv.de/seite/theater-und-orchester"]
+    ]
+  }],
+  "MV26-15-041": [{
+    date: "2026-12-02",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land kündigte eine Zusammenarbeit mit Dataport an. Sechs Kultureinrichtungen sollen bei der Entwicklung von Digitalstrategien unterstützt werden. Die Landesregierung nennt außerdem Digitalisierungsangebote, die es bereits gibt.",
+    sourceTitle: "Kulturministerium M-V · Angekündigtes Beratungsangebot für Kultureinrichtungen",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/digitalisierung-eroeffnet-neue-perspektiven-fuer-kunst-und-kultur",
+    evidence: "Die Ankündigung betrifft eine neue Beratungsleistung. Das Land fördert die Digitalisierung bestimmter erhaltenswerter Bestände bereits über ein Kultursonderprogramm.",
+    status: "noEvidence",
+    reason: "Für die zugesagte Öffnung bestehender Digitalförderprogramme fehlt ein Beleg dafür, dass der Kreis der Antragsberechtigten auf Kulturträger erweitert wurde.",
+    open: "Geänderte, wirksame Förderbedingungen der betroffenen Programme, die Kulturträger ausdrücklich zulassen, sowie Nachweise eingegangener oder bewilligter Anträge dieser Träger.",
+    relatedSources: [
+      ["Landesregierung M-V · Bestehende Kultursonderförderung für schriftliches und audiovisuelles Kulturgut", "https://land-mv.de/seite/kulturfoerdersonderprogramme"]
+    ]
+  }],
+  "MV26-15-043-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das bestehende Kulturportal ist mit Kulturmeldungen und Veranstaltungskalender öffentlich erreichbar. Der Betreiber beschreibt seine Geschichte seit 2002. Der deutsche Staatenbericht zur UNESCO-Kulturkonvention dokumentiert eine frühere Neuauflage im Jahr 2016.",
+    sourceTitle: "Kulturportal M-V · Betreiberangaben zum bestehenden Portal",
+    url: "https://www.kultur-mv.de/ueber-das-portal.html",
+    evidence: "Das vorhandene Portal wird redaktionell betrieben. Das Prüfmaterial dokumentiert keine Veröffentlichung oder Inbetriebnahme der im Vertrag zugesagten neuen Fassung.",
+    status: "noEvidence",
+    reason: "Die laufende Veröffentlichung von Meldungen belegt den Betrieb des vorhandenen Portals. Ein konkreter Schritt zum neuen Portal ist in den geprüften Quellen nicht belegt.",
+    open: "Eine öffentliche Freischaltung der überarbeiteten Fassung mit einer Beschreibung der erneuerten Inhalte und Funktionen und dem Nachweis, dass sie regulär nutzbar ist.",
+    relatedSources: [
+      ["Kulturportal M-V · Aktuelle Startseite", "https://www.kultur-mv.de/"],
+      ["Auswärtiges Amt · Staatenbericht zur UNESCO-Kulturkonvention, Portalstart 2016", "https://www.auswaertiges-amt.de/resource/blob/2425672/113ad6feec990fdbfa455b3dfdaac6b3/staatenbericht2020-data.pdf#page=45"]
+    ]
+  }],
+  "MV26-15-058": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Für die Soziokultur gibt es 2026/27 eine digitale Antragstellung und eine Mikroförderung als Festbetrag. Die Engagementstrategie dokumentiert Fortbildungen der Kulturverbände in Zusammenarbeit mit Kultur Land MV.",
+    sourceTitle: "Landesverband Soziokultur M-V · Digitale Anträge und Mikroförderung 2026/27",
+    url: "https://lv-soziokultur-mv.de/service/projektfoerderung/",
+    evidence: "Ein vereinfachtes Förderformat ist in Betrieb. Der Bericht zum Fachtag Soziokultur 2026 dokumentiert ein durchgeführtes gemeinsames Fachangebot.",
+    status: "partial",
+    reason: "Für die Soziokultur sind ein einfacheres Förderformat und ein durchgeführtes Fachangebot belegt. Der Umfang der Entlastung in anderen Kulturbereichen und die Reichweite gezielter Fortbildungen für Ehrenamtliche bleiben offen.",
+    open: "Ein Vergleich der alten und neuen Anforderungen für ehrenamtliche Kulturträger sowie Programmunterlagen und Teilnehmerzahlen zu tatsächlich durchgeführten Qualifizierungen mit den beteiligten Ehrenamtsstellen.",
+    relatedSources: [
+      ["Landesregierung M-V · Engagementstrategie, Abschnitt 6.3.6 zum kulturellen Ehrenamt", "https://land-mv.de/sites/default/files/2026-10/SM_Engagementstrategie.pdf#page=52"],
+      ["Landesverband Soziokultur M-V · Bericht zum Fachtag Soziokultur 2026", "https://lv-soziokultur-mv.de/fachtag-2026/"]
+    ]
   }]
 };
