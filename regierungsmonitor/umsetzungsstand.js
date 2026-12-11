@@ -181,12 +181,12 @@ const publishedReviews = {
     reviewed: "2026-12-11",
     type: "Pilotstart dokumentiert",
     text: "Das Pilotprojekt zur datengestützten Schul- und Unterrichtsentwicklung startete im Schuljahr 2026/27.",
-    sourceTitle: "NordTV24 · Bericht zum bestätigten Start des Pilotprojekts",
-    url: "https://mvstream.nordtv24.eu/2026/09/17/daten-fuer-bessere-bildung-land-startet-pilotprojekt/",
-    evidence: "Das Ministerium beschreibt die Arbeit mit Lernständen und deren Entwicklung, um Unterricht und Förderung gezielter zu gestalten.",
+    sourceTitle: "Bildungsministerium M-V · Start des Pilotprojekts zur datengestützten Schulentwicklung",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/daten-fuer-bessere-bildung-land-startet-pilotprojekt",
+    evidence: "Das Bildungsministerium bestätigt den Start zum Schuljahr 2026/27. Es beschreibt, wie Lernstände und ihre Entwicklung ausgewertet werden sollen. Die Meldung weist keine vollständige Abdeckung aller Schularten aus.",
     status: "partial",
     reason: "Der im Prüfkriterium genannte Start ist belegt. Für die landesweite Ausweitung fehlt der Nachweis, dass alle Schularten einbezogen sind.",
-    open: "Eine Übersicht der beteiligten Schularten und der jeweiligen Starttermine. Für die Vollabdeckung zählt jede Schulart."
+    open: "Eine Übersicht mit dem dokumentierten Start und der tatsächlichen Beteiligung je Schulart. Das Kriterium ist vollständig erfüllt, wenn jede vorgesehene Schulart erfasst ist."
   }],
   "MV26-03-036": [{
     date: "2026-12-11",
@@ -306,9 +306,9 @@ const publishedReviews = {
     reviewed: "2026-12-11",
     type: "Kooperation vereinbart",
     text: "Das Land hat mit einem IT-Partner die Entwicklung eines digitalen Arbeitsplatzes auf Basis von openDesk vereinbart.",
-    sourceTitle: "Finanzministerium · Kooperationsvereinbarung für den digitalen Arbeitsplatz",
-    url: "https://www.regierung-mv.de/Aktuell/?id=223236&processor=processor.sa.pressemitteilung",
-    evidence: "Das Finanzministerium beschreibt eine schrittweise Einführung für rund 16.000 Lehrkräfte und Schulbeschäftigte.",
+    sourceTitle: "dpa im Landtagsportal · Unterzeichnete Vereinbarung zum digitalen Arbeitsplatz",
+    url: "https://www.landtag-mv.de/dpa-ticker/dpa-mitteilung?cHash=cfdbe878576177dc596c0d8b6accfe40&tx_w3dpa_dpalist%5Baction%5D=detail&tx_w3dpa_dpalist%5Bcontroller%5D=Dpa&tx_w3dpa_dpalist%5Buid%5D=7366",
+    evidence: "Die Meldung vom 7. September 2026 bestätigt die Unterzeichnung der Kooperationsvereinbarung. Das Vorhaben richtet sich an rund 16.000 Lehrkräfte und Schulbeschäftigte.",
     status: "active",
     reason: "Die Kooperation belegt einen konkreten Vorbereitungsschritt. Die genannte Zahl beschreibt den vorgesehenen Nutzerkreis.",
     open: "Ein belegter Pilotstart im Schuljahr 2027/28 und später Nutzungs- oder Freischaltdaten zum funktionsfähigen Zugang für alle Lehrkräfte."
@@ -330,13 +330,13 @@ const publishedReviews = {
     date: "2025-11-17",
     reviewed: "2026-12-11",
     type: "Verbindlicher Rahmen vereinbart",
-    text: "Land und Regionaldirektion Nord haben verbindliche Kooperationen auf Schulebene vereinbart.",
+    text: "Die Rahmenvereinbarung von Land und Bundesagentur für Arbeit legt Zuständigkeiten und schulbezogene Zusammenarbeit fest. Die verlinkten Schulen zeigen Beispiele für Berufsberatung vor Ort.",
     sourceTitle: "Bundesagentur für Arbeit · Rahmenvereinbarung vom 17. November 2025",
     url: "https://www.arbeitsagentur.de/vor-ort/rd-n/presse/2025-37-mv-starkt-den-ubergang-von-der-schule-in-den-beruf",
-    evidence: "Das Modell sieht feste Ansprechpersonen in Schule und Berufsberatung vor. Die Agentur für Arbeit dokumentiert beispielsweise an der Regionalen Schule Sassnitz eine mit der Schule abgestimmte Sprechstunde.",
+    evidence: "Die Rahmenvereinbarung beschreibt das Tandem aus einer Ansprechperson der Schule und der Berufsberatung. Für die Regionale Schule Sassnitz und die Gesamtschule Vier Tore sind Schulsprechstunden dokumentiert. Die beiden Seiten weisen nicht aus, ob dort jeweils ein Tandem arbeitet und den Beratungsablauf gemeinsam plant.",
     status: "partial",
-    reason: "Die Rahmenvereinbarung und konkrete Angebote vor Ort belegen einen Teil der Umsetzung. Die Quellen zeigen nicht, wie breit eigene Vereinbarungen und die vereinbarten Abläufe an Schulen genutzt werden.",
-    open: "Weitere unterzeichnete Schulvereinbarungen oder eine Auswertung, aus der hervorgeht, an welchen Schulen das Tandem-Modell und die gemeinsame Planung bereits eingesetzt werden.",
+    reason: "Der verbindliche Rahmen trägt den Teilstatus. Für die konkrete Anwendung des vollständigen Modells fehlen den verlinkten Schulbeispielen die Angaben zu Tandem und gemeinsamer Planung.",
+    open: "Eine Schulvereinbarung oder ein Tätigkeitsbericht je belegtem Standort, der beide Ansprechpersonen, den abgestimmten Ablauf und die gemeinsame Beratungsplanung dokumentiert.",
     relatedSources: [
       ["Bundesagentur für Arbeit · Schulsprechstunde an der Regionalen Schule Sassnitz", "https://www.arbeitsagentur.de/vor-ort/stralsund/berufsberatung/berufsberatung-an-deiner-schule/regionale-schulen-gesamtschulen/regionale-schule-sassnitz"],
       ["Gesamtschule Vier Tore · Monatliche Schulsprechstunde der Berufsberatung", "https://www.igs-nb.de/kontakt/berufsberater/"]
@@ -390,9 +390,9 @@ const publishedReviews = {
     sourceTitle: "Universität Rostock · Hochschuldidaktisches Zertifikat",
     url: "https://www.uni-rostock.de/weiterbildung/hochschuldidaktik/startseite/neuigkeiten-aus-der-hochschuldidaktik/detailansicht-der-neuigkeit/n/das-hochschuldidaktische-zertifikat-der-universitaet-rostock-265941/",
     evidence: "Die Universität beschreibt praxisnahe Module zur Verbesserung der Lehre. Das Angebot zeigt, dass an einer Hochschule eine Qualifizierungsstruktur vorhanden ist.",
-    status: "active",
-    reason: "Das bestehende Angebot belegt Qualifizierung. Eine verbindliche Einarbeitung für neu einsteigendes Lehrpersonal nach einer Vereinbarung des Landes mit den Hochschulen ist noch nicht belegt.",
-    open: "Vereinbarte Programme mit Zielgruppen, Pflichtmodulen und Geltungsbereich sowie Kurs- oder Teilnahmebelege, auch zu Führung, Konfliktmanagement und Studierendenbetreuung."
+    status: "noEvidence",
+    reason: "Das Zertifikatsprogramm belegt ein vorhandenes Fortbildungsangebot an der Universität Rostock. Eine konkrete Vorbereitung der verbindlichen Einarbeitung für neu einsteigendes Lehrpersonal ist in der Quelle nicht dokumentiert.",
+    open: "Ein Vereinbarungsentwurf oder ein abgestimmter Auftrag für die verbindliche Einarbeitung. Für die Erfüllung sind Zielgruppen, Pflichtinhalte und Geltungsbereich sowie Kurs- oder Teilnahmebelege nötig."
   }],
   "MV26-04-028": [{
     date: "2026-12-11",
@@ -456,9 +456,9 @@ const publishedReviews = {
     sourceTitle: "Wirtschaftsministerium · Businessplanwettbewerb in Greifswald und Gründungsförderung",
     url: "https://land-mv.de/aktuelles/presse/pressemitteilung/mirass-wuerdigt-geschaeftsideen-beim-businessplanwettbewerb-mv",
     evidence: "Das Wirtschaftsministerium dokumentiert den Wettbewerb und das Gründungsstipendium. Eine Landtagsantwort nennt weitere Programme für Hochschulausgründungen.",
-    status: "active",
-    reason: "Gründungs- und Transferangebote sind vorhanden. Eine veröffentlichte landesweite Strategie, die beide Bereiche verbindet und ihre Umsetzung zuordnet, liegt in den geprüften Quellen nicht vor.",
-    open: "Eine veröffentlichte Transfer- und Startupstrategie und dokumentierte Angebote, die erkennbar aus ihr umgesetzt werden.",
+    status: "noEvidence",
+    reason: "Wettbewerb und Förderprogramme belegen den bestehenden Gründungstransfer. Die Quellen weisen keinen Auftrag oder Entwurf für eine gemeinsame landesweite Transfer- und Startupstrategie aus.",
+    open: "Ein dokumentierter Arbeitsauftrag oder Entwurf zur gemeinsamen Strategie. Für die Erfüllung braucht es die veröffentlichte Strategie und Angebote, deren Umsetzung ihr nachvollziehbar zugeordnet ist.",
     relatedSources: [
       ["Landtag · Drucksache 8/5469, Programme für Ausgründungen aus der Wissenschaft", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68044#page=2"]
     ]
@@ -510,9 +510,9 @@ const publishedReviews = {
     sourceTitle: "Universität Greifswald · Tagungsstätte Hiddensee",
     url: "https://www.uni-greifswald.de/universitaet/einrichtungen/tagungsstaette-hiddensee/",
     evidence: "Sie dokumentiert Seminar- und Arbeitsmöglichkeiten und regelmäßig stattfindende internationale Workshops sowie die Nutzung durch Gastforschende aus dem In- und Ausland.",
-    status: "partial",
-    reason: "Räume und internationale Begegnungen sind bereits im Bestand belegt. Die Unterlagen zeigen bislang keinen eigenständigen weiteren Ausbauschritt zum angekündigten Begegnungscampus.",
-    open: "Ein dokumentierter Ausbau- oder Entwicklungsschritt und ein Veranstaltungs- oder Forschungsbericht, der die Nutzung der neu oder erweitert bereitgestellten Infrastruktur belegt."
+    status: "noEvidence",
+    reason: "Räume und internationale Begegnungen sind für die bestehende Tagungsstätte belegt. Ein Arbeitsschritt für den zugesagten weiteren Ausbau zum Begegnungscampus ist in der Quelle nicht ausgewiesen.",
+    open: "Ein benannter Projektauftrag oder dokumentierter Ausbauschritt. Für die Erfüllung braucht es zusätzlich Nachweise über nutzbare neue oder erweiterte Infrastruktur und dort durchgeführte internationale Forschungs- oder Begegnungsangebote."
   }],
   "MV26-04-077-B": [{
     date: "2026-06-28",
@@ -576,13 +576,13 @@ const publishedReviews = {
     date: "2026-12-01",
     reviewed: "2026-12-11",
     type: "Regionales Lotsenprojekt angelaufen",
-    text: "Die Pflegestützpunkte arbeiten in einem bestehenden Beratungsverbund. In Vorpommern-Greifswald wird außerdem ein dezentrales Lotsenmodell erprobt.",
+    text: "Das Land dokumentiert Pflegestützpunkte und der Bund ein Lotsenprojekt zur digitalen Gesundheitskompetenz in Vorpommern-Greifswald. Die Koalition will Pflegestützpunkte, Gemeindeschwestern und Gesundheitslotsen regional vernetzen.",
     sourceTitle: "Bundesgesundheitsministerium · Projekt DigiKom-VG, Laufzeit ab Dezember 2026",
     url: "https://www.bundesgesundheitsministerium.de/ministerium/ressortforschung/suche-projektsteckbriefe/digikom-vg",
-    evidence: "Das Landesportal beschreibt die trägerübergreifende Pflegeberatung. Der Bund dokumentiert ein regionales Modell zur digitalen Gesundheitskompetenz mit bürgernahen Kontaktpunkten.",
-    status: "active",
-    reason: "Beratung und einzelne Kooperationsbausteine sind vorhanden. Ein gemeinsamer Vermittlungsweg zwischen Pflegestützpunkten, Gemeindeschwestern und Gesundheitslotsen ist in den geprüften Unterlagen noch nicht belegt.",
-    open: "Regionale Vereinbarungen und Praxisberichte, die gemeinsame Zuständigkeiten und tatsächliche Weitervermittlungen zwischen allen drei Stellen zeigen.",
+    evidence: "Die Quellen beschreiben zwei Angebote mit unterschiedlichen Aufgaben. Eine gemeinsame Vorbereitung des Vermittlungsnetzes mit allen drei Diensten geht aus ihnen nicht hervor.",
+    status: "noEvidence",
+    reason: "Für die zugesagte Zusammenarbeit ist in den verlinkten Quellen kein konkreter gemeinsamer Schritt belegt.",
+    open: "Ein gemeinsamer Auftrag oder ein Abstimmungstermin der drei Dienste. Für die Erfüllung braucht es regionale Vereinbarungen mit Zuständigkeiten und Praxisberichte über tatsächliche Weitervermittlungen.",
     relatedSources: [
       ["Landesregierung · Pflegestützpunkte und Beratung", "https://www.land-mv.de/seite/pflegestuetzpunkte"]
     ]
@@ -615,19 +615,19 @@ const publishedReviews = {
     ]
   }],
   "MV26-05-051": [{
-    date: "2025-10-26",
+    date: "2026-11-12",
     reviewed: "2026-12-11",
-    type: "Kurzzeitpflegeprogramm angelaufen",
+    type: "Bericht zum Förderstand",
     text: "Das Land hat bereits vor dem neuen Koalitionsvertrag ein Investitionsprogramm für die Kurzzeitpflege mit 4,4 Millionen Euro aufgelegt.",
-    sourceTitle: "Sozialministerium · 4,4 Millionen Euro für Kurzzeitpflege",
-    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/land-investiert-entlastung-fuer-pflegende-angehoerige-44",
-    evidence: "Das Sozialministerium dokumentiert das Budget. Das LAGuS veröffentlicht Fördergrundlagen und Antragsunterlagen. Eine Landtagsanfrage nennt Ende 2026 als Ende des bisherigen Förderzeitraums.",
+    sourceTitle: "Landtag M-V · Antwort der Landesregierung zum Kurzzeitpflegeprogramm, Drucksache 9/50, S. 2–3",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72370#page=2",
+    evidence: "Zum 3. November 2026 lagen 17 Anträge und 14 Bewilligungen vor. Von den 4,4 Millionen Euro waren 3.067.719,46 Euro bewilligt und 785.365 Euro ausgezahlt. Die Landesregierung ging davon aus, dass die geförderten zusätzlichen Plätze zu diesem Zeitpunkt noch nicht in Betrieb waren.",
     status: "partial",
-    reason: "Für die Kurzzeitpflege ist der Programmstart nachweisbar. Ein weiteres oder ausdrücklich fortgeführtes Investitionsprogramm für die neue Zusage ist in den geprüften Unterlagen noch nicht belegt.",
-    open: "Eine verbindliche Zuordnung des bestehenden Programms zur Zusage oder eine finanzierte Fortführung beziehungsweise ein neues Programm mit Förderregeln und Antragsverfahren. Die Entlastungswirkung ist getrennt zu prüfen.",
+    reason: "Das befristete Vorgängerprogramm für Kurzzeitpflege wurde finanziert und genutzt. Ob das Land es für die aktuelle Zusage fortführt oder ein neues Pflegeinvestitionsprogramm startet, ist offen.",
+    open: "Ein dokumentierter Beschluss zur Zuordnung oder finanzierten Fortführung des bisherigen Programms oder ein neues nutzbares Programm mit Förderregeln und Antragsverfahren. Betriebsnachweise zu neuen Plätzen und regionale Versorgungsdaten sind für die gesonderte Prüfung der Entlastungswirkung erforderlich.",
     relatedSources: [
-      ["LAGuS · Fördergrundlagen und Anträge zur Kurzzeitpflege", "https://www.lagus.mv-regierung.de/Foerderungen/MV"],
-      ["Landtag · Drucksache 9/50, Anfrage zum Programmstand", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72370#page=1"]
+      ["Sozialministerium · 4,4 Millionen Euro für Kurzzeitpflege", "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/land-investiert-entlastung-fuer-pflegende-angehoerige-44"],
+      ["LAGuS · Fördergrundlagen und Anträge zur Kurzzeitpflege", "https://www.lagus.mv-regierung.de/Foerderungen/MV"]
     ]
   }],
   "MV26-05-058": [{
@@ -638,11 +638,11 @@ const publishedReviews = {
     sourceTitle: "Sozialministerium · Erster Landes-Demenzplan",
     url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/erster-landes-demenzplan-fuer-mecklenburg-vorpommern-vorgestellt",
     evidence: "Der Plan umfasst zehn Handlungsfelder, darunter Beratung, Entlastung Nahestehender und regionale Netzwerke. Ein eigener Abschnitt beschreibt Umsetzung und Auswertung.",
-    status: "active",
-    reason: "Der Ausgangsplan und der Aufbau seiner Umsetzung sind dokumentiert. Eine veröffentlichte fortgeschriebene Fassung mit Nachweisen aus den Regionen liegt in den geprüften Quellen noch nicht vor.",
-    open: "Eine aktuelle Fortschreibung mit Maßnahmen und Zuständigkeiten sowie regionale Angebots- oder Förderberichte zu ihrer Umsetzung.",
+    status: "noEvidence",
+    reason: "Der erste Landesdemenzplan beschreibt bereits, wie er umgesetzt und später evaluiert werden soll. Die Quellen belegen keinen Arbeitsbeginn an der jetzt zugesagten Fortschreibung.",
+    open: "Ein dokumentierter Auftrag oder Beginn der Fortschreibung. Für die Erfüllung braucht es den aktualisierten Plan mit Maßnahmen und regionale Angebots- oder Förderberichte.",
     relatedSources: [
-      ["Landes-Demenzplan · Umsetzung und Evaluation", "https://land-mv.de/sites/default/files/documents/SM_Demenzplan_final_.pdf#page=41"]
+      ["Landes-Demenzplan · Vorgesehene Evaluation und Fortschreibung", "https://land-mv.de/sites/default/files/documents/SM_Demenzplan_final_.pdf#page=42"]
     ]
   }],
   "MV26-05-062": [{
@@ -769,9 +769,9 @@ const publishedReviews = {
     sourceTitle: "Landesregierung · Krankenhausplan 2026, Psychiatrie und Psychosomatik",
     url: "https://land-mv.de/sites/default/files/2026-10/Krankenhausplan%20Mecklenburg-Vorpommern%202026.pdf#page=108",
     evidence: "Der Plan weist Psychiatrie, Psychosomatik und Kinder- und Jugendpsychiatrie gesondert aus. Diese Daten liefern eine Grundlage für die fachliche Abstimmung.",
-    status: "active",
-    reason: "Die Klinikseite der Planung ist dokumentiert. Ein eigenständig fortgeschriebener Psychiatrieplan und die Abstimmung beider Pläne sind in den geprüften Unterlagen noch nicht nachgewiesen.",
-    open: "Ein beschlossener fortgeschriebener Psychiatrieplan und Unterlagen, die den Abgleich von Angeboten und Kapazitäten mit der Krankenhausplanung nachvollziehbar machen."
+    status: "noEvidence",
+    reason: "Der Krankenhausplan bildet die Klinikseite ab. Die Quelle weist weder den Beginn einer Fortschreibung des eigenen Psychiatrieplans noch einen Arbeitsschritt zum Abgleich beider Pläne aus.",
+    open: "Ein dokumentierter Auftrag zur Fortschreibung oder ein abgestimmter Arbeitsstand. Für die Erfüllung braucht es den beschlossenen aktualisierten Psychiatrieplan und einen nachvollziehbaren Abgleich mit den Kapazitäten und Angeboten der Krankenhausplanung."
   }],
   "MV26-05-101": [{
     date: "2026-12-11",
@@ -882,13 +882,14 @@ const publishedReviews = {
     reviewed: "2026-12-11",
     type: "Dokumentenprüfung",
     text: "Der Landtag hat eine Zentrale Kontaktstelle für Barrierefreiheit beim Bürgerbeauftragten eingerichtet. Der Fachdienst kobinet berichtet von der Arbeitsaufnahme im Juli 2026.",
-    sourceTitle: "Landtag · Bericht des Bürgerbeauftragten zur Zentralen Kontaktstelle",
-    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70768#page=76",
-    evidence: "Der Bericht belegt die Zuordnung zum Bürgerbeauftragten. Der zuständige Landtagsausschuss dokumentiert die Stellenbesetzung als konkreten Aufbauprozess.",
+    sourceTitle: "kobinet-nachrichten · Arbeitsaufnahme der Zentralen Kontaktstelle Barrierefreiheit",
+    url: "https://kobinet-nachrichten.org/2026/09/29/zentrale-kontaktstelle-barrierefreiheit-in-mecklenburg-vorpommern-gestartet/",
+    evidence: "Der Fachdienst bestätigt den Start am 1. Juli 2026 und beschreibt Auftrag und Aufbau der Kontaktstelle. Der Bericht des Bürgerbeauftragten und die Ausschussunterlagen dokumentieren ihre organisatorische Zuordnung und Besetzung.",
     status: "partial",
     reason: "Eine arbeitsfähige Anlaufstelle existiert. Für den Ausbau zum Kompetenzzentrum mit einem Auftrag über mehrere Ministerien hinweg fehlt der Nachweis.",
-    open: "Eine veröffentlichte Regelung zu Auftrag, Zuständigkeiten und Zusammenarbeit der Ministerien sowie dokumentierte gemeinsame Beratungen oder Arbeitsergebnisse.",
+    open: "Eine verbindliche Vereinbarung zur ressortübergreifenden Zusammenarbeit mit Auftrag und Zuständigkeiten. Beratungs- oder Tätigkeitsberichte sollen zeigen, wie die Kontaktstelle und die Ministerien diese Zusammenarbeit praktisch anwenden.",
     relatedSources: [
+      ["Landtag · Bericht des Bürgerbeauftragten zur Zentralen Kontaktstelle", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70768#page=76"],
       ["Landtag · Beratung zur Besetzung der Kontaktstelle, Drucksache 8/6606", "https://www.dokumentation.landtag-mv.de/parldok/dokument/71539#page=8"]
     ]
   }],
@@ -1041,15 +1042,15 @@ const publishedReviews = {
     date: "2026-12-11",
     reviewed: "2026-12-11",
     type: "Dokumentenprüfung",
-    text: "Die Kooperationsinitiative für ganztägig arbeitende Schulen schafft einen Rahmen für die Zusammenarbeit mit außerschulischen Partnern. Der Landessportbund arbeitet zum Thema Sport im Ganztag.",
+    text: "Die Kooperationsinitiative für ganztägig arbeitende Schulen schafft einen Rahmen für die Zusammenarbeit mit außerschulischen Partnern. Das Land fördert mit „Gemeinsam Sport in Schule und Verein“ sportliche Angebote an Schulen.",
     sourceTitle: "Serviceagentur Ganztag · Kooperationsinitiative",
     url: "https://www.ganztag-mv.de/kooperationsinitiative",
-    evidence: "Eine Grundlage für Partnerschaften zwischen Schulen und Sportorganisationen besteht. Der Landessportbund dokumentiert den fachlichen Austausch.",
+    evidence: "Die Serviceagentur beschreibt die Zusammenarbeit im Ganztag. Das Landesprogramm dokumentiert Förderung für Bewegungsangebote in Kooperation mit Sportvereinen.",
     status: "active",
-    reason: "Die Zusammenarbeit ist vorbereitet. Eine gemeinsame landesweite Strategie mit Bewegungsplan und nachgewiesenen Angeboten fehlt als Beleg.",
+    reason: "Die Zusammenarbeit von Schulen und Sportvereinen ist praktisch vorbereitet und wird gefördert. Eine gemeinsame landesweite Strategie mit Bewegungsplan und dazugehörigen Angeboten bleibt offen.",
     open: "Eine veröffentlichte Strategie und ein Bewegungsplan sowie dokumentierte Kooperationen und Bewegungsangebote an Schulen.",
     relatedSources: [
-      ["Landessportbund M-V · Fachtagungen zum Sport im Ganztag", "https://www.lsb-mv.de/sportwelten/tagungen/page/"]
+      ["Landesregierung M-V · Förderprogramm Gemeinsam Sport in Schule und Verein", "https://www.land-mv.de/seite/gemeinsam-sport-schule-und-verein"]
     ]
   }],
   "MV26-07-007-A": [{
@@ -1074,10 +1075,10 @@ const publishedReviews = {
     text: "Seit der Kabinettsbildung vom 16. November 2026 ist Gleichstellung im Ministerium für Umwelt, Klima, Infrastruktur und Gleichstellung angesiedelt.",
     sourceTitle: "Staatskanzlei · Ernennung des neuen Kabinetts",
     url: "https://land-mv.de/aktuelles/presse/pressemitteilung/ministerpraesidentin-schwesig-ernennt-neues-kabinett",
-    evidence: "Die zentrale Zuständigkeit ist öffentlich benannt. Das Rahmenprogramm enthält bereits Aufgaben für verschiedene Ressorts.",
+    evidence: "Die Kabinettsmeldung benennt das Ressort für Gleichstellung. Das Rahmenprogramm von 2026 ordnet Maßnahmen mehreren Ressorts zu.",
     status: "partial",
-    reason: "Die zentrale Zuordnung ist belegt. Wie die Ministerien die Aufgaben in der neuen Ressortstruktur gemeinsam umsetzen und nachhalten, ist noch offen.",
-    open: "Eine dokumentierte Koordinierung über mehrere Ministerien hinweg und Arbeitspläne oder Fortschrittsberichte, aus denen deren jeweilige Beiträge hervorgehen.",
+    reason: "Die Zuordnung zum Ressort und Verantwortlichkeiten für einzelne Maßnahmen sind dokumentiert. Eine wirksame Organisationsregel zur ressortübergreifenden Koordinierung und Nachweise über deren Anwendung fehlen noch.",
+    open: "Eine wirksame Organisationsregel, die die zentrale Koordinierungsstelle und ihre Zuständigkeit ausweist. Hinzu kommen Arbeitsprogramme oder Berichte der beteiligten Ministerien über ihre konkreten Beiträge.",
     relatedSources: [
       ["Gleichstellungspolitisches Rahmenprogramm 2026", "https://fokus-gleichstellung.de/wp-content/uploads/Gleichstellungspolitisches-Rahmenprogramm-M-V.pdf#page=9"]
     ]
@@ -1152,9 +1153,9 @@ const publishedReviews = {
     sourceTitle: "Bauministerium · Neue Regelungen für den sozialen Wohnungsbau",
     url: "https://land-mv.de/aktuelles/presse/pressemitteilung/wohnungsbau-sozial-neue-regelungen-fuer-mecklenburg-vorpommern",
     evidence: "Förderfähig sind miet- und belegungsgebundene Wohnungen. Das Land nennt eine Höchstmiete von 6,75 Euro pro Quadratmeter. Das Landesförderinstitut nimmt Anträge entgegen.",
-    status: "partial",
-    reason: "Förderung für Haushalte mit kleinen und mittleren Einkommen ist vorgesehen. Der ausdrücklich zugesagte Ausbau auf mehrere Förderwege ist mit der geltenden Richtlinie noch nicht erreicht.",
-    open: "Eine wirksame Richtlinie mit mehreren Förderwegen, die je Förderweg Einkommensgrenzen und Bindungen festlegt, sowie Bewilligungen nach diesen Förderwegen.",
+    status: "noEvidence",
+    reason: "Die geltende Richtlinie erweitert die Einkommensgrenzen innerhalb eines einheitlichen Förderwegs. Für die zugesagte Erweiterung auf mehrere Förderwege ist in den Quellen kein konkreter Schritt belegt.",
+    open: "Ein dokumentierter Entwurf oder Auftrag zur Erweiterung auf mehrere Förderwege. Für die Erfüllung braucht es eine wirksame Richtlinie mit Einkommensgrenzen und Bindungen je Förderweg sowie zugeordnete Bewilligungen.",
     relatedSources: [
       ["Landesförderinstitut · Geltende Richtlinie Wohnungsbau Sozial", "https://www.lfi-mv.de/export/sites/lfi/.galleries/wohnungsbau-sozial/richtlinie-wohnungsbau-sozial.pdf"],
       ["Landesförderinstitut · Programm und Antrag", "https://www.lfi-mv.de/foerderfinder/wohnungsbau-sozial/"]
@@ -1230,9 +1231,9 @@ const publishedReviews = {
     sourceTitle: "Verkehrsgesellschaft Vorpommern-Rügen · Buchungswege für den VVR-Surfer",
     url: "https://vvr-bus.de/rufbus/",
     evidence: "Eine regionale digitale Buchung ist nutzbar. Die Landesregierung beschreibt die schrittweise Einbindung der regionalen Rufbussysteme in die Landes-App.",
-    status: "partial",
-    reason: "Die digitale Buchung ist regional belegt. Dass Fahrgäste ihre Fahrt über „MV fährt gut“ verbindlich buchen können, bleibt offen.",
-    open: "Eine freigeschaltete Buchungsfunktion in „MV fährt gut“ und ein Nachweis, dass sie für Rufbusfahrten im vorgesehenen Gebiet eine bestätigte Buchung erzeugt.",
+    status: "active",
+    reason: "Die Landesregierung dokumentiert den Ausbau der App zur Mobilitätsplattform ab 2026 und die schrittweise Einbindung der Rufbussysteme. Die bestehende Buchung beim VVR erfolgt über dessen eigene Wege. Eine verbindliche Buchung in „MV fährt gut“ ist noch nicht belegt.",
+    open: "Eine freigeschaltete Buchungsfunktion in „MV fährt gut“ und ein dokumentierter Fall, in dem Fahrgäste darüber eine bestätigte Rufbusbuchung erhalten. Die verfügbaren Bediengebiete sollen ausgewiesen werden.",
     relatedSources: [
       ["Landtag · Landesregierung zur App-Integration, Drucksache 8/6361, Frage 7", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70657#page=7"],
       ["VMV · Funktionsbeschreibung der Landes-App", "https://mvfaehrtgut.de/fahrplanauskunft/"]
@@ -1515,9 +1516,9 @@ const publishedReviews = {
     reviewed: "2026-12-11",
     type: "Dokumentenprüfung",
     text: "Die Landesregierung berichtete im April 2026, dass auf rund 35.000 Hektar Moorfläche bereits Maßnahmen zur Wiedervernässung umgesetzt wurden. § 15 des Klimaverträglichkeitsgesetzes legt den Rahmen bis 2045 fest.",
-    sourceTitle: "Landwirtschafts- und Umweltministerium · Stand der Moorwiedervernässung im April 2026",
-    url: "https://www.regierung-mv.de/Landesregierung/lm/Service/Presse/Aktuelle-Pressemitteilungen/?id=219378&processor=processor.sa.pressemitteilung",
-    evidence: "Die Angabe belegt umgesetzte Wiedervernässungsmaßnahmen. Ein aktuelles Beispiel sind Arbeiten zum Verschluss von Entwässerungsgräben am Ziemenbach.",
+    sourceTitle: "GABOT · Meldung mit Angaben des Landwirtschaftsministers zur Moorwiedervernässung im April 2026",
+    url: "https://www.gabot.de/mehr/dossiers/torf-und-moor/news-torf-und-moor/backhaus-palu-richtlinie-des-bundes-ist-rueckenwind-fuer-mv-als-moorland-nr-1-440533.html",
+    evidence: "In der veröffentlichten Meldung vom 23. April 2026 beziffert das Land die Moorflächen mit bereits umgesetzten Wiedervernässungsmaßnahmen auf rund 35.000 Hektar. Die NABU-Stiftung dokumentiert als Projektbeispiel Arbeiten am Ziemenbach. Die Flächenangabe erfasst Maßnahmen. Sie weist keine dauerhaft erreichten Wasserstände je Fläche aus.",
     status: "partial",
     reason: "Teilflächen sind bearbeitet. Die Gesamtangabe zeigt nicht für jede Fläche, ob die Entwässerung bereits dauerhaft beendet ist.",
     open: "Eine landesweite Flächenbilanz mit Wasserständen und Angaben zu bereits umgestellten und weiter entwässerten Flächen, einschließlich der Berücksichtigung von Siedlungen und Infrastruktur.",
@@ -1818,7 +1819,7 @@ const publishedReviews = {
     type: "Dokumentenprüfung",
     text: "Die SOG-Novelle schafft in § 52e eine Rechtsgrundlage für Fallkonferenzen. Die Landesstrategie dokumentiert, dass solche Konferenzen in Hochrisikofällen bereits stattfinden können und verbindliche Strukturen weiter auszubauen sind.",
     sourceTitle: "Gesetz- und Verordnungsblatt M-V · § 52e SOG zu Fallkonferenzen",
-    url: "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%2015%20v.%2029.5.2026.pdf#page=7",
+    url: "https://land-mv.de/sites/default/files/2026-05/GVOBl.%20Nr.%2015%20v.%2029.5.2026.pdf#page=7",
     evidence: "Die behördenübergreifende Zusammenarbeit für solche Fälle ist rechtlich geregelt. Das Land hat Lücken bei verlässlichen Vereinbarungen beschrieben.",
     status: "partial",
     reason: "Der rechtliche Rahmen steht. Verbindliche regionale Vereinbarungen und die regelmäßige Nutzung solcher Strukturen sind noch nicht ausreichend nachgewiesen.",
@@ -1873,10 +1874,10 @@ const publishedReviews = {
     date: "2026-12-11",
     reviewed: "2026-12-11",
     type: "Dokumentenprüfung",
-    text: "Der MV-Plan stellt laut Förderaufruf 45 Millionen Euro für Feuerwehrgerätehäuser und Feuerwehrinfrastruktur bereit. Für den Ersatzneubau in Rostock-Groß Klein sind fünf Millionen Euro Gebäudeförderung dokumentiert.",
-    sourceTitle: "Innenministerium · Förderaufruf für Feuerwehrgebäude und Feuerwehrinfrastruktur",
-    url: "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Inneres%20und%20Bau/Inhalte/Kommunales/Kommunale%20Investitionsf%C3%B6rderung/Aufruf%20F%C3%B6rderung%20von%20Feuerwehrger%C3%A4teh%C3%A4usern%20und%20Feuerwehrinfrastruktur.pdf#page=1",
-    evidence: "Das Gebäudeprogramm ist beziffert und mindestens eine konkrete Förderung veröffentlicht. Die fünf Millionen Euro für Groß Klein sind dem Gebäudebau zugeordnet.",
+    text: "Im MV-Plan sind 45 Millionen Euro für größere Feuerwehrgerätehäuser vorgesehen. Zum Programmstart im September 2026 waren 38 Projekte benannt. Für den Ersatzneubau in Rostock-Groß Klein sind fünf Millionen Euro Gebäudeförderung dokumentiert.",
+    sourceTitle: "Rügenbote · 45 Millionen Euro für 38 Feuerwehrprojekte im MV-Plan 2035",
+    url: "https://www.ruegen-und-mee-h-r.com/weitere-38-geraetehaeuser-landesregierung-staerkt-feuerwehren-in-mv/",
+    evidence: "Der Bericht nennt den Programmrahmen und die Zahl der Projekte. Die kommunale Projektmeldung dokumentiert einen konkreten Förderbescheid. Die fünf Millionen Euro für Groß Klein sind dem Gebäudebau zugeordnet. Die Quellen weisen keine gesonderten Auszahlungen für die Löschwasserversorgung aus.",
     status: "partial",
     reason: "Ein Teil der Finanzierungszusage ist belegt. Für die eigenen fünf Millionen Euro zur Löschwasserversorgung fehlt ein getrennt nachvollziehbarer Nachweis.",
     open: "Getrennte Haushalts-, Bewilligungs- und Auszahlungsdaten zu 45 Millionen Euro für Gebäude und fünf Millionen Euro für Löschwasser sowie fertiggestellte Projekte.",
@@ -1888,16 +1889,17 @@ const publishedReviews = {
     date: "2026-12-11",
     reviewed: "2026-12-11",
     type: "Dokumentenprüfung",
-    text: "Das Land hat nutzbare Rahmenvereinbarungen für Lösch- und Hilfeleistungslöschgruppenfahrzeuge abgeschlossen. Das Innenministerium hat die ersten Übergaben aus der zentralen Beschaffung dokumentiert.",
-    sourceTitle: "Landesamt für zentrale Aufgaben und Technik · Fahrzeugabrufe aus Landesrahmenvereinbarungen",
-    url: "https://www.brand-kats-mv.de/Brandschutz/Zentralausschreibung/Informationen-LF-10-und-HLF-10/",
-    evidence: "Kommunen können Fahrzeuge über das Landesamt abrufen. Die veröffentlichten Übergaben belegen, dass die Beschaffung tatsächlich zu Lieferungen führt.",
-    status: "done",
-    reason: "Das Prüfkriterium ist erfüllt. Nutzbare Verträge, tatsächlich genutzte Abrufe und Lieferungen sind öffentlich dokumentiert.",
-    open: "Für die Erfüllung fehlt kein weiterer Nachweis. Die Anschlussverträge bleiben für die langfristige Fortführung zu beobachten.",
+    text: "Die Landesrahmenverträge für LF 10 und HLF 10 belegen die laufende zentrale Beschaffung. Für LF 20 und HLF 20 hat das Land weitere dreijährige Rahmenvereinbarungen ausgeschrieben.",
+    sourceTitle: "Landesamt für zentrale Aufgaben und Technik · Ausschreibung der Rahmenvereinbarungen für LF 20 und HLF 20",
+    url: "https://www.brand-kats-mv.de/Brandschutz/Zentralausschreibung/Information-LF-20-M-V-und-HLF-20-M-V/",
+    evidence: "Für die bestehenden Rahmenverträge sind Abrufe und erste Lieferungen seit November 2025 belegt. Für die neu ausgeschriebenen Rahmenvereinbarungen weist das Landesamt noch keine bezuschlagten Anbieter oder abrufbaren Fahrzeuge aus.",
+    status: "active",
+    reason: "Die zentrale Beschaffung ist im Bestand belegt. Die Ausschreibung zeigt einen konkreten Schritt zu den im Koalitionsvertrag angekündigten künftigen Rahmenverträgen.",
+    open: "Ein wirksamer Anschluss- oder weiterer Landesrahmenvertrag für die vorgesehenen Stellen sowie dokumentierte Abrufe und Lieferungen aus diesem Vertrag.",
     relatedSources: [
-      ["Innenministerium · Erste Übergaben aus der landesweiten Rahmenvereinbarung", "https://www.presseportal.de/blaulicht/pm/108531/6154412"],
-      ["Landesamt · Fortlaufende zentrale Beschaffungsplanung", "https://www.brand-kats-mv.de/Brandschutz/Zentralausschreibung/"]
+      ["Landesamt · Bestehende Rahmenvereinbarungen für LF 10 und HLF 10", "https://www.brand-kats-mv.de/Brandschutz/Zentralausschreibung/Informationen-LF-10-und-HLF-10/"],
+      ["Landesamt · Erste Fahrzeugübergaben im November 2025", "https://www.brand-kats-mv.de/Service/Meldungen/?id=216779&processor=processor.sa.pressemitteilung"],
+      ["Koalitionsvertrag · Künftige Landesrahmenverträge, Absatz 561", "https://uv-mv.de/wp-content/uploads/2026/11/Koalitionsvertrag_2026-2031.pdf#page=95"]
     ]
   }],
   "MV26-12-084": [{
@@ -2070,11 +2072,11 @@ const publishedReviews = {
     type: "Dokumentenprüfung",
     text: "Land, Städte- und Gemeindetag und Landkreistag arbeiten im kooperativen E-Government zusammen. Die Rahmenstrategie für Digitalisierung nennt eine gemeinsame strategische Steuerung durch Land und Kommunen.",
     sourceTitle: "Landesregierung · Kooperatives E-Government von Land und Kommunen",
-    url: "https://www.mecklenburg-vorpommern.de/seite/kooperatives-e-government",
+    url: "https://land-mv.de/seite/kooperatives-e-government",
     evidence: "Im Bereich Digitalisierung sind gemeinsame Strukturen und die Beteiligung der kommunalen Landesverbände dokumentiert.",
-    status: "active",
-    reason: "Die Zusammenarbeit ist in einem Bereich konkret. Das zugesagte umfassende Konzept zur Leistungsfähigkeit und gemeinsamen Aufgabenerfüllung der Kommunalverwaltungen ist noch nicht belegt.",
-    open: "Ein beschlossenes Konzept, das Strukturen und Zuständigkeiten bewertet, konkrete gemeinsame Aufgaben benennt und die frühzeitige Beteiligung beider kommunalen Landesverbände dokumentiert.",
+    status: "noEvidence",
+    reason: "Die Quellen belegen bereits bestehende Zusammenarbeit bei digitalen Verwaltungsprozessen. Ein Arbeitsauftrag oder eine dokumentierte Beratung zum neuen Strukturkonzept für die Kommunalverwaltungen ist in ihnen nicht ausgewiesen.",
+    open: "Ein dokumentierter Auftrag oder eine Beratung zum Strukturkonzept. Für die Erfüllung braucht es ein beschlossenes Konzept mit bewerteten Zuständigkeiten, konkreten Formen gemeinsamer Aufgabenerfüllung und Nachweisen der frühzeitigen Beteiligung der kommunalen Landesverbände.",
     relatedSources: [
       ["Landesregierung · Rolle der Kommunen in der Rahmenstrategie Digitalisierung und IT", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=27"],
       ["Städte- und Gemeindetag · Stellungnahme zur interkommunalen Zusammenarbeit im Koalitionsvertrag", "https://www.stgt-mv.de/Aktuelles/Meldungen/?id=224704&processor=processor.sa.pressemitteilung"]
@@ -2084,16 +2086,16 @@ const publishedReviews = {
     date: "2026-12-11",
     reviewed: "2026-12-11",
     type: "Quellenprüfung",
-    text: "Die Landesübersicht der Verkündungen und die Handreichung der Härtefallkommission dokumentieren die bisherige Verordnung. Der Tätigkeitsbericht 2024 beschreibt, wie sie in der Praxis angewandt wurde.",
-    sourceTitle: "Justizministerium M-V · Gesetz- und Verordnungsblätter mit systematischer Übersicht",
-    url: "https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter",
-    evidence: "Die landesrechtliche Grundlage und das bisherige Verfahren sind dokumentiert. In den geprüften Verkündungen ist keine Neufassung zur Zusage belegt.",
+    text: "Die Härtefallkommissionslandesverordnung regelt Aufgaben und Verfahren der Kommission. Die Landesregierung erläutert in einer Landtagsantwort von 2026 ihre Zusammensetzung, das Verfahren und die Tätigkeit in den Jahren 2021 bis 2025.",
+    sourceTitle: "Landtag M-V · Antwort zur Tätigkeit der Härtefallkommission 2021–2025, Drucksache 8/6224",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70199#page=2",
+    evidence: "Die Landtagsantwort und der Verordnungstext dokumentieren die bestehende Grundlage und das bisherige Verfahren. Das Verkündungsportal weist die amtlichen Ausgaben für die Prüfung einer Novelle aus.",
     status: "noEvidence",
     reason: "Für die zugesagte Überarbeitung fehlt ein öffentlicher Nachweis. Die veröffentlichten Unterlagen betreffen das bestehende Verfahren.",
     open: "Die verkündete Änderungsverordnung mit Datum des Inkrafttretens und einer Erläuterung, welche Aufgaben oder Verfahrensregeln geändert wurden.",
     relatedSources: [
-      ["Innenministerium M-V · Handreichung zur Härtefallkommission", "https://www.regierung-mv.de/serviceassistent/download?id=1672352"],
-      ["Härtefallkommission M-V · Tätigkeitsbericht 2024", "https://www.regierung-mv.de/serviceassistent/download?id=1677007"]
+      ["Härtefallkommissionslandesverordnung M-V · Wortlaut bei Lexaris", "https://www.lexaris.io/book/version/documentflat/head/1353717"],
+      ["Justizministerium M-V · Amtliche Gesetz- und Verordnungsblätter", "https://land-mv.de/landeregierung/jm/gesetz-verordnungsblaetter"]
     ]
   }],
   "MV26-14-029": [{
@@ -2130,10 +2132,10 @@ const publishedReviews = {
     date: "2026-12-11",
     reviewed: "2026-12-11",
     type: "Quellenprüfung",
-    text: "Die Zuwanderungszuständigkeitslandesverordnung überträgt dem Landesamt seit 2024 bestimmte organisatorische Aufgaben bei Rückführungen. Für die Durchführung sind nach dieser Regelung die kommunalen Ausländerbehörden zuständig.",
-    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Änderung der Zuwanderungszuständigkeitslandesverordnung, § 3 Absatz 2",
-    url: "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%203%20vom%2031.1.2024.pdf#page=2",
-    evidence: "Die Änderung von 2024 belegt bestehende Zuständigkeiten. Das Landesamt führt die Verordnung in seiner Übersicht der Rechtsgrundlagen.",
+    text: "§ 3 der Zuwanderungszuständigkeitslandesverordnung regelt die Zuständigkeiten des Landesamts für innere Verwaltung bei Rückführungen. Die Verordnung unterscheidet organisatorische Aufgaben und die Zuständigkeiten der kommunalen Ausländerbehörden.",
+    sourceTitle: "Landesrecht M-V · Zuwanderungszuständigkeitslandesverordnung, § 3",
+    url: "https://www.landesrecht-mv.de/bsmv/document/jlr-ZuwuaZustVMVrahmen",
+    evidence: "Die geltende Zuständigkeitsregel ist im amtlichen Landesrecht einsehbar. Das Landesamt verweist in seiner Rechtsübersicht auf die Verordnung.",
     status: "noEvidence",
     reason: "Für die zugesagte zusätzliche Möglichkeit, bei besonderem öffentlichem Interesse Aufgaben zentral zu erledigen, liegt in den geprüften Quellen kein eigener Rechtsnachweis vor.",
     open: "Eine wirksame Rechtsregelung, die die zusätzlichen Aufgaben und die Voraussetzungen ihrer Übernahme bestimmt, sowie ein zusammengefasster Bericht zur Anwendung.",
@@ -2155,7 +2157,7 @@ const publishedReviews = {
     open: "Eine veröffentlichte Zuordnung der Kommissionsempfehlungen zu den geltenden und geplanten Regeln sowie anonymisierte Abrechnungen oder Prüfberichte über gezahlte Honorare.",
     relatedSources: [
       ["Landesförderinstitut M-V · Geltende Fördergrundlagen und Änderungsdokumente", "https://www.lfi-mv.de/foerderfinder/kulturelle-projektfoerderung/"],
-      ["Kulturministerium M-V · Einführung verbindlicher Mindesthonorare", "https://www.regierung-mv.de/Landesregierung/wkm/Presse/Pressemitteilungen/?id=195746&processor=processor.sa.pressemitteilung"]
+      ["Kulturministerium M-V · Einführung verbindlicher Mindesthonorare, Pressemitteilung beim BBK M-V", "https://www.bbk-mv.de/?file=files%2Ffotos%2Faktuelles_1%2F172%2B-%2BK%C3%BCnstlerhonorare_korrigiert.pdf&id=2036#page=1"]
     ]
   }],
   "MV26-15-037": [{
@@ -2263,7 +2265,7 @@ const publishedReviews = {
     reason: "Die geprüften Quellen zeigen die bestehenden Programme und Angebote. Ein eigener Arbeitsauftrag, ein Entwurf oder ein Beschluss zur zugesagten gemeinsamen Strategie war nicht auffindbar.",
     open: "Eine beschlossene und veröffentlichte Strategie, die Demokratiebildung, Medienkompetenz und digitale Teilhabe verbindet. Sie soll festlegen, welche Aufgaben die Ministerien, die Landeszentrale und die Einrichtungen vor Ort übernehmen.",
     relatedSources: [
-      ["Landesregierung M-V · Zuständigkeiten und Förderung von Medienkompetenz", "https://www.regierung-mv.de/Landesregierung/wkm/weitere-themen/Medienkompetenz/"],
+      ["Landeszentrale für politische Bildung M-V · Förderung außerschulischer Medienkompetenz", "https://www.lpb-mv.de/foerderung/projekte-der-medienkompetenz/"],
       ["Medienaktiv M-V · Ziele und Zusammenarbeit des Landesnetzwerks", "https://www.medienaktiv-mv.de/"]
     ]
   }],
@@ -2295,7 +2297,7 @@ const publishedReviews = {
     reason: "In den geprüften Quellen ist kein Arbeitsauftrag, Entwurf oder Beteiligungsverfahren zur zugesagten Überarbeitung beider Grundlagen belegt.",
     open: "Die überarbeiteten europapolitischen Schwerpunkte und das fortgeschriebene Gesamtkonzept Europabildung. Aus den Unterlagen soll hervorgehen, welche Partner beteiligt waren und wie ihre Beiträge in die Überarbeitung eingeflossen sind.",
     relatedSources: [
-      ["Bildungsministerium M-V · Mitteilungsblatt 2/2025, Europabildung und Europaschulen", "https://www.regierung-mv.de/serviceassistent/download?id=1676946#page=2"],
+      ["Landtag M-V · Unterrichtung zur Verwaltungsvorschrift Europabildung und Europaschulen von 2025, Plenarprotokoll S. 121", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70245#page=121"],
       ["Europaportal M-V · 24 Europaschulen und ihre Landeskoordination", "https://www.europa-mv.de/Service/Presse/?id=219640&processor=processor.sa.pressemitteilung"]
     ]
   }],
@@ -2328,7 +2330,7 @@ const publishedReviews = {
     open: "Für 2027 zunächst eine Ankündigung mit Partnerland, Termin und Programm. Anschließend braucht es einen Durchführungsbericht. Dieser Nachweis ist für jedes weitere Zwischenjahr erforderlich.",
     relatedSources: [
       ["Landesregierung M-V · Regionale Unternehmertage im Zweijahresrhythmus des Baltic Sea Business Day", "https://land-mv.de/thema/aussenwirtschaft-des-landes-mecklenburg-vorpommern"],
-      ["Staatskanzlei M-V · Rückblick auf den Deutsch-Lettischen Wirtschaftstag 2025", "https://www.regierung-mv.de/Landesregierung/stk/Themen/Aussenwirtschaft/Deutsch%E2%80%93Lettischer-Wirtschaftstag/"]
+      ["Staatskanzlei M-V · Rückblick auf den Deutsch-Lettischen Wirtschaftstag 2025", "https://land-mv.de/seite/deutsch-lettischer-wirtschaftstag"]
     ]
   }],
   "MV26-20-024": [{
@@ -2383,10 +2385,10 @@ const publishedReviews = {
     text: "Im März 2026 wurden Vorschriften des Landesdisziplinarrechts geändert. Das Disziplinargesetz sieht bei einer beabsichtigten Entfernung aus dem Beamtenverhältnis weiterhin eine Disziplinarklage vor.",
     sourceTitle: "Gesetz- und Verordnungsblatt M-V · Änderung des Landesdisziplinargesetzes 2026",
     url: "https://land-mv.de/sites/default/files/2026-03/GVOBl.%20Nr.%207%20v.%2017.3.2026.pdf#page=35",
-    evidence: "Die veröffentlichten Regeln und die Landtagsantwort zu Extremismus dokumentieren den bestehenden Verfahrensrahmen.",
+    evidence: "Das Gesetz- und Verordnungsblatt dokumentiert Änderungen des Landesdisziplinargesetzes im März 2026. § 36 regelt die Disziplinarklage bei einer beabsichtigten Entfernung aus dem Beamtenverhältnis.",
     status: "noEvidence",
     reason: "Für die zugesagte Beschleunigung sind weder eigens eingeführte Abläufe noch vergleichbare Verfahrenszeiten belegt.",
-    open: "Wirksame Änderungen für diese Fälle, eingeführte Abläufe und anonymisierte Angaben zur Verfahrensdauer vor und nach der Änderung.",
+    open: "Wirksame Regelungen für die betroffenen Fälle, dokumentierte Einführung der geänderten Abläufe und anonymisierte, vergleichbar abgegrenzte Verfahrenszeiten vor und nach der Änderung.",
     relatedSources: [
       ["Landesdisziplinargesetz M-V · § 36 zur Disziplinarklage", "https://www.landesrecht.online/MV/LDG/36"]
     ]
@@ -2503,12 +2505,13 @@ const publishedReviews = {
     text: "Das Kulturministerium organisierte am 2. Dezember mit Kultur Land MV in Ludwigslust eine offene Konferenz zur Digitalisierung in Kunst und Kultur. Das Wirtschaftsministerium dokumentiert zudem die Landesbranchenkonferenz der Kultur- und Kreativwirtschaft.",
     sourceTitle: "Kulturministerium M-V · Öffentliche Landeskulturkonferenz zur Digitalisierung am 2. Dezember 2026",
     url: "https://land-mv.de/aktuelles/presse/pressemitteilung/digitalisierung-eroeffnet-neue-perspektiven-fuer-kunst-und-kultur",
-    evidence: "Thema und Durchführung sind im Bildungs- und Kulturressort und im Wirtschaftsressort belegt. Der Abschlussbericht zur Branchenkonferenz dokumentiert den Austausch mit der Branche.",
+    evidence: "Für die Landeskulturkonferenz am 2. Dezember 2026 sind Thema und Durchführung belegt. Beim Wirtschaftsressort dokumentiert der öffentliche Veranstaltungshinweis Termine, kostenlose Teilnahme und einen offenen Anmeldeweg. Der Abschlussbericht bestätigt den Fachdialog.",
     status: "partial",
-    reason: "Für einzelne Ressorts liegen konkrete Beispiele vor. Die geprüften Kalender und Berichte decken noch nicht alle Ministerien ab.",
-    open: "Für jedes weitere Ministerium ein Veranstaltungsnachweis zu mindestens einem tatsächlich durchgeführten öffentlichen Fachdialog mit Datum und Thema.",
+    reason: "Für Kultur und Wirtschaft liegen Beispiele mit nachgewiesenem Thema, Termin, öffentlichem Zugang und Durchführung vor. Für die übrigen Ressorts ist der Nachweis noch offen.",
+    open: "Für jedes weitere Ministerium ein Veranstaltungsnachweis zu mindestens einem durchgeführten Fachdialog mit Datum und Thema. Eine öffentliche Einladung oder ein anderer Beleg für die Zugänglichkeit soll jeweils mit erfasst werden.",
     relatedSources: [
       ["NDR · Bericht zur Landeskulturkonferenz am Veranstaltungstag", "https://www.ndr.de/radiomv/digitalisierung-in-der-kultur-thema-der-landeskulturkonferenz%2Caudio-3632680.html"],
+      ["Wirtschaftsministerium M-V · Öffentliche Einladung zur Landesbranchenkonferenz mit Anmeldung", "https://land-mv.de/aktuelles/presse/pressemitteilung/veranstaltungshinweis-die-landesbranchenkonferenz-der"],
       ["Wirtschaftsministerium M-V · Abschluss der Landesbranchenkonferenz der Kultur- und Kreativwirtschaft", "https://land-mv.de/aktuelles/presse/pressemitteilung/landesbranchenkonferenz-kultur-und-kreativwirtschaft"]
     ]
   }],
@@ -2767,9 +2770,9 @@ const publishedReviews = {
     sourceTitle: "Landesregierung M-V · Rahmenstrategie zu gemeinsamen Daten und Informationssicherheit",
     url: "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=26",
     evidence: "Eine gemeinsame Plattform ist im Einsatz. Das Land hat Ziele für die Sicherung der Verwaltung auf beiden Ebenen veröffentlicht.",
-    status: "partial",
-    reason: "Bestehende Plattformfunktionen sind belegt. Neue gemeinsam genutzte Funktionen und ein durchgängig angewandtes, ebenenübergreifendes Sicherheitsmanagement sind noch nicht nachgewiesen.",
-    open: "Eine Übersicht neuer gemeinsamer Funktionen sowie ein Nachweis, dass Land und Kommunen definierte Sicherheitszuständigkeiten und abgestimmte Abläufe tatsächlich anwenden.",
+    status: "noEvidence",
+    reason: "GeoPortal.MV belegt eine bestehende gemeinsame Plattform. Die Quellen weisen keinen konkreten Einführungsschritt für zusätzlich gemeinsam genutzte Funktionen oder für abgestimmte Sicherheitsabläufe von Land und Kommunen aus.",
+    open: "Ein dokumentierter Auftrag oder ein Pilot für zusätzliche gemeinsame Funktionen oder für das ebenenübergreifende Sicherheitsmanagement. Für die Erfüllung braucht es Nachweise über die tatsächlich genutzten neuen Funktionen und über angewandte Sicherheitsabläufe samt Zuständigkeiten.",
     relatedSources: [
       ["Geodateninfrastruktur M-V · Zentrale Geodatenplattform", "https://www.geoportal-mv.de/portal/Das_Portal"]
     ]
@@ -2860,9 +2863,9 @@ const publishedReviews = {
     sourceTitle: "Landesförderinstitut M-V · Förderportal und Ansprechpersonen",
     url: "https://www.lfi-mv.de/faq-foerderportal/",
     evidence: "Es gibt einen gemeinsamen Einstieg zur Orientierung sowie Beratung innerhalb der bestehenden Förderstruktur.",
-    status: "active",
-    reason: "Ein zentraler Zugang ist vorhanden. Eine einheitliche Beratung der neuen Förderbank für alle drei Gruppen mit nachgewiesenen Beratungsvorgängen ist noch offen.",
-    open: "Eine erreichbare zentrale Beratungsstelle der neuen Förderbank für Privatpersonen, Unternehmen und Kommunen sowie zusammengefasste Nutzungszahlen.",
+    status: "noEvidence",
+    reason: "Der Förderfinder und das Portal zeigen einen bestehenden gemeinsamen Einstieg beim Landesförderinstitut. Die Quellen belegen keinen konkreten Aufbau einer zentralen Beratungsstelle der neuen Förderbank.",
+    open: "Ein Einrichtungsauftrag oder eine Organisationsentscheidung zur zentralen Beratungsstelle. Für die Erfüllung müssen Privatpersonen, Unternehmen und Kommunen sie erreichen können. Zusammengefasste Beratungsvorgänge sollen ihre Nutzung belegen.",
     relatedSources: [
       ["Landesförderinstitut M-V · Förderfinder", "https://www.lfi-mv.de/foerderfinder"]
     ]
@@ -2918,11 +2921,11 @@ const publishedReviews = {
     sourceTitle: "Landtag M-V · Achter Bericht zum Kommunalen Standarderprobungsgesetz, Drucksache 8/6894",
     url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72307#page=8",
     evidence: "Die Nutzung ist durch einen amtlichen Bericht belegt. Ein Landesleitfaden erklärt Kommunen das Verfahren.",
-    status: "partial",
-    reason: "Die Erprobungspraxis ist dokumentiert. Für die vollständige Zusage fehlen die Entfristung und der Nachweis, dass das Instrument über den bisherigen Stand hinaus eingesetzt wird.",
-    open: "Eine wirksame Aufhebung der Befristung sowie aktuelle Berichte, die zusätzliche Erprobungen und ihre Ergebnisse gegenüber dem bisherigen Stand belegen.",
+    status: "noEvidence",
+    reason: "Der Bericht dokumentiert die bisherige Nutzung bis April 2026. In den verlinkten Quellen ist weder ein konkreter Entfristungsschritt noch eine nachweislich stärkere Nutzung gegenüber diesem Stand dokumentiert.",
+    open: "Ein dokumentierter Entfristungsentwurf oder ein belegter Schritt zur stärkeren Nutzung. Für die Erfüllung braucht es die wirksame Aufhebung der Befristung sowie eine vergleichbare Auswertung zusätzlicher Erprobungen und ihrer Ergebnisse.",
     relatedSources: [
-      ["Landesregierung M-V · Leitfaden für Kommunen", "https://www.mecklenburg-vorpommern.de/seite/leitfaden-fuer-kommunen"]
+      ["Landesregierung M-V · Leitfaden für Kommunen", "https://land-mv.de/seite/leitfaden-fuer-kommunen"]
     ]
   }],
   "MV26-21-102": [{
@@ -2975,9 +2978,9 @@ const publishedReviews = {
     sourceTitle: "Finanzverwaltung M-V · Ausbildungsflyer mit Lehrstandort Güstrow",
     url: "https://karriere-in-mv.de/files/studienplatz/149/flyer2026-rz-2.pdf#page=2",
     evidence: "Unterricht in Mecklenburg-Vorpommern ist belegt. Die norddeutsche Akademie ist weiterhin als Träger der Außenstelle benannt.",
-    status: "partial",
-    reason: "Der Unterrichtsort erfüllt bereits einen Teil des Kriteriums. Die organisatorische Rückübertragung der Ausbildung an Mecklenburg-Vorpommern ist nicht nachgewiesen.",
-    open: "Vereinbarungen oder Rechtsakte zur Rückübertragung und ein Nachweis über mindestens einen in Mecklenburg-Vorpommern unter neuer Trägerschaft unterrichteten Ausbildungsjahrgang.",
+    status: "noEvidence",
+    reason: "Der Lehrbetrieb in Güstrow ist bereits vorhanden. Die Quellen weisen keinen konkreten Schritt aus, der die Ausbildung organisatorisch von der Norddeutschen Akademie auf Mecklenburg-Vorpommern überträgt.",
+    open: "Ein dokumentierter Verhandlungs- oder Beschlussschritt zur organisatorischen Rückübertragung. Für die Erfüllung braucht es den wirksamen Übergang und mindestens einen in Mecklenburg-Vorpommern unter neuer Trägerschaft unterrichteten Ausbildungsjahrgang.",
     relatedSources: [
       ["Finanzbehörde Hamburg · Aufgaben und Organisation der Norddeutschen Akademie", "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/norddeutsche-akademie-fuer-finanzen-und-steuerrecht-hamburg-noa"]
     ]
@@ -3147,9 +3150,9 @@ const publishedReviews = {
     sourceTitle: "Regionaler Planungsverband Vorpommern · Stand der Regionalplanung",
     url: "https://www.rpv-vorpommern.de/regionalplanung",
     evidence: "Formelle Beteiligung und die zugrunde liegenden Planungsunterlagen sind belegt. Für Bürgerforen vor wesentlichen Entscheidungen fehlen konkrete Nachweise in den geprüften Verfahrensunterlagen.",
-    status: "active",
-    reason: "Die Öffentlichkeit kann sich an den laufenden Verfahren beteiligen. Ob die zugesagten Bürgerforen früh genug stattfinden, bleibt offen.",
-    open: "Termine und Protokolle von Bürgerforen mit Bezug zur jeweiligen Planfortschreibung sowie ein Abgleich mit den Zeitpunkten wesentlicher Entscheidungen.",
+    status: "noEvidence",
+    reason: "Die laufende Regionalplanung ermöglicht Stellungnahmen. Ein konkreter Schritt zur Einrichtung der zugesagten Bürgerforen ist in den verlinkten Planungsunterlagen nicht dokumentiert.",
+    open: "Eine Einladung, Terminankündigung oder ein Auftrag für ein Bürgerforum zur jeweiligen Planfortschreibung. Für die Erfüllung müssen Termine und Protokolle zeigen, dass die Foren vor den wesentlichen Planungsentscheidungen stattgefunden haben.",
     relatedSources: [
       ["Beteiligungsserver M-V · Öffentliche Planungsverfahren", "https://mv.beteiligung-bonline.de/"]
     ]
@@ -3181,7 +3184,8 @@ const publishedReviews = {
     reason: "Eine allgemeine Priorität für Dachflächen regelt noch nicht, welche Gebäude ab wann mit Solaranlagen ausgestattet werden müssen.",
     open: "Eine wirksame Umsetzungsregelung oder verbindliche Vollzugsvorgabe mit betroffenen Gebäuden, Fristen, Ausnahmen und zuständigen Stellen.",
     relatedSources: [
-      ["EUR-Lex · Richtlinie (EU) 2024/1275, Artikel 10", "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32024L1275"],
+      ["EUR-Lex · Richtlinie (EU) 2024/1275, Artikel 10", "https://eur-lex.europa.eu/eli/dir/2024/1275/oj/deu"],
+      ["EU-Amtsblatt · Deutsche Originalfassung der Richtlinie als PDF, Kopie bei Wikimedia Commons", "https://upload.wikimedia.org/wikipedia/commons/e/e4/OJ_L_202401275_of_2024_-_DE_German.pdf"],
       ["Landesrecht M-V · § 10 des Klimaverträglichkeitsgesetzes", "https://www.landesrecht-mv.de/bsmv/document/jlr-NNLMV0000B5FB"]
     ]
   }],
@@ -3197,7 +3201,8 @@ const publishedReviews = {
     reason: "Der Teil zur Ladeinfrastruktur ist für die vom Bundesgesetz erfassten Fälle geregelt. Für den Solarteil und die Verbindung beider Anforderungen fehlt der Nachweis.",
     open: "Eine verbindliche Zuordnung von Solar- und Ladeanforderungen zu den betroffenen großen Parkflächen einschließlich Schwellen, Fristen und Vollzug.",
     relatedSources: [
-      ["EUR-Lex · Richtlinie (EU) 2024/1275, Artikel 10 und 14", "https://eur-lex.europa.eu/legal-content/DE/ALL/?uri=CELEX%3A32024L1275"]
+      ["EUR-Lex · Richtlinie (EU) 2024/1275, Artikel 10 und 14", "https://eur-lex.europa.eu/eli/dir/2024/1275/oj/deu"],
+      ["EU-Amtsblatt · Deutsche Originalfassung der Richtlinie als PDF, Kopie bei Wikimedia Commons", "https://upload.wikimedia.org/wikipedia/commons/e/e4/OJ_L_202401275_of_2024_-_DE_German.pdf"]
     ]
   }],
   "MV26-01-105": [{
@@ -3238,9 +3243,9 @@ const publishedReviews = {
     sourceTitle: "Bundesrecht · § 14d Energiewirtschaftsgesetz zu Verteilernetzausbauplänen",
     url: "https://www.gesetze-im-internet.de/enwg_2005/__14d.html",
     evidence: "Planungspflichten und die Veröffentlichung konkreter Pläne sind belegt. Aus der bundesrechtlichen Vorlagepflicht ergibt sich kein Nachweis einer Genehmigung der Pläne durch das Land.",
-    status: "partial",
-    reason: "Der Teil zu Ausbauanforderungen und vorgelegten Plänen ist vorhanden. Die im Prüfkriterium geforderte Landesgenehmigung ist noch offen.",
-    open: "Eine wirksame Regelung zur Genehmigung durch das Land und nach dieser Regelung tatsächlich genehmigte Ausbaupläne.",
+    status: "noEvidence",
+    reason: "Die Pflicht zur Vorlage von Netzausbauplänen und einzelne veröffentlichte Pläne belegen das bestehende Verfahren. Die Quellen weisen keinen konkreten Schritt zu einer verbindlicheren Genehmigung der Pläne durch das Land aus.",
+    open: "Ein dokumentierter Vorschlag oder Verfahrensentwurf für die Landesgenehmigung. Für die Erfüllung zählen eine wirksame Regelung mit Anforderungen und Zuständigkeit sowie nach diesem Verfahren genehmigte Pläne.",
     relatedSources: [
       ["VNBdigital · Netzbetreiberprofil und Netzausbauplan WEMAG Netz", "https://www.vnbdigital.de/vnb/719"]
     ]
@@ -3337,12 +3342,12 @@ const publishedReviews = {
     text: "Die Bundesagentur führt Standorte in Mecklenburg-Vorpommern auf. Eine Landtagsantwort beschreibt die Zusammenarbeit beim Übergang von der Schule in den Beruf.",
     sourceTitle: "Bundesagentur für Arbeit · Standorte der Jugendberufsagenturen im Norden",
     url: "https://www.arbeitsagentur.de/vor-ort/datei/jugendberufsagenturen-rd-nord_ba267688.pdf#page=2",
-    evidence: "Agenturen und die Kooperation der beteiligten Stellen sind dokumentiert. Die Standortliste alleine weist keine jeweils erbrachte Landesunterstützung aus.",
+    evidence: "Die Bundesagentur führt Standorte auf. In der Landtagsantwort 8/4189 beschreibt das Land seine Koordination des Landeskonzepts und den Austausch mit den regionalen Arbeitsbündnissen. Als regionales Beispiel nennt die Antwort das Staatliche Schulamt Greifswald als Partner der Jugendberufsagentur in Vorpommern-Greifswald.",
     status: "partial",
-    reason: "Der Angebotsbestand ist nachvollziehbar. Der Beitrag des Landes für alle sechs Landkreise und zwei kreisfreien Städte ist noch nicht lückenlos belegt.",
-    open: "Eine Kreis-für-Kreis-Übersicht über die Unterstützung des Landes zur Einrichtung, mit Art der Leistung und Zuordnung zur tatsächlich arbeitenden Agentur.",
+    reason: "Die Koordination durch das Land und ein Beispiel für seine Mitwirkung vor Ort sind dokumentiert. Die Unterstützung bei der Einrichtung ist noch nicht für alle sechs Landkreise und zwei kreisfreien Städte nachvollziehbar.",
+    open: "Für jeden Kreis und jede kreisfreie Stadt ein Beleg über Art und Zeitpunkt der Landesunterstützung bei der Einrichtung. Eine aktuelle Standortübersicht soll zusätzlich zeigen, welche Agenturen tatsächlich arbeiten.",
     relatedSources: [
-      ["Landtag M-V · Übergang von Schule in Beruf, Drucksache 8/4189", "https://www.dokumentation.landtag-mv.de/parldok/dokument/62733/junge_menschen_am_uebergang_von_der_schule_in_das_berufsleben.pdf#page=3"]
+      ["Landtag M-V · Beteiligte Stellen und Unterstützung des Landes, Drucksache 8/4189, S. 2–3", "https://www.dokumentation.landtag-mv.de/parldok/dokument/62733#page=3"]
     ]
   }],
   "MV26-01-216": [{
@@ -3413,9 +3418,9 @@ const publishedReviews = {
     sourceTitle: "MV works · Projektbeispiele aus dem Ideenaufruf zu KI",
     url: "https://www.mv-works.de/projekte-im-betrieb/ki",
     evidence: "Erste arbeitsbezogene Projekte sind dokumentiert. Die geprüfte Fachkräftestrategie weist die zugesagte Fortschreibung mit systematischen KI-Qualifizierungsmaßnahmen noch nicht aus.",
-    status: "partial",
-    reason: "Praxisbausteine sind vorhanden. Ihre verbindliche Verankerung in der Fachkräftestrategie und den Arbeitsmarktkonzepten mit Beteiligung der Sozialpartner bleibt offen.",
-    open: "Fortgeschriebene Strategie- und Konzeptfassungen mit konkreten KI-Qualifizierungsmaßnahmen und dokumentierter Beteiligung der Sozialpartner.",
+    status: "noEvidence",
+    reason: "Die betrieblichen KI-Projekte zeigen Ansatzpunkte für Qualifizierung. Die Quellen dokumentieren keinen Arbeitsauftrag oder Entwurf, der die systematische KI-Qualifizierung in der Fachkräftestrategie und den Arbeitsmarktkonzepten mit den Sozialpartnern verankert.",
+    open: "Ein dokumentierter Arbeitsauftrag oder Entwurf mit Mitwirkung der Sozialpartner. Für die Erfüllung braucht es fortgeschriebene Strategie- und Konzeptfassungen mit konkreten Maßnahmen zur KI-Qualifizierung.",
     relatedSources: [
       ["Landesregierung M-V · Fachkräftestrategie", "https://land-mv.de/seite/fachkraeftestrategie-mecklenburg-vorpommern"]
     ]
