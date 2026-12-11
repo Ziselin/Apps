@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Die Statuskacheln verwenden die hellen Farben der Legende. „Noch nicht geprüft“ steht am jeweiligen Vorhaben und im Statusfilter des Registers.
 - Umsetzungsbewertungen nach der kapitelübergreifenden Prüfung überarbeitet. Status, Belege und offene Nachweise präzisiert und umgezogene Quellen durch direkte Fundstellen ersetzt.
 - Die 32 konkreten Vorhaben im Wirtschaftskapitel mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.
 - Die 46 konkreten Vorhaben in Gemeinsam Demokratie vermitteln, fördern und verteidigen sowie Finanzen, Staatsmodernisierung und Digitalisierung mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.

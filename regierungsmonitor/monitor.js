@@ -513,14 +513,16 @@ function renderProgress() {
   const idle = "Mit den Pfeiltasten kannst du durch die Kacheln navigieren.";
   for (const status of order) {
     const items = entries.filter(item => current(item).status === status);
-    const label = labels[status] ?? statuses[status][0];
-    const key = button(label + " · " + formatNumber.format(items.length),
-      () => filterChapter("", "core", status));
-    key.className = "badge " + status;
-    key.disabled = items.length === 0;
-    const legendItem = element("li");
-    legendItem.append(key);
-    $("progress-legend").append(legendItem);
+    if (status !== "unchecked") {
+      const label = labels[status] ?? statuses[status][0];
+      const key = button(label + " · " + formatNumber.format(items.length),
+        () => filterChapter("", "core", status));
+      key.className = "badge " + status;
+      key.disabled = items.length === 0;
+      const legendItem = element("li");
+      legendItem.append(key);
+      $("progress-legend").append(legendItem);
+    }
 
     for (const item of items) {
       const description = item.title + " · " + statusLabel(status, item);
