@@ -510,7 +510,6 @@ function renderProgress() {
   const grid = $("progress-grid");
   const readout = $("progress-readout");
   const cells = [];
-  const idle = "Mit den Pfeiltasten kannst du durch die Kacheln navigieren.";
   for (const status of order) {
     const items = entries.filter(item => current(item).status === status);
     if (status !== "unchecked") {
@@ -543,13 +542,12 @@ function renderProgress() {
   const checked = entries.filter(item => current(item).status !== "unchecked").length;
   $("progress-coverage").textContent = formatNumber.format(checked) + " von " +
     formatNumber.format(entries.length) + " redaktionell geprüft";
-  readout.textContent = idle;
   grid.addEventListener("pointerleave", () => {
     readout.textContent = grid.contains(document.activeElement)
-      ? document.activeElement.getAttribute("aria-label") : idle;
+      ? document.activeElement.getAttribute("aria-label") : "";
   });
   grid.addEventListener("focusout", event => {
-    if (!grid.contains(event.relatedTarget)) readout.textContent = idle;
+    if (!grid.contains(event.relatedTarget)) readout.textContent = "";
   });
   grid.addEventListener("keydown", event => {
     const columns = getComputedStyle(grid).gridTemplateColumns.split(" ").length;

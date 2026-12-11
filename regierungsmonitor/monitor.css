@@ -321,7 +321,7 @@ textarea { min-height: 5rem; resize: vertical; }
 .badge.done::before { content: "✓"; }
 .badge.active, .progress-cell.active { background: #e0e9fa; color: #254681; }
 .badge.active::before { content: "→"; }
-.badge.partial, .progress-cell.partial { background: #ebe3f7; color: #503c83; }
+.badge.partial, .progress-cell.partial { background: #e5c7ee; color: #563077; }
 .badge.partial::before { content: "◐"; }
 .badge.withdrawn, .progress-cell.withdrawn { background: #f6e1de; color: #842e24; }
 .badge.withdrawn::before { content: "×"; }
