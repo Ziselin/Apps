@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Die vier konkreten Vorhaben in Europa und internationale Beziehungen mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.
 - Die beiden konkreten Vorhaben zu ressortübergreifenden Medienstrategien mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.
 - Die zehn konkreten Vorhaben in Flucht, Migration und Integration sowie Kultur verbindet und gestaltet unser Land mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.
 - Die 27 konkreten Vorhaben in Ein moderner Staat, der unterstützt und schützt sowie Kommunen als Fundament mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.

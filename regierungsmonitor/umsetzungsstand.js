@@ -2266,5 +2266,69 @@ const publishedReviews = {
       ["Landesregierung M-V · Zuständigkeiten und Förderung von Medienkompetenz", "https://www.regierung-mv.de/Landesregierung/wkm/weitere-themen/Medienkompetenz/"],
       ["Medienaktiv M-V · Ziele und Zusammenarbeit des Landesnetzwerks", "https://www.medienaktiv-mv.de/"]
     ]
+  }],
+  "MV26-19-005": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Landesregierung hat dem Landtag mitgeteilt, dass sie eine Nachbarschaftsstrategie mit Polen vorbereiten will. Seit 2019 vernetzt die gemeinsame Geschäftsstelle von Mecklenburg-Vorpommern und Brandenburg die Partner in der Metropolregion Stettin. Sie hat eine Arbeitsgruppe mit Westpommern für gemeinsame Projekte initiiert.",
+    sourceTitle: "Landtag M-V · Bericht der Landesregierung zu ihren Planungen für die Zusammenarbeit mit Polen, Drucksache 8/5486",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/68360/8_5486_umsetzung_von_beschluessen_des_landtages_und_geplante_rechtsetzungsvorhaben_der_landesregierung_in_der_8_wahlperiode#page=18",
+    evidence: "Der Bericht benennt die Vorbereitung der Strategie als geplanten Schritt. Die Geschäftsstelle, die der Koalitionsvertrag als Baustein der Strategie vorsieht, arbeitet bereits. Im Dezember 2026 bewilligte der Interreg-Begleitausschuss weitere grenzüberschreitende Projekte.",
+    status: "active",
+    reason: "Die Strategie ist in der Arbeitsplanung der Landesregierung benannt, und die beteiligten Regionen arbeiten bereits über gemeinsame Strukturen zusammen. Ein Entwurf oder ein fertiges Strategiepapier ist in den geprüften Quellen noch nicht belegt.",
+    open: "Eine vorliegende Nachbarschaftsstrategie, die gemeinsame Ziele, konkrete Maßnahmen und die zuständigen Partner in Mecklenburg-Vorpommern, Brandenburg und auf polnischer Seite benennt.",
+    relatedSources: [
+      ["Landesregierung M-V · Förderentscheidungen für grenzüberschreitende Projekte im Dezember 2026", "https://land-mv.de/aktuelles/presse/pressemitteilung/mehr-als-sieben-millionen-euro-fuer-deutsch-polnische"],
+      ["Koalitionsvertrag · Nachbarschaftsstrategie und Rolle der Geschäftsstelle für die Metropolregion Stettin", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=135"]
+    ]
+  }],
+  "MV26-19-019": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Für 2025 hat die Landesregierung ihre europapolitischen Schwerpunkte als Landtagsdrucksache vorgelegt. Eine Verwaltungsvorschrift vom Januar 2025 regelt die Europabildung in Schulen und die Anerkennung von Europaschulen.",
+    sourceTitle: "Landtag M-V · Europapolitische Schwerpunkte des Landes 2025, Drucksache 8/5227",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/65994/8_5227_europapolitische_schwerpunkte_des_landes_mecklenburg_vorpommern_im_jahr_2025_auswertung_des_arbeitsprogramms_2025_der_europaeischen_kommission#page=1",
+    evidence: "Die Unterlagen zeigen, wo die Europapolitik und die schulische Europabildung vor Beginn der neuen Wahlperiode standen. Das Land meldete im April 2026 insgesamt 24 Europaschulen und eine seit September 2025 besetzte Landeskoordination.",
+    status: "noEvidence",
+    reason: "In den geprüften Quellen ist kein Arbeitsauftrag, Entwurf oder Beteiligungsverfahren zur zugesagten Überarbeitung beider Grundlagen belegt.",
+    open: "Die überarbeiteten europapolitischen Schwerpunkte und das fortgeschriebene Gesamtkonzept Europabildung. Aus den Unterlagen soll hervorgehen, welche Partner beteiligt waren und wie ihre Beiträge in die Überarbeitung eingeflossen sind.",
+    relatedSources: [
+      ["Bildungsministerium M-V · Mitteilungsblatt 2/2025, Europabildung und Europaschulen", "https://www.regierung-mv.de/serviceassistent/download?id=1676946#page=2"],
+      ["Europaportal M-V · 24 Europaschulen und ihre Landeskoordination", "https://www.europa-mv.de/Service/Presse/?id=219640&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-19-026": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die EU-Kommission hat ihr Arbeitsprogramm für 2027 am 4. November 2026 veröffentlicht. Für 2025 ist dokumentiert, dass die Landesregierung das Jahresprogramm ausgewertet und dem Landtag schriftlich zugeleitet hat. Das Land stellt zudem regelmäßige Europa-Briefings für seine Ausschüsse bereit.",
+    sourceTitle: "Europäische Kommission · Arbeitsprogramm für 2027",
+    url: "https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/arbeitsprogramm-fur-2027-und-uberblick-uber-initiativen-zur-vereinfachung-2026-11-04_de",
+    evidence: "Das Programm für 2027 liegt vor. Die Drucksache von 2025 dokumentiert die frühere Praxis einer schriftlichen Auswertung. Für das Arbeitsprogramm 2027 war in den geprüften Landtagsunterlagen keine Landesauswertung oder zugehörige Plenardebatte auffindbar.",
+    status: "noEvidence",
+    reason: "Die aktuelle Bewertung bezieht sich auf das Jahresprogramm 2027. Die früheren Unterrichtungen belegen für dieses Programm noch keinen Schritt des Landes.",
+    open: "Eine Landtagsunterrichtung zum EU-Arbeitsprogramm 2027, die relevante Vorhaben, betroffene Finanzmittel und Zuständigkeiten für Mecklenburg-Vorpommern nennt, sowie der Nachweis der europapolitischen Debatte im Plenum. In den Folgejahren ist der Nachweis erneut zu prüfen.",
+    relatedSources: [
+      ["Landtag M-V · Schriftliche Auswertung des EU-Arbeitsprogramms 2025, Drucksache 8/5227", "https://www.dokumentation.landtag-mv.de/parldok/dokument/65994/8_5227_europapolitische_schwerpunkte_des_landes_mecklenburg_vorpommern_im_jahr_2025_auswertung_des_arbeitsprogramms_2025_der_europaeischen_kommission#page=1"],
+      ["Europaportal M-V · Europa-Briefings und Unterrichtung der Ausschüsse", "https://www.europa-mv.de/eu-vertretung/europa-informationen/"]
+    ]
+  }],
+  "MV26-19-043": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Haushalts- und Quellenprüfung",
+    text: "Auf den Baltic Sea Business Day 2026 folgt die nächste Ausgabe 2028. Für das Zwischenjahr 2027 veranschlagt der Landeshaushalt 100.000 Euro für Unternehmertage. Das Format wurde 2025 bei einem Wirtschaftstag mit Lettland in Rostock genutzt.",
+    sourceTitle: "Finanzministerium M-V · Haushaltsplan 2026/27, Einzelplan 03, Titel 535.61",
+    url: "https://land-mv.de/sites/default/files/2026-10/Epl._03_IN01260409.pdf#page=32",
+    evidence: "Für 2027 stehen im Haushaltsplan Mittel für Unternehmertage. Das Land beschreibt regionale Unternehmertage mit einzelnen Ländern als Format zwischen den Baltic Sea Business Days. Der Bericht aus dem Jahr 2025 belegt, dass ein solcher Wirtschaftstag mit Lettland stattgefunden hat.",
+    status: "active",
+    reason: "Das Format ist erprobt, und für das nächste Zwischenjahr sind Mittel eingeplant. Ein Partnerland, ein Termin oder ein Programm für 2027 war in den geprüften Quellen noch nicht veröffentlicht.",
+    open: "Für 2027 zunächst eine Ankündigung mit Partnerland, Termin und Programm. Anschließend braucht es einen Durchführungsbericht. Dieser Nachweis ist für jedes weitere Zwischenjahr erforderlich.",
+    relatedSources: [
+      ["Landesregierung M-V · Regionale Unternehmertage im Zweijahresrhythmus des Baltic Sea Business Day", "https://land-mv.de/thema/aussenwirtschaft-des-landes-mecklenburg-vorpommern"],
+      ["Staatskanzlei M-V · Rückblick auf den Deutsch-Lettischen Wirtschaftstag 2025", "https://www.regierung-mv.de/Landesregierung/stk/Themen/Aussenwirtschaft/Deutsch%E2%80%93Lettischer-Wirtschaftstag/"]
+    ]
   }]
 };
