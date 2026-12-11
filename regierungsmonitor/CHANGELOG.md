@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Die 27 konkreten Vorhaben in Ein moderner Staat, der unterstützt und schützt sowie Kommunen als Fundament mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.
 - Die 23 konkreten Vorhaben in Landwirtschaft und ländliche Räume, Verbraucherschutz sowie Umwelt-, Natur- und Klimaschutz mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Status, Fundstellen und offene Nachweise.
 - Die zwölf konkreten Vorhaben in Bezahlbares Bauen und Wohnen sowie Mobilität und Verkehr mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Einstufung, Fundstellen und offene Nachweise.
 - Die 22 konkreten Vorhaben in Soziales, Jugend, Sport und Ehrenamt sowie Gleichstellung mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Einstufung, Fundstellen und offene Nachweise.
