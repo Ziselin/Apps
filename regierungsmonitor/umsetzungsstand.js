@@ -1330,5 +1330,352 @@ const publishedReviews = {
     relatedSources: [
       ["Landtag · Planfassung von November 2018, Drucksache 7/2846", "https://www.dokumentation.landtag-mv.de/parldok/dokument/42018/integrierter_landesverkehrsplan_mecklenburg_vorpommern_ilvp_m_v.pdf#page=1"]
     ]
+  }],
+  "MV26-10-020": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Serviceportal weist die Bewilligung weiter zwei Ebenen zu. In Flurneuordnungsgebieten sind die Staatlichen Ämter für Landwirtschaft und Umwelt zuständig, in den übrigen Fällen die Landkreise.",
+    sourceTitle: "MV-Serviceportal · Zuschuss zur integrierten ländlichen Entwicklung",
+    url: "https://www.mv-serviceportal.de/leistung/142724235",
+    evidence: "Die Landesämter haben bereits für einen abgegrenzten Teil der Anträge Bewilligungsaufgaben. Die übrigen Anträge bearbeiten die Kreise.",
+    status: "noEvidence",
+    reason: "Für die Übertragung der bisher kommunalen Bewilligungen auf Landesebene ist kein konkreter Schritt belegt.",
+    open: "Eine wirksame neue Zuständigkeitsregel für die bisher von Landkreisen bearbeiteten Fälle sowie Bewilligungsbescheide der danach zuständigen Landesstelle."
+  }],
+  "MV26-10-044": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Landwirtschaftsministerium meldet für den 30. März 2026 rund 206.500 Hektar ökologisch bewirtschaftete Fläche und beziffert den Anteil auf etwa 16 Prozent.",
+    sourceTitle: "Landwirtschaftsministerium · Ökologischer Landbau, Flächenstand März 2026",
+    url: "https://www.land-mv.de/seite/oekologischer-landbau",
+    evidence: "Das Landesprogramm Ökokompetenz 2030 und die Flächenförderung unterstützen ökologische Bewirtschaftung. Die Länderstatistik weist für 2024 einen Anteil von 15,4 Prozent aus.",
+    status: "active",
+    reason: "Förderung und amtliche Flächendaten sind vorhanden. Der zuletzt dokumentierte Anteil liegt unter dem Ziel von 20 Prozent.",
+    open: "Amtliche Daten für denselben Stichtag und dieselbe Abgrenzung beider Flächen, die einen Öko-Anteil von mindestens 20 Prozent belegen.",
+    relatedSources: [
+      ["Statistische Ämter des Bundes und der Länder · Ökologischer Landbau im Ländervergleich", "https://www.statistikportal.de/de/nachhaltigkeit/ergebnisse/ziel-2-kein-hunger/oekologischer-landbau"]
+    ]
+  }],
+  "MV26-10-053": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht die Rechtsgrundlagen für Tierschutz und Nutztierhaltung und beschreibt die Überwachung von Futtermitteln.",
+    sourceTitle: "Landesregierung · Rechtsgrundlagen im Tierschutz",
+    url: "https://www.land-mv.de/seite/rechtsgrundlagen-im-tierschutz",
+    evidence: "Die geltenden Haltungs- und Kontrollvorgaben sind dokumentiert. Die Futtermittelüberwachung betrifft unter anderem die Sicherheit von Futter.",
+    status: "noEvidence",
+    reason: "Für standortgerechte Tierplatzobergrenzen in Verbindung mit einer verpflichtenden Eigenproduktion von mindestens 50 Prozent des Futters ist kein konkreter Umsetzungsschritt belegt.",
+    open: "Anwendbare Regeln für Tierplatzobergrenzen und die Berechnung des betriebseigenen Futteranteils sowie vergleichbare Betriebsdaten zur Einhaltung der 50-Prozent-Vorgabe.",
+    relatedSources: [
+      ["Landesregierung · Tierhaltung, Tiergesundheit und Futtermittelüberwachung", "https://www.mecklenburg-vorpommern.de/thema/tierhaltung-und-tiergesundheit"]
+    ]
+  }],
+  "MV26-10-070-A": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Fachschule beschreibt die heute genutzten Lehr- und Verwaltungsgebäude am Campus Güstrow-Bockhorst und verweist auf frühere Sanierungen.",
+    sourceTitle: "Fachschule für Agrarwirtschaft · Campus Güstrow-Bockhorst",
+    url: "https://www.agrarfachschule-mv.de/campus/",
+    evidence: "Die Schulnutzung und frühere Arbeiten sind dokumentiert. Das Landesportal führt die Fachschule weiterhin als Fortbildungsstandort.",
+    status: "noEvidence",
+    reason: "Für die im Koalitionsvertrag zugesagte neue Sanierung der Lehr- und Verwaltungsgebäude ist in den geprüften Unterlagen kein eigener Baustart belegt.",
+    open: "Ein Projekt- oder Baubericht zum zugesagten Umfang sowie später Abnahme und Nachweis, welche modernisierten Räume für Unterricht und Verwaltung nutzbar sind.",
+    relatedSources: [
+      ["Landesregierung · Fortbildung in der Agrarwirtschaft", "https://www.land-mv.de/seite/fortbildung"]
+    ]
+  }],
+  "MV26-10-089-A": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land hat 2026 die Abfall-Zuständigkeitsverordnung geändert. Die Verkündung betrifft unter anderem die Aufsicht bei Deponien und die Verbringung von Abfällen.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Änderung der Abfall-Zuständigkeitsverordnung",
+    url: "https://land-mv.de/sites/default/files/2026-05/GVOBl.%20Nr.%2014%20v.%2019.5.2026_neu.pdf#page=22",
+    evidence: "Die Neuzuordnung von Behördenaufgaben ist als Änderung einer Verordnung dokumentiert.",
+    status: "noEvidence",
+    reason: "Eine einschlägige Novelle des Landesabfallwirtschaftsgesetzes zur Abfallvermeidung oder zur weiteren Nutzung von Stoffen ist in den geprüften Verkündungen nicht belegt.",
+    open: "Eine verkündete und in Kraft getretene Gesetzesänderung, die die neuen Instrumente für Abfallvermeidung, Wiederverwendung oder Verwertung erkennen lässt.",
+    relatedSources: [
+      ["Justizministerium · Systematische Übersicht des Landesrechts, Abfallrecht", "https://land-mv.de/sites/default/files/2026-11/1-System%20%C3%9Cbersicht%20Stand%2031_2026.pdf#page=115"]
+    ]
+  }],
+  "MV26-10-089-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht den Abfallwirtschaftsplan Mecklenburg-Vorpommern 2022 und informiert über Förderangebote zur Abfallvermeidung und zur Verwertung.",
+    sourceTitle: "Landesregierung · Abfallwirtschaft und Recycling mit Abfallwirtschaftsplan",
+    url: "https://www.land-mv.de/thema/abfallwirtschaft-und-recycling",
+    evidence: "Das bestehende Planwerk behandelt Sammlung, Verwertung und Entsorgung. Damit liegt eine fachliche Ausgangsbasis vor.",
+    status: "noEvidence",
+    reason: "Für die im Vertrag zusätzlich zugesagte Landeskreislaufwirtschaftsstrategie ist in den geprüften Quellen kein eigener Entwurf oder Beschluss belegt.",
+    open: "Eine veröffentlichte Landesstrategie, die konkrete Maßnahmen, Zuständigkeiten und betroffene Stoffströme nennt."
+  }],
+  "MV26-10-090": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Der Bund hat mit dem Biomassepaket die Rahmenbedingungen für flexible Bestandsanlagen verändert. Im Landtag wurden Vorschläge zu Biogas- und Biomethanpfaden beraten.",
+    sourceTitle: "Bundeswirtschaftsministerium · Biomassepaket und Flexibilisierung von Biogasanlagen",
+    url: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/ErneuerbareEnergien/faq-zur-energierechtsnovelle-zur-vermeidung-von-stromspitzen-und-zum-biomassepaket.html?cms_artId=742260",
+    evidence: "Die Bundesförderung setzt Anreize für flexible Anlagen. Ein Landtagsänderungsantrag dokumentiert die Diskussion über regionale Optionen.",
+    status: "noEvidence",
+    reason: "Für die zugesagte Unterstützung des Landes und eine dazu erarbeitete Auswahl von Nutzungskonzepten liegen keine belastbaren Vollzugsbelege vor.",
+    open: "Landesunterlagen, die Optionen wie flexible Stromerzeugung, Wärmenutzung oder Biomethan unterscheiden, sowie Förderbescheide und Nachweise über tatsächlich ertüchtigte Anlagen.",
+    relatedSources: [
+      ["Landtag · Änderungsantrag zur Biogas- und Biomethanstrategie, Drucksache 8/5494", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68384/8_5494_biogas_und_biomethanstrategie_in_mecklenburg_vorpommern_staerken_langfristige_perspektiven_fuer_flexible_und_nachhaltige_bioenergie_sichern#page=1"]
+    ]
+  }],
+  "MV26-10-114": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Ein Zweckverband hat das Schloss Raben Steinfeld übernommen. Das Land hat für das Sanierungsgutachten eine Sonderbedarfszuweisung von 256.500 Euro angekündigt.",
+    sourceTitle: "Landtag · Pläne zur Sanierung und Nutzung des Schlosses Raben Steinfeld",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/64678/plaene_zur_sanierung_und_nutzung_des_schlosses_raben_steinfeld.pdf#page=2",
+    evidence: "Die Eigentumsübertragung und die Vorbereitung der Sanierung sind dokumentiert. Die Quellen beschreiben das Kompetenzzentrum als geplante Nutzung.",
+    status: "active",
+    reason: "Die Standortentwicklung hat begonnen. Ein betriebsbereites Kompetenzzentrum mit geregelter fachlicher Trägerschaft ist noch nicht belegt.",
+    open: "Eine verbindliche Regelung zur Trägerschaft des Zentrums, nutzbare Räume und dokumentierte Beratungen, Schulungen oder Fachprojekte des Zentrums.",
+    relatedSources: [
+      ["Innenministerium · angekündigte Bescheidübergabe für das Sanierungsgutachten", "https://www.presseportal.de/blaulicht/pm/108531/6231781"]
+    ]
+  }],
+  "MV26-10-121": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Deutschland meldete der EU-Kommission einen günstigen Erhaltungszustand für die kontinentale Region. Der Bund führt den Wolfsmanagementplan Mecklenburg-Vorpommerns mit Stand September 2026 als in Vorbereitung.",
+    sourceTitle: "Bundesumweltministerium · Deutsche Meldung zum Erhaltungszustand des Wolfs",
+    url: "https://www.bundesumweltministerium.de/pressemitteilung/deutschland-meldet-guenstigen-erhaltungszustand-des-wolfs-an-eu-kommission",
+    evidence: "Die nationale Meldung und die Vorbereitung des Landesplans sind belegt. Ende November stimmte sich das Land nach einer Gerichtsentscheidung mit den Jagdbehörden zu Einzelfällen ab.",
+    status: "active",
+    reason: "Vorarbeiten laufen. Die im Vertrag vorausgesetzte EU-Bestätigung und ein darauf gestütztes veröffentlichtes Konzept des Landes sind in den geprüften Quellen noch nicht belegt.",
+    open: "Eine einschlägige Bestätigung auf EU-Ebene und das dokumentierte Landesverfahren für ein aktives Bestandsmanagement.",
+    relatedSources: [
+      ["Bundestag · Stand der Wolfsmanagementpläne, Drucksache 21/8879", "https://dserver.bundestag.de/btd/21/088/2108879.pdf#page=7"],
+      ["Landesregierung · Vorgehen bei schadstiftenden Wölfen vom 27. November 2026", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/backhaus-kein-flickenteppich-bei-der-wolfsentnahme"]
+    ]
+  }],
+  "MV26-10-130": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Land überwacht Robbenvorkommen und Totfunde. Eine Landtagsantwort benennt Themen für einen Robbenplan. Die Fischereibehörde dokumentiert Schutzmaßnahmen für Reusen.",
+    sourceTitle: "Landtag · Robbenerfassung und Inhalte eines Robbenplans, Drucksache 8/4362",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/63196/8_4362_totfunde_von_kegelrobben_an_der_kueste_suedoestlich_von_ruegen#page=5",
+    evidence: "Wissenschaftliches Monitoring und erste Schutzmaßnahmen im Bereich der Fischerei sind belegt.",
+    status: "partial",
+    reason: "Ein Teil des Ziels wird bereits praktisch verfolgt. Ein veröffentlichter Robbenmanagementplan des Landes mit dokumentierter Beteiligung von Fischerei und Tourismus fehlt.",
+    open: "Ein verabschiedeter Plan mit Monitoring, konkreten Maßnahmen und Zuständigkeiten sowie Unterlagen zur Beteiligung beider Branchen und zum Beginn der Umsetzung.",
+    relatedSources: [
+      ["Umweltinformationssystem MV · Monitoring von Meeressäugetieren", "https://www.uis-mv.de/Umweltthemen/Natur-und-Landschaft/"],
+      ["Landesamt für Landwirtschaft, Lebensmittelsicherheit und Fischerei · Schutzmaßnahmen für Kegelrobben, Jahresbericht", "https://www.lallf.de/fileadmin/media/PDF/Veroeffentlichungen/Broschueren/LALLF_JB_2024.pdf#page=71"]
+    ]
+  }],
+  "MV26-11-006": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Stationen Schweriner Seen, Fledermäuse in Westmecklenburg und Grenzertragsstandorte in der Mecklenburgischen Seenplatte dokumentieren ihre Arbeit. Auf Usedom ist die Einrichtung einer Station vergeben.",
+    sourceTitle: "BUND Mecklenburg-Vorpommern · Tätigkeiten der Natura-2000-Station Schweriner Seen",
+    url: "https://www.bund-mecklenburg-vorpommern.de/snseen/",
+    evidence: "Drei Stationsprojekte mit laufender Arbeit sind anhand der Fundstellen nachvollziehbar. Die Vergabebekanntmachung belegt einen weiteren Schritt an der Ostseeküste.",
+    status: "partial",
+    reason: "Stationen sind bereits tätig. Fünf gleichzeitig betriebene Stationen einschließlich einer aktiven Küstenstation sind anhand der geprüften Unterlagen noch nicht nachgewiesen.",
+    open: "Eine aktuelle Liste von fünf aktiven Stationen und Tätigkeitsberichte sämtlicher Standorte, darunter mindestens eine Station an der Ostseeküste.",
+    relatedSources: [
+      ["StALU Westmecklenburg · Zwischenbericht zur Fledermausstation", "https://www.stalu-mv.de/wm/Themen/Naturschutz-und-Landschaftspflege/NATURA-2000/FFH-Managementplanung/"],
+      ["Natura-2000-Station Mecklenburgische Seenplatte · Gebietsbetreuung", "https://www.natura2000-station-mse.de/"],
+      ["Amt Usedom-Süd · Auftragsvergabe zur Küstenstation", "https://www.amtusedom.de/?p=11810"]
+    ]
+  }],
+  "MV26-11-009": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Eine von der Deutschen Bundesstiftung Umwelt geförderte Bilanz zählt im Müritz-Nationalpark rund 26.850 Hektar Kern- und Entwicklungszone zum Prozessschutz. Die unabhängige Evaluierung des Parks weist auf fortbestehende Eingriffe und Unterschiede zwischen tatsächlicher und rechtskräftiger Zonierung hin.",
+    sourceTitle: "Deutsche Bundesstiftung Umwelt · Bilanzierung großflächiger Wildnisgebiete",
+    url: "https://www.dbu.de/projektdatenbank/37853-01/",
+    evidence: "Die Evaluation dokumentiert unter anderem das Ende der Waldbehandlung 2017. Sie weist auch darauf hin, dass die tatsächlich eingerichtete Naturdynamikzone und die rechtskräftige Zonierung auseinanderfallen.",
+    status: "partial",
+    reason: "Der erfasste Bestand an Prozessschutzflächen übersteigt 15.000 Hektar. Dauerhafte rechtliche Sicherung und tatsächliche natürliche Entwicklung sind in den geprüften Unterlagen für diese Zielgröße noch nicht gemeinsam belegt.",
+    open: "Eine Flächenbilanz, die mindestens 15.000 Hektar konkret abgrenzt und die dauerhafte Sicherung mit dem tatsächlichen Management der jeweiligen Fläche verknüpft.",
+    relatedSources: [
+      ["Müritz-Nationalpark · Unabhängige Evaluierung, Kapitel zur Nutzung und Zonierung", "https://www.mueritz-nationalpark.de/fileadmin/mueritz/Wissen_Verstehen/Management/Evaluation_Mueritz_bf_NEU.pdf#page=35"],
+      ["Rechtsgrundlage · Verordnung zur Festsetzung des Müritz-Nationalparks", "https://www.gesetze-im-internet.de/natpm_ritzv/DDNR514680990.html"]
+    ]
+  }],
+  "MV26-11-024": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Landesregierung berichtete im April 2026, dass auf rund 35.000 Hektar Moorfläche bereits Maßnahmen zur Wiedervernässung umgesetzt wurden. § 15 des Klimaverträglichkeitsgesetzes legt den Rahmen bis 2045 fest.",
+    sourceTitle: "Landwirtschafts- und Umweltministerium · Stand der Moorwiedervernässung im April 2026",
+    url: "https://www.regierung-mv.de/Landesregierung/lm/Service/Presse/Aktuelle-Pressemitteilungen/?id=219378&processor=processor.sa.pressemitteilung",
+    evidence: "Die Angabe belegt umgesetzte Wiedervernässungsmaßnahmen. Ein aktuelles Beispiel sind Arbeiten zum Verschluss von Entwässerungsgräben am Ziemenbach.",
+    status: "partial",
+    reason: "Teilflächen sind bearbeitet. Die Gesamtangabe zeigt nicht für jede Fläche, ob die Entwässerung bereits dauerhaft beendet ist.",
+    open: "Eine landesweite Flächenbilanz mit Wasserständen und Angaben zu bereits umgestellten und weiter entwässerten Flächen, einschließlich der Berücksichtigung von Siedlungen und Infrastruktur.",
+    relatedSources: [
+      ["Landesrecht M-V · Klimaverträglichkeitsgesetz", "https://www.landesrecht-mv.de/bsmv/document/jlr-NNLMV0000B5FB"],
+      ["NABU-Stiftung Nationales Naturerbe · Arbeiten zur Wiedervernässung am Ziemenbach", "https://naturerbe.nabu.de/wir-ueber-uns/news/es-wird-nass"]
+    ]
+  }],
+  "MV26-11-025-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Klimaverträglichkeitsgesetz nennt die Umstellung auf nasse Bewirtschaftung ausdrücklich und regelt, unter welchen Bedingungen eine angepasste forstwirtschaftliche Nutzung nasser Waldmoore möglich ist.",
+    sourceTitle: "Klimaverträglichkeitsgesetz M-V · § 15 zu Moorschutz und Moornutzung",
+    url: "https://www.klima.mv/sites/default/files/2026-08/Klimavertr%C3%A4glichkeitsgesetz_MV.pdf",
+    evidence: "Die Regeln konkretisieren unter anderem Standortbedingungen und den Schutz von Biotopen und Arten im Waldmoor. Für nasse landwirtschaftliche Nutzung gibt es daneben Förderangebote.",
+    status: "partial",
+    reason: "Ein Teil des rechtlichen Rahmens steht. Weitere wirksame Änderungen, die konkrete Hindernisse für die nasse landwirtschaftliche Bewirtschaftung beseitigen, sind in den geprüften Quellen nicht belegt.",
+    open: "Veröffentlichte Rechtsänderungen, aus denen sich die aufgehobenen Hürden und die danach nutzbaren Bewirtschaftungsformen ergeben.",
+    relatedSources: [
+      ["Landesrecht M-V · Klimaverträglichkeitsgesetz", "https://www.landesrecht-mv.de/bsmv/document/jlr-NNLMV0000B5FB"],
+      ["Landwirtschaftliche Rentenbank · Bundesförderung für Moorwiedervernässung und nasse Nutzung", "https://www.landwirtschaftliche-rentenbank.de/zuschussprogramme/ank-palu/"]
+    ]
+  }],
+  "MV26-11-043": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Klimaverträglichkeitsgesetz verlangt einen nach Sektoren gegliederten Klimaschutzplan. Es sieht einen vorläufigen Plan für 2026 und seine Weiterentwicklung bis Ende 2028 vor.",
+    sourceTitle: "Klimaverträglichkeitsgesetz M-V · §§ 4 und 5 zu Sektorzielen und Klimaschutzplan",
+    url: "https://www.klima.mv/sites/default/files/2026-08/Klimavertr%C3%A4glichkeitsgesetz_MV.pdf",
+    evidence: "Das Gesetz benennt Sektoren und Zwischenziele. Das Klimaportal beschreibt den Klimaschutzplan als in Planung.",
+    status: "active",
+    reason: "Auftrag, Ziele und Vorbereitung sind dokumentiert. Ein beschlossener und dem Landtag zugeleiteter Maßnahmenplan mit den zugesagten Inhalten war in den geprüften Quellen nicht auffindbar.",
+    open: "Der verbindliche Plan mit konkreten Maßnahmen und überprüfbaren Zwischenzielen für die einzelnen Sektoren, belegt durch Beschluss und Zuleitung.",
+    relatedSources: [
+      ["Landesrecht M-V · Klimaverträglichkeitsgesetz", "https://www.landesrecht-mv.de/bsmv/document/jlr-NNLMV0000B5FB"],
+      ["Klimaportal des Landes · Klimaanpassungsstrategie und Vorbereitungsstand", "https://klima.mv/seite/gemeinsame-massnahmen-fuer-eine-klimaresiliente-zukunft"]
+    ]
+  }],
+  "MV26-11-049": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Zusage gilt für Kabinettsvorlagen ab 2027. Die Klimaanpassungsstrategie beschreibt einen ausgearbeiteten Nachhaltigkeitscheck als kurzfristig geplante Maßnahme.",
+    sourceTitle: "Landesregierung · Klimaanpassungsstrategie, Handlungsfeld Bildung und Forschung",
+    url: "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=87",
+    evidence: "Ein Instrument zur Nachhaltigkeitsprüfung ist dokumentiert. Die Fundstelle weist keinen verpflichtenden Klimacheck für jede Kabinettsvorlage nach.",
+    status: "noEvidence",
+    reason: "Vor Beginn des Bezugsjahrs ist in den geprüften Quellen keine flächendeckende Einführung des zugesagten Verfahrens belegt.",
+    open: "Eine verbindliche Regel oder Vorlage für den Klimacheck und ab 2027 eine vollständige Übersicht, aus der die Prüfung jeder Kabinettsvorlage hervorgeht.",
+    relatedSources: [
+      ["Landesrecht M-V · Klimaverträglichkeitsgesetz", "https://www.landesrecht-mv.de/bsmv/document/jlr-NNLMV0000B5FB"]
+    ]
+  }],
+  "MV26-11-050": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Klimaverträglichkeitsgesetz setzt das Ziel der bilanziellen Netto-Treibhausgasneutralität der Landesverwaltung bis 2030. Es verlangt einen Maßnahmenkatalog und zweijährliche Emissionsbilanzen.",
+    sourceTitle: "Klimaverträglichkeitsgesetz M-V · §§ 19 bis 21 zur klimaneutralen Landesverwaltung",
+    url: "https://www.klima.mv/sites/default/files/2026-08/Klimavertr%C3%A4glichkeitsgesetz_MV.pdf",
+    evidence: "Die rechtlichen Grundlagen für Umsetzung, Bilanzierung und den Umgang mit verbleibenden Emissionen sind in Kraft. Das Klimaportal beschreibt den Aktionsplan als in Vorbereitung.",
+    status: "active",
+    reason: "Die Vorbereitung ist dokumentiert. Der erreichte Stand der Emissionen lässt sich erst anhand der Bilanz für das Zieljahr vollständig bewerten.",
+    open: "Eine nachvollziehbare Treibhausgasbilanz für 2030 mit erfassten Einrichtungen und Emissionen, Berechnungsmethode, verbleibenden Emissionen und ihrem Ausgleich.",
+    relatedSources: [
+      ["Landesrecht M-V · Klimaverträglichkeitsgesetz", "https://www.landesrecht-mv.de/bsmv/document/jlr-NNLMV0000B5FB"],
+      ["Klimaportal des Landes · Klimaanpassungsstrategie und Vorbereitungsstand", "https://klima.mv/seite/gemeinsame-massnahmen-fuer-eine-klimaresiliente-zukunft"]
+    ]
+  }],
+  "MV26-11-051": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Klimaverträglichkeitsgesetz verlangt einen Umsetzungsplan mit Zwischenzielen und finanzieller Bewertung. Bei der Planung von Neubauten und Grundsanierungen sieht es einen CO₂-Schattenpreis vor.",
+    sourceTitle: "Klimaverträglichkeitsgesetz M-V · § 20 zum Umsetzungsplan",
+    url: "https://www.klima.mv/sites/default/files/2026-08/Klimavertr%C3%A4glichkeitsgesetz_MV.pdf",
+    evidence: "Der Energiebericht für die Landesliegenschaften liefert Bestandsdaten. Die Vorbereitung eines Aktionsplans für die Landesverwaltung ist dokumentiert.",
+    status: "active",
+    reason: "Planungsauftrag und Bestandsgrundlage sind belegt. Ein veröffentlichter Investitions- und Sanierungsplan für die Landesgebäude ist in den geprüften Quellen noch nicht nachweisbar.",
+    open: "Ein beschlossener Umsetzungsplan mit konkreten Investitions- und Sanierungsmaßnahmen für Landesliegenschaften, Prioritäten, Zeitplan und Finanzierung.",
+    relatedSources: [
+      ["Klimaportal des Landes · Klimaanpassungsstrategie und Vorbereitungsstand", "https://klima.mv/seite/gemeinsame-massnahmen-fuer-eine-klimaresiliente-zukunft"],
+      ["Staatliche Bau- und Liegenschaftsverwaltung · Energiebericht 2021 für Landesliegenschaften", "https://cdn.sbl-mv.de/bbl-mv/media/download/2022.05.03/1651583826861624.pdf?d=sbl-mv_-_Energiebericht_2021.pdf&dc=1651583828#page=5"]
+    ]
+  }],
+  "MV26-11-065": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land arbeitet mit Bund und Küstenländern an der Umsetzung der europäischen Meeresstrategie und beteiligt sich am Ostseeschutz im Rahmen von HELCOM.",
+    sourceTitle: "Landesregierung · Meeresumweltschutz und Länderzusammenarbeit",
+    url: "https://www.land-mv.de/seite/meeresumweltschutz",
+    evidence: "Bestehende Programme und das Meeresmonitoring liefern eine fachliche Grundlage für Maßnahmen in der Ostsee.",
+    status: "noEvidence",
+    reason: "Für den zugesagten eigenen Aktionsplan Ostseeschutz 2030 des Landes liegt in den geprüften Quellen kein eigener Entwurf oder Beschluss vor.",
+    open: "Ein veröffentlichter Landesaktionsplan mit Zielen für Arten und Lebensräume und konkreten Maßnahmen, die Mecklenburg-Vorpommern umsetzt."
+  }],
+  "MV26-11-066": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht Landschaftsplanungen im Landschaftsplanverzeichnis. Das Landesraumentwicklungsprogramm umfasst auch das Küstenmeer.",
+    sourceTitle: "Landesamt für Umwelt, Naturschutz und Geologie · Landschaftsplanverzeichnis",
+    url: "https://www.lung.mv-regierung.de/fachinformationen/natur-und-landschaft/landschaftsplanung/landschaftsplanverzeichnis/",
+    evidence: "Planungsinstrumente und räumliche Vorgaben für die Küste sind dokumentiert. Das Landesraumentwicklungsprogramm regelt die Raumordnung.",
+    status: "noEvidence",
+    reason: "Eine umfassende neue Landschaftsplanung für das gesamte Küstenmeer ist unter den geprüften Planunterlagen noch nicht belegt.",
+    open: "Eine veröffentlichte Landschaftsplanung mit Karten und Texten für das gesamte Küstenmeer, die Gebiete, Nutzungen und Schutzbelange ausweist.",
+    relatedSources: [
+      ["Landesregierung · Landesraumentwicklungsprogramm einschließlich Küstenmeer", "https://land-mv.de/landesregierung/WM/lep"]
+    ]
+  }],
+  "MV26-11-067": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Verordnung zum Nationalpark Vorpommersche Boddenlandschaft nennt Kernzonen mit Wasserflächen. Der Evaluierungsbericht dokumentiert bestehende Nutzungen auch innerhalb des Nationalparks.",
+    sourceTitle: "Rechtsgrundlage · Schutzzonen im Nationalpark Vorpommersche Boddenlandschaft",
+    url: "https://www.gesetze-im-internet.de/natpvorpblv/__4.html",
+    evidence: "Schutzgebiete und Zonengrenzen sind für den Nationalpark beschrieben. Aus einer Kernzone allein lässt sich kein verlässlicher Anteil von Flächen ohne Nutzung für das gesamte Küstenmeer ableiten.",
+    status: "noEvidence",
+    reason: "Neue, rechtswirksame Ausweisungen als Null-Nutzungszonen und eine Bilanz zum Zehn-Prozent-Ziel sind in den geprüften Unterlagen nicht belegt.",
+    open: "Wirksame Ausweisungen, Karten der Zonen und eine Flächenberechnung anhand des gesamten Küstenmeers, die mindestens zehn Prozent nachweist.",
+    relatedSources: [
+      ["Nationalpark Vorpommersche Boddenlandschaft · Evaluierung zu bestehenden Nutzungen", "https://www.nationalpark-vorpommersche-boddenlandschaft.de/fileadmin/boddenlandschaften/Inhaltsseiten/service/Downloads/Evaluation_Vorpommersche_Boddenlandschaft_bf.pdf#page=43"]
+    ]
+  }],
+  "MV26-11-068": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Landesprojekt „MV SEAGRASS for climate“ erfasst Seegraswiesen und entwickelt Wiederansiedlung und Monitoring an der Ostseeküste. Für den Greifswalder Bodden untersucht ein weiteres Projekt geeignete Renaturierungsmaßnahmen.",
+    sourceTitle: "Zukunft – Umwelt – Gesellschaft · Landesprojekt zur Wiederansiedlung von Seegraswiesen",
+    url: "https://www.z-u-g.org/ank-meere-und-kuesten/foerderaufruf/projekte/mv-seagrass-for-climate/",
+    evidence: "Die Projekte dokumentieren fachliche Vorarbeiten und praktische Ansätze für einzelne Lebensräume und Gebiete.",
+    status: "active",
+    reason: "Erste Grundlagen für Wiederherstellungsmaßnahmen sind belegt. Ein zusammenhängendes Konzept nach der EU-Verordnung für das gesamte Küstenmeer war in den geprüften Quellen nicht auffindbar.",
+    open: "Ein veröffentlichtes Landeskonzept, das Maßnahmen und Standorte für das gesamte Küstenmeer benennt und sie den Vorgaben der EU-Verordnung zuordnet.",
+    relatedSources: [
+      ["Deutsche Bundesstiftung Umwelt · Wiederherstellung des Greifswalder Boddens", "https://www.dbu.de/projektdatenbank/41150-01/"],
+      ["Bundesumweltministerium · EU-Verordnung zur Wiederherstellung der Natur", "https://www.bundesumweltministerium.de/themen/naturschutz/wiederherstellung-von-oekosystemen/fragen-und-antworten-zur-eu-verordnung-zur-wiederherstellung-der-natur"]
+    ]
+  }],
+  "MV26-11-070": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Landesamt veröffentlicht Gefahrenkarten für Küste und Binnengewässer. Für Ostzingst hat das Land den baulichen Abschluss des Komplexvorhabens aus Sturmhochwasserschutz und Renaturierung im Dezember 2026 gemeldet.",
+    sourceTitle: "Landesamt für Umwelt, Naturschutz und Geologie · Hochwassergefahren- und Hochwasserrisikokarten",
+    url: "https://www.lung.mv-regierung.de/fachinformationen/wasser/hochwasserrisikomanagementrichtlinie/hochwassergefahren-und-hochwasserrisikokarten/",
+    evidence: "Die Karten modellieren Hochwasserszenarien. Das Beispiel Ostzingst belegt ausgeführte Schutzmaßnahmen für einen Küstenabschnitt.",
+    status: "active",
+    reason: "Gefahrenkartierung und regionale Schutzmaßnahmen sind belegt. Die Unterlagen weisen den HW200-Standard für alle zusammenhängend bebauten Gebiete an Küste und Flüssen noch nicht nach.",
+    open: "Ein gebietsbezogener Abgleich der gefährdeten Siedlungen mit den fertiggestellten Schutzanlagen und ihrem nachgewiesenen Schutzstandard für ein 200-jährliches Hochwasser.",
+    relatedSources: [
+      ["Landesregierung · Abschluss des Küstenschutz- und Renaturierungsvorhabens auf Ostzingst", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/55-millionen-euro-fuer-mehr-sicherheit-und-natur"]
+    ]
   }]
 };
