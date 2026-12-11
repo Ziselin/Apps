@@ -2330,5 +2330,686 @@ const publishedReviews = {
       ["Landesregierung M-V · Regionale Unternehmertage im Zweijahresrhythmus des Baltic Sea Business Day", "https://land-mv.de/thema/aussenwirtschaft-des-landes-mecklenburg-vorpommern"],
       ["Staatskanzlei M-V · Rückblick auf den Deutsch-Lettischen Wirtschaftstag 2025", "https://www.regierung-mv.de/Landesregierung/stk/Themen/Aussenwirtschaft/Deutsch%E2%80%93Lettischer-Wirtschaftstag/"]
     ]
+  }],
+  "MV26-20-024": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Beratungsstelle begleitet Betroffene rechter Gewalt und bespricht mit ihnen bei anhaltender Bedrohung mögliche Schutzmaßnahmen.",
+    sourceTitle: "LOBBI M-V · Unterstützung bei rechter Gewalt und Bedrohung",
+    url: "https://lobbi-mv.de/unterstuetzung/",
+    evidence: "Das Landesprogramm nennt LOBBI als bestehende Beratungsstelle. Die Quellen weisen keinen Demokratieschutzfonds mit eigener Antragstellung und Finanzierung nach.",
+    status: "noEvidence",
+    reason: "Die Beratung ist belegt. Ein antragsfähiger Fonds, der Schutzmaßnahmen auf Grundlage einer Gefährdungseinschätzung des Landeskriminalamts bezahlt, ist bisher nicht belegt.",
+    open: "Förderbedingungen, eine erreichbare Antragsstelle und ein Nachweis, dass der Fonds nach einer Gefährdungseinschätzung Schutz- oder Präventionsmaßnahmen finanzieren kann.",
+    relatedSources: [
+      ["Landesregierung M-V · Landesprogramm und Beratungsangebote", "https://land-mv.de/seite/landesprogramm-demokratie-und-toleranz-gemeinsam-staerken"]
+    ]
+  }],
+  "MV26-20-026": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Landesbeamtengesetz regelt die Abfrage bei Verfassungsschutz und Polizei vor Einstellungen in den Polizeivollzugsdienst.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Zuverlässigkeitsüberprüfung nach § 12a Landesbeamtengesetz",
+    url: "https://land-mv.de/sites/default/files/2026-03/GVOBl.%20Nr.%207%20v.%2017.3.2026.pdf#page=6",
+    evidence: "Die gesetzliche Regelung für die Polizei ist verkündet. Die Antwort der Landesregierung zu Extremismus im öffentlichen Dienst erläutert den bestehenden Rahmen.",
+    status: "partial",
+    reason: "Ein Verfahren für einen Teil der Landesbeamten ist belegt. Eine für alle Neueinstellungen geltende Regelung und deren Anwendung fehlen im öffentlichen Nachweis.",
+    open: "Eine wirksame Regelung für sämtliche betroffenen Neueinstellungen und eine zusammengefasste Dokumentation der Anwendung durch die Landesbehörden.",
+    relatedSources: [
+      ["Landtag M-V · Antwort zu Extremismus im öffentlichen Dienst", "https://www.dokumentation.landtag-mv.de/parldok/dokument/60555/faelle_von_extremismus_im_oeffentlichen_dienst_des_landes_mecklenburg_vorpommern.pdf#page=1"]
+    ]
+  }],
+  "MV26-20-029": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Landesbeamtengesetz regelt Zusammensetzung und Sitzungen des Landesbeamtenausschusses. Seine Aufgaben umfassen die Mitwirkung bei allgemeinen beamtenrechtlichen Regelungen.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Regelungen zum Landesbeamtenausschuss",
+    url: "https://land-mv.de/sites/default/files/2026-03/GVOBl.%20Nr.%207%20v.%2017.3.2026.pdf#page=24",
+    evidence: "Die vorhandene Organisation des Ausschusses ist dokumentiert. Die geprüften Fundstellen belegen keine eingerichtete Clearingstelle für Zweifelsfälle der Verfassungstreue.",
+    status: "noEvidence",
+    reason: "Für die verbindliche Entscheidung der zugesagten Clearingstelle fehlt eine wirksame und angewandte Verfahrensgrundlage.",
+    open: "Eine wirksame Regelung für Einrichtung und Besetzung sowie ein Verfahrensnachweis zur Vorlage der Erkenntnisse, der Stellungnahme aus der Anhörung und der Einschätzung der Behörde. Die Clearingstelle muss auf dieser Basis verbindlich und verhältnismäßig entscheiden.",
+    relatedSources: [
+      ["Landesbeamtengesetz M-V · Aufgaben und Unterausschüsse nach § 96", "https://openlex.de/mecklenburg-vorpommern/lbg-m-v/96"]
+    ]
+  }],
+  "MV26-20-030": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Im März 2026 wurden Vorschriften des Landesdisziplinarrechts geändert. Das Disziplinargesetz sieht bei einer beabsichtigten Entfernung aus dem Beamtenverhältnis weiterhin eine Disziplinarklage vor.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Änderung des Landesdisziplinargesetzes 2026",
+    url: "https://land-mv.de/sites/default/files/2026-03/GVOBl.%20Nr.%207%20v.%2017.3.2026.pdf#page=35",
+    evidence: "Die veröffentlichten Regeln und die Landtagsantwort zu Extremismus dokumentieren den bestehenden Verfahrensrahmen.",
+    status: "noEvidence",
+    reason: "Für die zugesagte Beschleunigung sind weder eigens eingeführte Abläufe noch vergleichbare Verfahrenszeiten belegt.",
+    open: "Wirksame Änderungen für diese Fälle, eingeführte Abläufe und anonymisierte Angaben zur Verfahrensdauer vor und nach der Änderung.",
+    relatedSources: [
+      ["Landesdisziplinargesetz M-V · § 36 zur Disziplinarklage", "https://www.landesrecht.online/MV/LDG/36"]
+    ]
+  }],
+  "MV26-20-036": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Landeszentrale stellt die historischen Karten zu Mecklenburg und Vorpommern als hochauflösende digitale Kopien wieder bereit. Auf ihrer Website verlinkt sie außerdem neue Inhalte aus der politischen Bildung.",
+    sourceTitle: "Landeszentrale für politische Bildung M-V · Digitale Publikationen und Angebote",
+    url: "https://www.lpb-mv.de/",
+    evidence: "Die wieder online verfügbaren Karten sind ein konkret belegtes digitales Angebot. Für die Reichweite in sozialen Medien fehlen vergleichbare Zahlen.",
+    status: "partial",
+    reason: "Ein Schritt beim Online-Angebot ist sichtbar. Ob mehr Menschen über soziale Medien erreicht werden, bleibt offen.",
+    open: "Eine dokumentierte Übersicht der Ausbauschritte und vergleichbare Reichweiten- oder Aufrufzahlen für einen Ausgangszeitraum und einen späteren Zeitraum.",
+    relatedSources: [
+      ["Landeszentrale für politische Bildung M-V · Digitale Lehrerfortbildung", "https://www.lpb-mv.de/projekte/digitalelehrerfortbildung/"]
+    ]
+  }],
+  "MV26-20-037-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht das bestehende Programm. Bei der Sommertagung am 11. Juni 2026 in Greifswald tauschten sich mehr als 100 Menschen aus Projekten der Zivilgesellschaft, Verwaltung und weiteren Einrichtungen aus.",
+    sourceTitle: "Landesregierung M-V · Landesprogramm Demokratie und Toleranz",
+    url: "https://land-mv.de/seite/landesprogramm-demokratie-und-toleranz-gemeinsam-staerken",
+    evidence: "Der Veranstaltungsbericht dokumentiert einen Austausch zur Demokratiearbeit.",
+    status: "noEvidence",
+    reason: "Ein Verfahren, das die Beiträge aus der Zivilgesellschaft mit der zugesagten Programmüberarbeitung verknüpft, und eine neue Fassung waren nicht auffindbar.",
+    open: "Eine aktualisierte Programmfassung und Unterlagen, aus denen Beteiligte, Vorschläge und deren Einfluss auf das Programm hervorgehen.",
+    relatedSources: [
+      ["Europaportal M-V · Rückblick auf die Sommertagung des Landesprogramms 2026", "https://www.europa-mv.de/Service/veranstaltungsrueckblicke/Sommertagung-2026/"]
+    ]
+  }],
+  "MV26-20-045": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Ein dokumentiertes Schulprojekt zeigt, wie ein Klassenrat mit Unterstützung der Schulsozialarbeit und externer Partner eingeführt wurde.",
+    sourceTitle: "RAA-Regionalzentrum und Schweriner Jugendring · Praxisbeispiel zur Einführung des Klassenrats",
+    url: "https://www.demokratie-mv.de/post/klassenrat-selbst-gemacht-demokratie-und-gemeinschaft-leben",
+    evidence: "Ein Beispiel für die praktische Einführung liegt vor. Das CJD-Regionalzentrum bietet Schulen Unterstützung beim Klassenrat an.",
+    status: "partial",
+    reason: "Die Methode wird an einzelnen Schulen eingesetzt oder vermittelt. Die verbindliche Einführung für den gesamten vorgesehenen Schulbereich ist nicht belegt.",
+    open: "Eine wirksame landesweite Regelung und schulische Nachweise, dass Klassenräte im vorgesehenen Schulbereich tatsächlich und regelmäßig stattfinden.",
+    relatedSources: [
+      ["CJD-Regionalzentrum · Angebot für Schulen zum Klassenrat", "https://regionalzentrum-mv.cjd.de/de/regionalzentrum-vg"]
+    ]
+  }],
+  "MV26-20-049": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Bildungsministerium hat einen Modellversuch für die Klassen 5 und 6 mit einem Rahmenplan in Erprobungsfassung eingerichtet. Darin werden unter anderem Geschichte, Geografie und Sozialkunde verbunden.",
+    sourceTitle: "Landtag M-V · Antwort der Landesregierung zum Modellversuch Gesellschaftswissenschaften, Drucksache 8/4670",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/64057/8_4670_cornelsen_schulleitungsstudie#page=14",
+    evidence: "Die Einführung an Modellschulen ist belegt. Die Unterlagen beschreiben die Erprobung und den dafür vorgesehenen Stundenumfang.",
+    status: "partial",
+    reason: "Das Fach wird an einem Teil der Schulen erprobt. Eine verbindliche Einführung an allen im Vertrag gemeinten Schulen ist nicht belegt.",
+    open: "Ein verbindlicher Rahmenplan, entsprechend geänderte Stundentafeln und eine Übersicht zum tatsächlichen Start für beide Klassenstufen an den vorgesehenen Schulen.",
+    relatedSources: [
+      ["Universität Rostock · Arbeit zum Modellfach und zum Unterricht", "https://www.ipv.uni-rostock.de/en/lehrstuehle-und-personal/fachdidaktik-politische-bildung/arbeitsstelle-politische-bildung-und-demokratiepaedagogik/seite/4/"]
+    ]
+  }],
+  "MV26-20-050": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Konzept des Modellversuchs beschreibt Fortbildungsinhalte, Auswahl und Freistellung der beteiligten Lehrkräfte. Es sieht mindestens zwei freigestellte Lehrkräfte je Modellschule vor.",
+    sourceTitle: "Landtag M-V · Umsetzungsstrategie des Landesprogramms mit Fortbildungen für das Fach, Drucksache 7/5887",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/49925/landesprogramm_demokratie_und_toleranz_gemeinsam_staerken_strategie_der_landesregierung_zur_umsetzung_des_landesprogramms.pdf#page=57",
+    evidence: "Die Qualifizierung wurde für den Modellversuch organisatorisch vorgesehen. Das Konzept enthält Vorgaben für die Teilnahme.",
+    status: "active",
+    reason: "Ein fachbezogenes Fortbildungskonzept ist belegt. Für die verbindliche Einführung fehlen öffentlich dokumentierte Durchführungen und Teilnehmerzahlen.",
+    open: "Berichte des Instituts für Qualitätsentwicklung oder der Schulverwaltung mit durchgeführten Terminen, Inhalten und dokumentierten Teilnahmen der Lehrkräfte.",
+    relatedSources: [
+      ["Landtag M-V · Modellversuch in der fortgeschriebenen Maßnahmenübersicht, Drucksache 8/2658", "https://www.dokumentation.landtag-mv.de/parldok/dokument/58082/aktualisierung_der_strategie_und_des_massnahmenkataloges_zur_umsetzung_des_landesprogrammes_demokratie_und_toleranz_gemeinsam_staerken_ab_2023.pdf#page=78"]
+    ]
+  }],
+  "MV26-20-070": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Rostocker Gedenkstätte zeigt eine neu erarbeitete Interimsausstellung und bietet Gruppenführungen und Studientage an. In Schwerin dokumentiert das Bundesarchiv die bestehende Dauerausstellung am Demmlerplatz.",
+    sourceTitle: "Landeszentrale M-V · Ausstellung und Bildungsangebote der Gedenkstätte Rostock",
+    url: "https://www.lpb-mv.de/projekte/dug-rostock/",
+    evidence: "In Rostock sind eine überarbeitete Zwischenlösung und Vermittlungsangebote belegt. Die Schweriner Fundstelle dokumentiert die vorhandene Ausstellung.",
+    status: "partial",
+    reason: "Ein Teil der Ausstellungsarbeit in Rostock ist sichtbar. Die Eröffnung der modernisierten Ausstellungen im vorgesehenen Umfang an beiden Orten ist nicht nachgewiesen.",
+    open: "Eröffnungsmeldungen und Vermittlungskonzepte für die modernisierten Ausstellungen in Rostock und Schwerin, aus denen die Angebote für junge Menschen hervorgehen.",
+    relatedSources: [
+      ["Bundesarchiv · Dauerausstellung in Schwerin", "https://www.bundesarchiv.de/themen-entdecken/vor-ort-entdecken/ausstellungen/dauerausstellung-schwerin/"]
+    ]
+  }],
+  "MV26-20-077": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Der Fachverband ordnet die landesweiten beratenden Volksbefragungen als geplantes Instrument ein. Ein früherer Landtagsentwurf befasste sich bereits mit einer qualifizierten Volksbefragung.",
+    sourceTitle: "Mehr Demokratie M-V · Einordnung der geplanten beratenden Volksbefragungen",
+    url: "https://mevo.mehr-demokratie.de/presse/pms-einzelansicht/mehr-demokratie-zu-sondierungsergebnissen-in-mv-ja-zu-mehr-direkter-demokratie-nein-zu-volksbefragungen",
+    evidence: "Die politische Diskussion und ein älterer Vorschlag sind dokumentiert.",
+    status: "noEvidence",
+    reason: "Für das zugesagte Instrument fehlt ein aktueller, wirksamer Verfahrensrahmen. Eine tatsächlich durchgeführte und ausgewertete Befragung ist nicht belegt.",
+    open: "Ein wirksamer Rahmen mit Regeln zur Einleitung, Teilnahme und Auswertung sowie Unterlagen zur ersten durchgeführten Volksbefragung.",
+    relatedSources: [
+      ["Landtag M-V · Früherer Entwurf zur Volksbefragung, Drucksache 7/2575", "https://www.dokumentation.landtag-mv.de/parldok/dokument/41703/entwurf_eines_xx_ten1_gesetzes_zur_aenderung_der_verfassung_des_landes_mecklenburg_vorpommern.pdf#page=4"]
+    ]
+  }],
+  "MV26-20-086": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Kulturministerium organisierte am 2. Dezember mit Kultur Land MV in Ludwigslust eine offene Konferenz zur Digitalisierung in Kunst und Kultur. Das Wirtschaftsministerium dokumentiert zudem die Landesbranchenkonferenz der Kultur- und Kreativwirtschaft.",
+    sourceTitle: "Kulturministerium M-V · Öffentliche Landeskulturkonferenz zur Digitalisierung am 2. Dezember 2026",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/digitalisierung-eroeffnet-neue-perspektiven-fuer-kunst-und-kultur",
+    evidence: "Thema und Durchführung sind im Bildungs- und Kulturressort und im Wirtschaftsressort belegt. Der Abschlussbericht zur Branchenkonferenz dokumentiert den Austausch mit der Branche.",
+    status: "partial",
+    reason: "Für einzelne Ressorts liegen konkrete Beispiele vor. Die geprüften Kalender und Berichte decken noch nicht alle Ministerien ab.",
+    open: "Für jedes weitere Ministerium ein Veranstaltungsnachweis zu mindestens einem tatsächlich durchgeführten öffentlichen Fachdialog mit Datum und Thema.",
+    relatedSources: [
+      ["NDR · Bericht zur Landeskulturkonferenz am Veranstaltungstag", "https://www.ndr.de/radiomv/digitalisierung-in-der-kultur-thema-der-landeskulturkonferenz%2Caudio-3632680.html"],
+      ["Wirtschaftsministerium M-V · Abschluss der Landesbranchenkonferenz der Kultur- und Kreativwirtschaft", "https://land-mv.de/aktuelles/presse/pressemitteilung/landesbranchenkonferenz-kultur-und-kreativwirtschaft"]
+    ]
+  }],
+  "MV26-20-087": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Staatskanzlei kündigte ein offenes Bürgerforum in Süderholz an. Das Projekt Bürgerräte für MV unterstützt Kommunen und das Land bei losbasierten Beteiligungsformaten.",
+    sourceTitle: "Staatskanzlei M-V · Öffentliches Bürgerforum in Süderholz",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/landesregierung-setzt-auf-buergerdialog-erstes-buergerforum",
+    evidence: "Es gibt öffentliche Bürgerdialoge und Beratungsangebote für Losverfahren. Ein eingesetzter Rat bei der Ministerpräsidentin ist in diesen Quellen nicht dokumentiert.",
+    status: "noEvidence",
+    reason: "Für den zugesagten jährlich ausgelosten Bürgerrat fehlen ein Einsetzungsnachweis und ein dokumentiertes Losverfahren.",
+    open: "Einsetzungsbeschluss oder veröffentlichte Regeln, anschließend für jedes Jahr Unterlagen zum Losverfahren, Beratungen und Empfehlungen.",
+    relatedSources: [
+      ["Bürgerräte für MV · Unterstützung für losbasierte Beteiligung", "https://buergerraete-mv.de/"]
+    ]
+  }],
+  "MV26-21-N001": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Finanzplanung enthält Schätzungen für die Jahre ab 2028. Der beschlossene Doppelhaushalt betrifft 2026 und 2027.",
+    sourceTitle: "Finanzministerium M-V · Mittelfristige Finanzplanung 2025–2030, Drucksache 8/5198",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5198.pdf#page=46",
+    evidence: "Die Planung beschreibt den erwarteten Finanzbedarf. Für das erste zugesagte Haushaltsjahr 2028 liegt damit noch kein Vollzugsnachweis vor.",
+    status: "noEvidence",
+    reason: "Die Zusage beginnt 2028. Zum Prüfdatum lässt sich noch nicht belegen, wie die jährliche Lücke tatsächlich gedeckt wird.",
+    open: "Für jedes Jahr ab 2028 der beschlossene Haushalt und später seine Abrechnung. Dabei sind dauerhafte Mehreinnahmen oder Einsparungen und eine Deckung durch neue Kredite getrennt auszuweisen.",
+    relatedSources: [
+      ["Finanzministerium M-V · Haushaltsplan 2026/27", "https://land-mv.de/seite/haushaltsplan-20262027"]
+    ]
+  }],
+  "MV26-21-005": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Land hat im Haushaltsgesetz 2026/27 ein Verfahren für die zentrale Nachbesetzung verankert. Es nennt bestätigte Modernisierungs- und Optimierungskonzepte als Grundlage.",
+    sourceTitle: "Finanzministerium M-V · Haushaltsgesetz 2026/27, § 8a zum zentralen Nachbesetzungsverfahren",
+    url: "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=19",
+    evidence: "Die gesetzliche Regelung konkretisiert eine Maßnahme zur Steuerung von Personal und Verwaltungsmodernisierung. Eine Bund-Länder-Vereinbarung vom Juni 2026 sieht weitere Schritte beim Bürokratieabbau vor.",
+    status: "active",
+    reason: "Einzelmaßnahmen sind belegt. Ein gemeinsames Landesprogramm, das Haushaltskonsolidierung und Modernisierung mit Zuständigkeiten und Fristen verbindet, ist noch nicht nachgewiesen.",
+    open: "Ein beschlossenes Programm mit Maßnahmen, verantwortlichen Stellen, Zeitplan und erwarteten Haushaltswirkungen.",
+    relatedSources: [
+      ["Bundesdigitalministerium · Vereinbarung zur Verwaltungsdigitalisierung und Entbürokratisierung", "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/bmds-und-mecklenburg-vorpommern-beschleunigen-verwaltungsdigitalisierung-gemeinsam"]
+    ]
+  }],
+  "MV26-21-014": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Kommunale Studieninstitut bietet eine modulare Fortbildungsreihe für Führungskräfte an.",
+    sourceTitle: "Kommunales Studieninstitut M-V · Fortbildungsreihe für Führungskräfte 2026",
+    url: "https://www.studieninstitut-mv.de/seminare/index.php?action=details&kat=h110&mod=suche&seminar=0426H110",
+    evidence: "Die Angebote dokumentieren Weiterbildung in Führung. Eine durchgeführte, gezielt auf Fehlerkultur ausgerichtete Fortbildung mit dokumentierter Teilnahme ist damit nicht belegt.",
+    status: "noEvidence",
+    reason: "Für das zugesagte Programm fehlt ein Nachweis, dass Führungskräfte darin den konstruktiven Umgang mit Fehlern und das Lernen daraus trainieren.",
+    open: "Ein veröffentlichtes Programm mit einschlägigen Lerninhalten und Nachweise über durchgeführte Termine und Teilnahmen.",
+  }],
+  "MV26-21-018": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Haushaltsgesetz 2026/27 regelt die zentrale Steuerung bestimmter Nachbesetzungen. Es verknüpft die Stellen unter anderem mit bestätigten Modernisierungs- und Optimierungskonzepten der Ressorts.",
+    sourceTitle: "Finanzministerium M-V · Haushaltsgesetz 2026/27, § 8a zum zentralen Nachbesetzungsverfahren",
+    url: "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=19",
+    evidence: "Es gibt ein Verfahren zur Kontrolle von Nachbesetzungen und veröffentlichte Stellenpläne als Ausgangsmaterial.",
+    status: "active",
+    reason: "Ein Instrument zur Personalsteuerung ist belegt. Wie viele Stellen seit dem Ausgangsstand netto entfallen sind, ist nach der Abgrenzung des Vertrags noch nicht ausgewiesen.",
+    open: "Ein veröffentlichter Ausgangsbestand und gleich abgegrenzte Folge-Stellenpläne ohne Polizei und Schule. Der Endvergleich für 2031 muss mindestens 1.000 Stellen weniger zeigen.",
+    relatedSources: [
+      ["Finanzministerium M-V · Haushaltsplan und Einzelpläne 2026/27", "https://land-mv.de/seite/haushaltsplan-20262027"]
+    ]
+  }],
+  "MV26-21-019": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Beamtenstatusgesetz erlaubt Verbeamtungen für hoheitsrechtliche Aufgaben und bestimmte Aufgaben zur Sicherung des Staates oder des öffentlichen Lebens. Der Vertrag sieht für das Land eine engere Praxis vor.",
+    sourceTitle: "Bundesrecht · § 3 Beamtenstatusgesetz zur Zulässigkeit eines Beamtenverhältnisses",
+    url: "https://www.gesetze-im-internet.de/beamtstg/__3.html",
+    evidence: "Die bundesrechtlichen Voraussetzungen sind festgelegt. Sie belegen keine neue, ressortübergreifende Eingrenzung im Land.",
+    status: "noEvidence",
+    reason: "Die zugesagte wirksame Beschränkung neuer Verbeamtungen und die landesweite Anwendung sind bislang nicht öffentlich nachgewiesen.",
+    open: "Eine wirksame Landesregelung mit erfassten Aufgaben und eine nach Tätigkeitsbereichen aufgeschlüsselte Übersicht neuer Verbeamtungen in allen Landesressorts.",
+  }],
+  "MV26-21-021": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Gewerkschaft der Polizei berichtet über laufende Gespräche mit dem Finanzministerium zur amtsangemessenen Alimentation. Das Land hat 2026 außerdem ein Besoldungs- und Versorgungsanpassungsgesetz verkündet.",
+    sourceTitle: "Gewerkschaft der Polizei M-V · Austausch mit dem Finanzministerium zur amtsangemessenen Alimentation",
+    url: "https://www.gdp.de/mv/de/stories/2026/11/23112026-amtsangemessene-alimentation-und-41-stunden-woche-wir-bleiben-im-gespraech",
+    evidence: "Der Gewerkschaftsdialog und eine Besoldungsanpassung sind belegt. Die Gewerkschaft beschreibt die Anpassung und die Reaktion auf die verfassungsrechtlichen Vorgaben als getrennte Arbeitsschritte.",
+    status: "active",
+    reason: "Für die Zusage ist ein erster Dialogschritt belegt. Eine Dokumentation der Gespräche mit dem Landesrechnungshof und die darauf bezogene Neuregelung fehlen im Nachweis.",
+    open: "Dokumentierte Gespräche mit Gewerkschaften und Landesrechnungshof sowie eine wirksame Besoldungsregelung mit nachvollziehbarer Begründung zu den Vorgaben des Bundesverfassungsgerichts.",
+    relatedSources: [
+      ["Gesetz- und Verordnungsblatt M-V · Besoldungs- und Versorgungsanpassungsgesetz 2026/27/28", "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=2"]
+    ]
+  }],
+  "MV26-21-022": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Arbeitszeitverordnung nennt im Regelfall 40 Wochenstunden. Die Gewerkschaft der Polizei dokumentiert den Austausch und ihre Einwände gegen die im Koalitionsvertrag vorgesehene Erhöhung.",
+    sourceTitle: "Arbeitszeitverordnung M-V · § 3 zur regelmäßigen Wochenarbeitszeit",
+    url: "https://www.landesrecht.online/MV/AZVO/3",
+    evidence: "Die Rechtslage mit 40 Stunden ist belegt. Die Änderung auf 41 Stunden steht zur Beratung.",
+    status: "active",
+    reason: "Der Austausch über die Erhöhung läuft. Eine verkündete und in Kraft getretene Regelung mit grundsätzlich 41 Stunden ist nicht belegt.",
+    open: "Eine Änderung der Arbeitszeitregelung mit 41 Stunden als Regelfall und einem Datum des Inkrafttretens.",
+    relatedSources: [
+      ["Gewerkschaft der Polizei M-V · Stellungnahme zur geplanten 41-Stunden-Woche", "https://www.gdp.de/mv/de/stories/2026/11/23112026-amtsangemessene-alimentation-und-41-stunden-woche-wir-bleiben-im-gespraech"]
+    ]
+  }],
+  "MV26-21-023": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Landesbeamtengesetz regelt Teilzeit allgemein. Im geltenden Arbeitszeitrahmen sind 40 Stunden weiterhin der Regelfall.",
+    sourceTitle: "Landesbeamtengesetz M-V · § 63 zu den allgemeinen Teilzeitregeln",
+    url: "https://www.haufe.de/id/norm/landesbeamtengesetz-mecklenburg-vorpommern-63-teilzeitbeschaeftigung-allgemeine-bestimmungen-43-beamtstg-HI2274873_p63.html",
+    evidence: "Eine Rechtsgrundlage für Teilzeit besteht. Vollzugsunterlagen zur besonderen 40-Stunden-Option nach Anhebung der Regelarbeitszeit lagen bei der Prüfung nicht vor.",
+    status: "noEvidence",
+    reason: "Ob 40-Stunden-Anträge nach Einführung einer 41-Stunden-Woche wie zugesagt genehmigt werden, lässt sich anhand der bisherigen Regelung nicht bewerten.",
+    open: "Eine landesweite Verfahrensregel und anonymisierte Zahlen zu 40-Stunden-Anträgen und Genehmigungen nach Einführung der neuen Regelarbeitszeit.",
+    relatedSources: [
+      ["Arbeitszeitverordnung M-V · Bisherige Regelarbeitszeit", "https://www.landesrecht.online/MV/AZVO/3"]
+    ]
+  }],
+  "MV26-21-033": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Steuerverwaltung hat im November 2026 einen KI-Chatbot gestartet. Die Rahmenstrategie des Landes sieht den Einsatz von KI in Verwaltungsprozessen vor.",
+    sourceTitle: "Landesregierung M-V · KI-Chatbot MAXi in der Steuerverwaltung",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/finanzaemter-mecklenburg-vorpommerns-starten-mit-ki-chatbot-maxi",
+    evidence: "Verwaltungsprojekte zum Einsatz von KI sind belegt. Die Quellen dokumentieren keine eingesetzte, fachübergreifende Regierungskommission.",
+    status: "noEvidence",
+    reason: "Für die zugesagte Kommission sind Einsetzung, breite Beteiligung und Empfehlungen nicht belegt.",
+    open: "Einsetzungsbeschluss mit Auftrag und Zusammensetzung, eine Dokumentation der gesellschaftlichen Beteiligung und veröffentlichte Empfehlungen für das Land.",
+    relatedSources: [
+      ["Landesregierung M-V · Rahmenstrategie zu Automatisierung und KI", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=22"]
+    ]
+  }],
+  "MV26-21-040": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Rahmenstrategie nennt datenbasierte Entscheidungen als Ziel. Mecklenburg-Vorpommern und Schleswig-Holstein haben zudem eine Zusammenarbeit für eine sichere und datenbasierte Verwaltung vereinbart.",
+    sourceTitle: "Landesregierung M-V · Rahmenstrategie Digitalisierung und IT zu datenbasierten Entscheidungen",
+    url: "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=14",
+    evidence: "Die Quellen belegen einen strategischen Rahmen und ressortübergreifende Vorarbeiten zum Umgang mit Daten.",
+    status: "active",
+    reason: "Vorarbeiten sind belegt. Eine beschlossene Landesdatenstrategie mit einem Verfahren zur Wirkungsmessung und Anwendungen bei der Mittelvergabe fehlt im Nachweis.",
+    open: "Eine verabschiedete Datenstrategie mit Datengrundlagen, Zuständigkeiten und Verfahren zur Wirkungsmessung. Konkrete Finanzierungsentscheidungen müssen zeigen, wie die Daten dabei genutzt werden.",
+    relatedSources: [
+      ["Landesregierungen M-V und Schleswig-Holstein · Vereinbarung zur datenbasierten Verwaltung", "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2025/cds/251021_cds_mv-sh?nn=d8b75672-3360-45cf-8932-d30f610554b7"]
+    ]
+  }],
+  "MV26-21-050": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Der Staatsvertrag von Bund und Ländern schafft einen gemeinsamen Rahmen zum Austausch von Nachweisen aus Registern. Das Land arbeitet mit dem Bund an der Digitalisierung von Verwaltungsverfahren.",
+    sourceTitle: "Bundesrecht · Staatsvertrag über das Nationale Once-Only-Technical-System",
+    url: "https://www.gesetze-im-internet.de/nootsstvtr/BJNR1450B0025.html",
+    evidence: "Rechtliche und technische Grundlagen für den Austausch zwischen Registern werden auf mehreren Ebenen aufgebaut.",
+    status: "active",
+    reason: "Ein gemeinsamer Rahmen ist vorhanden. Ein in Kraft getretenes Landesdigitalisierungsgesetz mit der zugesagten landesrechtlichen Regelung war in den geprüften Verkündungen nicht auffindbar.",
+    open: "Das verkündete Landesdigitalisierungsgesetz mit einer wirksamen Grundlage für den Datenaustausch und eine Übersicht, welche Landesverfahren Nachweise bereits abrufen.",
+    relatedSources: [
+      ["Bundesdigitalministerium · Vereinbarung mit Mecklenburg-Vorpommern", "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/bmds-und-mecklenburg-vorpommern-beschleunigen-verwaltungsdigitalisierung-gemeinsam"]
+    ]
+  }],
+  "MV26-21-053": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Der Bund bereitet die staatliche digitale Brieftasche d-you für Anfang 2027 vor. Unter dem Vorsitz Mecklenburg-Vorpommerns hat der IT-Planungsrat die Anbindung der Wallet an öffentliche Verwaltungsverfahren vorbereitet.",
+    sourceTitle: "Bundesdigitalministerium · Staatliche EUDI-Wallet und Einführung ab Anfang 2027",
+    url: "https://bmds.bund.de/themen/digitaler-staat/digitale-identitaeten/eudi-wallet",
+    evidence: "Die Bundeslösung, der geplante Start und die föderale Vorbereitung des Einsatzes für Behördengänge sind dokumentiert.",
+    status: "active",
+    reason: "Die technische Grundlage wird vorbereitet. Eine bereits nutzbare Identifikation und Freigabe von Daten in einem Verfahren des Landes war noch nicht nachweisbar.",
+    open: "Ein freigeschalteter Verwaltungsdienst in Mecklenburg-Vorpommern und ein dokumentierter Test, in dem Identifikation und Datenfreigabe mit der Wallet funktionieren.",
+    relatedSources: [
+      ["IT-Planungsrat · Jahresbericht zum Vorsitz Mecklenburg-Vorpommerns und zur Vorbereitung der EUDI-Wallet", "https://www.it-planungsrat.de/fileadmin/it-planungsrat/der-it-planungsrat/IT-PLR_Jahresbericht_2025-26_barrierefrei.pdf#page=14"]
+    ]
+  }],
+  "MV26-21-055": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Rahmenstrategie sieht gemeinsame Architekturvorgaben und eine daran ausgerichtete IT-Beschaffung vor. Das Land betreibt eine eigene Nextcloud-Plattform zur Zusammenarbeit.",
+    sourceTitle: "Landesregierung M-V · Rahmenstrategie zu IT-Architektur und Beschaffung",
+    url: "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=25",
+    evidence: "Es liegen Leitlinien vor, und ein quelloffener Baustein wird bereits praktisch genutzt.",
+    status: "partial",
+    reason: "Ein Teil des Ziels ist belegt. Eine abgestimmte Gesamtarchitektur mit gemeinsamen Schnittstellen und überprüfbaren Anforderungen an Ausfallsicherheit und digitale Eigenständigkeit ist noch nicht nachgewiesen.",
+    open: "Eine veröffentlichte Architektur mit Bausteinen, Schnittstellen und Anforderungen sowie Beispiele eingeführter Anwendungen, die diese Vorgaben nachweisbar nutzen.",
+    relatedSources: [
+      ["EU-Kommission · Betrieb einer eigenen Nextcloud-Plattform des Landes", "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/mecklenburg-vorpommern-transitions-open-source"]
+    ]
+  }],
+  "MV26-21-056": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Im September 2026 hat das Land Vereinbarungen zur Entwicklung einer gemeinsamen hybriden Cloud und eines digitalen Schul-Arbeitsplatzes auf Basis von openDesk unterzeichnet. Mit Nextcloud ist ein quelloffener Dienst bereits in Betrieb.",
+    sourceTitle: "Finanzministerium M-V · Vereinbarungen zur MV-Cloud und zu openDesk",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/mecklenburg-vorpommern-und-schwarz-digits-treiben-digitale",
+    evidence: "Der Aufbau ist vertraglich vorbereitet. Ein Teil der offenen IT-Infrastruktur ist praktisch nutzbar.",
+    status: "active",
+    reason: "Der Aufbau der gemeinsamen Cloud ist konkret vorbereitet. Für die MV-Plattform fehlt eine Übersicht über überführte Fachverfahren und ihre Nutzung durch Kommunen.",
+    open: "Ein Betriebsnachweis der gemeinsamen MV-Cloud auf Open-Source-Basis und eine laufende Übersicht migrierter Fachverfahren mit Nachweisen der Nutzung durch Kommunen.",
+    relatedSources: [
+      ["DVZ M-V · Open-Source-Arbeitsumgebung mit Nextcloud und openDesk", "https://www.dvz-mv.de/news/souveraenitaet-beginnt-am-arbeitsplatz"]
+    ]
+  }],
+  "MV26-21-057": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Rahmenstrategie sieht vor, Beschaffungen an Architekturvorgaben auszurichten und die Nachfrage der Verwaltung stärker zu bündeln.",
+    sourceTitle: "Landesregierung M-V · Rahmenstrategie zur IT-Beschaffung",
+    url: "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=25",
+    evidence: "Das Land hat Leitlinien für die Beschaffung veröffentlicht. Die geprüften Fundstellen weisen kein umfassendes Zustimmungsrecht des Digitalisierungsressorts aus.",
+    status: "noEvidence",
+    reason: "Die Leitlinien belegen noch keine verbindliche Zustimmungspflicht für alle IT-Beschaffungen und -Ausschreibungen des Landes.",
+    open: "Eine verbindliche Regelung mit Geltungsbereich für Beschaffungen und Ausschreibungen sowie veröffentlichte Verfahrensunterlagen zum Einholen der Zustimmung.",
+  }],
+  "MV26-21-058": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Mitglieder des kommunalen Zweckverbands eGo-MV stimmten im September 2026 dem Beitritt des Landes zu. Das kooperative E-Government organisiert bereits gemeinsame Aufgaben von Land und Kommunen.",
+    sourceTitle: "Städte- und Gemeindetag M-V · Strategie EinMV und Beitritt des Landes zu eGo-MV",
+    url: "https://www.stgt-mv.de/Themen/Digitalisierung/",
+    evidence: "Der gemeinsame institutionelle Rahmen wird ausgebaut. Die DVZ tritt weiterhin als IT-Dienstleister des Landes auf.",
+    status: "active",
+    reason: "Der Schritt in eine gemeinsame Organisationsstruktur ist belegt. Eine Zusammenführung der IT-Dienstleister mit neu zugewiesenen Zuständigkeiten und gemeinsam erbrachten Leistungen ist noch nicht dokumentiert.",
+    open: "Eine wirksame Organisationsregelung für die beteiligten IT-Dienstleister mit gemeinsamem Leistungskatalog und Nachweisen der tatsächlichen Leistungserbringung.",
+    relatedSources: [
+      ["Landesregierung M-V · Kooperatives E-Government", "https://www.mecklenburg-vorpommern.de/seite/kooperatives-e-government"],
+      ["DVZ M-V · Bestehender Landes-IT-Dienstleister", "https://www.dvz-mv.de/"]
+    ]
+  }],
+  "MV26-21-065": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das Land betreibt mit GeoPortal.MV eine gemeinsame Geodateninfrastruktur. Seine Rahmenstrategie sieht den weiteren Ausbau der Informationssicherheit in Landes- und Kommunalverwaltung vor.",
+    sourceTitle: "Landesregierung M-V · Rahmenstrategie zu gemeinsamen Daten und Informationssicherheit",
+    url: "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=26",
+    evidence: "Eine gemeinsame Plattform ist im Einsatz. Das Land hat Ziele für die Sicherung der Verwaltung auf beiden Ebenen veröffentlicht.",
+    status: "partial",
+    reason: "Bestehende Plattformfunktionen sind belegt. Neue gemeinsam genutzte Funktionen und ein durchgängig angewandtes, ebenenübergreifendes Sicherheitsmanagement sind noch nicht nachgewiesen.",
+    open: "Eine Übersicht neuer gemeinsamer Funktionen sowie ein Nachweis, dass Land und Kommunen definierte Sicherheitszuständigkeiten und abgestimmte Abläufe tatsächlich anwenden.",
+    relatedSources: [
+      ["Geodateninfrastruktur M-V · Zentrale Geodatenplattform", "https://www.geoportal-mv.de/portal/Das_Portal"]
+    ]
+  }],
+  "MV26-21-075": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Der Landeshaushalt ermöglicht unter Voraussetzungen bis zu sechs zusätzliche Stellen für einheitliche Steuerung, Datenauswertung und die Entwicklung von IT-Fachverfahren insbesondere in der Eingliederungshilfe. Wohngeld kann bereits online beantragt werden.",
+    sourceTitle: "Finanzministerium M-V · Haushaltsgesetz 2026/27, § 8 Absatz 24 zur Eingliederungshilfe",
+    url: "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=19",
+    evidence: "Ein konkreter rechtlicher Vorbereitungsschritt für IT-Fachverfahren in der Eingliederungshilfe ist belegt. Der Onlinezugang für Wohngeld betrifft die Antragstellung.",
+    status: "active",
+    reason: "Die Vorbereitung ist im Haushalt verankert. Eine im vorgesehenen Sozialbereich durchgängig eingesetzte Plattform mit einheitlichen Bearbeitungsstandards und Planungsdaten ist noch nicht nachgewiesen.",
+    open: "Wirksame landesrechtliche Grundlagen, in Betrieb genommene Plattformen im vorgesehenen Sozialbereich und Nachweise über gemeinsame Bearbeitungsstandards und nutzbare Planungsdaten.",
+    relatedSources: [
+      ["Landesregierung M-V · Wohngeld und Online-Antrag", "https://land-mv.de/seite/wohngeld"],
+      ["Bundesarbeitsministerium · Roadmap zur Digitalisierung der Sozialverwaltung", "https://www.bmas.de/DE/Soziales/Modernisierung-des-Sozialstaats/Digitalisierung-und-Modernisierung-der-Verwaltung/Digitalisierung-der-Sozialverwaltung/digitalisierung-der-sozialverwaltung-roadmap-und-naechste-schritte.html"]
+    ]
+  }],
+  "MV26-21-076": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Landesinformationen verweisen beim Wohngeld auf die örtlich zuständige Stelle. Beim Unterhaltsvorschuss verweist die Familieninfo des Landes auf die zuständige Unterhaltsvorschussstelle.",
+    sourceTitle: "Landesregierung M-V · Zuständige Stellen für Wohngeld",
+    url: "https://land-mv.de/seite/wohngeld",
+    evidence: "Die bisherigen Anlaufstellen sind veröffentlicht. Ein gemeinsamer Zuständigkeitswechsel für diese Leistungen und die Eingliederungshilfe zum Landesamt ist in den geprüften Unterlagen nicht belegt.",
+    status: "noEvidence",
+    reason: "Für die Bündelung aller drei Leistungen beim Landesamt für Gesundheit und Soziales fehlt ein wirksamer Übertragungsnachweis.",
+    open: "Rechts- oder Organisationsakte zur Übertragung aller drei Leistungen, ein Nachweis der Bearbeitung durch das Landesamt und veröffentlichte Beratungsstellen vor Ort.",
+    relatedSources: [
+      ["Familieninfo M-V · Beantragung von Unterhaltsvorschuss", "https://www.familieninfo-mv.de/familienleistungenmv/unterhaltsvorschuss/"],
+      ["Landesamt für Gesundheit und Soziales · Bestehende Aufgaben in der Abteilung Soziales", "https://www.lagus.mv-regierung.de/Soziales/Versorgungsamt/"]
+    ]
+  }],
+  "MV26-21-080-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Geschäftsstelle veröffentlicht die bestehenden Landesverordnungen und Geschäftsordnungen der Schiedsstellen. Grundlage ist unter anderem die Landesverordnung von 2021.",
+    sourceTitle: "Landesamt für Gesundheit und Soziales · Geschäftsstelle und geltende Schiedsstellenregeln",
+    url: "https://www.lagus.mv-regierung.de/Service/Schiedsstellen/",
+    evidence: "Der bisherige Verfahrensrahmen und die zuständige Geschäftsstelle sind dokumentiert.",
+    status: "noEvidence",
+    reason: "Eine wirksame Änderung des Verfahrens zur zugesagten Reform und die Umstellung des Betriebs sind in den geprüften Unterlagen nicht belegt.",
+    open: "Verkündete neue Verfahrensregeln, aus denen die konkreten Änderungen hervorgehen, und öffentliche Hinweise der Schiedsstellen zur Anwendung des neuen Ablaufs.",
+    relatedSources: [
+      ["Gesetz- und Verordnungsblatt M-V · Schiedsstellenlandesverordnungen von 2021", "https://www.lagus.mv-regierung.de/serviceassistent/download?id=1637988#page=1"]
+    ]
+  }],
+  "MV26-21-091": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Finanzministerin hat Gespräche mit der NORD/LB angekündigt und einen ersten Gesetzentwurf bis Juni 2027 in Aussicht gestellt. Das LFI beschreibt sich weiterhin als unselbstständigen Geschäftsbereich der NORD/LB.",
+    sourceTitle: "NDR · Auskunft der Finanzministerin zum geplanten Förderbank-Gesetzentwurf",
+    url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/neue-foerderbank-in-mv-mehr-wunsch-als-wirklichkeit,mvlandtag-138.html",
+    evidence: "Das Finanzministerium ist laut seiner Auskunft federführend. Es gibt einen benannten nächsten Gesetzgebungsschritt.",
+    status: "active",
+    reason: "Die Vorbereitung hat eine benannte Zuständigkeit und einen Zeitplan für den Entwurf. Errichtung, Überführung, Lizenz und Betrieb sind noch offen.",
+    open: "Ein wirksamer Errichtungsakt für die Anstalt des öffentlichen Rechts, dokumentierte Überführung des LFI, die eigene Banklizenz und der Betriebsstart.",
+    relatedSources: [
+      ["Landesförderinstitut M-V · Heutige Rechtsstellung", "https://www.lfi-mv.de/ueber-uns/"]
+    ]
+  }],
+  "MV26-21-092": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Land bietet über die bisherige Förderstruktur bereits zinsfreie Wohnungsbaudarlehen an. Für Kommunen ist daneben der kommunale Aufbaufonds dokumentiert.",
+    sourceTitle: "Landesregierung M-V · Bestehende Darlehen in der Wohnraumförderung",
+    url: "https://www.land-mv.de/seite/wohnraumfoerderung",
+    evidence: "Förderdarlehen und Förderkonditionen sind in der bestehenden Struktur verfügbar. Die vorgesehenen Produkte der künftigen Förderbank sind noch nicht veröffentlicht.",
+    status: "noEvidence",
+    reason: "Für die Zusage zählen die Darlehen der neuen Förderbank und ihre tatsächliche Vergabe an die drei Zielgruppen. Solche Produkte und Vergaben fehlen im Nachweis.",
+    open: "Veröffentlichte Darlehensprodukte mit Konditionen für Bürgerinnen und Bürger, Unternehmen und Kommunen sowie Vergabedaten der neuen Förderbank.",
+    relatedSources: [
+      ["Landesregierung M-V · Kommunaler Aufbaufonds und Zinshilfen", "https://land-mv.de/seite/kommunale-investitionsfoerderung"],
+      ["Landesförderinstitut M-V · Heutige Rechtsstellung", "https://www.lfi-mv.de/ueber-uns/"]
+    ]
+  }],
+  "MV26-21-093": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Das LFI bietet einen zentralen Förderfinder und ein Antragsportal. Für fachliche Fragen verweist das Portal auf die zuständigen Personen des jeweiligen Programms.",
+    sourceTitle: "Landesförderinstitut M-V · Förderportal und Ansprechpersonen",
+    url: "https://www.lfi-mv.de/faq-foerderportal/",
+    evidence: "Es gibt einen gemeinsamen Einstieg zur Orientierung sowie Beratung innerhalb der bestehenden Förderstruktur.",
+    status: "active",
+    reason: "Ein zentraler Zugang ist vorhanden. Eine einheitliche Beratung der neuen Förderbank für alle drei Gruppen mit nachgewiesenen Beratungsvorgängen ist noch offen.",
+    open: "Eine erreichbare zentrale Beratungsstelle der neuen Förderbank für Privatpersonen, Unternehmen und Kommunen sowie zusammengefasste Nutzungszahlen.",
+    relatedSources: [
+      ["Landesförderinstitut M-V · Förderfinder", "https://www.lfi-mv.de/foerderfinder"]
+    ]
+  }],
+  "MV26-21-094": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das LFI bearbeitet bereits Förderungen in mehreren Bereichen. Sein Förderfinder zeigt, welche Angebote es derzeit vermittelt oder abwickelt.",
+    sourceTitle: "Landesförderinstitut M-V · Bestehende Programme und Bewilligungsstruktur",
+    url: "https://www.lfi-mv.de/ueber-uns/",
+    evidence: "Die bestehende Bündelung beim LFI ist dokumentiert. Eine Übertragung weiterer Programme aus den 28 Bewilligungsstellen auf die neue Förderbank ist nicht belegt.",
+    status: "noEvidence",
+    reason: "Die Gründungsplanung weist noch keine übergegangenen Zuständigkeiten und keine zentrale Bearbeitung durch die neue Bank nach.",
+    open: "Ein Verzeichnis der übertragenen Programme mit bisheriger Bewilligungsstelle, Datum des Übergangs und Nachweis der Bearbeitung durch die Förderbank.",
+    relatedSources: [
+      ["Landesförderinstitut M-V · Aktueller Förderfinder", "https://www.lfi-mv.de/foerderfinder"],
+      ["NDR · Stand der Förderbankplanung", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/neue-foerderbank-in-mv-mehr-wunsch-als-wirklichkeit,mvlandtag-138.html"]
+    ]
+  }],
+  "MV26-21-095": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Der Förderfinder bündelt Förderangebote nach Themen und Zielgruppen. Der Koalitionsvertrag nennt rund 300 Programme als Ausgangsgröße.",
+    sourceTitle: "Landesförderinstitut M-V · Förderfinder als Übersicht der vorhandenen Angebote",
+    url: "https://www.lfi-mv.de/foerderfinder",
+    evidence: "Der Katalog bietet eine Orientierung. Eine landesweite Zählung mit höchstens 200 eigenständigen Programmen geht daraus nicht hervor.",
+    status: "noEvidence",
+    reason: "Eine nach denselben Kriterien ausgezählte Ausgangs- und Folgeliste mit nachweisbarer Verringerung war nicht auffindbar.",
+    open: "Die vollständige Landesinventur mit eindeutiger Definition eines Programms, dokumentiertem Ausgangsbestand und höchstens 200 Programmen im vergleichbaren Folgebestand.",
+    relatedSources: [
+      ["Koalitionsvertrag · Ausgangsgröße und Zielwert", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=155"]
+    ]
+  }],
+  "MV26-21-096": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Anträge können für freigeschaltete Programme elektronisch gestellt und ihr Stand kann online eingesehen werden.",
+    sourceTitle: "Landesförderinstitut M-V · Digitaler Antrag und Bearbeitungsstand im Förderportal",
+    url: "https://www.lfi-mv.de/faq-foerderportal/",
+    evidence: "Das Portal belegt digitale Bearbeitungsschritte. Es veröffentlicht keinen Vergleich der dafür benötigten Arbeitsstunden oder Stellenanteile.",
+    status: "noEvidence",
+    reason: "Aus der Digitalisierung allein lässt sich keine Halbierung des Personalaufwands ableiten. Vergleichbare Aufwandserhebungen fehlen.",
+    open: "Erhobener Ausgangsaufwand und Folgeaufwand für denselben Förderprozess und einen vergleichbaren Programmumfang. Die Messung muss eine Abnahme um mindestens 50 Prozent zeigen.",
+  }],
+  "MV26-21-100": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Der Bericht dokumentiert Anträge und Ergebnisse von Erprobungen zwischen März 2023 und April 2026. Als Beispiel nennt er die mehrfache Erprobung kürzerer Wahlzeiten. Das Gesetz ist weiterhin bis Ende 2028 befristet.",
+    sourceTitle: "Landtag M-V · Achter Bericht zum Kommunalen Standarderprobungsgesetz, Drucksache 8/6894",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72307#page=8",
+    evidence: "Die Nutzung ist durch einen amtlichen Bericht belegt. Ein Landesleitfaden erklärt Kommunen das Verfahren.",
+    status: "partial",
+    reason: "Die Erprobungspraxis ist dokumentiert. Für die vollständige Zusage fehlen die Entfristung und der Nachweis, dass das Instrument über den bisherigen Stand hinaus eingesetzt wird.",
+    open: "Eine wirksame Aufhebung der Befristung sowie aktuelle Berichte, die zusätzliche Erprobungen und ihre Ergebnisse gegenüber dem bisherigen Stand belegen.",
+    relatedSources: [
+      ["Landesregierung M-V · Leitfaden für Kommunen", "https://www.mecklenburg-vorpommern.de/seite/leitfaden-fuer-kommunen"]
+    ]
+  }],
+  "MV26-21-102": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Bund und Land vereinbarten im Juni 2026 eine engere Zusammenarbeit bei der digitalen Rechtsetzung und beim Bürokratieabbau. Der Landtag dokumentiert, dass im Kabinett bereits ein Bürokratiecheck durchgeführt wird.",
+    sourceTitle: "Bundesdigitalministerium · Digitaler Gesetzgebungskreislauf und Bürokratiecheck in M-V",
+    url: "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/bmds-und-mecklenburg-vorpommern-beschleunigen-verwaltungsdigitalisierung-gemeinsam",
+    evidence: "Der bisherige Check wird genutzt. Die Vereinbarung benennt digitale Rechtsetzung und den bestehenden Check als Ansatzpunkte.",
+    status: "active",
+    reason: "Die digitale Weiterentwicklung ist vorbereitet. Der Einsatz einer weiterentwickelten digitalen Fassung im verbindlichen Kabinettsverfahren ist noch nicht öffentlich belegt.",
+    open: "Ein verfügbares digitales Prüfverfahren für Gesetze und Verordnungen sowie Verfahrensunterlagen oder dokumentierte Fälle, in denen das Kabinett es angewandt hat.",
+    relatedSources: [
+      ["Landtag M-V · Plenarprotokoll zum bestehenden Bürokratiecheck", "https://www.dokumentation.landtag-mv.de/parldok/dokument/64934/8_109_plenarprotokoll_8_109.pdf#page=53"]
+    ]
+  }],
+  "MV26-21-109": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Der Bund hat den Bau der 2024 fertiggestellten Anbindungsleitung zum LNG-Terminal Mukran mit einer Finanzgarantie abgesichert. Hafen und Land haben außerdem einen Ausbau für schwere Offshore-Windkomponenten in Mukran angekündigt.",
+    sourceTitle: "Deutscher Bundestag · Bau und Betrieb des LNG-Terminals Mukran und Bundeshilfe",
+    url: "https://www.bundestag.de/presse/hib/kurzmeldungen-1232536",
+    evidence: "Für Mukran sind realisierte Energieinfrastruktur und ein Beitrag des Bundes dokumentiert. Der weitere Ausbau für Offshore-Wind ist als Projekt belegt.",
+    status: "partial",
+    reason: "Ein Teil des Umbaus ist am Beispiel Mukran belegt. Es fehlt eine Übersicht der vorgesehenen Häfen und der mit dem Bund vereinbarten und betriebsbereiten Maßnahmen.",
+    open: "Vereinbarungen mit dem Bund für die vorgesehenen Hafenstandorte und Abnahme- oder Betriebsnachweise der jeweiligen Energieinfrastruktur.",
+    relatedSources: [
+      ["Mukran Port · Ausbau eines Spezialterminals für die Offshore-Windenergie", "https://www.dev.mukran-port.de/de/presse/lesen/mukran-port-ruestet-sich-fuer-die-energiewende-2.html"]
+    ]
+  }],
+  "MV26-21-120": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "In Güstrow arbeitet die Fachhochschule für öffentliche Verwaltung, Polizei und Rechtspflege. Der Koalitionsvertrag sieht daraus eine Hochschule für den öffentlichen Dienst mit zwei Standorten vor.",
+    sourceTitle: "Landtag M-V · Bestehender Fachhochschulstandort Güstrow",
+    url: "https://www.landtag-mv.de/aktuelles/artikel/informationsbesuch-bei-der-fachhochschule-fuer-oeffentliche-verwaltung-polizei-und-rechtspflege-des-landes-mecklenburg-vorpommern-in-guestrow",
+    evidence: "Der vorhandene Hochschulbetrieb in Güstrow ist dokumentiert. Ein Organisationsakt für die geplante Hochschule war nicht auffindbar.",
+    status: "noEvidence",
+    reason: "Für die organisatorische Einrichtung der neuen Hochschule oder den vorgesehenen Betrieb an beiden Standorten fehlt ein Nachweis.",
+    open: "Ein Gründungs- oder Umwandlungsakt und veröffentlichte Lehr- und Weiterbildungsprogramme mit tatsächlich aufgenommenem Betrieb in Güstrow und Schwerin.",
+  }],
+  "MV26-21-121": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die fachtheoretische Ausbildung von Finanzwirtinnen und Finanzwirten findet bereits in Güstrow statt. Die Außenstelle gehört organisatorisch zur Norddeutschen Akademie für Finanzen und Steuerrecht Hamburg.",
+    sourceTitle: "Finanzverwaltung M-V · Ausbildungsflyer mit Lehrstandort Güstrow",
+    url: "https://karriere-in-mv.de/files/studienplatz/149/flyer2026-rz-2.pdf#page=2",
+    evidence: "Unterricht in Mecklenburg-Vorpommern ist belegt. Die norddeutsche Akademie ist weiterhin als Träger der Außenstelle benannt.",
+    status: "partial",
+    reason: "Der Unterrichtsort erfüllt bereits einen Teil des Kriteriums. Die organisatorische Rückübertragung der Ausbildung an Mecklenburg-Vorpommern ist nicht nachgewiesen.",
+    open: "Vereinbarungen oder Rechtsakte zur Rückübertragung und ein Nachweis über mindestens einen in Mecklenburg-Vorpommern unter neuer Trägerschaft unterrichteten Ausbildungsjahrgang.",
+    relatedSources: [
+      ["Finanzbehörde Hamburg · Aufgaben und Organisation der Norddeutschen Akademie", "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/einrichtungen/norddeutsche-akademie-fuer-finanzen-und-steuerrecht-hamburg-noa"]
+    ]
+  }],
+  "MV26-21-122": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die amtlichen Ausbildungsinformationen nennen Güstrow für die theoretische Steuerausbildung. Der Koalitionsvertrag sieht für Schwerin künftig auch Fortbildungen und Aufstiegsstudiengänge vor.",
+    sourceTitle: "Finanzverwaltung M-V · Ausbildungsflyer mit Lehrstandort Güstrow",
+    url: "https://karriere-in-mv.de/files/studienplatz/149/flyer2026-rz-2.pdf#page=2",
+    evidence: "Die bestehenden Ausbildungsstrukturen sind dokumentiert. Die Quellen belegen keinen Start der drei vorgesehenen Angebote am Standort Schwerin.",
+    status: "noEvidence",
+    reason: "Für Schwerin fehlen Nachweise über die Aufnahme der Steuerausbildung, der vorgesehenen Fortbildungen und der Aufstiegsstudiengänge.",
+    open: "Veröffentlichte Ausbildungs- und Studienpläne sowie Nachweise über Lehrveranstaltungen oder durchgeführte Fortbildungen in allen drei Bereichen am Standort Schwerin.",
+    relatedSources: [
+      ["Koalitionsvertrag · Geplante Angebote für den Standort Schwerin", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=157"]
+    ]
+  }],
+  "MV26-21-124": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Steuerportal führt die bestehenden Finanzämter auf. Der Landesflyer unterscheidet die Finanzämter von ihren Außenstellen.",
+    sourceTitle: "Finanzministerium M-V · Finanzämter und Außenstellen",
+    url: "https://www.steuerportal-mv.de/Finanzaemter/",
+    evidence: "Die Fundstellen dokumentieren den Standortbestand. Für zusätzliche gemeinsame Leitungsstrukturen und eine Einsparung auf der Führungsebene fehlen veröffentlichte Daten.",
+    status: "noEvidence",
+    reason: "Der Erhalt der Standorte kann als Ausgangsstand erfasst werden. Die zugesagte neue Leitungsstruktur und ihr Einspareffekt sind noch nicht nachgewiesen.",
+    open: "Ein wirksamer Organisationsplan für die gemeinsame Leitung, die Bestätigung aller weiter betriebenen Standorte und ein vergleichbarer Vorher-Nachher-Nachweis für Stellen oder Aufwand auf Leitungsebene.",
+    relatedSources: [
+      ["Karriereportal M-V · Übersicht der Finanzämter und Außenstellen", "https://karriere-in-mv.de/files/studienplatz/149/flyer2026-rz-2.pdf#page=2"]
+    ]
   }]
 };
