@@ -2235,5 +2235,36 @@ const publishedReviews = {
       ["Landesregierung M-V · Engagementstrategie, Abschnitt 6.3.6 zum kulturellen Ehrenamt", "https://land-mv.de/sites/default/files/2026-10/SM_Engagementstrategie.pdf#page=52"],
       ["Landesverband Soziokultur M-V · Bericht zum Fachtag Soziokultur 2026", "https://lv-soziokultur-mv.de/fachtag-2026/"]
     ]
+  }],
+  "MV26-16-024": [{
+    date: "2026-11-10",
+    reviewed: "2026-12-11",
+    type: "Fachberatung",
+    text: "Die Landeskommission hat Empfehlungen zum Schutz von Kindern und Jugendlichen in sozialen Medien vorgelegt. Beim Runden Tisch Medienkompetenz in Rostock berieten Fachleute, wie schulische und außerschulische Angebote besser zusammenarbeiten können.",
+    sourceTitle: "Medienanstalt M-V · Ergebnisse des Runden Tisches Medienkompetenz vom 10. November 2026",
+    url: "https://medienanstalt-mv.de/aktuelles/medieninformation/7750-mehr-kinder-und-jugendmedienschutz-in-der-digitalen-welt-noetig.html",
+    evidence: "Die Landeszentrale für politische Bildung und die Medienanstalt organisierten die Beratung. Ein Vertreter des Bildungsministeriums stellte die Empfehlungen des Landes vor. Die Teilnehmenden entwickelten erste Vorschläge für eine landesweite Koordinierungsstelle für Medienbildung.",
+    status: "active",
+    reason: "Die Empfehlungen und die Beratung zur Koordinierung sind konkrete Vorbereitungsschritte. Eine veröffentlichte Gesamtstrategie, die Bildung, Prävention und Jugendschutz verbindet, ist noch nicht belegt.",
+    open: "Eine veröffentlichte Strategie des Landes, die die beteiligten Stellen, ihre Aufgaben und ihre Zusammenarbeit von der frühen Bildung über die Schule bis zur außerschulischen Jugendarbeit beschreibt.",
+    relatedSources: [
+      ["Universität Rostock · Vorstellung der Ergebnisse der Landeskommission", "https://www.iasp.uni-rostock.de/en/aktuelles/vorlage-aktuelles/detailansicht-der-news/?cHash=0f1b4a08535e8fc31b85679aa4845a30&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=284081"]
+    ]
+  }],
+  "MV26-16-025": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das bestehende Landesprogramm für Demokratie und Toleranz behandelt Medienkompetenz und digitale Teilhabe. Die Landeszentrale für politische Bildung fördert Projekte zur Medienkompetenz. Das Netzwerk Medienaktiv verbindet Anbieter vor Ort.",
+    sourceTitle: "Landeszentrale für politische Bildung M-V · Landesprogramm Demokratie und Toleranz, Abschnitt 3.7",
+    url: "https://www.lpb-mv.de/index.php?eID=tx_rsbase&h=86c95e5cb246c9c098033d61ef39f0b285c63618&t=926c7aa4d3aeeb7082903a0cd082d5c5#page=22",
+    evidence: "Das Landesprogramm nennt Medienwerkstätten und Bürgermedien als Orte der Medienbildung. Landesregierung und Netzwerk dokumentieren bestehende Zuständigkeiten und Zusammenarbeit.",
+    status: "noEvidence",
+    reason: "Die geprüften Quellen zeigen die bestehenden Programme und Angebote. Ein eigener Arbeitsauftrag, ein Entwurf oder ein Beschluss zur zugesagten gemeinsamen Strategie war nicht auffindbar.",
+    open: "Eine beschlossene und veröffentlichte Strategie, die Demokratiebildung, Medienkompetenz und digitale Teilhabe verbindet. Sie soll festlegen, welche Aufgaben die Ministerien, die Landeszentrale und die Einrichtungen vor Ort übernehmen.",
+    relatedSources: [
+      ["Landesregierung M-V · Zuständigkeiten und Förderung von Medienkompetenz", "https://www.regierung-mv.de/Landesregierung/wkm/weitere-themen/Medienkompetenz/"],
+      ["Medienaktiv M-V · Ziele und Zusammenarbeit des Landesnetzwerks", "https://www.medienaktiv-mv.de/"]
+    ]
   }]
 };
