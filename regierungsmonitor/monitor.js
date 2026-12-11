@@ -868,8 +868,10 @@ function route() {
   if (location.search !== filterSearch) restoreFilters();
   const hash = location.hash;
   const showingDetail = hash.startsWith("#vorhaben/");
-  for (const section of overview) section.hidden = showingDetail;
+  const showingEditor = hash === "#redaktion";
+  for (const section of overview) section.hidden = showingDetail || showingEditor;
   $("detail").hidden = !showingDetail;
+  $("redaktion").hidden = !showingEditor;
   if (showingDetail) {
     const itemId = hash.slice("#vorhaben/".length);
     if (returnView?.itemId !== itemId) returnView = undefined;
@@ -879,7 +881,8 @@ function route() {
     $("detail").scrollIntoView();
     return;
   }
-  document.title = "Regierungsmonitor · Ziselin";
+  if (showingEditor && !$("editor").hasChildNodes()) renderEditor();
+  document.title = showingEditor ? "Redaktion ausprobieren · Regierungsmonitor" : "Regierungsmonitor · Ziselin";
   const section = hash && document.getElementById(hash.slice(1));
   const backToOrigin = returnView && (hash === returnView.hash || hash === returnView.sourceHash);
   if (backToOrigin) {
@@ -917,7 +920,6 @@ renderDeadlines();
 showEvents($("published-news"), publishedEvents.filter(event => event.status !== "noEvidence" &&
   event.type !== "Dokumentenprüfung").sort(byDate).slice(0, 5), true);
 route();
-renderEditor();
 $("term-date").dateTime = project.target;
 $("term-date").textContent = formatDate(project.target);
 if (updateTermCountdown()) {
