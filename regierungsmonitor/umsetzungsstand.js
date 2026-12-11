@@ -816,5 +816,332 @@ const publishedReviews = {
       ["Bundesgesundheitsministerium · Musterhitzeschutzplan für Krankenhäuser", "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/H/Hitzeschutzplan/Musterhitzeschutzplan_Krankenhaeuser_BF.pdf#page=2"],
       ["Landesgesundheitsministerium · Gesundheitsbezogener Hitzeschutzplan", "https://land-mv.de/sites/default/files/2026-10/Hitzeschutzplan%20des%20Landes_Gesundheit_Brosch%C3%BCre.pdf#page=6"]
     ]
+  }],
+  "MV26-06-019": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Der Landkreis Vorpommern-Greifswald beschreibt seine eigene Sozialplanung. Das Land hat außerdem einen Pflegeplan für Mecklenburg-Vorpommern veröffentlicht.",
+    sourceTitle: "Landkreis Vorpommern-Greifswald · Sozialplanung",
+    url: "https://www.kreis-vg.de/B%C3%BCrgerservice/Dienstleistungen/Sozialplanung.php?FID=3079.197.1&ModID=10",
+    evidence: "Die Quellen zeigen kommunale Planung und einen landesweiten Plan für den Teilbereich Pflege.",
+    status: "noEvidence",
+    reason: "Ein integrierter und verbindlicher Sozialplan für ganz Mecklenburg-Vorpommern ist in den geprüften Unterlagen nicht belegt.",
+    open: "Ein veröffentlichter Landesplan, der regionalen Bedarf zusammenführt und zeigt, wie er in Planung und Förderung einfließt.",
+    relatedSources: [
+      ["Landesregierung · Landesplan Pflege 2026", "https://land-mv.de/sites/default/files/2026-10/2026_Landesplan%20Pflege%20Mecklenburg-Vorpommern_AGP_dip-1.pdf"]
+    ]
+  }],
+  "MV26-06-021": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Regierung hat Zahlen zur Armutsentwicklung vorgelegt. Das Statistische Amt veröffentlicht weitere Sozialdaten in seinen Jahrbüchern.",
+    sourceTitle: "Landtag · Antwort zur Armutsentwicklung, Drucksache 8/3827",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/61021/armutsentwicklung_in_mecklenburg_vorpommern.pdf#page=2",
+    evidence: "Die Veröffentlichungen liefern Kennzahlen, die in eine Berichterstattung zur sozialen Lage einfließen können.",
+    status: "noEvidence",
+    reason: "Für einen zusammenhängenden Sozialbericht des Landes mit regionaler Auswertung und Empfehlungen liegt kein Nachweis vor.",
+    open: "Ein veröffentlichter Bericht, der die soziale Lage in den Regionen vergleicht und konkrete Handlungsempfehlungen daraus ableitet.",
+    relatedSources: [
+      ["Statistisches Amt · Statistische Jahrbücher", "https://www.laiv-mv.de/Statistik/Ver%C3%B6ffentlichungen/Jahrbuecher"]
+    ]
+  }],
+  "MV26-06-028": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Für die Eingliederungshilfe sind der Landesrahmenvertrag und Beschlüsse seiner Evaluierungs- und Entwicklungskommission öffentlich dokumentiert.",
+    sourceTitle: "Kommunaler Sozialverband · Vertragliche Grundlagen der Eingliederungshilfe",
+    url: "https://www.ksv-mv.de/eingliederungshilfe/vertragliche-grundlagen",
+    evidence: "Die veröffentlichten Unterlagen betreffen die Eingliederungshilfe und zeigen, wie dort gemeinsame Vereinbarungen dokumentiert werden.",
+    status: "noEvidence",
+    reason: "In den geprüften Quellen ist keine Ausweitung des Gesprächsformats auf weitere Sozialleistungen belegt.",
+    open: "Ein Protokoll oder eine Vereinbarung, die Land, Kommunen und Leistungserbringer für eine weitere Leistung wie die Hilfe zur Pflege zusammenführt.",
+    relatedSources: [
+      ["Amtsblatt · Beschluss der Evaluierungs- und Entwicklungskommission", "https://www.ksv-mv.de/fileadmin/download/eingliederungshilfe/vertragliche_grundlagen/amtsblatt_m-v_05_2023.pdf#page=3"]
+    ]
+  }],
+  "MV26-06-038": [{
+    date: "2026-12-03",
+    reviewed: "2026-12-11",
+    type: "Bericht",
+    text: "Das Sozialministerium berichtet über die Umsetzung der 126 Maßnahmen des bestehenden Inklusionsplans. Der Inklusionsförderrat begleitet die weitere Umsetzung.",
+    sourceTitle: "Landesregierung · Stand der Inklusionsarbeit vom 3. Dezember 2026",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/tag-der-menschen-mit-behinderungen-inklusion-braucht-gemeinsames",
+    evidence: "Die Begleitung und die veröffentlichte Berichterstattung liefern eine Grundlage dafür, den Plan fortzuschreiben.",
+    status: "active",
+    reason: "Die laufende Arbeit am vorhandenen Plan ist belegt. Eine neue Fassung mit dokumentierter Beteiligung liegt in den geprüften Quellen noch nicht vor.",
+    open: "Eine datierte Fortschreibung und eine Dokumentation, welche Vorschläge Menschen mit Behinderungen eingebracht haben und wie sie berücksichtigt wurden.",
+    relatedSources: [
+      ["Landtag · Zweiter Umsetzungsbericht zum Maßnahmenplan 2.0, Drucksache 8/4448", "https://www.dokumentation.landtag-mv.de/parldok/dokument/63430/8_4448_zweiter_bericht_ueber_den_stand_der_umsetzung_des_massnahmenplans_2_0_der_landesregierung_mecklenburg_vorpommern_zur_umsetzung_der_un_behindertenrecht#page=3"]
+    ]
+  }],
+  "MV26-06-039": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Der Landtag hat eine Zentrale Kontaktstelle für Barrierefreiheit beim Bürgerbeauftragten eingerichtet. Der Fachdienst kobinet berichtet von der Arbeitsaufnahme im Juli 2026.",
+    sourceTitle: "Landtag · Bericht des Bürgerbeauftragten zur Zentralen Kontaktstelle",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70768#page=76",
+    evidence: "Der Bericht belegt die Zuordnung zum Bürgerbeauftragten. Der zuständige Landtagsausschuss dokumentiert die Stellenbesetzung als konkreten Aufbauprozess.",
+    status: "partial",
+    reason: "Eine arbeitsfähige Anlaufstelle existiert. Für den Ausbau zum Kompetenzzentrum mit einem Auftrag über mehrere Ministerien hinweg fehlt der Nachweis.",
+    open: "Eine veröffentlichte Regelung zu Auftrag, Zuständigkeiten und Zusammenarbeit der Ministerien sowie dokumentierte gemeinsame Beratungen oder Arbeitsergebnisse.",
+    relatedSources: [
+      ["Landtag · Beratung zur Besetzung der Kontaktstelle, Drucksache 8/6606", "https://www.dokumentation.landtag-mv.de/parldok/dokument/71539#page=8"]
+    ]
+  }],
+  "MV26-06-043": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Lewitz-Werkstätten benennen ihre Frauenbeauftragte öffentlich. Die Werkstätten-Mitwirkungsverordnung regelt Wahl und Unterstützung.",
+    sourceTitle: "Lewitz-Werkstätten · Werkstattrat und Frauenbeauftragte",
+    url: "https://lewitzwerkstaetten.de/arbeiten/werkstattrat/",
+    evidence: "Das Beispiel belegt eine besetzte Interessenvertretung vor Ort. Für die Unterstützung der Frauenbeauftragten gibt es eine Rechtsgrundlage.",
+    status: "partial",
+    reason: "Ein Teil des Ziels ist belegt. Die regelmäßige Mitwirkung der Frauenbeauftragten im Inklusionsförderrat und die praktische Unterstützung in weiteren Werkstätten bleiben offen.",
+    open: "Unterlagen zur Unterstützung der gewählten Frauenbeauftragten in den Werkstätten sowie ein Mandat oder Protokolle, die ihre Einbindung in den Inklusionsförderrat zeigen.",
+    relatedSources: [
+      ["Bundesrecht · Werkstätten-Mitwirkungsverordnung", "https://www.gesetze-im-internet.de/wmvo/"],
+      ["Inklusionsförderrat · Aktuelles", "https://www.inklusionsfoerderrat.de/aktuelles/"]
+    ]
+  }],
+  "MV26-06-046": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "TelefonSeelsorge und Silbernetz bieten eigene telefonische Anlaufstellen an. Die Träger beschreiben ihre jeweiligen Angebote.",
+    sourceTitle: "TelefonSeelsorge · Beratungswege",
+    url: "https://www.telefonseelsorge.de/",
+    evidence: "Die bestehenden Hilfen und ihre Zugänge sind dokumentiert.",
+    status: "noEvidence",
+    reason: "Ein gemeinsames Vorhaben zur barrierefreien Erreichbarkeit beider Dienste ist in den geprüften Quellen nicht belegt.",
+    open: "Ein abgestimmtes Konzept für beide Angebote und eine Dokumentation der Beteiligung der Träger und betroffenen Nutzerinnen und Nutzer.",
+    relatedSources: [
+      ["Silbernetz · Hilfsangebote", "https://silbernetz.org/"]
+    ]
+  }],
+  "MV26-06-062": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Landesportal nennt das Childhood-Haus in Schwerin. Ein Landtagsantrag aus der vorigen Wahlperiode forderte Angebote in allen Landgerichtsbezirken.",
+    sourceTitle: "Landesregierung · Kinderrechte und Kinderschutz",
+    url: "https://www.land-mv.de/thema/kinderrechte-und-kinderschutz",
+    evidence: "Der Schweriner Standort ist belegt. Der Antrag dokumentiert eine parlamentarische Initiative zum Ausbau.",
+    status: "noEvidence",
+    reason: "Für Vorpommern ist in den geprüften Quellen weder eine konkrete Standortentscheidung noch ein verfügbares Angebot nach dem Vorbild des Childhood-Hauses belegt.",
+    open: "Zunächst ein Standort- oder Trägerbeschluss für Vorpommern, für die Erfüllung ein nutzbares Angebot mit abgestimmten Abläufen für Kinder, Justiz, Medizin und Jugendhilfe.",
+    relatedSources: [
+      ["Landtag · Antrag zu Childhood-Häusern, Drucksache 8/5689", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68572/8_5689_kindgerechte_justiz_in_mecklenburg_vorpommern_staerken_ein_childhood_haus_in_jedem_landgerichtsbezirk#page=1"]
+    ]
+  }],
+  "MV26-06-063": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Für Kinder- und Jugendfreizeiten gelten Fördergrundsätze des Landesjugendplans. Für Begegnungsorte gibt es daneben die Förderrichtlinie „Dritte Orte“.",
+    sourceTitle: "Landesamt für Gesundheit und Soziales · Landesjugendplan, Förderung von Freizeiten",
+    url: "https://www.lagus.mv-regierung.de/static/LAGUS/Inhalte/Seiten/F%C3%B6rderungen/MV/Jugend/Landesjugendplan%20neu/Kinder-%20und%20Jugendfreizeiten/Dokumente/04.02.2026/Bewirtschaftungsgrunds%C3%A4tze%20f%C3%BCr%20die%20F%C3%B6rderung%20von%20Kinder-%20und%20Jugendfreizeiten%20nach%20LJP%20M-V%20%28ZB%204%29%20vom%2016.01.2026.pdf#page=1",
+    evidence: "Belegt sind Fördergrundlagen für Freizeiten und ein eigenes Programm für Begegnungsorte.",
+    status: "noEvidence",
+    reason: "Die geprüften Richtlinien zeigen keinen neuen ausdrücklichen Förderschwerpunkt für leicht zugängliche Jugendtreffpunkte im Landesjugendplan.",
+    open: "Ein überarbeiteter Landesjugendplan mit diesem Schwerpunkt und veröffentlichte Förderentscheidungen für konkrete Jugendtreffpunkte.",
+    relatedSources: [
+      ["Landesamt für Gesundheit und Soziales · Richtlinie Dritte Orte", "https://www.lagus.mv-regierung.de/static/LAGUS/Inhalte/Seiten/F%C3%B6rderungen/MV/Begegnungs-%20und%20Gemeinschaftsorte/Dritte%20Orte/Dokumente/Richtlinie%20Dritte%20Orte.pdf#page=1"]
+    ]
+  }],
+  "MV26-06-070": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Enquete-Kommission des Landtags hat über 130 Empfehlungen zum Aufwachsen in Mecklenburg-Vorpommern beschlossen. In die Arbeit floss ein Kinder- und Jugendgutachten ein.",
+    sourceTitle: "Landtag · Abschluss der Enquete-Kommission „Jung sein in Mecklenburg-Vorpommern“",
+    url: "https://www.landtag-mv.de/presse/pressemitteilung/enquete-kommission-jung-sein-in-mecklenburg-vorpommern-beschliesst-die-arbeit-mit-ueber-130-handlungsempfehlungen",
+    evidence: "Empfehlungen und dokumentierte Beteiligung junger Menschen sind als Grundlage für eine Jugendstrategie verfügbar.",
+    status: "active",
+    reason: "Die Vorarbeit ist belegt. Eine von der Landesregierung beschlossene Jugendstrategie mit Zuständigkeiten über mehrere Ministerien hinweg ist noch nicht belegt.",
+    open: "Eine verabschiedete Strategie mit verbindlichen Zielen und Zuständigkeiten sowie ein Nachweis, wie junge Menschen bei der Erarbeitung mitgestaltet haben.",
+    relatedSources: [
+      ["Landtag · Kinder- und Jugendgutachten", "https://www.landtag-mv.de/presse/pressemitteilung/volle-dosis-jung-sein-in-m-v-enquete-kommission-legt-das-kinder-und-jugendgutachten-vor"]
+    ]
+  }],
+  "MV26-06-080": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Unterhaltsvorschuss kann online beantragt werden. Der Antrag wird an die örtlich zuständige Stelle weitergeleitet.",
+    sourceTitle: "Landesregierung · Unterhaltsvorschuss und Onlineantrag",
+    url: "https://land-mv.de/seite/hilfen-leistungen-und-zuschuesse-fuer-familien-und-alleinerziehende-unterhaltsvorschuss",
+    evidence: "Der Onlinezugang für Familien ist dokumentiert. Das Angebot betrifft den Antrag auf Auszahlung.",
+    status: "noEvidence",
+    reason: "Für die zentrale Rückforderung des Geldes beim unterhaltspflichtigen Elternteil ist in den geprüften Unterlagen kein neuer Vollzug belegt.",
+    open: "Die Entscheidung über Zuständigkeit und Datenaustausch sowie Nachweise, dass Rückforderungen nach dem neuen Verfahren landesweit einheitlich bearbeitet werden."
+  }],
+  "MV26-06-091": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Der Antidiskriminierungsverband dokumentiert den Ausbau der Beratung durch zwei regionale Teams und die Finanzierung durch Bund und Land.",
+    sourceTitle: "Antidiskriminierungsverband M-V · Aufbau regionaler Antidiskriminierungsberatung",
+    url: "https://antidiskriminierung-mv.de/pressemitteilung-2/",
+    evidence: "Die Beratung schafft einen praktischen Zugang für Betroffene und wird vom Land mitfinanziert.",
+    status: "active",
+    reason: "Ein konkretes Angebot ist belegt. Eine gemeinsame Strategie für alle zuständigen Ministerien und deren ressortübergreifende Anwendung bleiben offen.",
+    open: "Eine beschlossene Landesstrategie mit Zuständigkeiten und Maßnahmen sowie erste Vollzugsnachweise aus mehreren Ministerien."
+  }],
+  "MV26-06-095": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung hat den Landesaktionsplan für die Akzeptanz sexueller und geschlechtlicher Vielfalt 2024 überarbeitet. Das Landtagsprotokoll dokumentiert die Vorstellung des Plans.",
+    sourceTitle: "Landtag · Plenarprotokoll vom 25. September 2024, S. 109",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/62689#page=109",
+    evidence: "Die vorherige Fortschreibung und ihre Maßnahmen sind belegt. Eine Stellungnahme der GEW dokumentiert die damalige Beteiligung.",
+    status: "noEvidence",
+    reason: "Für die nächste Fortschreibung des Plans ist in den geprüften Quellen kein eigener Schritt belegt.",
+    open: "Ein neuer Entwurf oder Beschluss mit überarbeiteten Maßnahmen sowie eine Dokumentation der erneuten Beteiligung queerer Organisationen und Betroffener.",
+    relatedSources: [
+      ["GEW M-V · Stellungnahme zur Fortschreibung von 2024", "https://www.gew-mv.de/fileadmin/media/sonstige_downloads/mv/Stellungnahmen/Stellungnahmen-2024/2024-LAP-Vielfalt-GEW-final.pdf#page=1"]
+    ]
+  }],
+  "MV26-06-124": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Die GEMA führt Mecklenburg-Vorpommern in ihrer Übersicht der allgemeinen Landesvereinbarungen für das Ehrenamt bisher nicht auf. Für Sportvereine bestehen eigene Verbandsvereinbarungen.",
+    sourceTitle: "GEMA · Landesvereinbarungen für ehrenamtliche Vereine",
+    url: "https://www.gema.de/de/musiknutzer/ehrenamtsvereinbarungen",
+    evidence: "Die Sportvereinbarung gilt für die beteiligten Landessportbünde und ihre Mitglieder. Sie weist keine landesweite Erstattung für kleine Vereine unterschiedlicher Sparten nach.",
+    status: "noEvidence",
+    reason: "Für die zugesagte Erstattung von Gebühren für bis zu drei öffentliche Veranstaltungen pro Jahr liegt in den geprüften Quellen kein Nachweis vor.",
+    open: "Eine veröffentlichte Landesregelung mit Finanzierung und Antragsweg sowie belegte Erstattungen an berechtigte Vereine.",
+    relatedSources: [
+      ["Deutscher Olympischer Sportbund · GEMA-Pauschalvertrag 2026–2029", "https://cdn.dosb.de/user_upload/GEMA/GEMA-Pauschalvertrag_2026-2029_Auszug.pdf#page=3"]
+    ]
+  }],
+  "MV26-06-136": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das Verkündungsverzeichnis des Landes führt das bestehende Sportfördergesetz. Das Land informiert über die laufende Sportförderung.",
+    sourceTitle: "Justizministerium · Systematische Übersicht des Landesrechts, Eintrag 227-1",
+    url: "https://land-mv.de/sites/default/files/2026-10/1-System%20%C3%9Cbersicht%20Stand%2030_2026_0.pdf#page=174",
+    evidence: "Die Fundstellen zeigen die bisherige Rechts- und Fördergrundlage für den Sport.",
+    status: "noEvidence",
+    reason: "In den geprüften Verkündungen ist keine Änderung des Sportfördergesetzes belegt, die Vereinsförderung und demografischen Wandel wie zugesagt berücksichtigt.",
+    open: "Eine im Gesetz- und Verordnungsblatt verkündete und in Kraft getretene Änderung mit den einschlägigen Regelungen.",
+    relatedSources: [
+      ["Landesregierung · Sportförderung und Bundesstützpunkte", "https://land-mv.de/seite/sportfoerderung-und-bundesstuetzpunkte"]
+    ]
+  }],
+  "MV26-06-138": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die Kooperationsinitiative für ganztägig arbeitende Schulen schafft einen Rahmen für die Zusammenarbeit mit außerschulischen Partnern. Der Landessportbund arbeitet zum Thema Sport im Ganztag.",
+    sourceTitle: "Serviceagentur Ganztag · Kooperationsinitiative",
+    url: "https://www.ganztag-mv.de/kooperationsinitiative",
+    evidence: "Eine Grundlage für Partnerschaften zwischen Schulen und Sportorganisationen besteht. Der Landessportbund dokumentiert den fachlichen Austausch.",
+    status: "active",
+    reason: "Die Zusammenarbeit ist vorbereitet. Eine gemeinsame landesweite Strategie mit Bewegungsplan und nachgewiesenen Angeboten fehlt als Beleg.",
+    open: "Eine veröffentlichte Strategie und ein Bewegungsplan sowie dokumentierte Kooperationen und Bewegungsangebote an Schulen.",
+    relatedSources: [
+      ["Landessportbund M-V · Fachtagungen zum Sport im Ganztag", "https://www.lsb-mv.de/sportwelten/tagungen/page/"]
+    ]
+  }],
+  "MV26-07-007-A": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die vorige Landesregierung hat im Frühjahr 2026 ein neues Gleichstellungspolitisches Rahmenprogramm beschlossen. Das Programm ordnet Maßnahmen und Zeiträume den zuständigen Stellen zu.",
+    sourceTitle: "dbb Mecklenburg-Vorpommern · Beschluss des Gleichstellungspolitischen Rahmenprogramms",
+    url: "https://www.dbb-mv.de/aktuelles/news/landesregierung-beschliesst-neues-gleichstellungspolitisches-rahmenprogramm/",
+    evidence: "Mit dem Rahmenprogramm liegen Ziele, Maßnahmen und Zuständigkeiten vor. Es ist die Grundlage für die zugesagte Weiterentwicklung.",
+    status: "partial",
+    reason: "Der Maßnahmenrahmen ist belegt. Für die Weiterentwicklung mit verbindlichen Berichtspflichten und nachgewiesenen Fortschritten stehen Belege aus.",
+    open: "Eine veröffentlichte Fortschreibung mit überprüfbaren Zielen, Terminen und Berichtspflichten sowie erste Berichte zum Stand der Maßnahmen.",
+    relatedSources: [
+      ["Gleichstellungspolitisches Rahmenprogramm 2026", "https://fokus-gleichstellung.de/wp-content/uploads/Gleichstellungspolitisches-Rahmenprogramm-M-V.pdf#page=9"]
+    ]
+  }],
+  "MV26-07-008": [{
+    date: "2026-11-16",
+    reviewed: "2026-12-11",
+    type: "Zuständigkeit",
+    text: "Seit der Kabinettsbildung vom 16. November 2026 ist Gleichstellung im Ministerium für Umwelt, Klima, Infrastruktur und Gleichstellung angesiedelt.",
+    sourceTitle: "Staatskanzlei · Ernennung des neuen Kabinetts",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/ministerpraesidentin-schwesig-ernennt-neues-kabinett",
+    evidence: "Die zentrale Zuständigkeit ist öffentlich benannt. Das Rahmenprogramm enthält bereits Aufgaben für verschiedene Ressorts.",
+    status: "partial",
+    reason: "Die zentrale Zuordnung ist belegt. Wie die Ministerien die Aufgaben in der neuen Ressortstruktur gemeinsam umsetzen und nachhalten, ist noch offen.",
+    open: "Eine dokumentierte Koordinierung über mehrere Ministerien hinweg und Arbeitspläne oder Fortschrittsberichte, aus denen deren jeweilige Beiträge hervorgehen.",
+    relatedSources: [
+      ["Gleichstellungspolitisches Rahmenprogramm 2026", "https://fokus-gleichstellung.de/wp-content/uploads/Gleichstellungspolitisches-Rahmenprogramm-M-V.pdf#page=9"]
+    ]
+  }],
+  "MV26-07-016-B": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Quellenprüfung",
+    text: "Das bestehende Gleichstellungsgesetz regelt unter anderem Gleichstellungspläne und die Rechte der Gleichstellungsbeauftragten im öffentlichen Dienst.",
+    sourceTitle: "Universität Rostock · Gleichstellungsgesetz des Landes von 2016",
+    url: "https://www.uni-rostock.de/storages/uni-rostock/UniHome/Gremien/Wahlen/GBA-Wahl/GleichstG_MV_2016.pdf#page=1",
+    evidence: "Die Fassung von 2016 ist die Grundlage für den Vergleich der Pflichten und Verfahren.",
+    status: "noEvidence",
+    reason: "Für die zugesagte Überarbeitung ist in den geprüften Verkündungen kein entsprechendes Änderungsgesetz belegt.",
+    open: "Eine verkündete und in Kraft getretene Neufassung oder Änderung, aus der sich die vereinfachten oder präzisierten Pflichten und Verfahren ergeben.",
+    relatedSources: [
+      ["Justizministerium · Systematische Übersicht des Landesrechts", "https://land-mv.de/sites/default/files/2026-11/1-System%20%C3%9Cbersicht%20Stand%2031_2026.pdf#page=66"]
+    ]
+  }],
+  "MV26-07-030": [{
+    date: "2026-07-31",
+    reviewed: "2026-12-11",
+    type: "Verkündung",
+    text: "Das Land hat das Ausführungsgesetz zum Gewalthilfegesetz verkündet. Es tritt am 1. Januar 2027 in Kraft. Eine Investitionsrichtlinie für das Hilfenetz ist bereits veröffentlicht.",
+    sourceTitle: "Justizministerium · Verkündungsverzeichnis, GVOBl. M-V Nr. 23/2026, S. 842",
+    url: "https://land-mv.de/sites/default/files/2026-11/1-System%20%C3%9Cbersicht%20Stand%2031_2026.pdf#page=129",
+    evidence: "Die Landesregelung ist beschlossen. Träger können Investitionen beantragen, die den Zugang zu Frauenhäusern und Fachberatungsstellen verbessern.",
+    status: "partial",
+    reason: "Rechtsgrundlage und Förderweg sind belegt. Der tatsächliche Ausbau des Schutz- und Beratungsangebots bleibt zu prüfen.",
+    open: "Nach dem Inkrafttreten Nachweise über bewilligte Mittel und nutzbare Verbesserungen, etwa zusätzliche Schutzplätze oder besser zugängliche Beratungsstellen.",
+    relatedSources: [
+      ["Frauenhauskoordinierung · Auswertung der Länderberichte zum Gewalthilfegesetz", "https://www.frauenhauskoordinierung.de/fileadmin/redakteure/Publikationen/Statistik/Camino_Auswertung___8_GewHG_17.11.2026_final.pdf#page=31"],
+      ["LAGuS · Förderrichtlinie für Investitionen im Hilfenetz", "https://www.lagus.mv-regierung.de/static/LAGUS/Inhalte/Seiten/F%C3%B6rderungen/MV/Bauinvestitionen/Einrichtungen%20des%20Beratungs-%20und%20Hilfenetzes/Dokumente/04.09.2026/Hilfenetzinvestitionsf%C3%B6rderrichtlinie.pdf#page=1"]
+    ]
+  }],
+  "MV26-07-034": [{
+    date: "2026-12-11",
+    reviewed: "2026-12-11",
+    type: "Dokumentenprüfung",
+    text: "Die geltende Förderrichtlinie beschreibt Anforderungen an die geförderten Frauenhäuser und Beratungsstellen. Dazu gehören die Leistungen, die Einrichtungen anbieten müssen.",
+    sourceTitle: "Förderdatenbank des Bundes · Richtlinie zur Förderung des Beratungs- und Hilfenetzes",
+    url: "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/foerderung-beratung-hilfenetzwerk.html",
+    evidence: "Für geförderte Einrichtungen gibt es fachliche Vorgaben. Die Koalition hat darauf aufbauend landesweite Qualitätsstandards angekündigt.",
+    status: "active",
+    reason: "Die bestehenden Förderanforderungen sind eine Grundlage. Die zugesagten landesweiten Standards und ihre Einführung bei den Trägern sind noch nicht belegt.",
+    open: "Veröffentlichte, verbindlich eingeführte Standards und Nachweise ihrer Anwendung, etwa über Anerkennung, Prüfberichte oder Vereinbarungen mit Trägern.",
+    relatedSources: [
+      ["Landesregierung · Landesstrategie zur Istanbul-Konvention, Schutz und Unterstützung", "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=31"]
+    ]
+  }],
+  "MV26-07-042-A": [{
+    date: "2026-06-16",
+    reviewed: "2026-12-11",
+    type: "Kabinettsbeschluss",
+    text: "Die Landesregierung hat im Juni 2026 eine ressortübergreifende Strategie zur Istanbul-Konvention beschlossen. Sie bündelt über 100 bestehende und neue Maßnahmen zum Gewaltschutz.",
+    sourceTitle: "Landesregierung · Landesstrategie zur Umsetzung der Istanbul-Konvention",
+    url: "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=12",
+    evidence: "Die Strategie entwickelt den vorherigen Aktionsplan weiter und benennt Zuständigkeiten. Für Investitionen zur Verbesserung des Zugangs zum Hilfenetz existiert eine Förderrichtlinie.",
+    status: "partial",
+    reason: "Eine veröffentlichte Strategie und ein konkreter Schritt zur Umsetzung sind belegt. Die weitere Umsetzung und Fortschreibung bleiben zu prüfen.",
+    open: "Ein öffentlicher Umsetzungsbericht mit Fortschritten und offenen Maßnahmen aus den zuständigen Ministerien sowie eine dokumentierte Aktualisierung der Strategie.",
+    relatedSources: [
+      ["Landesregierung · Handlungsfeld Schutz und Unterstützung", "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=31"],
+      ["LAGuS · Förderrichtlinie für Investitionen im Hilfenetz", "https://www.lagus.mv-regierung.de/static/LAGUS/Inhalte/Seiten/F%C3%B6rderungen/MV/Bauinvestitionen/Einrichtungen%20des%20Beratungs-%20und%20Hilfenetzes/Dokumente/04.09.2026/Hilfenetzinvestitionsf%C3%B6rderrichtlinie.pdf#page=1"]
+    ]
   }]
 };

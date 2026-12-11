@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Die 22 konkreten Vorhaben in Soziales, Jugend, Sport und Ehrenamt sowie Gleichstellung mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Einstufung, Fundstellen und offene Nachweise.
 - Die 32 konkreten Vorhaben in Wissenschaft und Forschung sowie Gesundheit und Pflege mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen Einstufung, Fundstellen und offene Nachweise.
 - Die 29 konkreten Vorhaben in Kita und Schule mit Stand vom 11. Dezember 2026 geprüft. Die Detailkarten zeigen den belegten Stand, die Fundstellen und die noch fehlenden Nachweise.
 - Umsetzungsstand als interaktives Kachelraster ergänzt. Der Segmentbalken zeigt im Kapitelvergleich und im geöffneten Kapitel Umfang, belegte Erfüllung und Prüfstand. Zwei erste Kita-Prüfungen mit amtlichen Nachweisen sind in der Vorschau enthalten.
