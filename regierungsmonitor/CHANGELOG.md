@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Der Umsetzungsstand zeigt auf Touch-Geräten aufklappbare Statuszeilen mit Anzahl, Balken und Vorhaben-Vorschau. Jede Zeile führt zum passenden Registerfilter.
 - Initiativen stehen in einer kompakten Monatsliste mit aufklappbaren Details, Suche, Themenfilter, anklickbaren Ursprungsbalken und Ergebniszählern sowie Direktlinks.
 - Alle Initiativen wurden auf ihren landespolitischen Bezug geprüft. Die Warnowbrücke und der Greifswalder Gedenkort entfallen aus der Auswahl.
 - Die Initiativen lassen sich nach Ursprung und Ergebnis filtern. Auf den Karten steht die jeweilige Rolle der Beteiligten, etwa bei Landtagsanträgen, Petitionen und Verordnungen.

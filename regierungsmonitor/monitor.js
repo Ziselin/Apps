@@ -493,17 +493,57 @@ function renderEditor() {
   else showReviewer(container);
 }
 
+function renderTouchStatus(status, label, items, total) {
+  const details = element("details", "", "progress-status " + status);
+  details.name = "progress-status";
+  const summary = element("summary", "", "progress-status-summary");
+  const bar = element("span", "", "progress-status-bar");
+  bar.setAttribute("aria-hidden", "true");
+  bar.style.setProperty("--status-share", `${(items.length / Math.max(1, total)) * 100}%`);
+  summary.append(element("span", label), element("span", formatNumber.format(items.length), "progress-status-count"), bar);
+  details.append(summary);
+
+  const content = element("div", "", "progress-status-content");
+  if (items.length) {
+    const preview = element("ul", "", "progress-status-preview");
+    for (const item of items.slice(0, 2)) {
+      const row = element("li");
+      const entry = link("", "#vorhaben/" + item.id);
+      const title = element("span", item.title, "progress-status-title");
+      entry.replaceChildren(title, element("span", contractChapters[item.chapter], "meta"));
+      row.append(entry);
+      preview.append(row);
+    }
+    const register = link("Alle Vorhaben mit diesem Status", "?art=core&status=" + encodeURIComponent(status) + "#vorhaben");
+    register.className = "progress-status-register";
+    register.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      filterChapter("", "core", status);
+    });
+    content.append(preview, register);
+  } else {
+    content.append(element("p", "Derzeit gehört kein Vorhaben zu diesem Status.", "meta"));
+  }
+  details.append(content);
+  return details;
+}
+
 function renderProgress() {
   const entries = project.items.filter(groups[0][2]);
   const order = ["done", "partial", "active", "withdrawn", "noEvidence", "unchecked"];
   const labels = {done: "Umgesetzt oder Zielwert erreicht", partial: "Teilweise erfüllt"};
   const grid = $("progress-grid");
   const readout = $("progress-readout");
+  const touch = $("progress-touch");
   const cells = [];
   for (const status of order) {
     const items = entries.filter(item => current(item).status === status);
+    const label = labels[status] ?? statuses[status][0];
+    if (items.length || (status !== "unchecked" && status !== "withdrawn")) {
+      touch.append(renderTouchStatus(status, label, items, entries.length));
+    }
     if (status !== "unchecked") {
-      const label = labels[status] ?? statuses[status][0];
       const key = button(label + " · " + formatNumber.format(items.length),
         () => filterChapter("", "core", status));
       key.className = "badge " + status;
@@ -1076,11 +1116,11 @@ $("search-all").addEventListener("click", () => {
   $("list-title").focus();
 });
 document.addEventListener("click", event => {
-  const trigger = event.target.closest("#cards .card, .progress-cell, #entwicklungen a[href^='#vorhaben/'], #initiativen a[href^='#vorhaben/']");
+  const trigger = event.target.closest("#cards .card, .progress-cell, #progress-touch a[href^='#vorhaben/'], #entwicklungen a[href^='#vorhaben/'], #initiativen a[href^='#vorhaben/']");
   if (!trigger || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   returnView = {
     itemId: trigger.hash.slice("#vorhaben/".length),
-    hash: trigger.closest("#cards") ? "#vorhaben" : trigger.closest("#progress-grid") ? "#umsetzungsstand"
+    hash: trigger.closest("#cards") ? "#vorhaben" : trigger.closest("#umsetzungsstand") ? "#umsetzungsstand"
       : trigger.closest("#initiativen") ? "#initiativen" : "#entwicklungen",
     sourceHash: location.hash,
     scroll: window.scrollY,
