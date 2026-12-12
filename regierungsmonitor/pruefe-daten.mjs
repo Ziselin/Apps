@@ -1,4 +1,5 @@
 import {readFileSync} from "node:fs";
+import {createHash} from "node:crypto";
 import {createContext, runInContext} from "node:vm";
 
 const read = file => readFileSync(new URL(file, import.meta.url), "utf8");
@@ -13,8 +14,8 @@ const context = createContext({});
 for (const file of scripts.slice(0, monitor)) {
   runInContext(read(file), context, {filename: file, timeout: 5000});
 }
-const {items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews} = runInContext(
-  "({items: project.items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews})", context
+const {items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights} = runInContext(
+  "({items: project.items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights})", context
 );
 
 const errors = [];
@@ -121,6 +122,33 @@ for (const [id, reviews] of Object.entries(publishedReviews)) {
 const coreItems = items.filter(isCoreItem);
 for (const item of coreItems) {
   if (!assessed.has(item.id)) errors.push(`${item.id}: Umsetzungsbewertung für konkretes Vorhaben fehlt.`);
+  if (!Object.keys(contractHighlights[item.id] ?? {}).length) {
+    errors.push(`${item.id}: Markierte Vertragsfundstelle fehlt.`);
+  }
+}
+
+const pdf = readFileSync(new URL("koalitionsvertrag-mv-2026-2031.pdf", import.meta.url));
+const digest = createHash("sha256").update(pdf).digest("hex");
+if (read("vertragsfundstellen.js").split(/\r?\n/, 1)[0] !==
+    `// Erzeugt mit erstelle-vertragsfundstellen.py. PDF-SHA256: ${digest}`) {
+  errors.push("Die Markierungen gehören zu einer anderen PDF-Fassung.");
+}
+for (const [id, pages] of Object.entries(contractHighlights)) {
+  const item = itemsById.get(id);
+  if (!item || !isCoreItem(item)) {
+    errors.push(`${id}: Markierung für ein unbekanntes oder nicht konkretes Vorhaben.`);
+    continue;
+  }
+  const ranges = item.pages.map(ref => ref.match(/\d+/g).map(Number));
+  for (const [pageNumber, boxes] of Object.entries(pages)) {
+    if (!/^\d+$/.test(pageNumber) || !ranges.some(([from, to = from]) => pageNumber >= from && pageNumber <= to)) {
+      errors.push(`${id}: Markierung auf Seite ${pageNumber} außerhalb der Vertragsfundstellen.`);
+    }
+    if (!Array.isArray(boxes) || !boxes.length || boxes.some(box => !Array.isArray(box) || box.length !== 4 ||
+        box.some(value => !Number.isFinite(value) || value < 0 || value > 1) || box[0] >= box[2] || box[1] >= box[3])) {
+      errors.push(`${id}: Ungültige Markierungsfläche auf Seite ${pageNumber}.`);
+    }
+  }
 }
 
 if (errors.length) {
@@ -128,5 +156,5 @@ if (errors.length) {
   console.error(`${errors.length} Fehler im Regierungsmonitor.`);
   process.exitCode = 1;
 } else {
-  console.log(`Regierungsmonitor: ${items.length} Registereinträge, ${coreItems.length} konkrete Vorhaben, ${reviewCount} Prüfungen und ${sourceCount} Quellenverweise geprüft.`);
+  console.log(`Regierungsmonitor: ${items.length} Registereinträge, ${coreItems.length} konkrete Vorhaben mit Vertragsmarkierungen, ${reviewCount} Prüfungen und ${sourceCount} Quellenverweise geprüft.`);
 }

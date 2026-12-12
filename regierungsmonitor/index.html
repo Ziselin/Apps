@@ -33,6 +33,7 @@
   <script defer src="vorhaben.js"></script>
   <script defer src="umsetzungsstand.js"></script>
   <script defer src="initiativen.js"></script>
+  <script defer src="vertragsfundstellen.js"></script>
   <script defer src="monitor.js"></script>
 </head>
 <body>
@@ -48,7 +49,7 @@
   <main>
     <section id="start" class="hero" aria-labelledby="title" data-overview>
       <div class="hero-copy">
-        <p class="eyebrow hero-term">Koalitionsvertrag 2026–2031 <img src="landeswappen-mv-klein.svg" width="507" height="548" alt=""></p>
+        <p class="eyebrow hero-term"><a href="#vertrag/3">Koalitionsvertrag 2026–2031</a> <img src="landeswappen-mv-klein.svg" width="507" height="548" alt=""></p>
         <h1 id="title" tabindex="-1">Mecklenburg-Vorpommern</h1>
         <p class="hero-intro">Was hat die Landesregierung zugesagt? Hier siehst du, was davon umgesetzt ist und welche Quellen das belegen.</p>
       </div>
@@ -144,10 +145,29 @@
         <div id="initiative-list" class="initiative-list"></div>
       </div>
     </section>
+    <section id="vertrag" class="contract-view" aria-labelledby="contract-title" hidden>
+      <h2 id="contract-title" tabindex="-1">Koalitionsvertrag 2026–2031</h2>
+      <p id="contract-item" hidden></p>
+      <div class="contract-tools">
+        <a id="contract-back" class="view-back" href="#start"><span aria-hidden="true">←</span><span id="contract-back-label">Zurück zum Regierungsmonitor</span></a>
+        <form id="contract-page-form" aria-label="PDF-Seite auswählen" hidden>
+          <button type="button" id="contract-prev" aria-label="Vorherige Seite">←</button>
+          <label for="contract-page">Seite</label>
+          <input type="number" id="contract-page" min="1" step="1" required>
+          <span id="contract-page-total" aria-hidden="true"></span>
+          <button type="submit">Öffnen</button>
+          <button type="button" id="contract-next" aria-label="Nächste Seite">→</button>
+        </form>
+        <button type="button" id="contract-zoom" aria-pressed="false" hidden>Vergrößern</button>
+        <a id="contract-original" target="_blank" rel="noopener">Original-PDF öffnen</a>
+      </div>
+      <p id="contract-status" class="meta" role="status"></p>
+      <div id="contract-paper" class="contract-paper"></div>
+    </section>
     <section id="impressum" class="panel imprint" aria-labelledby="impressum-title" hidden>
       <a class="view-back" href="#start"><span aria-hidden="true">←</span>Zurück zum Regierungsmonitor</a>
       <h2 id="impressum-title" tabindex="-1">Impressum</h2>
-      <p>Der Regierungsmonitor ist ein unabhängiges Angebot von Ziselin zur Landespolitik in Mecklenburg-Vorpommern. Die Bewertungen sind redaktionelle Einschätzungen.</p>
+      <p>Der Regierungsmonitor auf ziselin.com ist ein unabhängiges Angebot zur Landespolitik in Mecklenburg-Vorpommern. Die Bewertungen sind redaktionelle Einschätzungen.</p>
       <p><a href="#methodik">Zur Bewertungsmethodik</a></p>
 
       <section aria-labelledby="impressum-kontakt">

@@ -73,8 +73,12 @@ function element(tag, value, className) {
   return node;
 }
 
-function link(title, href) {
+function link(title, href, contractItemId) {
   const node = element("a", title);
+  if (href === contractUrl || href?.startsWith(contractUrl + "#")) {
+    const page = href.match(/#page=(\d+)/u)?.[1] ?? "3";
+    href = "#vertrag/" + page + (contractItemId ? "/" + contractItemId : "");
+  }
   node.href = href;
   return node;
 }
@@ -110,13 +114,13 @@ function renderEvent(event, showDate = true) {
   const article = element("article", "", "event");
   if (showDate) article.append(element("p", formatDate(event.date) + " · " + event.type, "meta"));
   const sourceLabel = event.status === "noEvidence" ? "Geprüfte Quelle" : "Quelle";
-  article.append(element("p", event.text), link(sourceLabel + " · " + event.sourceTitle, event.url),
+  article.append(element("p", event.text), link(sourceLabel + " · " + event.sourceTitle, event.url, event.item),
     element("p", event.evidence, "meta"));
   if (event.relatedSources?.length) {
     const sources = element("ul", "", "source-list");
     for (const [title, url] of event.relatedSources) {
       const row = element("li");
-      row.append(link(title, url));
+      row.append(link(title, url, event.item));
       sources.append(row);
     }
     article.append(sources);
@@ -202,7 +206,7 @@ function renderDetail(id) {
       element("p", reviewed ? "Zuletzt geprüft am " + formatDate(reviewed) : "Noch kein Prüfdatum.", "meta"));
     if (status.url) {
       const sourceLabel = status.status === "noEvidence" ? "Geprüfte Quelle" : "Beleg";
-      evidence.append(link(sourceLabel + " · " + status.sourceTitle, status.url));
+      evidence.append(link(sourceLabel + " · " + status.sourceTitle, status.url, item.id));
     }
     if (status.open) evidence.append(element("h3", "Was fehlt noch?"), element("p", status.open));
   }
@@ -222,7 +226,10 @@ function renderDetail(id) {
   const sourceList = element("ul", "", "source-list");
   for (const pages of item.pages) {
     const row = element("li");
-    row.append(link("Koalitionsvertrag · S. " + pages, contractUrl + "#page=" + pages.match(/^\d+/)[0]));
+    const [first, last = first] = pages.match(/\d+/g).map(Number);
+    const marked = Object.keys(contractHighlights[item.id] ?? {}).map(Number);
+    const page = marked.find(number => number >= first && number <= last) ?? first;
+    row.append(link("Koalitionsvertrag · S. " + pages, `#vertrag/${page}/${item.id}`));
     sourceList.append(row);
   }
   source.append(element("h2", "Vertragsfundstellen"), sourceList);
@@ -230,7 +237,7 @@ function renderDetail(id) {
     const additionalSources = element("ul", "", "source-list");
     for (const [label, url] of item.sources) {
       const row = element("li");
-      row.append(link(label, url));
+      row.append(link(label, url, item.id));
       additionalSources.append(row);
     }
     source.append(element("h3", "Ergänzende Quellen"), additionalSources);
@@ -1141,6 +1148,53 @@ $("more").addEventListener("click", () => {
 $("role").addEventListener("change", () => { feedback(""); renderEditor(); });
 
 const overview = document.querySelectorAll("[data-overview]");
+let contractReader;
+let contractReturn;
+let currentContractHash;
+
+document.querySelector("main").addEventListener("click", event => {
+  const source = event.target.closest('a[href^="#vertrag/"]');
+  if (!source || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const section = source.closest("main > section");
+  if (!section) return;
+  contractReturn = {hash: location.hash || "#" + section.id, section, source, scroll: window.scrollY};
+});
+
+function restoreContractSource(section) {
+  const {source, scroll} = contractReturn;
+  const anchor = source.isConnected ? source : [...section.querySelectorAll('a[href^="#vertrag/"]')]
+    .find(link => link.getAttribute("href") === source.getAttribute("href") && link.textContent === source.textContent);
+  (anchor ?? section.querySelector("h1, h2"))?.focus({preventScroll: true});
+  window.scrollTo(0, scroll);
+}
+
+function showContract(hash) {
+  const [, page, itemId] = hash.split("/");
+  const item = itemId && byId.get(itemId);
+  const opening = !currentContractHash;
+  currentContractHash = hash;
+  document.title = "Koalitionsvertrag · Regierungsmonitor";
+  $("contract-back").href = contractReturn?.hash ?? (item ? `#vorhaben/${item.id}` : "#start");
+  const origin = contractReturn?.section.id;
+  $("contract-back-label").textContent = origin === "entwicklungen" ? "Zurück zur Zeitachse"
+    : item && (!origin || origin === "detail") ? "Zurück zum Vorhaben" : "Zurück zum Regierungsmonitor";
+  $("contract-item").hidden = !item;
+  $("contract-item").textContent = item ? item.title : "";
+  const number = Math.max(1, Number.parseInt(page, 10) || 3);
+  $("contract-original").href = contractUrl + "#page=" + number;
+  if (opening) {
+    $("contract-title").focus({preventScroll: true});
+    $("vertrag").scrollIntoView();
+  }
+  $("contract-status").textContent = "Koalitionsvertrag wird geladen …";
+  contractReader ??= import("./vertragsansicht.mjs");
+  contractReader.then(({showPage}) => {
+    if (location.hash === hash) showPage(number, item?.id, contractHighlights[item?.id] ?? {}, opening);
+  }).catch(() => {
+    if (location.hash === hash) $("contract-status").textContent = "Die Leseansicht konnte nicht geladen werden. Die Fundstelle lässt sich im Original-PDF öffnen.";
+  });
+}
+
 function route() {
   if (location.search !== filterSearch) restoreFilters();
   const hash = location.hash;
@@ -1148,18 +1202,30 @@ function route() {
   const showingEditor = hash === "#redaktion";
   const showingImprint = hash === "#impressum" || hash === "#methodik";
   const showingInitiatives = hash === "#initiativen" || hash.startsWith("#initiativen/");
-  for (const section of overview) section.hidden = showingDetail || showingEditor || showingImprint || showingInitiatives;
+  const showingContract = hash === "#vertrag" || hash.startsWith("#vertrag/");
+  for (const section of overview) section.hidden = showingDetail || showingEditor || showingImprint || showingInitiatives || showingContract;
   $("detail").hidden = !showingDetail;
   $("redaktion").hidden = !showingEditor;
   $("impressum").hidden = !showingImprint;
   $("initiativen").hidden = !showingInitiatives;
+  $("vertrag").hidden = !showingContract;
+  if (showingContract) {
+    showContract(hash);
+    return;
+  }
+  currentContractHash = undefined;
   if (showingDetail) {
     const itemId = hash.slice("#vorhaben/".length);
     if (returnView?.itemId !== itemId) returnView = undefined;
     const heading = renderDetail(itemId);
     document.title = heading.textContent + " · Regierungsmonitor";
-    heading.focus({preventScroll: true});
-    $("detail").scrollIntoView();
+    if (contractReturn?.hash === hash) {
+      restoreContractSource($("detail"));
+    } else {
+      heading.focus({preventScroll: true});
+      $("detail").scrollIntoView();
+    }
+    contractReturn = undefined;
     return;
   }
   if (showingEditor && !$("editor").hasChildNodes()) renderEditor();
@@ -1168,7 +1234,9 @@ function route() {
     : showingInitiatives ? "Initiativen in der Wahlperiode · Regierungsmonitor" : "Regierungsmonitor · Ziselin";
   const section = showingInitiatives ? $("initiativen") : hash && document.getElementById(hash.slice(1));
   const backToOrigin = returnView && (hash === returnView.hash || hash === returnView.sourceHash);
-  if (backToOrigin) {
+  if (contractReturn?.hash === hash) {
+    restoreContractSource(contractReturn.section);
+  } else if (backToOrigin) {
     const trigger = returnView.trigger.isConnected ? returnView.trigger : $("card-" + lastDetailId);
     (trigger ?? section?.querySelector("h2") ?? $("list-title")).focus({preventScroll: true});
     window.scrollTo(0, returnView.scroll);
@@ -1180,6 +1248,7 @@ function route() {
   }
   lastDetailId = undefined;
   returnView = undefined;
+  contractReturn = undefined;
 }
 
 function restoreFilters() {

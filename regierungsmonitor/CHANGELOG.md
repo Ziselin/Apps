@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Die Vertragsfundstellen öffnen den Koalitionsvertrag im Monitor auf der passenden Seite. Eindeutig zugeordnete Zusagen werden in der PDF-Ansicht hervorgehoben.
 - Die Suche in Vorhaben und Initiativen gleicht ganze Wörter ab. Vorhabenkennungen lassen sich weiterhin über ihren Anfang finden.
 - Das Impressum bündelt Anbieterangaben, Haftungshinweise und Bewertungsmethodik. Die Ansicht ist in der Navigation und Fußzeile verlinkt.
 - Der Umsetzungsstand zeigt auf Touch-Geräten aufklappbare Statuszeilen mit Anzahl, Balken und Vorhaben-Vorschau. Jede Zeile führt zum passenden Registerfilter.
