@@ -2205,6 +2205,20 @@ const publishedReviews = {
     relatedSources: [
       ["Landesregierung M-V · Bestehende Kultursonderförderung für schriftliches und audiovisuelles Kulturgut", "https://land-mv.de/seite/kulturfoerdersonderprogramme"]
     ]
+  }, {
+    date: "2026-12-11",
+    reviewed: "2026-12-12",
+    type: "Quellenprüfung",
+    text: "Das Kulturministerium hat die Bewerbung für eine Digitalberatung geöffnet. Bis zum 15. Januar 2027 können sich Kultureinrichtungen in Mecklenburg-Vorpommern um einen von sechs Plätzen bewerben.",
+    sourceTitle: "Kulturministerium M-V · Ausschreibung für Digitalstrategien, 11. Dezember 2026",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/drese-digitalisierung-eroeffnet-neue-perspektiven-fuer-die-kultur",
+    evidence: "Das Land bezahlt Dataport dafür, mit den ausgewählten Einrichtungen eine Digitalstrategie zu entwickeln. Die Ausschreibung belegt ein konkretes Beratungsangebot für Kultureinrichtungen.",
+    status: "noEvidence",
+    reason: "Das Angebot hat eigene Bewerbungsbedingungen. Ob bestehende Förderprogramme ihren Kreis der Antragsberechtigten auf Kulturträger erweitert haben, geht aus der Ausschreibung und dem Bewerbungsformular nicht hervor.",
+    open: "Wirksame Förderrichtlinien oder geänderte Förderbedingungen bestehender Programme, die Kulturträger ausdrücklich als Antragsberechtigte aufnehmen. Eingegangene oder bewilligte Anträge aus diesen Programmen sollen zeigen, dass die Öffnung praktisch genutzt wird.",
+    relatedSources: [
+      ["Regierungsportal M-V · Ausschreibung und Bewerbungsformular für das Beratungsangebot", "https://land-mv.de/seite/digitalisierung-kunst-und-kultur"]
+    ]
   }],
   "MV26-15-043-B": [{
     date: "2026-12-11",
@@ -2558,6 +2572,20 @@ const publishedReviews = {
     open: "Ein beschlossenes Programm mit Maßnahmen, verantwortlichen Stellen, Zeitplan und erwarteten Haushaltswirkungen.",
     relatedSources: [
       ["Bundesdigitalministerium · Vereinbarung zur Verwaltungsdigitalisierung und Entbürokratisierung", "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/bmds-und-mecklenburg-vorpommern-beschleunigen-verwaltungsdigitalisierung-gemeinsam"]
+    ]
+  }, {
+    date: "2026-12-11",
+    reviewed: "2026-12-12",
+    type: "Umstellung angekündigt",
+    text: "Das Finanzministerium hat den 1. Januar 2027 als Starttermin für das neue Haushalts- und Abrechnungssystem HKR 2.0 genannt. Mehr als 130 Behörden und Dienststellen sollen umstellen.",
+    sourceTitle: "Finanzministerium M-V · Starttermin und Umfang der Umstellung auf HKR 2.0, 11. Dezember 2026",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/neues-haushalts-und-abrechnungssystem-des-landes-startet-zum",
+    evidence: "Die Meldung konkretisiert den Zeitplan und die Zuständigkeit für eine Modernisierungsmaßnahme im Haushaltswesen. Das Finanzministerium und die Kompetenzstelle HKR beim Landesamt für Finanzen koordinieren die Umstellung. Die amtliche Vergabebekanntmachung dokumentiert den Auftrag für das System.",
+    status: "active",
+    reason: "Das Land hat Einzelmaßnahmen zur Verwaltungsmodernisierung belegt. Aus der Umstellung allein lässt sich kein beschlossenes Gesamtprogramm ableiten, das diese Maßnahmen mit der Haushaltskonsolidierung verbindet.",
+    open: "Ein beschlossenes Landesprogramm, das Maßnahmen zur Konsolidierung und Modernisierung, verantwortliche Stellen und einen Zeitplan nennt. Für HKR 2.0 steht der Nachweis aus, dass die angekündigte Umstellung erfolgt ist.",
+    relatedSources: [
+      ["Amtliche Vergabebekanntmachung · Auftrag und Leistungsumfang für HKR 2.0", "https://oeffentlichevergabe.de/api/notices/7368934e-97a8-4415-ac77-82b42166d660?format=pdf#page=1"]
     ]
   }],
   "MV26-21-014": [{

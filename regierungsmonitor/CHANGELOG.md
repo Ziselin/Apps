@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Zwei Bewertungen vom 12. Dezember 2026 ergänzen amtliche Belege zum Start von HKR 2.0 und zur Digitalberatung für Kultureinrichtungen.
 - Eine Prüfanleitung mit sechs Referenzkarten und ein automatischer Datencheck sichern die redaktionelle Pflege des Registers und der Umsetzungsbewertungen.
 - Mecklenburg-Vorpommern steht als Hauptüberschrift im Einstieg. Der App-Name steht neben „ziselin“ in der Kopfzeile.
 - Die Zeitachse gruppiert Vertragstermine und belegte Entwicklungen nach Jahren. Sie lassen sich filtern, durchscrollen und einzeln aufklappen.
