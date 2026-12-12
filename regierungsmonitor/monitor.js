@@ -9,10 +9,13 @@ const groups = [
   ...["B", "P", "I", "E", "L"].map(type => [type, types[type].group, item => item.type === type]),
   ["all", "Alle Einträge", () => true]
 ];
-const searchText = value => value.trim().toLocaleLowerCase("de");
-const searchIndex = new Map(project.items.map(item => [item.id, searchText([
-  item.id, item.title, item.promise, item.explanation, item.section, contractChapters[item.chapter], item.criterion
-].join(" "))]));
+const searchText = value => value.normalize("NFC").toLocaleLowerCase("de");
+const searchTerms = value => value.match(/(?<![\p{L}\p{M}\p{N}])mv26(?:-[a-z0-9]+)*-?(?![\p{L}\p{M}\p{N}])|\d+\/\d+|[\p{L}\p{M}\p{N}]+/gu) ?? [];
+const searchIndex = new Map(project.items.map(item => {
+  const text = [item.title, item.promise, item.explanation, item.section,
+    contractChapters[item.chapter], item.criterion].join(" ");
+  return [item.id, new Set(searchTerms(searchText(text)))];
+}));
 const formatNumber = new Intl.NumberFormat("de-DE");
 const shortChapters = [
   "Präambel", "Wirtschaft & Arbeit", "Kita", "Schule", "Wissenschaft & Forschung",
@@ -294,14 +297,17 @@ function renderCard(item) {
 }
 
 function renderPublic(focusNew = false) {
-  const query = searchText($("search").value).split(/\s+/).filter(Boolean);
+  const query = searchTerms(searchText($("search").value)).map(term =>
+    /^mv26(?:-|$)/.test(term)
+      ? item => searchText(item.id).startsWith(term)
+      : item => searchIndex.get(item.id).has(term));
   const chapter = $("topic").value;
   renderRegisterChapter(chapter);
   const status = $("status").value;
   const [, groupLabel, matchesGroup] = groups.find(([id]) => id === group);
   const matching = project.items.filter(item => (chapter === "" || chapter === String(item.chapter)) &&
     (!status || (item.type !== "L" && current(item).status === status)) &&
-    query.every(token => searchIndex.get(item.id).includes(token)));
+    query.every(matchesTerm => matchesTerm(item)));
   const filtered = matching.filter(matchesGroup);
   const visible = filtered.slice(0, limit);
   const count = formatNumber.format(filtered.length);
@@ -1030,22 +1036,23 @@ function initInitiatives() {
     }
     const row = renderInitiative(initiative);
     months.get(month).append(row);
-    const searchIndex = normalize([initiative.title, initiative.summary, initiative.stage, initiative.resultNote,
+    const text = [initiative.title, initiative.summary, initiative.stage, initiative.resultNote,
       ...initiative.origins.map(value => initiativeOrigins[value]), ...initiative.actors,
       ...initiative.topics.map(value => initiativeTopics[value]),
-      ...(initiative.individualApplicants ?? []), ...initiative.sources.map(([label]) => label)].join(" "));
-    entries.set(initiative.id, {initiative, row, month, searchIndex});
+      ...(initiative.individualApplicants ?? []), ...initiative.sources.map(([label]) => label)].join(" ");
+    const words = new Set(searchTerms(normalize(text)));
+    entries.set(initiative.id, {initiative, row, month, words});
   }
 
   function render() {
-    const terms = normalize(search.value).trim().replace(/\bdrs\.?(?=\s)/g, "drucksache").split(/\s+/u).filter(Boolean);
+    const terms = searchTerms(normalize(search.value)).map(term => term === "drs" ? "drucksache" : term);
     const totals = new Map(resultButtons.map(({value}) => [value, 0]));
     const originTotals = new Map(originButtons.map(({value}) => [value, 0]));
     const visibleMonths = new Set();
     let visible = 0;
-    for (const {initiative, row, month, searchIndex} of entries.values()) {
+    for (const {initiative, row, month, words} of entries.values()) {
       const matches = (!topic.value || initiative.topics.includes(topic.value)) &&
-        terms.every(term => searchIndex.includes(term));
+        terms.every(term => words.has(term));
       const matchesOrigin = !selectedOrigin || initiative.origins.includes(selectedOrigin);
       const matchesResult = !selectedResult || initiative.result === selectedResult;
       if (matches && matchesOrigin) {
@@ -1139,12 +1146,12 @@ function route() {
   const hash = location.hash;
   const showingDetail = hash.startsWith("#vorhaben/");
   const showingEditor = hash === "#redaktion";
-  const showingMethodology = hash === "#methodik";
+  const showingImprint = hash === "#impressum" || hash === "#methodik";
   const showingInitiatives = hash === "#initiativen" || hash.startsWith("#initiativen/");
-  for (const section of overview) section.hidden = showingDetail || showingEditor || showingMethodology || showingInitiatives;
+  for (const section of overview) section.hidden = showingDetail || showingEditor || showingImprint || showingInitiatives;
   $("detail").hidden = !showingDetail;
   $("redaktion").hidden = !showingEditor;
-  $("methodik").hidden = !showingMethodology;
+  $("impressum").hidden = !showingImprint;
   $("initiativen").hidden = !showingInitiatives;
   if (showingDetail) {
     const itemId = hash.slice("#vorhaben/".length);
@@ -1156,7 +1163,7 @@ function route() {
     return;
   }
   if (showingEditor && !$("editor").hasChildNodes()) renderEditor();
-  document.title = showingMethodology ? "Methodik · Regierungsmonitor"
+  document.title = showingImprint ? "Impressum · Regierungsmonitor"
     : showingEditor ? "Redaktion ausprobieren · Regierungsmonitor"
     : showingInitiatives ? "Initiativen in der Wahlperiode · Regierungsmonitor" : "Regierungsmonitor · Ziselin";
   const section = showingInitiatives ? $("initiativen") : hash && document.getElementById(hash.slice(1));
@@ -1168,7 +1175,7 @@ function route() {
   } else if (section) {
     const target = showingInitiatives ? openInitiative(hash.slice("#initiativen/".length))
       : hash === "#vorhaben" && lastDetailId ? $("card-" + lastDetailId) : undefined;
-    (target ?? section.querySelector("h1, h2"))?.focus({preventScroll: true});
+    (target ?? section.querySelector("h1, h2, h3"))?.focus({preventScroll: true});
     (target ?? section).scrollIntoView({block: target ? "nearest" : "start"});
   }
   lastDetailId = undefined;

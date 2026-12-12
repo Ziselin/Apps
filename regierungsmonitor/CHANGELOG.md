@@ -2,6 +2,8 @@
 
 ## Unveröffentlicht
 
+- Die Suche in Vorhaben und Initiativen gleicht ganze Wörter ab. Vorhabenkennungen lassen sich weiterhin über ihren Anfang finden.
+- Das Impressum bündelt Anbieterangaben, Haftungshinweise und Bewertungsmethodik. Die Ansicht ist in der Navigation und Fußzeile verlinkt.
 - Der Umsetzungsstand zeigt auf Touch-Geräten aufklappbare Statuszeilen mit Anzahl, Balken und Vorhaben-Vorschau. Jede Zeile führt zum passenden Registerfilter.
 - Initiativen stehen in einer kompakten Monatsliste mit aufklappbaren Details, Suche, Themenfilter, anklickbaren Ursprungsbalken und Ergebniszählern sowie Direktlinks.
 - Alle Initiativen wurden auf ihren landespolitischen Bezug geprüft. Die Warnowbrücke und der Greifswalder Gedenkort entfallen aus der Auswahl.

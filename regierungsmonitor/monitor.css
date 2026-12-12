@@ -618,7 +618,10 @@ button.text-button, button.chapter-name {
 button.chapter-name { font-size: .86rem; text-decoration: none; }
 button.chapter-name:hover { text-decoration: underline; }
 .view-back { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.75rem; margin-bottom: .65rem; font-weight: 700; }
-.methodology { max-width: 70ch; }
+.imprint { max-width: 70ch; }
+.imprint address { font-style: normal; }
+.imprint > section + section { margin-top: 1.5rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.imprint > section > h3:first-child { margin-top: 0; }
 .methodology summary { font-weight: 650; }
 #measurement-guide > div { padding-block: .45rem; border-top: 1px solid var(--line); }
 #measurement-guide dd { margin-bottom: 0; }
