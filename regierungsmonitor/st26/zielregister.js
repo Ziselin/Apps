@@ -311,7 +311,7 @@ const stGoalRows = [
   ["ST26-13-017",12,"XIII.17",206,206,"E",2,"Rechenzentren und digitale Schlüsseltechnologien ansiedeln","Standortentscheidungen und tatsächlich in Betrieb genommene Projekte belegen einschlägige Ansiedlungen."],
   ["ST26-14-001",13,"XIV.1",211,211,"Z",4,"Ministerialausgaben um mindestens zehn Prozent kürzen","Vergleichbare Ausgangs- und Folgehaushalte weisen die Kürzung für alle betroffenen Ministerien aus."],
   ["ST26-14-002",13,"XIV.2",211,211,"U",3,"Die Zahl der Ministerien verringern","Der veröffentlichte Organisationsplan zeigt weniger Ministerien als vor der angekündigten Reform."],
-  ["ST26-14-003",13,"XIV.3",212,212,"E",2,"Die Staatsquote senken","Vergleichbare amtliche Daten zeigen die Entwicklung der Staatsquote. Das Programm legt hier keinen konkreten Zielwert fest."],
+  ["ST26-14-003",13,"XIV.3",212,212,"Z",4,"Die Staatsquote auf höchstens 45 Prozent des BIP senken","Vergleichbare Daten zeigen, dass der Anteil der öffentlichen Ausgaben am Bruttoinlandsprodukt Sachsen-Anhalts sinkt und höchstens 45 Prozent beträgt."],
   ["ST26-14-004",13,"XIV.4",212,212,"U",3,"Den Landeshaushalt auf kaufmännische Buchführung umstellen","Die neuen Buchführungsregeln sind wirksam und die Rechnungslegung erfolgt nach ihnen."],
   ["ST26-14-005",13,"XIV.5",212,212,"U",3,"Die im Programm bezeichneten Landesgesellschaften auflösen","Öffentliche Beschlüsse und Nachweise über Auflösung oder Aufgabenübertragung liegen vor."],
   ["ST26-14-006",13,"XIV.6",212,213,"U",3,"Das Landesverwaltungsamt abschaffen","Die Aufhebung und die tatsächliche Übertragung seiner Aufgaben sind nachgewiesen."],

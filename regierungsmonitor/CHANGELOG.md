@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Die Umsetzungsprüfung in Sachsen-Anhalt erfasst auch Verkehr und Infrastruktur sowie Öffentlichen Dienst und Verwaltungsreform. Der Zielwert für die Staatsquote ist im Register ergänzt.
 - Die Umsetzungsprüfung in Sachsen-Anhalt erfasst auch die konkreten Wahlvorhaben zu Landwirtschaft, Natur und Heimatpflege sowie Ländlicher Raum und Kommunen.
 - Die Umsetzungsprüfung in Sachsen-Anhalt erfasst auch die konkreten Wahlvorhaben zu Wirtschaft und Tourismus sowie Energiepolitik.
 - Die Umsetzungsprüfung in Sachsen-Anhalt erfasst auch die konkreten Wahlvorhaben zu Justizwesen sowie Demokratie und Bürgerrechten.
