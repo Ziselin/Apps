@@ -1,6 +1,8 @@
 "use strict";
 
 const $ = id => document.getElementById(id);
+const pilotAliases = typeof legacyIds === "undefined" ? {} : legacyIds;
+const documentName = project.documentName ?? "Koalitionsvertrag";
 const byId = new Map(project.items.map(item => [item.id, item]));
 const publishedEvents = Object.entries(publishedReviews).flatMap(([item, reviews]) =>
   reviews.map(review => ({...review, item})));
@@ -10,32 +12,13 @@ const groups = [
   ["all", "Alle Einträge", () => true]
 ];
 const searchText = value => value.normalize("NFC").toLocaleLowerCase("de");
-const searchTerms = value => value.match(/(?<![\p{L}\p{M}\p{N}])mv26(?:-[a-z0-9]+)*-?(?![\p{L}\p{M}\p{N}])|\d+\/\d+|[\p{L}\p{M}\p{N}]+/gu) ?? [];
+const searchTerms = value => value.match(/(?<![\p{L}\p{M}\p{N}])(?:mv|st)26(?:-[a-z0-9]+)*-?(?![\p{L}\p{M}\p{N}])|\d+\/\d+|[\p{L}\p{M}\p{N}]+/gu) ?? [];
 const searchIndex = new Map(project.items.map(item => {
   const text = [item.title, item.promise, item.explanation, item.section,
     contractChapters[item.chapter], item.criterion].join(" ");
   return [item.id, new Set(searchTerms(searchText(text)))];
 }));
 const formatNumber = new Intl.NumberFormat("de-DE");
-const shortChapters = [
-  "Präambel", "Wirtschaft & Arbeit", "Kita", "Schule", "Wissenschaft & Forschung",
-  "Gesundheit & Pflege", "Soziales, Jugend, Sport & Ehrenamt", "Gleichstellung",
-  "Bauen & Wohnen", "Mobilität & Verkehr", "Landwirtschaft & ländliche Räume",
-  "Umwelt, Natur & Klima", "Moderner Staat", "Kommunen", "Flucht, Migration & Integration",
-  "Kultur", "Medien & Medienkompetenz", "Glaubensgemeinschaften & jüdisches Leben",
-  "Ostdeutschland", "Europa & internationale Beziehungen", "Demokratie",
-  "Finanzen & Digitalisierung", "Zusammenarbeit & Organisation"
-];
-const deadlines = [
-  ["2027", "MV26-02-002", "1. Januar 2027", "2027-01-01"],
-  ["2027", "MV26-21-110-B", "Im Jahr 2027"],
-  ["2028", "MV26-02-004", "1. Januar 2028", "2028-01-01"],
-  ["2030", "MV26-11-050", "Bis 2030"],
-  ["2031", "MV26-03-077", "Schuljahr 2031/32"],
-  ["2035", "MV26-05-014", "Bis 2035"],
-  ["2037", "MV26-01-213", "Bis 2037"],
-  ["2045", "MV26-11-024", "Spätestens 2045"]
-];
 const pageSize = 24;
 let group = "core";
 let limit = pageSize;
@@ -49,13 +32,13 @@ try {
   if (saved?.drafts && Array.isArray(saved.events)) {
     state = {
       drafts: Object.fromEntries(Object.entries(saved.drafts).map(([key, draft]) => [
-        key, legacyIds[draft.item]
-          ? {...draft, item: legacyIds[draft.item], submitted: false, status: "", reason: "",
+        key, pilotAliases[draft.item]
+          ? {...draft, item: pilotAliases[draft.item], submitted: false, status: "", reason: "",
             note: [draft.note, "Entwurf aus dem Pilot. Bitte prüfe ihn anhand des aktuellen V2-Kriteriums."].filter(Boolean).join(" ")}
           : draft
       ])),
-      events: saved.events.map(event => legacyIds[event.item] ?
-        {...event, item: legacyIds[event.item], pilot: event.item} : event)
+      events: saved.events.map(event => pilotAliases[event.item] ?
+        {...event, item: pilotAliases[event.item], pilot: event.item} : event)
         .filter(event => byId.has(event.item))
     };
   }
@@ -93,7 +76,7 @@ function formatDate(value) {
 
 function current(item) {
   return publishedReviews[item.id]?.findLast(event => event.status) ||
-    {status: "unchecked", reason: "Die erste Prüfung nach dem Kriterium des Zielregisters V2 steht aus."};
+    {status: "unchecked", reason: project.uncheckedReason ?? "Die erste Prüfung nach dem Kriterium des Zielregisters V2 steht aus."};
 }
 
 function statusLabel(status, item) {
@@ -135,7 +118,7 @@ function renderEvent(event, showDate = true) {
 }
 
 function renderPressCoverage(itemId) {
-  const entries = pressCoverage[itemId];
+  const entries = typeof pressCoverage === "undefined" ? undefined : pressCoverage[itemId];
   if (!entries?.length) return;
   const section = element("section", "", "detail-press");
   const heading = element("h2", "Presse und Stellungnahmen");
@@ -201,7 +184,7 @@ function detailGraphic(item) {
 function renderDetail(id) {
   const panel = $("detail");
   panel.replaceChildren();
-  const item = byId.get(legacyIds[id] ?? id);
+  const item = byId.get(pilotAliases[id] ?? id);
   const backLabels = {"#entwicklungen": "← Zurück zur Zeitachse", "#umsetzungsstand": "← Zurück zum Statusraster",
     "#initiativen": "← Zurück zu den Initiativen"};
   const back = link(backLabels[returnView?.hash] ?? "← Zurück zum Register", returnView?.hash ?? "#vorhaben");
@@ -251,10 +234,11 @@ function renderDetail(id) {
     const [first, last = first] = pages.match(/\d+/g).map(Number);
     const marked = Object.keys(contractHighlights[item.id] ?? {}).map(Number);
     const page = marked.find(number => number >= first && number <= last) ?? first;
-    row.append(link("Koalitionsvertrag · S. " + pages, `#vertrag/${page}/${item.id}`));
+    const reference = item.sourceSection ? " · Abschnitt " + item.sourceSection : "";
+    row.append(link(documentName + reference + " · S. " + pages, `#vertrag/${page}/${item.id}`));
     sourceList.append(row);
   }
-  source.append(element("h2", "Vertragsfundstellen"), sourceList);
+  source.append(element("h2", project.sourceHeading ?? "Vertragsfundstellen"), sourceList);
   if (item.sources?.length) {
     const additionalSources = element("ul", "", "source-list");
     for (const [label, url] of item.sources) {
@@ -275,10 +259,12 @@ function renderDetail(id) {
   }
   const intro = element("div", "", "detail-intro");
   intro.append(element("p", contractChapters[item.chapter], "eyebrow"), heading,
-    element("p", types[item.type].name + " · " + item.id, "meta"));
+    element("p", [project.promiseOrigin, types[item.type].name, item.id].filter(Boolean).join(" · "), "meta"));
   const content = element("div", "", "detail-content");
-  content.append(element("h2", "Worum geht es?"), element("p", item.explanation ?? item.promise),
-    element("p", types[item.type].meaning, "type-context"));
+  content.append(element("h2", "Worum geht es?"));
+  const explanation = item.explanation ?? item.promise;
+  if (explanation && explanation !== item.title) content.append(element("p", explanation));
+  content.append(element("p", types[item.type].meaning, "type-context"));
   const terms = glossaryFor(item);
   if (terms.length) {
     const definitions = element("dl", "", "glossary");
@@ -329,7 +315,7 @@ function renderCard(item) {
 
 function renderPublic(focusNew = false) {
   const query = searchTerms(searchText($("search").value)).map(term =>
-    /^mv26(?:-|$)/.test(term)
+    /^(?:mv|st)26(?:-|$)/.test(term)
       ? item => searchText(item.id).startsWith(term)
       : item => searchIndex.get(item.id).has(term));
   const chapter = $("topic").value;
@@ -573,10 +559,12 @@ function renderProgress() {
   const grid = $("progress-grid");
   const readout = $("progress-readout");
   const touch = $("progress-touch");
+  const checked = entries.filter(item => current(item).status !== "unchecked").length;
   const cells = [];
   for (const status of order) {
     const items = entries.filter(item => current(item).status === status);
     const label = labels[status] ?? statuses[status][0];
+    if (!checked && !items.length) continue;
     if (items.length || (status !== "unchecked" && status !== "withdrawn")) {
       touch.append(renderTouchStatus(status, label, items, entries.length));
     }
@@ -606,9 +594,9 @@ function renderProgress() {
       cells.push(cell);
     }
   }
-  const checked = entries.filter(item => current(item).status !== "unchecked").length;
   $("progress-coverage").textContent = formatNumber.format(checked) + " von " +
-    formatNumber.format(entries.length) + " redaktionell geprüft";
+    formatNumber.format(entries.length) + " redaktionell geprüft" +
+    (checked === 0 && entries.length ? " · Noch nicht geprüft" : "");
   grid.addEventListener("pointerleave", () => {
     readout.textContent = grid.contains(document.activeElement)
       ? document.activeElement.getAttribute("aria-label") : "";
@@ -724,7 +712,7 @@ function renderRegisterChapter(chapter) {
     $("list-title").textContent = summary?.title ?? "Das Register";
     $("coverage").textContent = summary
       ? formatNumber.format(summary.total) + (summary.total === 1 ? " Eintrag im Kapitel" : " Einträge im Kapitel")
-      : formatNumber.format(project.items.length) + " Einträge im Vertragsregister";
+      : formatNumber.format(project.items.length) + " Einträge im " + (project.registerName ?? "Vertragsregister");
     const segments = summary?.segments.filter(segment => segment.count) ?? [];
     bar.hidden = !segments.length;
     bar.replaceChildren(...segments.map(segment =>
@@ -742,6 +730,7 @@ function renderRegisterChapter(chapter) {
 
 function renderChapterComparison() {
   const maximum = Math.ceil(Math.max(...chapterRows.map(row => row.total)) / 50) * 50;
+  const firstChapter = project.firstChapter ?? 1;
   const chart = $("chapter-chart");
   const scale = element("div", "", "chapter-scale");
   scale.setAttribute("aria-hidden", "true");
@@ -770,7 +759,7 @@ function renderChapterComparison() {
   }
   for (const {title, chapter, total, segments} of chapterRows) {
     const row = element("div", "", "chapter-row");
-    row.classList.toggle("extra-chapter", chapter < 1 || chapter > 5);
+    row.classList.toggle("extra-chapter", chapter < firstChapter || chapter >= firstChapter + 5);
     const name = button(title, () => filterChapter(chapter, "all"));
     name.className = "chapter-name";
     const bar = element("div", "", "chapter-bar");
@@ -851,19 +840,23 @@ function renderTimelineEntries(container, entries) {
       const item = byId.get(entry.id);
       const row = element("li");
       const details = element("details", "", "timeline-entry");
+      if (entry.anchor) details.id = entry.anchor;
       const date = element(entry.date ? "time" : "span", entry.label, "timeline-date");
       if (entry.date) date.dateTime = entry.date;
       const summary = element("summary");
       const headline = element("span", "", "timeline-headline");
-      headline.append(element("strong", item.title));
-      if (entry.event) headline.append(element("span", entry.event.type, "meta"));
+      headline.append(element("strong", item?.title ?? entry.title));
+      const stateLabel = entry.event?.type ?? entry.status;
+      if (stateLabel) headline.append(element("span", stateLabel, "meta"));
       summary.append(date, headline);
       details.append(summary);
       details.addEventListener("toggle", () => {
         const content = element("div", "", "timeline-entry-content");
         const description = entry.event ? renderEvent(entry.event, false)
-          : element("p", item.explanation ?? item.promise);
-        content.append(description, link("Zum Vorhaben", "#vorhaben/" + item.id));
+          : element("p", item ? item.explanation ?? item.promise : entry.description);
+        content.append(description);
+        if (item) content.append(link("Zum Vorhaben", "#vorhaben/" + item.id));
+        if (entry.source) content.append(link(...entry.source));
         details.append(content);
       }, {once: true});
       row.append(details);
@@ -877,7 +870,7 @@ function renderTimelineEntries(container, entries) {
 function initTimeline() {
   const reviewTypes = new Set(["Dokumentenprüfung", "Quellenprüfung", "Haushalts- und Quellenprüfung"]);
   const entries = {
-    deadlines: deadlines.map(([year, id, label, date]) => ({year, id, label, date}))
+    deadlines: [...deadlines.map(([year, id, label, date]) => ({year, id, label, date})), ...(project.appointments ?? [])]
       .sort((a, b) => a.year.localeCompare(b.year) || Number(!a.date) - Number(!b.date)
         || (a.date ?? "").localeCompare(b.date ?? "")),
     developments: timelineDevelopments(publishedEvents.filter(event =>
@@ -889,7 +882,7 @@ function initTimeline() {
   function update() {
     const rows = entries[mode].filter(entry => !years.value || entry.year === years.value);
     renderTimelineEntries($("timeline-feed"), rows);
-    const labels = mode === "deadlines" ? ["ausgewählter Vertragstermin", "ausgewählte Vertragstermine"]
+    const labels = mode === "deadlines" ? project.deadlineLabels ?? ["ausgewählter Vertragstermin", "ausgewählte Vertragstermine"]
       : ["belegte Entwicklung", "belegte Entwicklungen"];
     const count = formatNumber.format(rows.length) + " " + labels[rows.length === 1 ? 0 : 1];
     const order = mode === "deadlines" ? "Früheste zuerst" : "Neueste zuerst";
@@ -911,11 +904,20 @@ function initTimeline() {
 }
 
 function renderLocalTimeline() {
+  if (!$("local-news")) return;
   $("local-news").hidden = state.events.length === 0;
   renderTimelineEntries($("news"), timelineDevelopments(state.events));
 }
 
 function updateTermCountdown() {
+  if (project.dayCountdown) {
+    const today = new Intl.DateTimeFormat("sv-SE", {timeZone: "Europe/Berlin"}).format(new Date());
+    const days = (Date.parse(project.target) - Date.parse(today)) / 86400000;
+    $("term-timer").textContent = days > 0
+      ? formatNumber.format(days) + (days === 1 ? " Tag" : " Tage")
+      : "Richtdatum erreicht";
+    return days > 0;
+  }
   const remaining = Math.ceil((Date.parse(project.target) - Date.now()) / 1000);
   if (remaining <= 0) {
     $("term-timer").textContent = "Richtdatum erreicht";
@@ -943,12 +945,12 @@ const groupButtons = new Map(groups.map(([id, title, matches]) => {
 }));
 for (const [value, [title, description]] of Object.entries(statuses)) {
   option($("status"), title, value);
-  $("status-guide").append(element("dt", title), element("dd", description));
+  $("status-guide")?.append(element("dt", title), element("dd", description));
 }
 for (const [code, [label, meaning]] of Object.entries(measurements).reverse()) {
   const row = element("div");
   row.append(element("dt", code + " · " + label), element("dd", meaning));
-  $("measurement-guide").append(row);
+  $("measurement-guide")?.append(row);
 }
 function selectGroup(kind) {
   group = groupButtons.has(kind) ? kind : "core";
@@ -1169,7 +1171,7 @@ $("more").addEventListener("click", () => {
   limit += pageSize;
   renderPublic(true);
 });
-$("role").addEventListener("change", () => { feedback(""); renderEditor(); });
+$("role")?.addEventListener("change", () => { feedback(""); renderEditor(); });
 
 const overview = document.querySelectorAll("[data-overview]");
 let contractReader;
@@ -1197,23 +1199,24 @@ function showContract(hash) {
   const item = itemId && byId.get(itemId);
   const opening = !currentContractHash;
   currentContractHash = hash;
-  document.title = "Koalitionsvertrag · Regierungsmonitor";
+  document.title = documentName + " · Regierungsmonitor";
   $("contract-back").href = contractReturn?.hash ?? (item ? `#vorhaben/${item.id}` : "#start");
   const origin = contractReturn?.section.id;
   $("contract-back-label").textContent = origin === "entwicklungen" ? "Zurück zur Zeitachse"
-    : item && (!origin || origin === "detail") ? "Zurück zum Vorhaben" : "Zurück zum Regierungsmonitor";
+    : item && (!origin || origin === "detail") ? "Zurück zum Vorhaben"
+      : origin === "grundlagen" ? "Zurück zu den Grundlagen" : "Zurück zum Regierungsmonitor";
   $("contract-item").hidden = !item;
   $("contract-item").textContent = item ? item.title : "";
-  const number = Math.max(1, Number.parseInt(page, 10) || 3);
+  const number = Math.max(1, Number.parseInt(page, 10) || project.documentStartPage || 3);
   $("contract-original").href = contractUrl + "#page=" + number;
   if (opening) {
     $("contract-title").focus({preventScroll: true});
     $("vertrag").scrollIntoView();
   }
-  $("contract-status").textContent = "Koalitionsvertrag wird geladen …";
+  $("contract-status").textContent = documentName + " wird geladen …";
   contractReader ??= import("./vertragsansicht.mjs");
   contractReader.then(({showPage}) => {
-    if (location.hash === hash) showPage(number, item?.id, contractHighlights[item?.id] ?? {}, opening);
+    if (location.hash === hash) showPage(number, item?.id, contractHighlights[item?.id] ?? {}, opening, project.documentOptions);
   }).catch(() => {
     if (location.hash === hash) $("contract-status").textContent = "Die Leseansicht konnte nicht geladen werden. Die Fundstelle lässt sich im Original-PDF öffnen.";
   });
@@ -1223,15 +1226,18 @@ function route() {
   if (location.search !== filterSearch) restoreFilters();
   const hash = location.hash;
   const showingDetail = hash.startsWith("#vorhaben/");
-  const showingEditor = hash === "#redaktion";
-  const showingImprint = hash === "#impressum" || hash === "#methodik";
-  const showingInitiatives = hash === "#initiativen" || hash.startsWith("#initiativen/");
+  const editor = $("redaktion");
+  const imprint = $("impressum");
+  const initiatives = $("initiativen");
+  const showingEditor = Boolean(editor && hash === "#redaktion");
+  const showingImprint = Boolean(imprint && (hash === "#impressum" || hash === "#methodik"));
+  const showingInitiatives = Boolean(initiatives && (hash === "#initiativen" || hash.startsWith("#initiativen/")));
   const showingContract = hash === "#vertrag" || hash.startsWith("#vertrag/");
   for (const section of overview) section.hidden = showingDetail || showingEditor || showingImprint || showingInitiatives || showingContract;
   $("detail").hidden = !showingDetail;
-  $("redaktion").hidden = !showingEditor;
-  $("impressum").hidden = !showingImprint;
-  $("initiativen").hidden = !showingInitiatives;
+  if (editor) editor.hidden = !showingEditor;
+  if (imprint) imprint.hidden = !showingImprint;
+  if (initiatives) initiatives.hidden = !showingInitiatives;
   $("vertrag").hidden = !showingContract;
   if (showingContract) {
     showContract(hash);
@@ -1255,8 +1261,8 @@ function route() {
   if (showingEditor && !$("editor").hasChildNodes()) renderEditor();
   document.title = showingImprint ? "Impressum · Regierungsmonitor"
     : showingEditor ? "Redaktion ausprobieren · Regierungsmonitor"
-    : showingInitiatives ? "Initiativen in der Wahlperiode · Regierungsmonitor" : "Mecklenburg-Vorpommern 2026–2031 · Regierungsmonitor";
-  const section = showingInitiatives ? $("initiativen") : hash && document.getElementById(hash.slice(1));
+    : showingInitiatives ? "Initiativen in der Wahlperiode · Regierungsmonitor" : project.title + " · Regierungsmonitor";
+  const section = showingInitiatives ? initiatives : hash && $(project.anchors?.[hash.slice(1)] ?? hash.slice(1));
   const backToOrigin = returnView && (hash === returnView.hash || hash === returnView.sourceHash);
   if (contractReturn?.hash === hash) {
     restoreContractSource(contractReturn.section);
@@ -1281,7 +1287,8 @@ function restoreFilters() {
     $(id).value = filters.get(key) ?? "";
     if ($(id).tagName === "SELECT" && $(id).selectedIndex === -1) $(id).value = "";
   }
-  selectGroup(filters.get("art"));
+  const kind = filters.get("art");
+  selectGroup(kind === "U" || kind === "Z" ? "core" : kind);
 }
 window.addEventListener("popstate", () => {
   if (location.search !== filterSearch) restoreFilters();
@@ -1294,7 +1301,7 @@ restoreFilters();
 renderProgress();
 renderChapterComparison();
 initTimeline();
-const openInitiative = initInitiatives();
+const openInitiative = $("initiativen") ? initInitiatives() : undefined;
 renderLocalTimeline();
 route();
 $("term-date").dateTime = project.target;
@@ -1302,5 +1309,5 @@ $("term-date").textContent = formatDate(project.target);
 if (updateTermCountdown()) {
   const termInterval = setInterval(() => {
     if (!updateTermCountdown()) clearInterval(termInterval);
-  }, 1000);
+  }, project.dayCountdown ? 60000 : 1000);
 }

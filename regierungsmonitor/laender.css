@@ -7,14 +7,14 @@
   margin-bottom: clamp(2.5rem, 6vw, 4.5rem);
 }
 .hub-intro { container-type: inline-size; }
-.hub-intro h1, .state-preview h1 {
+.hub-intro h1 {
   margin: 0;
   font: bold clamp(2.35rem, 7.3vw, 5.2rem)/1.01 var(--display);
   letter-spacing: -.055em;
   overflow-wrap: anywhere;
 }
 .hub-intro h1 { font-size: clamp(1.9rem, 10.15cqw, 4rem); }
-.hub-intro > p, .preview-intro {
+.hub-intro > p {
   max-width: 39ch;
   margin: 1.15rem 0 1.65rem;
   font-size: clamp(1rem, 2vw, 1.25rem);
@@ -68,8 +68,6 @@
 .state-election time { white-space: nowrap; }
 .hub-sources { margin-top: 1.2rem; }
 
-.state-preview > .eyebrow { margin-top: 1.25rem; margin-bottom: .45rem; }
-.state-preview .preview-intro { max-width: 60ch; margin-bottom: .45rem; }
 .preview-basis { margin-top: 2.4rem; }
 .preview-documents { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
 .preview-documents article { background: var(--sheet); padding: clamp(.95rem, 3vw, 1.45rem); border: 1px solid var(--line); border-top: 3px solid var(--ink); }
@@ -83,7 +81,6 @@
 }
 @media (max-width: 650px) {
   .hub-hero, .hub-state-list, .preview-documents { grid-template-columns: minmax(0, 1fr); }
-  .state-preview h1 { font-size: clamp(2.35rem, 8.6vw, 3.7rem); }
   .hub-map svg { width: min(100%, 18rem); }
   .hub-state { grid-template-columns: minmax(0, 1fr) minmax(0, max-content); }
   .state-countdown { text-align: end; }
