@@ -280,7 +280,11 @@ textarea { min-height: 5rem; resize: vertical; }
 .detail-intro .meta { margin-top: .55rem; }
 .detail-content { grid-column: 1; grid-row: 3; min-width: 0; padding-top: .5rem; }
 .detail-content > p { margin-top: .65rem; max-width: 68ch; }
-.detail-sources, .detail-history { margin-block: 1.5rem; }
+.detail-sources, .detail-history, .detail-press { margin-block: 1.5rem; }
+.press-list { margin: 0; padding: 0; list-style: none; }
+.press-list li { padding-block: .7rem; border-top: 1px solid var(--line); }
+.press-list li p { margin: 0; }
+.press-list li a { display: inline-block; margin-block: .15rem; font-weight: 650; }
 .detail-evidence { grid-column: 2; grid-row: 3; padding: 1rem; background: #e5eee7; border-top: 3px solid var(--accent); }
 .detail-evidence p { margin-block: .55rem 0; }
 #detail .measurement { margin-block: 1.6rem; padding: 1rem 1.15rem; border: 1px solid var(--rule); border-left: .3rem solid var(--violet); background: #f3edf6; }

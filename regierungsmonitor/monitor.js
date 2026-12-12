@@ -134,6 +134,28 @@ function renderEvent(event, showDate = true) {
   return article;
 }
 
+function renderPressCoverage(itemId) {
+  const entries = pressCoverage[itemId];
+  if (!entries?.length) return;
+  const section = element("section", "", "detail-press");
+  const heading = element("h2", "Presse und Stellungnahmen");
+  heading.id = "detail-press-title";
+  section.setAttribute("aria-labelledby", heading.id);
+  const list = element("ul", "", "press-list");
+  list.setAttribute("role", "list");
+  for (const entry of entries.toSorted(byDate)) {
+    const row = element("li");
+    const time = element("time", formatDate(entry.date));
+    time.dateTime = entry.date;
+    const meta = element("p", "", "meta");
+    meta.append(time, " · ", entry.publisher, " · ", pressTypes[entry.type]);
+    row.append(meta, link(entry.title, entry.url), element("p", entry.context));
+    list.append(row);
+  }
+  section.append(heading, list);
+  return section;
+}
+
 function showEvents(container, events) {
   container.replaceChildren(...events.map(event => renderEvent(event)));
   if (!events.length) container.append(element("p", "Zu diesem Stand liegen noch keine erfassten Belege vor."));
@@ -271,6 +293,8 @@ function renderDetail(id) {
   const graphic = detailGraphic(item);
   if (graphic) content.append(graphic);
   content.append(measurement, source, element("h2", "Entwicklungen und Belege"), chronology);
+  const press = renderPressCoverage(item.id);
+  if (press) content.append(press);
   panel.append(intro, evidence, content);
   return heading;
 }

@@ -14,8 +14,9 @@ const context = createContext({});
 for (const file of scripts.slice(0, monitor)) {
   runInContext(read(file), context, {filename: file, timeout: 5000});
 }
-const {items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights} = runInContext(
-  "({items: project.items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights})", context
+const {items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights,
+  pressCoverage, pressTypes} = runInContext(
+  "({items: project.items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights, pressCoverage, pressTypes})", context
 );
 
 const errors = [];
@@ -127,6 +128,29 @@ for (const item of coreItems) {
   }
 }
 
+let pressCount = 0;
+for (const [id, entries] of Object.entries(pressCoverage)) {
+  if (!itemsById.has(id) || !Array.isArray(entries) || !entries.length) {
+    errors.push(`${id}: Presseliste ohne bekanntes Vorhaben oder ohne Einträge.`);
+    continue;
+  }
+  const links = new Set();
+  for (const [index, entry] of entries.entries()) {
+    const label = `${id}, Presselink ${index + 1}`;
+    if (!isRecord(entry)) {
+      errors.push(`${label}: Eintrag muss ein Objekt sein.`);
+      continue;
+    }
+    if (!validDate(entry.date)) errors.push(`${label}: gültiges Veröffentlichungsdatum fehlt.`);
+    if (!Object.hasOwn(pressTypes, entry.type)) errors.push(`${label}: unbekannte Beitragsart.`);
+    requireText(entry, ["publisher", "context"], label);
+    checkSource(entry.title, entry.url, label);
+    if (links.has(entry.url)) errors.push(`${label}: URL ist beim Vorhaben schon eingetragen.`);
+    links.add(entry.url);
+    pressCount++;
+  }
+}
+
 const pdf = readFileSync(new URL("koalitionsvertrag-mv-2026-2031.pdf", import.meta.url));
 const digest = createHash("sha256").update(pdf).digest("hex");
 if (read("vertragsfundstellen.js").split(/\r?\n/, 1)[0] !==
@@ -156,5 +180,5 @@ if (errors.length) {
   console.error(`${errors.length} Fehler im Regierungsmonitor.`);
   process.exitCode = 1;
 } else {
-  console.log(`Regierungsmonitor: ${items.length} Registereinträge, ${coreItems.length} konkrete Vorhaben mit Vertragsmarkierungen, ${reviewCount} Prüfungen und ${sourceCount} Quellenverweise geprüft.`);
+  console.log(`Regierungsmonitor: ${items.length} Registereinträge, ${coreItems.length} konkrete Vorhaben mit Vertragsmarkierungen, ${reviewCount} Prüfungen und ${sourceCount} Quellenverweise geprüft, darunter ${pressCount} Presselinks.`);
 }
