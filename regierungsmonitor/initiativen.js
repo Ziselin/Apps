@@ -41,10 +41,10 @@ const fundingInquiryApplicants = [
 ];
 
 function scheduledLandtagMotion({number, page, origin, title, summary, names, relatedItem}) {
-  const applicants = origin === "coalition" ? coalitionApplicants : origin === "opposition"
+  const actors = origin === "coalition" ? coalitionApplicants : origin === "opposition"
     ? oppositionApplicants : ["Landesregierung Mecklenburg-Vorpommern"];
   return {
-    title, origins: [origin], applicants, individualApplicants: names, relatedItem,
+    title, origins: [origin], actors, individualApplicants: names, relatedItem,
     date: "2026-12-11",
     stage: "Auf der vorläufigen Tagesordnung",
     summary,
@@ -58,7 +58,7 @@ const termInitiatives = [
   {
     title: "Eine gemeinsame Arbeitsgruppe zum rechtlichen Umgang mit der AfD einrichten",
     origins: ["government"],
-    applicants: ["Hamburg", "Baden-Württemberg", "Berlin", "Bremen", "Landesregierung Mecklenburg-Vorpommern",
+    actors: ["Hamburg", "Baden-Württemberg", "Berlin", "Bremen", "Landesregierung Mecklenburg-Vorpommern",
       "Niedersachsen", "Nordrhein-Westfalen", "Rheinland-Pfalz", "Saarland", "Schleswig-Holstein"],
     date: "2026-12-10",
     stage: "Gemeinsamer Antrag beim Bundesrat eingereicht",
@@ -73,7 +73,7 @@ const termInitiatives = [
   {
     title: "Verhaltensregeln und Entschädigung der Abgeordneten neu regeln",
     origins: ["coalition"],
-    applicants: coalitionApplicants,
+    actors: coalitionApplicants,
     date: "2026-12-11",
     stage: "Schlussabstimmung für das Dezemberplenum vorgesehen",
     summary: "Der Gesetzentwurf sieht strengere Verhaltensregeln, Ordnungsgelder sowie Änderungen bei Rechenschaftspflichten, Entschädigung und Kostenpauschalen vor.",
@@ -89,7 +89,8 @@ const termInitiatives = [
   {
     title: "Demokratiestärkende Bildungs- und Beratungsangebote absichern",
     origins: ["civic", "associations"],
-    applicants: ["Netzwerk aus Initiativen, Trägern und Vereinen"],
+    actorLabel: "Petition gestartet von",
+    actors: ["Netzwerk aus Initiativen, Trägern und Vereinen"],
     date: "2026-11-03",
     stage: "Petition an Fraktionsvertreter übergeben",
     summary: "Ein zivilgesellschaftliches Netzwerk fordert verlässliche Finanzierung für Bildungs-, Beratungs- und Beteiligungsangebote in Mecklenburg-Vorpommern.",
@@ -103,7 +104,7 @@ const termInitiatives = [
   {
     title: "Eine Geschäftsordnung für den neuen Landtag beschließen",
     origins: ["coalition"],
-    applicants: coalitionApplicants,
+    actors: coalitionApplicants,
     date: "2026-10-20",
     stage: "Vom Landtag beschlossen",
     summary: "Die Fraktionen legten dem neu gewählten Landtag die Regeln für seine parlamentarische Arbeit vor. Dazu gehören die Abläufe im Plenum und in den Ausschüssen.",
@@ -117,7 +118,7 @@ const termInitiatives = [
   {
     title: "Den Auftrag der Kommission zum Bevölkerungsschutz ändern",
     origins: ["opposition"],
-    applicants: oppositionApplicants,
+    actors: oppositionApplicants,
     date: "2026-10-20",
     stage: "Änderungsantrag im Landtag abgelehnt",
     summary: "Die AfD-Fraktion legte einen eigenen Änderungsvorschlag zum Antrag auf Einsetzung der Enquete-Kommission für Krisenvorsorge und Bevölkerungsschutz vor.",
@@ -131,7 +132,7 @@ const termInitiatives = [
   {
     title: "Eine Kommission für Krisenvorsorge und Bevölkerungsschutz einsetzen",
     origins: ["coalition"],
-    applicants: coalitionApplicants,
+    actors: coalitionApplicants,
     date: "2026-10-20",
     stage: "Einsetzung vom Landtag beschlossen",
     summary: "Eine Enquete-Kommission soll untersuchen, wie Mecklenburg-Vorpommern sich besser auf Krisen und Katastrophen vorbereiten kann.",
@@ -158,7 +159,8 @@ const termInitiatives = [
   {
     title: "Die Warnowbrücke in Rostock weiterverfolgen",
     origins: ["civic"],
-    applicants: ["Bürgerinitiative Ja zur Warnowbrücke"],
+    actorLabel: "Petition gestartet von",
+    actors: ["Bürgerinitiative Ja zur Warnowbrücke"],
     date: "2026-11-26",
     stage: "Bürgerschaft beschließt die Fortführung",
     summary: "Mit einer Petition bat die Bürgerinitiative die Rostocker Bürgerschaft, dem Bau der Geh- und Radwegbrücke zuzustimmen und die Voraussetzungen dafür zu schaffen.",
@@ -172,8 +174,8 @@ const termInitiatives = [
   {
     title: "Einen Gedenkort am jüdischen Friedhof in Greifswald vorbereiten",
     origins: ["civic", "associations", "local"],
-    applicants: [],
-    applicantNote: "Beteiligt sind die Initiative „Erinnern und Leben“, der Landesverband der Jüdischen Gemeinden und die Stadt Greifswald.",
+    actorLabel: "Beteiligte",
+    actors: ["Initiative „Erinnern und Leben“", "Landesverband der Jüdischen Gemeinden", "Stadt Greifswald"],
     date: "2026-10-28",
     stage: "Gedenkort angekündigt",
     summary: "Die Beteiligten wollen am historischen Friedhof einen Gedenkort schaffen, der über seine Geschichte informiert.",
@@ -186,8 +188,8 @@ const termInitiatives = [
   {
     title: "Die Landespolitik zur Prüfung eines AfD-Verbotsverfahrens bewegen",
     origins: ["civic", "associations"],
-    applicants: ["PRÜF MV"],
-    applicantNote: "Mit weiteren Bündnispartnern",
+    actorLabel: "Petition gestartet von",
+    actors: ["PRÜF MV und weitere Bündnispartner"],
     date: "2026-12-10",
     stage: "Petition übergeben, Land trägt Bundesratsantrag mit",
     summary: "Ein zivilgesellschaftliches Bündnis fordert, dass Mecklenburg-Vorpommern sich für die Prüfung eines AfD-Verbotsverfahrens einsetzt.",
@@ -201,8 +203,8 @@ const termInitiatives = [
   {
     title: "Sechs Kultureinrichtungen bei eigenen Digitalstrategien unterstützen",
     origins: ["government"],
-    applicants: [],
-    applicantNote: "Ausschreibung des Kulturministeriums Mecklenburg-Vorpommern",
+    actorLabel: "Ausgeschrieben von",
+    actors: ["Kulturministerium Mecklenburg-Vorpommern"],
     date: "2026-12-11",
     stage: "Bewerbung geöffnet",
     summary: "Das Land finanziert die Beratung von sechs Einrichtungen. Dataport soll mit ihnen Strategien entwickeln, die digitale und analoge Angebote verbinden.",
@@ -217,8 +219,8 @@ const termInitiatives = [
   {
     title: "Verwaltungsgebühren im Schornsteinfegerwesen neu festsetzen",
     origins: ["government"],
-    applicants: [],
-    applicantNote: "Erlassen vom Wirtschaftsministerium im Einvernehmen mit dem Finanzministerium",
+    actorLabel: "Erlassen von",
+    actors: ["Wirtschaftsministerium im Einvernehmen mit dem Finanzministerium"],
     date: "2026-11-27",
     stage: "Verkündet und in Kraft",
     summary: "Eine Landesverordnung ersetzt die Gebührentabelle für Amtshandlungen im Schornsteinfegerwesen. Dazu gehören die Bestellung von Bezirksschornsteinfegern und bestimmte behördliche Aufsichtsmaßnahmen.",
@@ -231,8 +233,8 @@ const termInitiatives = [
   {
     title: "Die gemeinsame Filmförderung von MV und ZDF bis 2028 verlängern",
     origins: ["institutions"],
-    applicants: [],
-    applicantNote: "Vertragspartner: MV Filmförderung und ZDF",
+    actorLabel: "Vertragspartner",
+    actors: ["MV Filmförderung", "ZDF"],
     date: "2026-10-22",
     stage: "Verlängerung vereinbart",
     summary: "Die MV Filmförderung und das ZDF führen ihre Zusammenarbeit für Nachwuchsfilmproduktionen nach dem Fifty-Fifty-Modell fort.",

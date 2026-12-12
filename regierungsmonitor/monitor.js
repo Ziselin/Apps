@@ -903,24 +903,24 @@ function renderInitiative(initiative) {
   const result = element("span", initiativeResults[initiative.result], "initiative-result");
   result.dataset.result = initiative.result;
   const meta = element("dl", "", "initiative-details");
-  const applicants = [initiative.applicants.join(", ") || "Kein förmlicher Antrag belegt", initiative.applicantNote]
-    .filter(Boolean).join(" · ");
+  const actors = document.createDocumentFragment();
+  actors.append(initiative.actors.join(", "));
+  if (initiative.individualApplicants?.length) {
+    const names = element("details");
+    names.append(element("summary", `${initiative.individualApplicants.length} unterzeichnende Abgeordnete`),
+      element("p", initiative.individualApplicants.join(", ")));
+    actors.append(names);
+  }
   const date = element("time", formatDate(initiative.date));
   date.dateTime = initiative.date;
   for (const [label, value] of [
     ["Ursprung", initiative.origins.map(origin => initiativeOrigins[origin]).join(", ")],
-    ["Antragsteller", applicants],
+    [initiative.actorLabel ?? "Eingebracht von", actors],
     ["Verfahrensstand", initiative.stage],
     ["Stand des Belegs", date]
   ]) {
     const description = element("dd");
     description.append(value);
-    if (label === "Antragsteller" && initiative.individualApplicants?.length) {
-      const names = element("details");
-      names.append(element("summary", `${initiative.individualApplicants.length} unterzeichnende Abgeordnete`),
-        element("p", initiative.individualApplicants.join(", ")));
-      description.append(names);
-    }
     meta.append(element("dt", label), description);
   }
   const sources = element("ul", "", "initiative-sources");
@@ -937,22 +937,17 @@ function renderInitiative(initiative) {
 
 function initInitiatives() {
   const origin = $("initiative-origin");
-  const applicant = $("initiative-applicant");
   const result = $("initiative-result");
   const filters = $("initiative-filters");
   const cards = $("initiative-cards");
-  const applicantNames = initiative => [...initiative.applicants, ...(initiative.individualApplicants ?? [])];
-  const applicants = [...new Set(termInitiatives.flatMap(applicantNames))]
-    .sort((a, b) => a.localeCompare(b, "de"));
   for (const [select, options] of [[origin, Object.entries(initiativeOrigins)],
-    [applicant, applicants.map(name => [name, name])], [result, Object.entries(initiativeResults)]]) {
+    [result, Object.entries(initiativeResults)]]) {
     for (const [value, label] of options) select.add(new Option(label, value));
   }
   const chronological = termInitiatives.toSorted((a, b) => b.date.localeCompare(a.date));
   function render() {
     const matching = chronological.filter(initiative =>
       (!origin.value || initiative.origins.includes(origin.value)) &&
-      (!applicant.value || applicantNames(initiative).includes(applicant.value)) &&
       (!result.value || initiative.result === result.value));
     $("initiative-count").textContent = matching.length
       ? `${formatNumber.format(matching.length)} von ${formatNumber.format(chronological.length)} Initiativen`
