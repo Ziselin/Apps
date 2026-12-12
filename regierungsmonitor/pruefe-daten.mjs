@@ -241,9 +241,9 @@ for (const [id, reviews] of Object.entries(stReviews)) {
   }
 }
 if (Object.keys(stReviews).length < stInitialCount) errors.push("Sachsen-Anhalt: Mehrfache ID in der Erstprüfung.");
-for (const [id, chapter, , , , type, measurement] of stGoalRows) {
-  if (chapter <= 13 && isCoreItem({type, measurement: "M" + measurement}) && !stReviews[id]) {
-    errors.push(`${id}: Umsetzungsbewertung für konkretes Vorhaben in einem geprüften Kapitel fehlt.`);
+for (const [id, , , , , type, measurement] of stGoalRows) {
+  if (isCoreItem({type, measurement: "M" + measurement}) && !stReviews[id]) {
+    errors.push(`${id}: Umsetzungsbewertung für konkretes Vorhaben in Sachsen-Anhalt fehlt.`);
   }
 }
 if (errors.length) {
