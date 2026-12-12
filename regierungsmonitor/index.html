@@ -101,28 +101,38 @@
     <section id="detail" class="panel" aria-labelledby="detail-title" hidden></section>
     <section id="entwicklungen" class="timeline" aria-labelledby="timeline-title" data-overview>
       <h2 id="timeline-title" tabindex="-1">Was steht wann an?</h2>
-      <div class="timeline-tracks">
-        <section aria-labelledby="deadlines-title">
-          <h3 id="deadlines-title">Fristen und Termine im Vertrag</h3>
-          <p class="section-note">Ausgewählte Zusagen mit ausdrücklichem Termin.</p>
-          <ol id="deadlines" class="timeline-list"></ol>
-        </section>
-        <section aria-labelledby="evidence-title">
-          <h3 id="evidence-title">Belegte Entwicklungen</h3>
-          <div id="published-news"></div>
-          <section id="local-news" hidden><h4>Lokale Vorschau</h4><div id="news"></div></section>
-        </section>
+      <div class="timeline-controls">
+        <div class="timeline-modes" role="group" aria-label="Ansicht der Zeitachse">
+          <button type="button" data-timeline-mode="deadlines" aria-pressed="true" aria-controls="timeline-feed">Vertragstermine</button>
+          <button type="button" data-timeline-mode="developments" aria-pressed="false" aria-controls="timeline-feed">Belegte Entwicklungen</button>
+        </div>
+        <label for="timeline-year">Jahr <select id="timeline-year"><option value="">Alle Jahre</option></select></label>
       </div>
+      <p class="meta" id="timeline-count" role="status"></p>
+      <div id="timeline-feed" class="timeline-feed" role="region" aria-label="Einträge der Zeitachse" tabindex="0"></div>
+      <details class="timeline-preview" id="local-news" hidden>
+        <summary>Lokale Vorschau</summary>
+        <div class="timeline-feed" id="news" role="region" aria-label="Lokal freigegebene Entwicklungen" tabindex="0"></div>
+      </details>
     </section>
-    <section id="methodik" class="panel" data-overview>
-      <h2 tabindex="-1">So bewerten wir</h2>
-      <p>Das Zielregister V2 ordnet die Vertragspunkte nach Kapiteln. Zum Kernbestand zählen konkrete Umsetzungs- und Zielwertzusagen mit hoher oder sehr hoher Messbarkeit. Die Zähler zeigen erfasste Vertragspunkte pro Kategorie.</p>
-      <p>Die Messbarkeit beschreibt, wie klar sich eine Zusage überprüfen lässt. Der Status zeigt den durch Quellen belegten Stand. Die Redaktion schlägt Prüfkriterien und Indikatoren vor. Welche Verpflichtung gilt, steht im Vertrag.</p>
-      <dl id="status-guide"></dl>
-      <p>Wir bevorzugen Landtagsdrucksachen, amtliche Beschlüsse, Haushaltsunterlagen und veröffentlichte Prüfungsergebnisse. Bei jedem Ereignis steht, was die Quelle belegt. Der Haushaltsvorbehalt steht auf Seite 150 des Vertrags.</p>
+    <section id="methodik" class="panel methodology" aria-labelledby="methodik-title" tabindex="-1" hidden>
+      <a class="view-back" href="#start"><span aria-hidden="true">←</span>Zurück zum Regierungsmonitor</a>
+      <h2 id="methodik-title" tabindex="-1">So bewerten wir</h2>
+      <p>Im Koalitionsvertrag steht, was zugesagt wurde. Das Prüfkriterium im Detail zeigt, welcher Nachweis nötig ist. Der Status zeigt, was die Quellen zum Prüfdatum belegen.</p>
+
+      <h3>Wie gut lässt sich eine Zusage prüfen?</h3>
+      <dl id="measurement-guide"></dl>
+      <p>Das Statusraster zeigt Umsetzungs- und Zielwertzusagen mit M3 oder M4. Im Register sind auch Dauerzusagen, Prüfaufträge, Initiativen, Entwicklungsabsichten und Leitbilder zu finden.</p>
+
+      <h3>Welche Quellen zählen?</h3>
+      <p>Wir bevorzugen amtliche Unterlagen, etwa Landtagsdrucksachen, Beschlüsse, Haushaltsdaten und Berichte. Eine Ankündigung kann einen ersten Schritt belegen. Für eine Umsetzung muss die Quelle zeigen, dass das Prüfkriterium erfüllt ist.</p>
+      <details>
+        <summary>Statusbegriffe nachschlagen</summary>
+        <dl id="status-guide"></dl>
+      </details>
     </section>
     <section id="redaktion" class="panel" aria-labelledby="editor-title" tabindex="-1" hidden>
-      <a class="editor-back" href="#start"><span aria-hidden="true">←</span>Zurück zum Regierungsmonitor</a>
+      <a class="view-back" href="#start"><span aria-hidden="true">←</span>Zurück zum Regierungsmonitor</a>
       <p class="eyebrow">Lokaler Test</p><h2 id="editor-title" tabindex="-1">Redaktion ausprobieren</h2>
       <p>Entwürfe und Freigaben werden in diesem Browser gespeichert. Verwende Testdaten ohne persönliche Angaben. Die Vorschau zeigt lokale Freigaben im Monitor.</p>
       <label>Rolle für den Test<select id="role"><option value="student">Schülerredaktion · Bildung und Jugend</option><option value="reviewer">Lehrkraft · Prüfung und Freigabe</option></select></label>

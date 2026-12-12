@@ -32,9 +32,9 @@ const shortChapters = [
   "Finanzen & Digitalisierung", "Zusammenarbeit & Organisation"
 ];
 const deadlines = [
-  ["2027", "MV26-02-002", "1. Januar 2027"],
+  ["2027", "MV26-02-002", "1. Januar 2027", "2027-01-01"],
   ["2027", "MV26-21-110-B", "Im Jahr 2027"],
-  ["2028", "MV26-02-004", "1. Januar 2028"],
+  ["2028", "MV26-02-004", "1. Januar 2028", "2028-01-01"],
   ["2030", "MV26-11-050", "Bis 2030"],
   ["2031", "MV26-03-077", "Schuljahr 2031/32"],
   ["2035", "MV26-05-014", "Bis 2035"],
@@ -111,34 +111,33 @@ function badge(status, item) {
   return element("span", statusLabel(status, item), "badge " + status);
 }
 
-function showEvents(container, events, showItem) {
-  container.replaceChildren();
-  if (!events.length) container.append(element("p", "Zu diesem Stand liegen noch keine erfassten Belege vor."));
-  for (const event of events) {
-    const article = element("article", "", "event");
-    const item = byId.get(event.item);
-    article.append(element("p", formatDate(event.date) + " · " + event.type, "meta"));
-    if (showItem) article.append(link(item.title, "#vorhaben/" + item.id));
-    const sourceLabel = event.status === "noEvidence" ? "Geprüfte Quelle" : "Quelle";
-    article.append(element("p", event.text), link(sourceLabel + " · " + event.sourceTitle, event.url),
-      element("p", event.evidence, "meta"));
-    if (event.relatedSources?.length) {
-      const sources = element("ul", "", "source-list");
-      for (const [title, url] of event.relatedSources) {
-        const row = element("li");
-        row.append(link(title, url));
-        sources.append(row);
-      }
-      article.append(sources);
+function renderEvent(event, showDate = true) {
+  const article = element("article", "", "event");
+  if (showDate) article.append(element("p", formatDate(event.date) + " · " + event.type, "meta"));
+  const sourceLabel = event.status === "noEvidence" ? "Geprüfte Quelle" : "Quelle";
+  article.append(element("p", event.text), link(sourceLabel + " · " + event.sourceTitle, event.url),
+    element("p", event.evidence, "meta"));
+  if (event.relatedSources?.length) {
+    const sources = element("ul", "", "source-list");
+    for (const [title, url] of event.relatedSources) {
+      const row = element("li");
+      row.append(link(title, url));
+      sources.append(row);
     }
-    if (event.pilot) {
-      article.append(element("p", "Lokaler Beleg aus dem Pilot · Bewertung nach V2 steht aus.", "meta"));
-      if (event.status) article.append(element("p", "Frühere Begründung: " + event.reason));
-    } else if (event.status) {
-      article.append(badge(event.status, item), element("p", event.reason));
-    }
-    container.append(article);
+    article.append(sources);
   }
+  if (event.pilot) {
+    article.append(element("p", "Lokaler Beleg aus dem Pilot · Bewertung nach V2 steht aus.", "meta"));
+    if (event.status) article.append(element("p", "Frühere Begründung: " + event.reason));
+  } else if (event.status) {
+    article.append(badge(event.status, byId.get(event.item)), element("p", event.reason));
+  }
+  return article;
+}
+
+function showEvents(container, events) {
+  container.replaceChildren(...events.map(event => renderEvent(event)));
+  if (!events.length) container.append(element("p", "Zu diesem Stand liegen noch keine erfassten Belege vor."));
 }
 
 function detailGraphic(item) {
@@ -241,11 +240,11 @@ function renderDetail(id) {
     source.append(element("h3", "Ergänzende Quellen"), additionalSources);
   }
   const chronology = element("div", "", "detail-history");
-  showEvents(chronology, events.sort(byDate), false);
+  showEvents(chronology, events.sort(byDate));
   if (localEvents.length) {
     const preview = element("details");
     const localHistory = element("div");
-    showEvents(localHistory, localEvents.sort(byDate), false);
+    showEvents(localHistory, localEvents.sort(byDate));
     preview.append(element("summary", "Lokale Vorschau"), localHistory);
     chronology.append(preview);
   }
@@ -333,8 +332,6 @@ function renderPublic(focusNew = false) {
   $("cards").replaceChildren(...Array.from(sections.values(), entry => entry.section));
   $("list-actions").hidden = visible.length >= filtered.length;
   if (focusNew) $("card-" + visible[limit - pageSize]?.id)?.focus({preventScroll: true});
-  $("local-news").hidden = state.events.length === 0;
-  showEvents($("news"), [...state.events].sort(byDate).slice(0, 5), true);
 }
 
 function field(form, label, name, tag, type, required = true) {
@@ -411,7 +408,7 @@ function showStudent(container) {
       preview.hidden = false;
       preview.replaceChildren(element("h4", "Vorschau auf der öffentlichen Seite"));
       const body = element("div");
-      showEvents(body, [event], false);
+      showEvents(body, [event]);
       preview.append(body);
     }), submit);
     form.append(actions, preview);
@@ -471,7 +468,7 @@ function showReviewer(container) {
     const item = byId.get(draft.item);
     const card = element("article", "", "event");
     const preview = element("div");
-    showEvents(preview, [draft], false);
+    showEvents(preview, [draft]);
     card.append(element("h4", item.title), element("p", "Prüfkriterium: " + item.criterion), preview);
     const note = field(card, "Hinweis zur Überarbeitung", "note", "textarea", null, false);
     note.maxLength = 1000;
@@ -481,7 +478,7 @@ function showReviewer(container) {
       state.events.push({...event, reviewed: new Date().toISOString()});
       delete state.drafts[key];
       const saved = save();
-      renderPublic();
+      renderLocalTimeline();
       renderEditor();
       feedback(saved ? "In der lokalen Vorschau freigegeben." : "Für diese Sitzung lokal freigegeben.");
     }), button("Mit Hinweis zurückgeben", () => {
@@ -759,22 +756,93 @@ function filterChapter(chapter, kind, status = "") {
   $("vorhaben").scrollIntoView();
 }
 
-function renderDeadlines() {
-  const termYear = new Date(project.target).getFullYear();
-  let afterTerm = false;
-  for (const [year, id, label] of deadlines) {
-    const beyond = Number(year) > termYear;
-    if (beyond && !afterTerm) {
-      $("deadlines").append(element("li", "Nach dem Richtdatum der Wahlperiode", "timeline-divider"));
-      afterTerm = true;
-    }
-    const row = element("li");
-    row.classList.toggle("beyond-term", beyond);
-    const detail = link(byId.get(id).title, "#vorhaben/" + id);
-    detail.id = "frist-" + id;
-    row.append(element("span", label, "timeline-date"), detail);
-    $("deadlines").append(row);
+function timelineDevelopments(events) {
+  return [...events].sort(byDate).map(event => ({
+    year: event.date.slice(0, 4), id: event.item, date: event.date,
+    label: formatDate(event.date), event
+  }));
+}
+
+function renderTimelineEntries(container, entries) {
+  const years = new Map();
+  for (const entry of entries) {
+    if (!years.has(entry.year)) years.set(entry.year, []);
+    years.get(entry.year).push(entry);
   }
+  container.replaceChildren();
+  if (!entries.length) container.append(element("p", "Für diese Auswahl gibt es keine Einträge.", "section-note"));
+  for (const [year, rows] of years) {
+    const heading = element("h3", year, "timeline-year");
+    if (Number(year) > Number(project.target.slice(0, 4))) {
+      heading.append(element("span", "Nach dem Richtdatum der Wahlperiode"));
+    }
+    const list = element("ol", "", "timeline-list");
+    for (const entry of rows) {
+      const item = byId.get(entry.id);
+      const row = element("li");
+      const details = element("details", "", "timeline-entry");
+      const date = element(entry.date ? "time" : "span", entry.label, "timeline-date");
+      if (entry.date) date.dateTime = entry.date;
+      const summary = element("summary");
+      const headline = element("span", "", "timeline-headline");
+      headline.append(element("strong", item.title));
+      if (entry.event) headline.append(element("span", entry.event.type, "meta"));
+      summary.append(date, headline);
+      details.append(summary);
+      details.addEventListener("toggle", () => {
+        const content = element("div", "", "timeline-entry-content");
+        const description = entry.event ? renderEvent(entry.event, false)
+          : element("p", item.explanation ?? item.promise);
+        content.append(description, link("Zum Vorhaben", "#vorhaben/" + item.id));
+        details.append(content);
+      }, {once: true});
+      row.append(details);
+      list.append(row);
+    }
+    container.append(heading, list);
+  }
+  container.scrollTop = 0;
+}
+
+function initTimeline() {
+  const reviewTypes = new Set(["Dokumentenprüfung", "Quellenprüfung", "Haushalts- und Quellenprüfung"]);
+  const entries = {
+    deadlines: deadlines.map(([year, id, label, date]) => ({year, id, label, date}))
+      .sort((a, b) => a.year.localeCompare(b.year) || Number(!a.date) - Number(!b.date)
+        || (a.date ?? "").localeCompare(b.date ?? "")),
+    developments: timelineDevelopments(publishedEvents.filter(event =>
+      event.status !== "noEvidence" && !reviewTypes.has(event.type)))
+  };
+  const modes = [...document.querySelectorAll("[data-timeline-mode]")];
+  const years = $("timeline-year");
+  let mode = "deadlines";
+  function update() {
+    const rows = entries[mode].filter(entry => !years.value || entry.year === years.value);
+    renderTimelineEntries($("timeline-feed"), rows);
+    const labels = mode === "deadlines" ? ["ausgewählter Vertragstermin", "ausgewählte Vertragstermine"]
+      : ["belegte Entwicklung", "belegte Entwicklungen"];
+    const count = formatNumber.format(rows.length) + " " + labels[rows.length === 1 ? 0 : 1];
+    const order = mode === "deadlines" ? "Früheste zuerst" : "Neueste zuerst";
+    $("timeline-count").textContent = count + " · " + order;
+  }
+  function setMode(next) {
+    mode = next;
+    for (const control of modes) control.setAttribute("aria-pressed", String(control.dataset.timelineMode === mode));
+    years.replaceChildren();
+    option(years, "Alle Jahre", "");
+    for (const year of new Set(entries[mode].map(entry => entry.year))) option(years, year, year);
+    update();
+  }
+  for (const control of modes) control.addEventListener("click", () => {
+    if (mode !== control.dataset.timelineMode) setMode(control.dataset.timelineMode);
+  });
+  years.addEventListener("change", update);
+  setMode(mode);
+}
+
+function renderLocalTimeline() {
+  $("local-news").hidden = state.events.length === 0;
+  renderTimelineEntries($("news"), timelineDevelopments(state.events));
 }
 
 function updateTermCountdown() {
@@ -806,6 +874,11 @@ const groupButtons = new Map(groups.map(([id, title, matches]) => {
 for (const [value, [title, description]] of Object.entries(statuses)) {
   option($("status"), title, value);
   $("status-guide").append(element("dt", title), element("dd", description));
+}
+for (const [code, [label, meaning]] of Object.entries(measurements).reverse()) {
+  const row = element("div");
+  row.append(element("dt", code + " · " + label), element("dd", meaning));
+  $("measurement-guide").append(row);
 }
 function selectGroup(kind) {
   group = groupButtons.has(kind) ? kind : "core";
@@ -847,7 +920,7 @@ $("search-all").addEventListener("click", () => {
   $("list-title").focus();
 });
 document.addEventListener("click", event => {
-  const trigger = event.target.closest("#cards .card, .progress-cell, #deadlines a, #published-news a[href^='#vorhaben/'], #news a[href^='#vorhaben/']");
+  const trigger = event.target.closest("#cards .card, .progress-cell, #entwicklungen a[href^='#vorhaben/']");
   if (!trigger || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   returnView = {
     itemId: trigger.hash.slice("#vorhaben/".length),
@@ -869,9 +942,11 @@ function route() {
   const hash = location.hash;
   const showingDetail = hash.startsWith("#vorhaben/");
   const showingEditor = hash === "#redaktion";
-  for (const section of overview) section.hidden = showingDetail || showingEditor;
+  const showingMethodology = hash === "#methodik";
+  for (const section of overview) section.hidden = showingDetail || showingEditor || showingMethodology;
   $("detail").hidden = !showingDetail;
   $("redaktion").hidden = !showingEditor;
+  $("methodik").hidden = !showingMethodology;
   if (showingDetail) {
     const itemId = hash.slice("#vorhaben/".length);
     if (returnView?.itemId !== itemId) returnView = undefined;
@@ -882,7 +957,8 @@ function route() {
     return;
   }
   if (showingEditor && !$("editor").hasChildNodes()) renderEditor();
-  document.title = showingEditor ? "Redaktion ausprobieren · Regierungsmonitor" : "Regierungsmonitor · Ziselin";
+  document.title = showingMethodology ? "Methodik · Regierungsmonitor"
+    : showingEditor ? "Redaktion ausprobieren · Regierungsmonitor" : "Regierungsmonitor · Ziselin";
   const section = hash && document.getElementById(hash.slice(1));
   const backToOrigin = returnView && (hash === returnView.hash || hash === returnView.sourceHash);
   if (backToOrigin) {
@@ -916,9 +992,8 @@ const renderChapterSegment = createChapterSegmentRenderer();
 restoreFilters();
 renderProgress();
 renderChapterComparison();
-renderDeadlines();
-showEvents($("published-news"), publishedEvents.filter(event => event.status !== "noEvidence" &&
-  event.type !== "Dokumentenprüfung").sort(byDate).slice(0, 5), true);
+initTimeline();
+renderLocalTimeline();
 route();
 $("term-date").dateTime = project.target;
 $("term-date").textContent = formatDate(project.target);
