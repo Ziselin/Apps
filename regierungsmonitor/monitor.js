@@ -903,17 +903,24 @@ function renderInitiative(initiative) {
   const result = element("span", initiativeResults[initiative.result], "initiative-result");
   result.dataset.result = initiative.result;
   const meta = element("dl", "", "initiative-details");
-  const applicants = [initiative.applicants.join(", "), initiative.applicantNote].filter(Boolean).join(" · ");
+  const applicants = [initiative.applicants.join(", ") || "Kein förmlicher Antrag belegt", initiative.applicantNote]
+    .filter(Boolean).join(" · ");
   const date = element("time", formatDate(initiative.date));
   date.dateTime = initiative.date;
   for (const [label, value] of [
     ["Ursprung", initiative.origins.map(origin => initiativeOrigins[origin]).join(", ")],
-    ["Antragsteller", applicants || "Kein förmlicher Antrag belegt"],
+    ["Antragsteller", applicants],
     ["Verfahrensstand", initiative.stage],
     ["Stand des Belegs", date]
   ]) {
     const description = element("dd");
     description.append(value);
+    if (label === "Antragsteller" && initiative.individualApplicants?.length) {
+      const names = element("details");
+      names.append(element("summary", `${initiative.individualApplicants.length} unterzeichnende Abgeordnete`),
+        element("p", initiative.individualApplicants.join(", ")));
+      description.append(names);
+    }
     meta.append(element("dt", label), description);
   }
   const sources = element("ul", "", "initiative-sources");
@@ -934,7 +941,8 @@ function initInitiatives() {
   const result = $("initiative-result");
   const filters = $("initiative-filters");
   const cards = $("initiative-cards");
-  const applicants = [...new Set(termInitiatives.flatMap(initiative => initiative.applicants))]
+  const applicantNames = initiative => [...initiative.applicants, ...(initiative.individualApplicants ?? [])];
+  const applicants = [...new Set(termInitiatives.flatMap(applicantNames))]
     .sort((a, b) => a.localeCompare(b, "de"));
   for (const [select, options] of [[origin, Object.entries(initiativeOrigins)],
     [applicant, applicants.map(name => [name, name])], [result, Object.entries(initiativeResults)]]) {
@@ -944,7 +952,7 @@ function initInitiatives() {
   function render() {
     const matching = chronological.filter(initiative =>
       (!origin.value || initiative.origins.includes(origin.value)) &&
-      (!applicant.value || initiative.applicants.includes(applicant.value)) &&
+      (!applicant.value || applicantNames(initiative).includes(applicant.value)) &&
       (!result.value || initiative.result === result.value));
     $("initiative-count").textContent = matching.length
       ? `${formatNumber.format(matching.length)} von ${formatNumber.format(chronological.length)} Initiativen`

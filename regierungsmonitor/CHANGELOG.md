@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- 24 weitere Initiativen seit Beginn der Wahlperiode dokumentiert und zwei bestehende Karten aktualisiert. Bei gemeinsamen Anträgen von Abgeordneten lassen sich auch die Unterzeichnenden anzeigen und filtern.
 - „Initiativen in der Wahlperiode“ bietet eine eigene Ansicht mit Filtern nach Ursprung, Antragstellern und Ergebnis. Die Karten zeigen den Verfahrensstand und die Fundstellen.
 - Zwei Bewertungen vom 12. Dezember 2026 ergänzen amtliche Belege zum Start von HKR 2.0 und zur Digitalberatung für Kultureinrichtungen.
 - Eine Prüfanleitung mit sechs Referenzkarten und ein automatischer Datencheck sichern die redaktionelle Pflege des Registers und der Umsetzungsbewertungen.
