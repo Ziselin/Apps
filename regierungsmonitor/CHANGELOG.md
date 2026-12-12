@@ -2,8 +2,13 @@
 
 ## Unveröffentlicht
 
+- Die Umsetzungsprüfung in Sachsen-Anhalt erfasst auch die konkreten Wahlvorhaben zu Landwirtschaft, Natur und Heimatpflege sowie Ländlicher Raum und Kommunen.
+- Die Umsetzungsprüfung in Sachsen-Anhalt erfasst auch die konkreten Wahlvorhaben zu Wirtschaft und Tourismus sowie Energiepolitik.
+- Die Umsetzungsprüfung in Sachsen-Anhalt erfasst auch die konkreten Wahlvorhaben zu Justizwesen sowie Demokratie und Bürgerrechten.
+- Die konkreten Wahlvorhaben zu Wissenschaft und Hochschulen sowie Innerer Sicherheit in Sachsen-Anhalt haben erste Umsetzungsbewertungen.
 - Die Umsetzungsprüfung in Sachsen-Anhalt erfasst auch die konkreten Wahlvorhaben zu Kultur und Integration sowie Schulbildung.
 - Die konkreten Wahlvorhaben zu Familie und Kindern sowie Einwanderung und Rückkehrpolitik in Sachsen-Anhalt haben erste Umsetzungsbewertungen mit Belegen und offenen Nachweisen.
+- Sachsen-Anhalt zeigt das Landeswappen in Grau und leicht geneigt neben „Wahlprogramm 2026“.
 - Sachsen-Anhalt nutzt dieselben interaktiven Ansichten wie Mecklenburg-Vorpommern für Umsetzungsraster, Kapitelvergleich, Register, Detailkarten und Zeitachse.
 - Sachsen-Anhalt erhält ein nach Programmkapiteln gegliedertes Wahlprogrammregister mit Prüfkriterien und PDF-Fundstellen. Die angekündigte Regierungserklärung steht als offener Prüfauftrag unter „Termine“.
 - Die Deutschlandkarte führt zur MV-Ansicht und zur Vorschau für Sachsen-Anhalt. Die Länderübersicht zeigt die nächsten Landtagswahlen mit einem Countdown in ganzen Tagen.

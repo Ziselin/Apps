@@ -242,7 +242,7 @@ for (const [id, reviews] of Object.entries(stReviews)) {
 }
 if (Object.keys(stReviews).length < stInitialCount) errors.push("Sachsen-Anhalt: Mehrfache ID in der Erstprüfung.");
 for (const [id, chapter, , , , type, measurement] of stGoalRows) {
-  if (chapter <= 3 && isCoreItem({type, measurement: "M" + measurement}) && !stReviews[id]) {
+  if (chapter <= 11 && isCoreItem({type, measurement: "M" + measurement}) && !stReviews[id]) {
     errors.push(`${id}: Umsetzungsbewertung für konkretes Vorhaben in einem geprüften Kapitel fehlt.`);
   }
 }
