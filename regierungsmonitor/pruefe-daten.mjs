@@ -18,6 +18,10 @@ const {items, chapterTexts, types, measurements, statuses, isCoreItem, published
   pressCoverage, pressTypes} = runInContext(
   "({items: project.items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights, pressCoverage, pressTypes})", context
 );
+const stRegister = read("st26/zielregister.js");
+const {stChapters, stGoalRows, stSectionMarks} = runInContext(
+  stRegister + "\n;({stChapters, stGoalRows, stSectionMarks})", context, {filename: "st26/zielregister.js"}
+);
 
 const errors = [];
 const itemsById = new Map();
@@ -175,10 +179,44 @@ for (const [id, pages] of Object.entries(contractHighlights)) {
   }
 }
 
+const stPdf = readFileSync(new URL("st26/wahlprogramm-afd-sachsen-anhalt-2026.pdf", import.meta.url));
+const stDigest = createHash("sha256").update(stPdf).digest("hex");
+if (!stRegister.split(/\r?\n/).includes("// PDF-SHA256: " + stDigest)) {
+  errors.push("Sachsen-Anhalt: Die Markierungen gehören zu einer anderen PDF-Fassung.");
+}
+const stIds = new Set();
+const stRefs = new Set();
+const stCoveredChapters = new Set();
+let stPreviousPage = 0;
+for (const [id, chapter, ref, page, last, type, measurement, title, criterion] of stGoalRows) {
+  const definition = stChapters[chapter];
+  if (!/^ST26-\d{2}-\d{3}(?:-[A-Z])?$/u.test(id) || stIds.has(id) || !definition ||
+      id.slice(5, 7) !== String(chapter + 1).padStart(2, "0") ||
+      typeof ref !== "string" || !ref.startsWith(definition[0] + ".") || !Number.isInteger(page) || !Number.isInteger(last) ||
+      page < definition[2] || page < stPreviousPage || last < page || last >= (stChapters[chapter + 1]?.[2] ?? 248) ||
+      !Object.hasOwn(types, type) || !Object.hasOwn(measurements, "M" + measurement) ||
+      !isText(title) || !isText(criterion)) {
+    errors.push(`${id}: Ungültiger oder nicht eindeutig zugeordneter Eintrag aus dem Wahlprogramm Sachsen-Anhalt.`);
+  }
+  const mark = stSectionMarks[ref]?.[page];
+  if (!Array.isArray(mark) || !mark.length || mark.some(box => !Array.isArray(box) || box.length !== 4 ||
+    box.some(value => !Number.isFinite(value) || value < 0 || value > 1) || box[0] >= box[2] || box[1] >= box[3])) {
+    errors.push(`${id}: Fehlende oder ungültige Markierung des Programmabschnitts auf Seite ${page}.`);
+  }
+  stPreviousPage = page;
+  stCoveredChapters.add(chapter);
+  stIds.add(id);
+  stRefs.add(ref);
+}
+if (stCoveredChapters.size !== 17 || stRefs.size !== 323 || Object.keys(stSectionMarks).length !== stRefs.size) {
+  errors.push("Sachsen-Anhalt: Das Wahlprogrammregister muss alle 17 Kapitel und 323 nummerierten Abschnitte abdecken.");
+}
+
 if (errors.length) {
   console.error(errors.map(error => `- ${error}`).join("\n"));
   console.error(`${errors.length} Fehler im Regierungsmonitor.`);
   process.exitCode = 1;
 } else {
   console.log(`Regierungsmonitor: ${items.length} Registereinträge, ${coreItems.length} konkrete Vorhaben mit Vertragsmarkierungen, ${reviewCount} Prüfungen und ${sourceCount} Quellenverweise geprüft, darunter ${pressCount} Presselinks.`);
+  console.log(`Sachsen-Anhalt: ${stGoalRows.length} Einträge, ${stRefs.size} Programmabschnitte und die zugehörige PDF-Fassung geprüft.`);
 }

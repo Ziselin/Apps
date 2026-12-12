@@ -1,7 +1,7 @@
 import {GlobalWorkerOptions, TextLayer, getDocument} from "./vendor/pdfjs/pdf.mjs";
 
 GlobalWorkerOptions.workerSrc = new URL("./vendor/pdfjs/pdf.worker.mjs", import.meta.url).href;
-const pdfUrl = new URL("./koalitionsvertrag-mv-2026-2031.pdf", import.meta.url).href;
+const defaultPdfUrl = new URL("./koalitionsvertrag-mv-2026-2031.pdf", import.meta.url).href;
 const form = document.getElementById("contract-page-form");
 const input = document.getElementById("contract-page");
 const previous = document.getElementById("contract-prev");
@@ -44,7 +44,9 @@ function highlight(page, rectangles) {
   }
 }
 
-export async function showPage(requested, itemId, highlights, opening) {
+export async function showPage(requested, itemId, highlights, opening, {
+  pdfUrl = defaultPdfUrl, markLabel = "Vertragsstelle gelb markiert"
+} = {}) {
   const hash = location.hash;
   const view = {hash, itemId};
   current = view;
@@ -68,7 +70,7 @@ export async function showPage(requested, itemId, highlights, opening) {
     const sheet = document.createElement("div");
     sheet.className = "contract-page";
     sheet.setAttribute("role", "region");
-    sheet.setAttribute("aria-label", `Koalitionsvertrag, Seite ${number}`);
+    sheet.setAttribute("aria-label", `${document.getElementById("contract-title").textContent}, Seite ${number}`);
     sheet.style.aspectRatio = `${viewport.width} / ${viewport.height}`;
     const canvas = document.createElement("canvas");
     canvas.width = Math.ceil(bitmap.width);
@@ -101,7 +103,7 @@ export async function showPage(requested, itemId, highlights, opening) {
     form.hidden = false;
     zoom.hidden = false;
     const marked = sheet.querySelector(".contract-mark");
-    status.textContent = marked ? `Seite ${number} · Vertragsstelle gelb markiert` :
+    status.textContent = marked ? `Seite ${number} · ${markLabel}` :
       itemId ? `Seite ${number} · Keine Markierung auf dieser Seite` : `Seite ${number}`;
     if (marked) marked.scrollIntoView({block: "center", inline: "nearest"});
     else if (!opening) sheet.scrollIntoView({block: "start"});

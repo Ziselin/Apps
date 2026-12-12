@@ -24,7 +24,7 @@ const states = [
 const monitors = {
   2026: {
     mv: {path: "mv26", status: "active", detail: "Koalitionsvertrag 2026–2031"},
-    st: {path: "st26", status: "preview", detail: "Grundlagen zum Wahlprogramm und zur Regierungserklärung"}
+    st: {path: "st26", status: "active", detail: "Wahlprogramm 2026 und Regierungserklärung"}
   }
 };
 
@@ -73,6 +73,7 @@ function html(tag, className, value) {
 }
 
 function drawMap(entries) {
+  document.getElementById("map-preview-key").hidden = !Object.values(entries).some(monitor => monitor.status === "preview");
   const group = document.createElementNS(svgNs, "g");
   for (const state of [...states].sort((a, b) => Number(Boolean(entries[a.id])) - Number(Boolean(entries[b.id])))) {
     const monitor = entries[state.id];

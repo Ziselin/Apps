@@ -8,6 +8,9 @@
   <link rel="icon" href="../../assets/regierungsmonitor-icon.svg">
   <link rel="stylesheet" href="../monitor.css">
   <link rel="stylesheet" href="../laender.css">
+  <link rel="stylesheet" href="wahlprogramm.css">
+  <script defer src="zielregister.js"></script>
+  <script defer src="wahlprogramm.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#grundlagen">Zu den Grundlagen springen</a>
@@ -17,31 +20,71 @@
       <span aria-hidden="true">·</span>
       <a class="app-name" href="../index.html">Regierungsmonitor</a>
     </div>
-    <div class="nav-links"><a href="../index.html#laender">Bundesländer</a><a href="../mv26/index.html#impressum">Impressum</a></div>
+    <div class="nav-links"><a href="../index.html#laender">Bundesländer</a><a href="#vorhaben">Vorhaben</a><a href="#termine">Termine</a><a href="../mv26/index.html#impressum">Impressum</a></div>
   </nav></header>
   <main class="state-preview">
-    <a class="view-back" href="../index.html"><span aria-hidden="true">←</span>Zurück zur Deutschlandkarte</a>
-    <p class="eyebrow">Wahlperiode 2026–2031</p>
-    <h1>Sachsen-Anhalt</h1>
-    <p class="preview-intro">Der Monitor für Sachsen-Anhalt ist in Vorbereitung. Seit der Wahl Ulrich Siegmunds zum Ministerpräsidenten am 8. Dezember 2026 regiert die AfD mit einem Minderheitskabinett.</p>
-    <p class="meta"><a href="https://www.landtag.sachsen-anhalt.de/4-sitzungsperiode-1">Wahl des Ministerpräsidenten und Vereidigung des Kabinetts</a></p>
-    <section class="preview-basis" id="grundlagen" aria-labelledby="basis-title">
+    <div id="state-start" data-overview>
+      <a class="view-back" href="../index.html"><span aria-hidden="true">←</span>Zurück zur Deutschlandkarte</a>
+      <p class="eyebrow">Wahlperiode 2026–2031</p>
+      <h1>Sachsen-Anhalt</h1>
+      <p class="preview-intro">Was hat die AfD vor der Landtagswahl zugesagt? Das Register erschließt die Vorhaben aus dem Wahlprogramm. Regierungszusagen werden mit einer eigenen Fundstelle erfasst.</p>
+      <p class="meta"><a href="https://www.landtag.sachsen-anhalt.de/4-sitzungsperiode-1">Wahl des Ministerpräsidenten und Vereidigung des Kabinetts am 8. Dezember 2026</a></p>
+    </div>
+    <section class="preview-basis" id="grundlagen" aria-labelledby="basis-title" data-overview>
       <h2 id="basis-title">Grundlagen für den Monitor</h2>
       <div class="preview-documents">
         <article>
           <p class="eyebrow">Vor der Wahl · Partei</p>
           <h3>Wahlprogramm</h3>
           <p>Das im April 2026 auf einem Parteitag beschlossene Papier hält die Vorhaben der AfD zur Landtagswahl fest.</p>
-          <a href="https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf#page=1">Wahlprogramm der AfD im Original öffnen</a>
+          <a href="#vertrag/1">Wahlprogramm im Monitor lesen</a>
         </article>
         <article>
           <p class="eyebrow">Im Amt · Landesregierung</p>
           <h3>Regierungserklärung</h3>
           <p>Die erste Regierungserklärung ist für den 15. Dezember 2026 angekündigt. Sobald der Wortlaut veröffentlicht ist, lässt sich prüfen, welche Wahlversprechen die Landesregierung aufgreift und welche Zusagen sie ergänzt.</p>
-          <a href="https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1">Tagesordnung des Landtags öffnen</a>
+          <a href="#termine">Zum Termin und Prüfauftrag</a>
         </article>
       </div>
-      <p>Zu jedem erfassten Vorhaben wird der Monitor die Fundstelle, die Zuständigkeit und den belegten Stand der Umsetzung anzeigen.</p>
+    </section>
+    <section id="termine" aria-labelledby="termine-title" data-overview>
+      <h2 id="termine-title" tabindex="-1">Termine</h2>
+      <article class="chapter-sheet st-appointment">
+        <p class="eyebrow"><time datetime="2026-12-15">15. Dezember 2026</time> · Prüfung offen</p>
+        <h3>Erste Regierungserklärung im Landtag</h3>
+        <p>Nach Veröffentlichung des Wortlauts prüfen wir, welche Wahlversprechen die Landesregierung ausdrücklich übernimmt und welche neuen Zusagen hinzukommen.</p>
+        <a href="https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1">Tagesordnung des Landtags öffnen</a>
+      </article>
+    </section>
+    <section id="vorhaben" aria-labelledby="register-title" data-overview>
+      <h2 id="register-title" tabindex="-1">Vorhaben aus dem Wahlprogramm</h2>
+      <div class="st-register-filters">
+        <label for="st-search">Vorhaben suchen<input id="st-search" type="search"></label>
+        <label for="st-chapter">Kapitel<select id="st-chapter"><option value="">Alle Kapitel</option></select></label>
+        <label for="st-type">Art der Zusage<select id="st-type"><option value="">Alle Arten</option><option value="core">Konkrete Vorhaben</option></select></label>
+      </div>
+      <p id="st-count" class="meta" role="status"></p>
+      <div id="st-register"></div>
+    </section>
+    <section id="st-detail" class="panel" aria-labelledby="st-detail-title" hidden></section>
+    <section id="vertrag" class="contract-view" aria-labelledby="contract-title" hidden>
+      <h2 id="contract-title" tabindex="-1">Wahlprogramm Sachsen-Anhalt 2026</h2>
+      <p id="contract-item" hidden></p>
+      <div class="contract-tools">
+        <a id="contract-back" class="view-back" href="#grundlagen">← Zurück zu den Grundlagen</a>
+        <form id="contract-page-form" aria-label="PDF-Seite auswählen" hidden>
+          <button type="button" id="contract-prev" aria-label="Vorherige Seite">←</button>
+          <label for="contract-page">Seite</label>
+          <input type="number" id="contract-page" min="1" step="1" required>
+          <span id="contract-page-total" aria-hidden="true"></span>
+          <button type="submit">Öffnen</button>
+          <button type="button" id="contract-next" aria-label="Nächste Seite">→</button>
+        </form>
+        <button type="button" id="contract-zoom" aria-pressed="false" hidden>Vergrößern</button>
+        <a id="contract-original" target="_blank" rel="noopener">Original-PDF öffnen</a>
+      </div>
+      <p id="contract-status" class="meta" role="status"></p>
+      <div id="contract-paper" class="contract-paper"></div>
     </section>
   </main>
   <footer><a href="../../index.html">Ziselin</a><a href="../mv26/index.html#impressum">Impressum</a></footer>

@@ -1,0 +1,17 @@
+.st-appointment { max-width: 46rem; padding: 1.15rem 1.4rem; }
+.st-appointment h3 { margin-top: .35rem; }
+.st-appointment a { font-weight: 650; }
+.st-register-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.st-chapter { border-top: 1px solid var(--line); }
+.st-chapter summary { padding: .8rem 0; cursor: pointer; color: var(--accent); }
+.st-chapter summary .meta { margin-inline-start: .65rem; }
+.st-chapter .cards { margin-bottom: 1rem; }
+.st-chapter .card { display: grid; gap: .3rem; }
+#st-detail { max-width: 72ch; }
+#st-detail h1 { font: bold clamp(1.9rem, 5vw, 3.2rem)/1.08 var(--display); margin-block: .35rem .65rem; }
+#st-detail h2 { font-size: 1.45rem; margin-top: 1.65rem; }
+#st-detail p { margin-block: .55rem; }
+#st-detail .view-back { display: table; }
+@media (max-width: 640px) {
+  .st-register-filters { grid-template-columns: minmax(0, 1fr); gap: .45rem; }
+}

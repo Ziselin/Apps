@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Sachsen-Anhalt erhält ein nach Programmkapiteln gegliedertes Wahlprogrammregister mit Prüfkriterien und PDF-Fundstellen. Die angekündigte Regierungserklärung steht als offener Prüfauftrag unter „Termine“.
 - Die Deutschlandkarte führt zur MV-Ansicht und zur Vorschau für Sachsen-Anhalt. Die Länderübersicht zeigt die nächsten Landtagswahlen mit einem Countdown in ganzen Tagen.
 - Detailkarten zeigen datierte Medienberichte, Pressemitteilungen und Stellungnahmen zum jeweiligen Vorhaben. Die jüngste Veröffentlichung steht oben.
 - Die Vertragsfundstellen öffnen den Koalitionsvertrag im Monitor auf der passenden Seite. Eindeutig zugeordnete Zusagen werden in der PDF-Ansicht hervorgehoben.
