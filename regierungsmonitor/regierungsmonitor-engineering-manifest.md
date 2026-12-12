@@ -16,3 +16,27 @@ Dieses Manifest ergänzt das Organisationsmanifest von Ziselin. Die App verantwo
 - `zielregister.js` enthält den normalisierten Stand des Zielregisters V2. Der lokale Import erfolgt mit `node import-zielregister.mjs <Zielregister.md>`. Redaktionelle Texte und Präzisierungen liegen kapitelweise in `erklaertexte-*.js`. Die V2-IDs sind Adressen und Referenzschlüssel; frühere Pilotlinks bleiben als Aliase nutzbar. Lokale Pilotbelege bleiben in der Chronik erhalten und werden nach den V2-Kriterien neu beurteilt.
 - Der Timer nutzt den 20. Oktober 2031 als Richtdatum. Bei einer amtlich angesetzten konstituierenden Sitzung wird das Ziel mit Datum, Zeitzone und Beleg aktualisiert.
 - Im Pilot werden Rollen, Entwürfe und Freigaben im Browser erprobt. Für den Livebetrieb gehören Identität, auf Projekt und Thema beschränkte Rechte sowie Entwürfe in den geschützten Cloudflare-Bereich. Veröffentlichte Daten gelangen nach Freigabe über GitHub zur öffentlichen App. Die Browser-Rollenauswahl ist ausschließlich für den lokalen Pilot vorgesehen.
+
+## Prüfanleitung für Statusaktualisierungen
+
+1. **Zusage und Maßstab lesen.** Vertragsfundstelle und veröffentlichtes Prüfkriterium zur Ziel-ID öffnen. Bei Zahlen auf Zielgruppe, Zeitraum und Vergleichsgröße achten. Änderungen an Erklärtext oder Prüfkriterium separat begründen und mit dem Vertrag abgleichen.
+2. **Belege nachvollziehbar machen.** Amtliche Beschlüsse, Drucksachen, Haushaltsunterlagen, Statistiken und Berichte bevorzugen. Direkt auf das Dokument oder die Datentabelle verlinken und möglichst Seite, Abschnitt, Nummer oder Tabellenzeile nennen. Ereignisdatum und Prüfdatum getrennt erfassen. Bei „Kein Schritt belegt“ die geprüften Fundstellen und den Stand der Suche dokumentieren.
+3. **Den Status am Kriterium begründen.** „In Arbeit“ setzt einen belegten konkreten Schritt voraus. „Teilweise erfüllt“ verlangt einen nachweislich erfüllten Teil des Kriteriums. „Umgesetzt“ setzt die vollständige Erfüllung voraus. Für „Aufgegeben oder zurückgenommen“ braucht es einen ausdrücklichen Beleg. Bei offenen Vorhaben in einfachen Sätzen benennen, welcher konkrete Nachweis noch fehlt. Bei Initiativen den belegten Schritt des Landes und die Entscheidung Dritter getrennt erfassen. Bei Dauerzusagen den geprüften Zeitraum nennen.
+4. **Prüfung ergänzen und vor Veröffentlichung gegenlesen.** Neue Prüfungen zur Ziel-ID in `umsetzungsstand.js` anhängen. Im Pull Request für jede Statusänderung bisherigen und neuen Status, entscheidende Fundstelle und offenen Nachweis kurz aufführen. Beim Gegenlesen zuerst Heraufstufungen auf „umgesetzt“ und Herabstufungen prüfen. Den Datencheck mit Node.js 24 aus dem Repository-Stamm ausführen. Er prüft Register, Bewertungen und Aufbau der Quellenlinks. Erreichbarkeit und Aussagekraft der Fundstellen werden redaktionell geprüft.
+
+```sh
+node regierungsmonitor/pruefe-daten.mjs
+```
+
+### Referenzkarten
+
+Die Beispiele beziehen sich auf die dokumentierten Prüfungen vom 11. Dezember 2026. Die verlinkten Karten können spätere Prüfungen enthalten.
+
+| Karte | Was sich daran prüfen lässt |
+| --- | --- |
+| [Betreuungsschlüssel in der Krippe auf 1:5 verbessern](https://ziselin.com/regierungsmonitor/#vorhaben/MV26-02-002) | Das verkündete Gesetz trägt „In Arbeit“. Für die Erfüllung braucht es Nachweise über die tatsächliche Anwendung und die Nutzung von Ausnahmen. |
+| [Ein Helmholtz-Institut für Hochenergiedichteforschung aufbauen](https://ziselin.com/regierungsmonitor/#vorhaben/MV26-04-047) | Gründung und Finanzierung erfüllen einen abgrenzbaren Teil. Personal, Infrastruktur und Forschungsarbeit müssen dem neuen Institut zugeordnet sein. |
+| [Alle nichtschwimmenden Kinder sollen in der Grundschule schwimmen lernen](https://ziselin.com/regierungsmonitor/#vorhaben/MV26-03-065) | Die Statistik der Teilnehmenden belegt die Durchführung. Für den Zielwert müssen dieselben Kinder vom Schulbeginn bis zum Ende der Grundschule betrachtet werden, einschließlich der Kinder ohne Abschlussnachweis. |
+| [Das Kulturportal erneuern](https://ziselin.com/regierungsmonitor/#vorhaben/MV26-15-043-B) | Meldungen auf dem bestehenden Portal belegen dessen Betrieb. Für die Erneuerung zählt die öffentlich nutzbare neue Fassung mit den vorgesehenen Funktionen. |
+| [Prioritäre Bundesverkehrsprojekte im Verantwortungsbereich des Landes umsetzen](https://ziselin.com/regierungsmonitor/#vorhaben/MV26-09-046-B) | Berichte belegen Landesaufgaben in einzelnen Projekten. Für den Gesamtstand sind erledigte Landesaufgaben und ausstehende Freigaben oder Finanzierungsentscheidungen des Bundes je Projekt auszuweisen. |
+| [In den Zwischenjahren regionale Wirtschaftstage mit einem Partnerland ausrichten](https://ziselin.com/regierungsmonitor/#vorhaben/MV26-19-043) | Haushalt und früherer Durchführungsbericht belegen Vorbereitung und Erfahrung. Für jedes zugesagte Zwischenjahr ist ein eigener Durchführungsnachweis nötig. |

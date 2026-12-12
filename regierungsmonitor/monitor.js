@@ -1,19 +1,11 @@
 "use strict";
 
 const $ = id => document.getElementById(id);
-const statuses = {
-  unchecked: ["Noch nicht geprüft", "Die Redaktion hat den Stand noch nicht bewertet."],
-  noEvidence: ["Kein Schritt belegt", "Bei der letzten redaktionellen Prüfung lag kein Beleg für einen konkreten Schritt vor."],
-  active: ["In Arbeit", "Ein konkreter Schritt ist belegt."],
-  partial: ["Teilweise erfüllt", "Ein abgrenzbarer Teil ist nachweislich erfüllt."],
-  done: ["Kriterium erfüllt", "Der Beleg erfüllt das Prüfkriterium der jeweiligen Zusage."],
-  withdrawn: ["Aufgegeben oder zurückgenommen", "Eine Quelle belegt die Aufgabe oder Rücknahme."]
-};
 const byId = new Map(project.items.map(item => [item.id, item]));
 const publishedEvents = Object.entries(publishedReviews).flatMap(([item, reviews]) =>
   reviews.map(review => ({...review, item})));
 const groups = [
-  ["core", "Konkrete Vorhaben", item => ["U", "Z"].includes(item.type) && ["M3", "M4"].includes(item.measurement)],
+  ["core", "Konkrete Vorhaben", isCoreItem],
   ...["B", "P", "I", "E", "L"].map(type => [type, types[type].group, item => item.type === type]),
   ["all", "Alle Einträge", () => true]
 ];

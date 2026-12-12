@@ -1,0 +1,31 @@
+name: Regierungsmonitor-Datencheck
+
+on:
+  pull_request:
+    paths:
+      - 'regierungsmonitor/**'
+      - '.github/workflows/regierungsmonitor-datencheck.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'regierungsmonitor/**'
+      - '.github/workflows/regierungsmonitor-datencheck.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pruefe-daten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Register und Umsetzungsbewertungen prüfen
+        run: node regierungsmonitor/pruefe-daten.mjs

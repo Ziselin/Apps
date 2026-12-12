@@ -1,0 +1,132 @@
+import {readFileSync} from "node:fs";
+import {createContext, runInContext} from "node:vm";
+
+const read = file => readFileSync(new URL(file, import.meta.url), "utf8");
+const page = read("index.html");
+const scripts = [...page.matchAll(/<script\b[^>]*\bsrc="([^"/]+\.js)"/gu)]
+  .map(([, file]) => file);
+const monitor = scripts.indexOf("monitor.js");
+if (monitor === -1) throw new Error("Der Einstieg monitor.js fehlt in index.html.");
+
+// Die Datendateien stehen in derselben Reihenfolge wie beim Laden im Browser.
+const context = createContext({});
+for (const file of scripts.slice(0, monitor)) {
+  runInContext(read(file), context, {filename: file, timeout: 5000});
+}
+const {items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews} = runInContext(
+  "({items: project.items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews})", context
+);
+
+const errors = [];
+const itemsById = new Map();
+const assessed = new Set();
+const isText = value => typeof value === "string" && value.trim().length > 0;
+const isRecord = value => value && typeof value === "object" && !Array.isArray(value);
+const publishableStatuses = new Set(Object.keys(statuses).filter(status => status !== "unchecked"));
+let reviewCount = 0;
+let sourceCount = 0;
+
+function requireText(record, fields, label) {
+  for (const field of fields) {
+    if (!isText(record[field])) errors.push(`${label}: ${field} fehlt oder ist leer.`);
+  }
+}
+
+function validDate(date) {
+  if (typeof date !== "string" || !/^\d{4}-\d{2}-\d{2}$/u.test(date)) return false;
+  const parsed = new Date(date);
+  return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === date;
+}
+
+function checkSource(title, href, label) {
+  sourceCount++;
+  if (!isText(title)) errors.push(`${label}: Quellentitel fehlt.`);
+  const url = isText(href) ? URL.parse(href) : null;
+  const placeholder = url && /(^|\.)(?:example\.(?:com|org|net)|localhost|invalid|test)$/iu.test(url.hostname);
+  if (!url || !/^https?:\/\//u.test(href) || /\s/u.test(href) || url.username || url.password || placeholder) {
+    errors.push(`${label}: direkte HTTP(S)-Quellenadresse fehlt, ist ungültig oder ist ein Platzhalter.`);
+  }
+}
+
+function checkSourceList(sources, label) {
+  if (sources === undefined) return;
+  if (!Array.isArray(sources)) {
+    errors.push(`${label}: Quellen müssen als Liste eingetragen sein.`);
+    return;
+  }
+  for (const [index, source] of sources.entries()) {
+    const location = `${label}, Quelle ${index + 1}`;
+    if (!Array.isArray(source) || source.length !== 2) {
+      errors.push(`${location}: Titel und URL als Paar angeben.`);
+      continue;
+    }
+    checkSource(...source, location);
+  }
+}
+
+for (const item of items) {
+  const label = item.id || "Registereintrag ohne ID";
+  requireText(item, ["id", "title", "promise", "explanation", "criterion"], label);
+  if (itemsById.has(item.id)) errors.push(`${label}: ID kommt mehrfach im Register vor.`);
+  itemsById.set(item.id, item);
+  if (!Object.hasOwn(types, item.type)) errors.push(`${label}: unbekannter Zusagetyp.`);
+  if (!Object.hasOwn(measurements, item.measurement)) errors.push(`${label}: unbekannte Messbarkeitsstufe.`);
+  if (!Array.isArray(item.pages) || item.pages.length === 0 || !item.pages.every(isText)) {
+    errors.push(`${label}: Vertragsfundstelle fehlt.`);
+  }
+  checkSourceList(item.sources, `${label}, ergänzende Quellen der Karte`);
+}
+
+for (const id of Object.keys(chapterTexts)) {
+  if (!itemsById.has(id)) errors.push(`${id}: Erklärtext ohne passenden Registereintrag.`);
+}
+
+for (const [id, reviews] of Object.entries(publishedReviews)) {
+  const item = itemsById.get(id);
+  if (!item) errors.push(`${id}: veröffentlichte Prüfung ohne passenden Registereintrag.`);
+  if (!Array.isArray(reviews) || reviews.length === 0) {
+    errors.push(`${id}: Prüfungen müssen als nicht leere Liste eingetragen sein.`);
+    continue;
+  }
+  let lastReviewed;
+  for (const [index, review] of reviews.entries()) {
+    reviewCount++;
+    const label = `${id}, Prüfung ${index + 1}`;
+    if (!isRecord(review)) {
+      errors.push(`${label}: ungültiger Prüfeintrag.`);
+      continue;
+    }
+    requireText(review, ["type", "text", "evidence"], label);
+    const datesValid = validDate(review.date) && validDate(review.reviewed);
+    if (!datesValid) errors.push(`${label}: Ereignis- und Prüfdatum müssen gültige Kalendertage im Format JJJJ-MM-TT sein.`);
+    if (datesValid && review.date > review.reviewed) errors.push(`${label}: das Ereignis liegt nach dem Prüfdatum.`);
+    if (validDate(review.reviewed)) {
+      if (lastReviewed && review.reviewed < lastReviewed) errors.push(`${label}: Prüfdatum liegt vor dem vorherigen Eintrag.`);
+      lastReviewed = review.reviewed;
+    }
+    checkSource(review.sourceTitle, review.url, `${label}, Hauptquelle`);
+    checkSourceList(review.relatedSources, `${label}, ergänzende Belege`);
+
+    if (review.status === undefined) continue;
+    if (!publishableStatuses.has(review.status) || item?.type === "L") {
+      errors.push(`${label}: Status ist für diesen Eintrag ungültig.`);
+      continue;
+    }
+    assessed.add(id);
+    requireText(review, ["reason"], label);
+    if (["noEvidence", "active", "partial"].includes(review.status)) requireText(review, ["open"], label);
+  }
+}
+
+const coreItems = items.filter(isCoreItem);
+for (const item of coreItems) {
+  if (!assessed.has(item.id)) errors.push(`${item.id}: Umsetzungsbewertung für konkretes Vorhaben fehlt.`);
+}
+
+if (errors.length) {
+  console.error(errors.map(error => `- ${error}`).join("\n"));
+  console.error(`${errors.length} Fehler im Regierungsmonitor.`);
+  process.exitCode = 1;
+} else {
+  console.log(`Regierungsmonitor: ${items.length} Registereinträge, ${coreItems.length} konkrete Vorhaben, ${reviewCount} Prüfungen und ${sourceCount} Quellenverweise geprüft.`);
+}

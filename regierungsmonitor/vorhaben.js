@@ -19,6 +19,19 @@ const measurements = {
   M0: ["Kein objektiver Maßstab", "Aus dem Vertrag ergibt sich kein überprüfbares Abschlusskriterium."]
 };
 
+const statuses = {
+  unchecked: ["Noch nicht geprüft", "Die Redaktion hat den Stand noch nicht bewertet."],
+  noEvidence: ["Kein Schritt belegt", "Bei der letzten redaktionellen Prüfung lag kein Beleg für einen konkreten Schritt vor."],
+  active: ["In Arbeit", "Ein konkreter Schritt ist belegt."],
+  partial: ["Teilweise erfüllt", "Ein abgrenzbarer Teil ist nachweislich erfüllt."],
+  done: ["Kriterium erfüllt", "Der Beleg erfüllt das Prüfkriterium der jeweiligen Zusage."],
+  withdrawn: ["Aufgegeben oder zurückgenommen", "Eine Quelle belegt die Aufgabe oder Rücknahme."]
+};
+
+function isCoreItem(item) {
+  return ["U", "Z"].includes(item.type) && ["M3", "M4"].includes(item.measurement);
+}
+
 // Die alten Pilotlinks verweisen auf die entsprechenden V2-Zusagen.
 const legacyIds = {
   bildungspakt: "MV26-03-073",
