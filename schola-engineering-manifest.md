@@ -27,12 +27,12 @@ Dieses Manifest konkretisiert die projektweiten Regeln für den Kompetenzbereich
 
 ## Mini-Apps
 
-- Die Schola-Hauptseite zeigt vollständige Apps und eigenständig erreichbare Mini-Apps gemeinsam auf einer Seite. Haupt-Apps stehen in einem eigenen Abschnitt oben, Mini-Apps in gleicher Kachelform direkt darunter.
-- Einen Umschalter oder getrennte Sammlungsseiten für Mini-Apps gibt es nicht. Suche und Navigation erfassen beide Abschnitte gemeinsam.
+- Die Ziselin-Hauptseite zeigt drei Sammlungen in gleicher Kachelform. Zuerst kommen die Office-Apps, dann „Fach-Apps & Werkzeuge“ und zuletzt die Schul-Apps.
+- Suche und Navigation erfassen alle drei Sammlungen auf derselben Seite.
 - Mini-Apps sind eigenständige fachliche Einheiten mit eigenem Manifest und Changelog. Sie können allein oder eingebettet in Schola- und später gegebenenfalls Atlas-Apps ausgeführt werden.
 - Eine Mini-App besitzt genau eine fachliche Implementierung. Einbettungen dürfen Host-spezifische Oberflächen ergänzen, aber keine unabhängigen Kopien der Mini-App-Logik führen.
 - Eigenständige Mini-App-Ansichten zeigen nur die für Steuerung und Funktion erforderliche Oberfläche und keinen Browser-/Editor-Arbeitsbereich einer einbettenden App.
-- Die Mini-Apps-Sammlung der Schola-Hauptseite ist der verbindliche Katalog und die visuelle Referenz für Mini-App-Namen und -Icons. Einbettende Apps verwenden dieselben zentral unter `assets` geführten Icondateien; sie bilden diese Symbole nicht lokal oder per CSS nach.
+- Die Sammlung „Fach-Apps & Werkzeuge“ auf der Ziselin-Hauptseite ist der verbindliche Katalog und die visuelle Referenz für die Namen und Icons der Mini-Apps. Einbettende Apps verwenden die zentral unter `assets` geführten Icondateien.
 
 ## Icon-Gestaltung
 

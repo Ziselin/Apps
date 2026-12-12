@@ -481,8 +481,7 @@
       text-transform: uppercase;
     }
 
-    .collection-heading[data-app-heading="office-apps"],
-    .collection-heading[data-app-heading="mini-apps"] {
+    .collection-heading ~ .collection-heading {
       margin-top: 34px;
     }
 
@@ -758,26 +757,6 @@
 
     <section class="app-section" aria-label="App-Sammlungen">
       <div class="collection-grid">
-        <h2 class="collection-heading" data-app-heading="main-apps">Haupt-Apps</h2>
-        <a class="app-tile" href="./noten/index.html" data-search-card data-app-link data-main-app data-search-text="notenrechner noten punkte prozent bewertung">
-          <img class="app-icon" src="./assets/notenrechner-icon.svg?v=20260621b" alt="" aria-hidden="true">
-          <span class="app-copy"><span class="app-title">Notenrechner</span><span class="app-description">v1.0</span></span>
-        </a>
-        <a class="app-tile" href="./stundenplan/index.html" data-search-card data-app-link data-main-app data-search-text="stundenplan lehrer kalender schuljahr unterricht">
-          <img class="app-icon" src="./assets/stundenplan-icon.svg?v=20260727a" alt="" aria-hidden="true">
-          <span class="app-copy"><span class="app-title">Stundenplan</span><span class="app-description">v1.0</span></span>
-        </a>
-        <a class="app-tile" href="./fokus/index.html" data-search-card data-app-link data-main-app data-search-text="fokus aufgaben text editor schreiben prüfung bewertungseinheiten wortgrenze">
-          <img class="app-icon" src="./assets/fokus-icon.svg?v=20260825a" alt="" aria-hidden="true">
-          <span class="app-copy"><span class="app-title">Fokus</span><span class="app-description">Aufgabenspaces erstellen und bearbeiten</span></span>
-        </a>
-        <a class="app-tile" href="./classroom/index.html" data-search-card data-app-link data-main-app data-search-text="classroom screen unterricht präsentation browser editor">
-          <img class="app-icon" src="./assets/classroom-icon.svg?v=20260811a" alt="" aria-hidden="true"><span class="app-copy"><span class="app-title">Classroom Screen</span><span class="app-description">(in Vorbereitung)</span></span>
-        </a>
-        <a class="app-tile" href="./regierungsmonitor/index.html" data-search-card data-app-link data-main-app data-search-text="regierungsmonitor koalitionsmonitor mv landtag politik koalitionsvertrag demokratie quellen">
-          <img class="app-icon" src="./assets/regierungsmonitor-icon.svg" alt="" aria-hidden="true">
-          <span class="app-copy"><span class="app-title">Regierungsmonitor</span><span class="app-description">Regierungsvorhaben anhand ihrer Quellen verfolgen · Pilot</span></span>
-        </a>
         <h2 class="collection-heading" data-app-heading="office-apps">Office-Apps</h2>
         <a class="app-tile" href="./timemap/index.html" data-search-card data-app-link data-office-app data-search-text="timemap zeitstrahl timeline quellen charts kalender maps">
           <img class="app-icon" src="./assets/timemap-icon.svg" alt="" aria-hidden="true">
@@ -800,7 +779,7 @@
             <span class="app-description">(in Vorbereitung)</span>
           </span>
         </a>
-        <h2 class="collection-heading" data-app-heading="mini-apps">Mini-Apps</h2>
+        <h2 class="collection-heading" data-app-heading="mini-apps">Fach-Apps &amp; Werkzeuge</h2>
         <a class="app-tile" href="./timer/index.html" data-search-card data-app-link data-mini-app data-search-text="timer mini-app fokuszeit phasen nta countdown">
           <img class="app-icon" src="./assets/timer-icon.svg?v=20260814a" alt="" aria-hidden="true">
           <span class="app-copy"><span class="app-title">Timer</span><span class="app-description">Fokuszeit, Phasen und NTA</span></span>
@@ -824,6 +803,26 @@
         <a class="app-tile" href="./staatsbaukasten/index.html" data-search-card data-app-link data-mini-app data-search-text="staatsbaukasten staatsaufbau politik institutionen beziehungen graph modell mini-app">
           <img class="app-icon" src="./assets/staatsbaukasten-icon.svg?v=20260904a" alt="" aria-hidden="true">
           <span class="app-copy"><span class="app-title">Staatsbaukasten</span><span class="app-description">Politische Ordnungen modellieren</span></span>
+        </a>
+        <a class="app-tile" href="./regierungsmonitor/index.html" data-search-card data-app-link data-mini-app data-search-text="regierungsmonitor koalitionsmonitor mv landtag politik koalitionsvertrag demokratie quellen">
+          <img class="app-icon" src="./assets/regierungsmonitor-icon.svg" alt="" aria-hidden="true">
+          <span class="app-copy"><span class="app-title">Regierungsmonitor</span><span class="app-description">Regierungsvorhaben anhand ihrer Quellen verfolgen · Pilot</span></span>
+        </a>
+        <h2 class="collection-heading" data-app-heading="school-apps">Schul-Apps</h2>
+        <a class="app-tile" href="./noten/index.html" data-search-card data-app-link data-school-app data-search-text="notenrechner noten punkte prozent bewertung">
+          <img class="app-icon" src="./assets/notenrechner-icon.svg?v=20260621b" alt="" aria-hidden="true">
+          <span class="app-copy"><span class="app-title">Notenrechner</span><span class="app-description">v1.0</span></span>
+        </a>
+        <a class="app-tile" href="./stundenplan/index.html" data-search-card data-app-link data-school-app data-search-text="stundenplan lehrer kalender schuljahr unterricht">
+          <img class="app-icon" src="./assets/stundenplan-icon.svg?v=20260727a" alt="" aria-hidden="true">
+          <span class="app-copy"><span class="app-title">Stundenplan</span><span class="app-description">v1.0</span></span>
+        </a>
+        <a class="app-tile" href="./fokus/index.html" data-search-card data-app-link data-school-app data-search-text="fokus aufgaben text editor schreiben prüfung bewertungseinheiten wortgrenze">
+          <img class="app-icon" src="./assets/fokus-icon.svg?v=20260825a" alt="" aria-hidden="true">
+          <span class="app-copy"><span class="app-title">Fokus</span><span class="app-description">Aufgabenspaces erstellen und bearbeiten</span></span>
+        </a>
+        <a class="app-tile" href="./classroom/index.html" data-search-card data-app-link data-school-app data-search-text="classroom screen unterricht präsentation browser editor">
+          <img class="app-icon" src="./assets/classroom-icon.svg?v=20260811a" alt="" aria-hidden="true"><span class="app-copy"><span class="app-title">Classroom Screen</span><span class="app-description">(in Vorbereitung)</span></span>
         </a>
         <p class="empty-state" data-empty-state>Keine passende App gefunden.</p>
       </div>
@@ -904,9 +903,9 @@
       });
 
       const headingAttributes = {
-        "main-apps": "data-main-app",
         "office-apps": "data-office-app",
-        "mini-apps": "data-mini-app"
+        "mini-apps": "data-mini-app",
+        "school-apps": "data-school-app"
       };
       appHeadings.forEach((heading) => {
         const attribute = headingAttributes[heading.dataset.appHeading];

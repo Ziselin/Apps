@@ -49,8 +49,6 @@ strong, .chapter-total, .timeline-date { font-variant-numeric: tabular-nums; }
 .section-head > * { margin-block: 0; }
 
 .hero {
-  position: relative;
-  isolation: isolate;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(270px, .39fr);
   align-items: center;
@@ -58,18 +56,15 @@ strong, .chapter-total, .timeline-date { font-variant-numeric: tabular-nums; }
   margin-bottom: 1.35rem;
   padding: clamp(.85rem, 2.5vw, 1.85rem) 0 clamp(1rem, 2.5vw, 1.9rem);
 }
-.hero::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: -2.5rem -1rem -3.1rem auto;
-  width: min(67%, 48rem);
-  /* Kleines Landeswappen M-V, Originaldatei von Wikimedia Commons. */
-  background: url("landeswappen-mv-klein.svg") right 42% / 100% auto no-repeat;
+.hero-location { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .33rem; }
+.hero-term { display: inline-flex; align-items: center; gap: .6rem; white-space: nowrap; }
+.hero-term img {
+  display: block;
+  width: auto;
+  height: clamp(1.5rem, 3vw, 1.75rem);
   filter: grayscale(1);
-  mask-image: linear-gradient(to bottom, transparent, #000 19% 73%, transparent);
-  opacity: .14;
-  pointer-events: none;
+  opacity: .72;
+  transform: rotate(-8deg);
 }
 .hero h1 {
   margin: .05em 0 .17em;
@@ -99,20 +94,9 @@ strong, .chapter-total, .timeline-date { font-variant-numeric: tabular-nums; }
   z-index: 0;
   padding: clamp(1rem, 3vw, 2rem);
   border: 1px solid var(--rule);
-  border-top: 3px solid var(--ink);
+  border-top: 2px solid var(--ink);
   background: var(--sheet);
-  box-shadow: .34rem .38rem 0 #d9d4c8;
-}
-.chapter-sheet::before {
-  content: "";
-  position: absolute;
-  inset: -.45rem auto auto 7%;
-  width: 4.3rem;
-  height: .85rem;
-  background: #f0ca85;
-  opacity: .8;
-  transform: rotate(-4deg);
-  pointer-events: none;
+  box-shadow: 0 2px 6px rgba(21, 52, 74, .06);
 }
 [data-kind="core"] { --kind: #00756c; --kind-pale: #dcece3; }
 [data-kind="B"] { --kind: #5846a0; --kind-pale: #ece5f6; }
@@ -409,7 +393,6 @@ footer a:last-child { margin-inline-start: auto; }
   .nav-links a { font-size: .83rem; }
   main { padding-top: .75rem; }
   .hero { display: block; margin-bottom: 1.05rem; padding-block: .42rem .65rem; }
-  .hero::before { inset: -1.05rem -.75rem -1.8rem auto; width: min(96%, 27rem); background-position: right 10%; opacity: .09; }
   .hero h1 { font-size: clamp(2.15rem, 9.9vw, 3.4rem); }
   .register-summary { gap: .4rem .8rem; align-items: center; margin-top: 1rem; padding: .65rem; transform: none; box-shadow: .2rem .23rem 0 #bacdc1; }
   .register-summary strong { font-size: 1.8rem; }
@@ -429,4 +412,7 @@ footer a:last-child { margin-inline-start: auto; }
   .detail-intro, .detail-evidence, .detail-content { grid-column: 1; grid-row: auto; }
   .detail-back { margin-bottom: .8rem; }
   .detail-content { padding-top: 1.25rem; }
+}
+@media (max-width: 360px) {
+  .hero-location { font-size: .75rem; letter-spacing: .045em; }
 }
