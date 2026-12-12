@@ -32,6 +32,7 @@
   <script defer src="erklaertexte-zusammenarbeit.js"></script>
   <script defer src="vorhaben.js"></script>
   <script defer src="umsetzungsstand.js"></script>
+  <script defer src="initiativen.js"></script>
   <script defer src="monitor.js"></script>
 </head>
 <body>
@@ -42,7 +43,7 @@
       <span aria-hidden="true">·</span>
       <a class="app-name" href="#start">Regierungsmonitor</a>
     </div>
-    <div class="nav-links"><a href="#kapitelvergleich">Kapitel</a><a href="#vorhaben">Vorhaben</a><a href="#entwicklungen">Zeitachse</a><a href="#methodik">Methodik</a></div>
+    <div class="nav-links"><a href="#kapitelvergleich">Kapitel</a><a href="#vorhaben">Vorhaben</a><a href="#entwicklungen">Zeitachse</a><a href="#initiativen">Initiativen</a><a href="#methodik">Methodik</a></div>
   </nav></header>
   <main>
     <section id="start" class="hero" aria-labelledby="title" data-overview>
@@ -118,6 +119,21 @@
         <summary>Lokale Vorschau</summary>
         <div class="timeline-feed" id="news" role="region" aria-label="Lokal freigegebene Entwicklungen" tabindex="0"></div>
       </details>
+    </section>
+    <section id="initiativen" aria-labelledby="initiative-title" hidden>
+      <a class="view-back" href="#start"><span aria-hidden="true">←</span>Zurück zum Regierungsmonitor</a>
+      <div class="chapter-sheet">
+        <h2 id="initiative-title" tabindex="-1">Initiativen in der Wahlperiode</h2>
+        <p class="section-note">Eine Auswahl politischer Initiativen. Die Karten zeigen, von wem der Anstoß kam, wer das Anliegen eingebracht hat und was daraus geworden ist.</p>
+        <form id="initiative-filters" class="initiative-filters" aria-label="Initiativen filtern">
+          <label for="initiative-origin">Ursprung<select id="initiative-origin"><option value="">Alle Ursprünge</option></select></label>
+          <label for="initiative-applicant">Antragsteller<select id="initiative-applicant"><option value="">Alle Antragsteller</option></select></label>
+          <label for="initiative-result">Ergebnis<select id="initiative-result"><option value="">Alle Ergebnisse</option></select></label>
+          <button type="reset" class="text-button">Filter zurücksetzen</button>
+        </form>
+        <p id="initiative-count" class="meta" role="status" aria-atomic="true"></p>
+        <div id="initiative-cards" class="initiative-cards"></div>
+      </div>
     </section>
     <section id="methodik" class="panel methodology" aria-labelledby="methodik-title" tabindex="-1" hidden>
       <a class="view-back" href="#start"><span aria-hidden="true">←</span>Zurück zum Regierungsmonitor</a>

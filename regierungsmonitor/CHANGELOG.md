@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- „Initiativen in der Wahlperiode“ bietet eine eigene Ansicht mit Filtern nach Ursprung, Antragstellern und Ergebnis. Die Karten zeigen den Verfahrensstand und die Fundstellen.
 - Zwei Bewertungen vom 12. Dezember 2026 ergänzen amtliche Belege zum Start von HKR 2.0 und zur Digitalberatung für Kultureinrichtungen.
 - Eine Prüfanleitung mit sechs Referenzkarten und ein automatischer Datencheck sichern die redaktionelle Pflege des Registers und der Umsetzungsbewertungen.
 - Mecklenburg-Vorpommern steht als Hauptüberschrift im Einstieg. Der App-Name steht neben „ziselin“ in der Kopfzeile.

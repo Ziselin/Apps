@@ -409,6 +409,53 @@ textarea { min-height: 5rem; resize: vertical; }
 .timeline-preview > summary { cursor: pointer; }
 .timeline-preview .timeline-feed { margin-top: .55rem; }
 .timeline-date { display: block; font-size: .82rem; font-weight: 750; color: var(--rust); }
+.initiative-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .75rem 1rem;
+  align-items: end;
+  margin-block: 1.15rem .65rem;
+}
+.initiative-filters .text-button { min-height: 2.75rem; justify-self: start; }
+.initiative-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+  gap: .9rem;
+}
+.initiative-card {
+  padding: clamp(.85rem, 2vw, 1.3rem);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.initiative-result {
+  display: inline-block;
+  margin-bottom: .65rem;
+  padding: .12rem .45rem;
+  background: #e6edf5;
+  color: #234368;
+  font-size: .8rem;
+  font-weight: 730;
+}
+.initiative-result[data-result="successful"] { background: #dcece3; color: #005248; }
+.initiative-result[data-result="partial"] { background: #ece5f6; color: #4b3b86; }
+.initiative-result[data-result="unsuccessful"] { background: #f5e5e2; color: #8b3e37; }
+.initiative-card h3 { font: bold clamp(1.25rem, 2.2vw, 1.55rem)/1.16 var(--display); }
+.initiative-card p { margin-block: .6rem .8rem; }
+.initiative-details {
+  display: grid;
+  grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
+  gap: .24rem .8rem;
+  margin-block: .75rem;
+  padding-block: .65rem;
+  border-block: 1px solid var(--line);
+  font-size: .86rem;
+}
+.initiative-details dd { margin: 0; }
+.initiative-sources { margin: .25rem 0 0; padding-inline-start: 1.1rem; font-size: .86rem; }
+.initiative-sources li + li { margin-top: .25rem; }
+.initiative-card h4 { margin-bottom: 0; font-size: .86rem; }
+.initiative-card > a { display: inline-block; margin-top: .65rem; font-size: .86rem; }
 .event { padding: .7rem 0 .7rem .8rem; margin-block: .65rem; border-left: 2px solid #638989; overflow-wrap: anywhere; }
 .event p { margin: .4rem 0; }
 .callout { padding: .7rem; margin: 0; background: #e5eee7; }

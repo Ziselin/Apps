@@ -173,7 +173,8 @@ function renderDetail(id) {
   const panel = $("detail");
   panel.replaceChildren();
   const item = byId.get(legacyIds[id] ?? id);
-  const backLabels = {"#entwicklungen": "← Zurück zur Zeitachse", "#umsetzungsstand": "← Zurück zum Statusraster"};
+  const backLabels = {"#entwicklungen": "← Zurück zur Zeitachse", "#umsetzungsstand": "← Zurück zum Statusraster",
+    "#initiativen": "← Zurück zu den Initiativen"};
   const back = link(backLabels[returnView?.hash] ?? "← Zurück zum Register", returnView?.hash ?? "#vorhaben");
   back.className = "detail-back";
   panel.append(back);
@@ -896,6 +897,65 @@ function syncFilters() {
   filterSearch = location.search;
 }
 
+function renderInitiative(initiative) {
+  const card = element("article", "", "initiative-card");
+  const heading = element("h3", initiative.title);
+  const result = element("span", initiativeResults[initiative.result], "initiative-result");
+  result.dataset.result = initiative.result;
+  const meta = element("dl", "", "initiative-details");
+  const applicants = [initiative.applicants.join(", "), initiative.applicantNote].filter(Boolean).join(" · ");
+  const date = element("time", formatDate(initiative.date));
+  date.dateTime = initiative.date;
+  for (const [label, value] of [
+    ["Ursprung", initiative.origins.map(origin => initiativeOrigins[origin]).join(", ")],
+    ["Antragsteller", applicants || "Kein förmlicher Antrag belegt"],
+    ["Verfahrensstand", initiative.stage],
+    ["Stand des Belegs", date]
+  ]) {
+    const description = element("dd");
+    description.append(value);
+    meta.append(element("dt", label), description);
+  }
+  const sources = element("ul", "", "initiative-sources");
+  for (const [title, href] of initiative.sources) {
+    const item = element("li");
+    item.append(link(title, href));
+    sources.append(item);
+  }
+  card.append(result, heading, element("p", initiative.summary), meta,
+    element("p", initiative.resultNote), element("h4", "Quellen"), sources);
+  if (initiative.relatedItem) card.append(link("Zur Vertragszusage", "#vorhaben/" + initiative.relatedItem));
+  return card;
+}
+
+function initInitiatives() {
+  const origin = $("initiative-origin");
+  const applicant = $("initiative-applicant");
+  const result = $("initiative-result");
+  const filters = $("initiative-filters");
+  const cards = $("initiative-cards");
+  const applicants = [...new Set(termInitiatives.flatMap(initiative => initiative.applicants))]
+    .sort((a, b) => a.localeCompare(b, "de"));
+  for (const [select, options] of [[origin, Object.entries(initiativeOrigins)],
+    [applicant, applicants.map(name => [name, name])], [result, Object.entries(initiativeResults)]]) {
+    for (const [value, label] of options) select.add(new Option(label, value));
+  }
+  const chronological = termInitiatives.toSorted((a, b) => b.date.localeCompare(a.date));
+  function render() {
+    const matching = chronological.filter(initiative =>
+      (!origin.value || initiative.origins.includes(origin.value)) &&
+      (!applicant.value || initiative.applicants.includes(applicant.value)) &&
+      (!result.value || initiative.result === result.value));
+    $("initiative-count").textContent = matching.length
+      ? `${formatNumber.format(matching.length)} von ${formatNumber.format(chronological.length)} Initiativen`
+      : "Keine Initiative passt zu diesen Filtern.";
+    cards.replaceChildren(...matching.map(renderInitiative));
+  }
+  filters.addEventListener("change", render);
+  filters.addEventListener("reset", () => queueMicrotask(render));
+  render();
+}
+
 function resetList() {
   limit = pageSize;
   syncFilters();
@@ -912,11 +972,12 @@ $("search-all").addEventListener("click", () => {
   $("list-title").focus();
 });
 document.addEventListener("click", event => {
-  const trigger = event.target.closest("#cards .card, .progress-cell, #entwicklungen a[href^='#vorhaben/']");
+  const trigger = event.target.closest("#cards .card, .progress-cell, #entwicklungen a[href^='#vorhaben/'], #initiativen a[href^='#vorhaben/']");
   if (!trigger || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   returnView = {
     itemId: trigger.hash.slice("#vorhaben/".length),
-    hash: trigger.closest("#cards") ? "#vorhaben" : trigger.closest("#progress-grid") ? "#umsetzungsstand" : "#entwicklungen",
+    hash: trigger.closest("#cards") ? "#vorhaben" : trigger.closest("#progress-grid") ? "#umsetzungsstand"
+      : trigger.closest("#initiativen") ? "#initiativen" : "#entwicklungen",
     sourceHash: location.hash,
     scroll: window.scrollY,
     trigger
@@ -935,10 +996,12 @@ function route() {
   const showingDetail = hash.startsWith("#vorhaben/");
   const showingEditor = hash === "#redaktion";
   const showingMethodology = hash === "#methodik";
-  for (const section of overview) section.hidden = showingDetail || showingEditor || showingMethodology;
+  const showingInitiatives = hash === "#initiativen";
+  for (const section of overview) section.hidden = showingDetail || showingEditor || showingMethodology || showingInitiatives;
   $("detail").hidden = !showingDetail;
   $("redaktion").hidden = !showingEditor;
   $("methodik").hidden = !showingMethodology;
+  $("initiativen").hidden = !showingInitiatives;
   if (showingDetail) {
     const itemId = hash.slice("#vorhaben/".length);
     if (returnView?.itemId !== itemId) returnView = undefined;
@@ -950,7 +1013,8 @@ function route() {
   }
   if (showingEditor && !$("editor").hasChildNodes()) renderEditor();
   document.title = showingMethodology ? "Methodik · Regierungsmonitor"
-    : showingEditor ? "Redaktion ausprobieren · Regierungsmonitor" : "Regierungsmonitor · Ziselin";
+    : showingEditor ? "Redaktion ausprobieren · Regierungsmonitor"
+    : showingInitiatives ? "Initiativen in der Wahlperiode · Regierungsmonitor" : "Regierungsmonitor · Ziselin";
   const section = hash && document.getElementById(hash.slice(1));
   const backToOrigin = returnView && (hash === returnView.hash || hash === returnView.sourceHash);
   if (backToOrigin) {
@@ -985,6 +1049,7 @@ restoreFilters();
 renderProgress();
 renderChapterComparison();
 initTimeline();
+initInitiatives();
 renderLocalTimeline();
 route();
 $("term-date").dateTime = project.target;
