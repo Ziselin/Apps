@@ -17,6 +17,21 @@ const initiativeResults = {
   unsuccessful: "Ohne Erfolg beendet"
 };
 
+const initiativeTopics = {
+  parliament: "Parlament und Demokratie",
+  interior: "Inneres und Justiz",
+  health: "Gesundheit und Pflege",
+  social: "Soziales, Ehrenamt und Gleichstellung",
+  culture: "Kultur und Medien",
+  economy: "Wirtschaft und Arbeit",
+  agriculture: "Landwirtschaft und Verbraucherschutz",
+  environment: "Umwelt und Energie",
+  housing: "Bauen und Wohnen",
+  finance: "Finanzen",
+  migration: "Flucht und Migration",
+  europe: "Europa und internationale Zusammenarbeit"
+};
+
 const coalitionApplicants = ["SPD", "Die Linke", "Bündnis 90/Die Grünen"];
 const octoberPlenary = "https://www.dokumentation.landtag-mv.de/parldok/dokument/72331";
 const decemberAgenda = "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PD1_Parlamentssekretariat_Aeltestenrat/Tagesordnungen_9._WP/TO-3-4-Sitzung.pdf";
@@ -40,11 +55,11 @@ const fundingInquiryApplicants = [
   "Hennis Herbst", "Sebastian Höller", "Ole Krüger", "Maya Tischler", "Jutta Wegner"
 ];
 
-function scheduledLandtagMotion({number, page, origin, title, summary, names, relatedItem}) {
+function scheduledLandtagMotion({number, page, origin, topics, title, summary, names, relatedItem}) {
   const actors = origin === "coalition" ? coalitionApplicants : origin === "opposition"
     ? oppositionApplicants : ["Landesregierung Mecklenburg-Vorpommern"];
   return {
-    title, origins: [origin], actors, individualApplicants: names, relatedItem,
+    id: `landtag-9-${number}`, title, origins: [origin], topics, actors, individualApplicants: names, relatedItem,
     date: "2026-12-11",
     stage: "Auf der vorläufigen Tagesordnung",
     summary,
@@ -56,7 +71,9 @@ function scheduledLandtagMotion({number, page, origin, title, summary, names, re
 
 const termInitiatives = [
   {
+    id: "bundesrat-741-26",
     title: "Eine gemeinsame Arbeitsgruppe zum rechtlichen Umgang mit der AfD einrichten",
+    topics: ["parliament", "interior"],
     origins: ["government"],
     actors: ["Hamburg", "Baden-Württemberg", "Berlin", "Bremen", "Landesregierung Mecklenburg-Vorpommern",
       "Niedersachsen", "Nordrhein-Westfalen", "Rheinland-Pfalz", "Saarland", "Schleswig-Holstein"],
@@ -71,7 +88,9 @@ const termInitiatives = [
     ]
   },
   {
+    id: "landtag-9-12",
     title: "Verhaltensregeln und Entschädigung der Abgeordneten neu regeln",
+    topics: ["parliament"],
     origins: ["coalition"],
     actors: coalitionApplicants,
     date: "2026-12-11",
@@ -87,7 +106,9 @@ const termInitiatives = [
     ]
   },
   {
+    id: "demokratie-bildungsangebote",
     title: "Demokratiestärkende Bildungs- und Beratungsangebote absichern",
+    topics: ["parliament", "social"],
     origins: ["civic", "associations"],
     actorLabel: "Petition gestartet von",
     actors: ["Netzwerk aus Initiativen, Trägern und Vereinen"],
@@ -98,11 +119,14 @@ const termInitiatives = [
     resultNote: "Die Beteiligten berichten über die Übergabe der Petition im Oktober. Eine verbindliche Finanzierungsentscheidung für das Anliegen ist durch die vorliegenden Quellen noch nicht belegt.",
     sources: [
       ["Diên Hồng e. V. · Bericht eines beteiligten Trägers zur Übergabe der Petition", "https://www.dienhong.de/2026/11/03/demokratie-unter-druck-projektfoerderung-in-mv-jetzt-absichern/"],
+      ["WeAct · Originalpetition an die Landesregierung und die Parteien", "https://weact.campact.de/petitions/demokratie-beginnt-vor-ort-sichert-bildungs-beratungs-und-beteiligungsangebote"],
       ["Netzwerk für Demokratie und Courage · Forderungen des Netzwerks und Link zur Petition", "https://www.netzwerk-courage.de/offener-brief-mv/"]
     ]
   },
   {
+    id: "landtag-9-1",
     title: "Eine Geschäftsordnung für den neuen Landtag beschließen",
+    topics: ["parliament"],
     origins: ["coalition"],
     actors: coalitionApplicants,
     date: "2026-10-20",
@@ -116,7 +140,9 @@ const termInitiatives = [
     ]
   },
   {
+    id: "landtag-9-21",
     title: "Den Auftrag der Kommission zum Bevölkerungsschutz ändern",
+    topics: ["interior"],
     origins: ["opposition"],
     actors: oppositionApplicants,
     date: "2026-10-20",
@@ -130,7 +156,9 @@ const termInitiatives = [
     ]
   },
   {
+    id: "landtag-9-13",
     title: "Eine Kommission für Krisenvorsorge und Bevölkerungsschutz einsetzen",
+    topics: ["interior"],
     origins: ["coalition"],
     actors: coalitionApplicants,
     date: "2026-10-20",
@@ -145,7 +173,7 @@ const termInitiatives = [
     ]
   },
   {
-    ...scheduledLandtagMotion({number: 79, page: 3, origin: "opposition", names: covidInquiryApplicants,
+    ...scheduledLandtagMotion({number: 79, page: 3, origin: "opposition", topics: ["health", "parliament"], names: covidInquiryApplicants,
       title: "Die Corona-Krisenpolitik des Landes parlamentarisch untersuchen",
       summary: "32 Abgeordnete der AfD beantragen einen Untersuchungsausschuss zu Entscheidungen und Maßnahmen der Landesregierung während der Corona-Pandemie."}),
     stage: "Überwiesen an den Rechtsausschuss, erneut fürs Plenum vorgesehen",
@@ -157,36 +185,9 @@ const termInitiatives = [
     ]
   },
   {
-    title: "Die Warnowbrücke in Rostock weiterverfolgen",
-    origins: ["civic"],
-    actorLabel: "Petition gestartet von",
-    actors: ["Bürgerinitiative Ja zur Warnowbrücke"],
-    date: "2026-11-26",
-    stage: "Bürgerschaft beschließt die Fortführung",
-    summary: "Mit einer Petition bat die Bürgerinitiative die Rostocker Bürgerschaft, dem Bau der Geh- und Radwegbrücke zuzustimmen und die Voraussetzungen dafür zu schaffen.",
-    result: "partial",
-    resultNote: "Die Bürgerschaft hat die Fortführung des Projekts und des Vergabeverfahrens beschlossen. Weitere Fördermittel waren noch in Prüfung. Der Bauabschluss steht aus.",
-    sources: [
-      ["Bürgerinitiative · Wortlaut und Verlauf der Petition", "https://www.openpetition.de/petition/online/ja-zur-warnowbruecke-rostock-waechst-zusammen"],
-      ["Stadt Rostock · Beschluss zur Fortführung und Finanzierungsstand, 26. November", "https://rathaus.rostock.de/de/rathaus/aktuelles_medien/buergerschaft_macht_weg_fuer_warnowbruecke_frei_rostock_setzt_wichtiges_zukunftsprojekt_um/416851"]
-    ]
-  },
-  {
-    title: "Einen Gedenkort am jüdischen Friedhof in Greifswald vorbereiten",
-    origins: ["civic", "associations", "local"],
-    actorLabel: "Beteiligte",
-    actors: ["Initiative „Erinnern und Leben“", "Landesverband der Jüdischen Gemeinden", "Stadt Greifswald"],
-    date: "2026-10-28",
-    stage: "Gedenkort angekündigt",
-    summary: "Die Beteiligten wollen am historischen Friedhof einen Gedenkort schaffen, der über seine Geschichte informiert.",
-    result: "open",
-    resultNote: "Die Stadt dokumentiert vorbereitende Arbeiten auf dem Gelände und kündigt einen weiteren Arbeitseinsatz an. Die Fertigstellung des Gedenkorts ist noch nicht belegt.",
-    sources: [
-      ["Stadt Greifswald · Beteiligte und Plan für den Gedenkort, 28. Oktober", "https://share.greifswald.de/de/verwaltung-politik/rathaus/pressemitteilungen/Greifswald-erinnert-an-juedisches-Leben-und-seine-Geschichte/"]
-    ]
-  },
-  {
+    id: "petition-pruef-mv",
     title: "Die Landespolitik zur Prüfung eines AfD-Verbotsverfahrens bewegen",
+    topics: ["parliament", "interior"],
     origins: ["civic", "associations"],
     actorLabel: "Petition gestartet von",
     actors: ["PRÜF MV und weitere Bündnispartner"],
@@ -201,7 +202,9 @@ const termInitiatives = [
     ]
   },
   {
+    id: "digitalstrategien-kultur",
     title: "Sechs Kultureinrichtungen bei eigenen Digitalstrategien unterstützen",
+    topics: ["culture"],
     origins: ["government"],
     actorLabel: "Ausgeschrieben von",
     actors: ["Kulturministerium Mecklenburg-Vorpommern"],
@@ -217,7 +220,9 @@ const termInitiatives = [
     ]
   },
   {
+    id: "schornsteinfeger-verwaltungsgebuehren",
     title: "Verwaltungsgebühren im Schornsteinfegerwesen neu festsetzen",
+    topics: ["economy"],
     origins: ["government"],
     actorLabel: "Erlassen von",
     actors: ["Wirtschaftsministerium im Einvernehmen mit dem Finanzministerium"],
@@ -231,7 +236,9 @@ const termInitiatives = [
     ]
   },
   {
+    id: "filmfoerderung-fifty-fifty",
     title: "Die gemeinsame Filmförderung von MV und ZDF bis 2028 verlängern",
+    topics: ["culture"],
     origins: ["institutions"],
     actorLabel: "Vertragspartner",
     actors: ["MV Filmförderung", "ZDF"],
@@ -241,42 +248,43 @@ const termInitiatives = [
     result: "successful",
     resultNote: "Die beteiligten Einrichtungen haben die Fortsetzung bis 2028 vereinbart. Einzelne Förderentscheidungen werden im Programm getroffen.",
     sources: [
-      ["Regierungsportal M-V · Vereinbarung zur Verlängerung des Fifty-Fifty-Programms, 22. Oktober", "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/mv-filmfoerderung-und-zdf-setzen-erfolgreiche-kooperation-fort"]
+      ["Regierungsportal M-V · Vereinbarung zur Verlängerung des Fifty-Fifty-Programms, 22. Oktober", "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/mv-filmfoerderung-und-zdf-setzen-erfolgreiche-kooperation-fort"],
+      ["Regierungsportal M-V · Landesweiter Förderauftrag der MV Filmförderung", "https://www.mecklenburg-vorpommern.de/seite/mv-filmfoerderung-gmbh"]
     ]
   },
   ...[
-    {number: 109, page: 2, origin: "government", title: "Das Dauergrünlanderhaltungsgesetz aufheben",
+    {number: 109, page: 2, origin: "government", topics: ["agriculture", "environment"], title: "Das Dauergrünlanderhaltungsgesetz aufheben",
       summary: "Die Landesregierung legt einen Gesetzentwurf zur Aufhebung des Landesgesetzes vor, das die Erhaltung von Dauergrünland regelt. Die Tagesordnung sieht eine erste Lesung vor."},
-    {number: 110, page: 5, origin: "coalition", names: fundingInquiryApplicants, title: "Den Einsatz von Fraktionsmitteln und Fraktionspersonal untersuchen",
+    {number: 110, page: 5, origin: "coalition", topics: ["parliament"], names: fundingInquiryApplicants, title: "Den Einsatz von Fraktionsmitteln und Fraktionspersonal untersuchen",
       summary: "29 Abgeordnete von SPD, Die Linke und Bündnis 90/Die Grünen beantragen einen Untersuchungsausschuss zum Einsatz von Fraktionsmitteln und Personal sowie zum Schutz demokratischer Beteiligung."},
-    {number: 111, page: 6, origin: "coalition", title: "Beschlüsse der Ostseeparlamentarierkonferenz aufgreifen",
+    {number: 111, page: 6, origin: "coalition", topics: ["europe"], title: "Beschlüsse der Ostseeparlamentarierkonferenz aufgreifen",
       summary: "Die drei Fraktionen beantragen eine Entschließung zur Umsetzung der Beschlüsse der 35. Ostseeparlamentarierkonferenz in Lübeck."},
-    {number: 112, page: 6, origin: "coalition", title: "Beschlüsse des Parlamentsforums Südliche Ostsee aufgreifen",
+    {number: 112, page: 6, origin: "coalition", topics: ["europe"], title: "Beschlüsse des Parlamentsforums Südliche Ostsee aufgreifen",
       summary: "Die drei Fraktionen beantragen eine Entschließung zur Umsetzung von Beschlüssen des 22. Parlamentsforums Südliche Ostsee in Schwerin."},
-    {number: 113, page: 4, origin: "coalition", title: "Die Pflegereform ohne Leistungskürzungen gestalten",
+    {number: 113, page: 4, origin: "coalition", topics: ["health"], title: "Die Pflegereform ohne Leistungskürzungen gestalten",
       summary: "Die drei Fraktionen wollen sich gegen Einsparungen in der Pflege wenden, die den Zugang zu Leistungen erschweren. Der Antrag ist zusammen mit dem Antrag zum Pflegegrad 1 zur Beratung vorgesehen."},
-    {number: 114, page: 5, origin: "coalition", title: "Mutterschutz für Selbstständige finanziell absichern",
+    {number: 114, page: 5, origin: "coalition", topics: ["social", "economy"], title: "Mutterschutz für Selbstständige finanziell absichern",
       summary: "Der gemeinsame Antrag fordert finanzielle Absicherung während des Mutterschutzes auch für selbstständig arbeitende Frauen."},
-    {number: 115, page: 5, origin: "coalition", title: "Vereine bei GEMA-Gebühren und Umsatzsteuer entlasten",
+    {number: 115, page: 5, origin: "coalition", topics: ["social", "finance"], title: "Vereine bei GEMA-Gebühren und Umsatzsteuer entlasten",
       summary: "Die drei Fraktionen beantragen eine unkomplizierte Erstattung von GEMA-Gebühren und mehr Rechtssicherheit bei der Umsatzbesteuerung von Vereinen.",
       relatedItem: "MV26-06-124"},
-    {number: 116, page: 2, origin: "opposition", title: "Den Grunderwerbsteuersatz ändern",
+    {number: 116, page: 2, origin: "opposition", topics: ["finance", "housing"], title: "Den Grunderwerbsteuersatz ändern",
       summary: "Die AfD-Fraktion legt einen Gesetzentwurf zur Änderung des Landesgesetzes über den Steuersatz beim Erwerb von Grundstücken und Immobilien vor. Die Tagesordnung sieht eine erste Lesung vor."},
-    {number: 117, page: 2, origin: "opposition", title: "Die Landesverfassung ändern",
+    {number: 117, page: 2, origin: "opposition", topics: ["parliament", "interior"], title: "Die Landesverfassung ändern",
       summary: "Die AfD-Fraktion hat einen Entwurf zur Änderung der Landesverfassung eingebracht. Die vorläufige Tagesordnung nennt den Entwurf und die erste Lesung, führt die konkreten Änderungen aber nicht aus."},
-    {number: 118, page: 7, origin: "opposition", title: "Den weiteren Windkraftausbau im Land stoppen",
+    {number: 118, page: 7, origin: "opposition", topics: ["environment"], title: "Den weiteren Windkraftausbau im Land stoppen",
       summary: "Die AfD-Fraktion beantragt, den weiteren Ausbau der Windkraft in Mecklenburg-Vorpommern zu stoppen."},
-    {number: 119, page: 6, origin: "opposition", title: "Die Haushaltslage prüfen und einen Nachtragshaushalt vorbereiten",
+    {number: 119, page: 6, origin: "opposition", topics: ["finance"], title: "Die Haushaltslage prüfen und einen Nachtragshaushalt vorbereiten",
       summary: "Die AfD-Fraktion fordert eine Bestandsaufnahme der Landesfinanzen und die Vorbereitung eines Nachtragshaushalts."},
-    {number: 120, page: 7, origin: "opposition", title: "Familienfreundliche Politik im Land stärker fördern",
+    {number: 120, page: 7, origin: "opposition", topics: ["social"], title: "Familienfreundliche Politik im Land stärker fördern",
       summary: "Die AfD-Fraktion legt einen Antrag zur Familienpolitik vor. Die vorläufige Tagesordnung benennt das Thema, führt einzelne Maßnahmen aber nicht aus."},
-    {number: 121, page: 7, origin: "opposition", title: "Einheitliche Eildienstregeln für Anträge auf Abschiebungshaft schaffen",
+    {number: 121, page: 7, origin: "opposition", topics: ["migration", "interior"], title: "Einheitliche Eildienstregeln für Anträge auf Abschiebungshaft schaffen",
       summary: "Die AfD-Fraktion fordert ein landesweit einheitliches Verfahren zur Beantragung von Abschiebungshaft außerhalb der regulären Dienstzeiten."},
-    {number: 122, page: 4, origin: "opposition", title: "Entlastungsleistungen bei Pflegegrad 1 sichern",
+    {number: 122, page: 4, origin: "opposition", topics: ["health"], title: "Entlastungsleistungen bei Pflegegrad 1 sichern",
       summary: "Die AfD-Fraktion beantragt, Entlastungsleistungen für Pflegebedürftige mit Pflegegrad 1 zu sichern und Versorgungslücken zu verhindern."},
-    {number: 123, page: 6, origin: "opposition", title: "Schlachtkapazitäten im Land sichern",
+    {number: 123, page: 6, origin: "opposition", topics: ["agriculture", "economy"], title: "Schlachtkapazitäten im Land sichern",
       summary: "Die AfD-Fraktion beantragt, auf ausreichende Schlachtkapazitäten in Mecklenburg-Vorpommern hinzuwirken."},
-    {number: 124, page: 7, origin: "opposition", title: "Den NDR-Staatsvertrag kündigen",
+    {number: 124, page: 7, origin: "opposition", topics: ["culture"], title: "Den NDR-Staatsvertrag kündigen",
       summary: "Die AfD-Fraktion beantragt, den Staatsvertrag über den Norddeutschen Rundfunk zu kündigen."}
   ].map(scheduledLandtagMotion)
 ];

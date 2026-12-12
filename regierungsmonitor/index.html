@@ -124,14 +124,21 @@
       <a class="view-back" href="#start"><span aria-hidden="true">←</span>Zurück zum Regierungsmonitor</a>
       <div class="chapter-sheet">
         <h2 id="initiative-title" tabindex="-1">Initiativen in der Wahlperiode</h2>
-        <p class="section-note">Eine Auswahl politischer Initiativen mit ihren Beteiligten, dem Verfahrensstand und dem Ergebnis.</p>
+        <section class="initiative-origins" aria-labelledby="initiative-origins-title">
+          <h3 id="initiative-origins-title">Ursprung der erfassten Initiativen</h3>
+          <div id="initiative-origins" class="initiative-origin-bars" role="group" aria-label="Nach Ursprung filtern" aria-describedby="initiative-origin-note"></div>
+          <p id="initiative-origin-note" class="meta">Initiativen mit mehreren Ursprüngen zählen bei jedem davon.</p>
+        </section>
         <form id="initiative-filters" class="initiative-filters" aria-label="Initiativen filtern">
-          <label for="initiative-origin">Ursprung<select id="initiative-origin"><option value="">Alle Ursprünge</option></select></label>
-          <label for="initiative-result">Ergebnis<select id="initiative-result"><option value="">Alle Ergebnisse</option></select></label>
-          <button type="reset" class="text-button">Filter zurücksetzen</button>
+          <label for="initiative-search">Initiativen suchen<input id="initiative-search" type="search" placeholder="Thema, Name oder Drucksache"></label>
+          <label for="initiative-topic">Thema<select id="initiative-topic"><option value="">Alle Themen</option></select></label>
+          <div id="initiative-results" class="initiative-results" role="group" aria-label="Nach Ergebnis filtern"></div>
         </form>
-        <p id="initiative-count" class="meta" role="status" aria-atomic="true"></p>
-        <div id="initiative-cards" class="initiative-cards"></div>
+        <div class="initiative-list-tools">
+          <p id="initiative-count" class="meta" role="status" aria-atomic="true"></p>
+          <button type="reset" form="initiative-filters" class="text-button" id="initiative-reset" hidden>Filter zurücksetzen</button>
+        </div>
+        <div id="initiative-list" class="initiative-list"></div>
       </div>
     </section>
     <section id="methodik" class="panel methodology" aria-labelledby="methodik-title" tabindex="-1" hidden>

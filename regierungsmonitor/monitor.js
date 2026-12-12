@@ -898,65 +898,166 @@ function syncFilters() {
 }
 
 function renderInitiative(initiative) {
-  const card = element("article", "", "initiative-card");
-  const heading = element("h3", initiative.title);
+  const row = element("details", "", "initiative-row");
+  const summary = element("summary", "", "initiative-summary");
+  const headline = element("span", "", "initiative-headline");
+  const origins = initiative.origins.map(origin => initiativeOrigins[origin]).join(", ");
+  headline.append(element("span", initiative.title, "initiative-name"), element("span", origins, "meta"));
   const result = element("span", initiativeResults[initiative.result], "initiative-result");
   result.dataset.result = initiative.result;
-  const meta = element("dl", "", "initiative-details");
+  const date = element("time", formatDate(initiative.date), "initiative-date");
+  date.dateTime = initiative.date;
+  const stage = element("span", initiative.stage, "initiative-stage");
+  summary.append(date, headline, stage, result);
+
+  const content = element("div", "", "initiative-content");
   const actors = document.createDocumentFragment();
-  actors.append(initiative.actors.join(", "));
+  actors.append(initiative.actors.join(", ") || "Kein Beteiligter belegt");
   if (initiative.individualApplicants?.length) {
     const names = element("details");
     names.append(element("summary", `${initiative.individualApplicants.length} unterzeichnende Abgeordnete`),
       element("p", initiative.individualApplicants.join(", ")));
     actors.append(names);
   }
-  const date = element("time", formatDate(initiative.date));
-  date.dateTime = initiative.date;
-  for (const [label, value] of [
-    ["Ursprung", initiative.origins.map(origin => initiativeOrigins[origin]).join(", ")],
-    [initiative.actorLabel ?? "Eingebracht von", actors],
-    ["Verfahrensstand", initiative.stage],
-    ["Stand des Belegs", date]
-  ]) {
-    const description = element("dd");
-    description.append(value);
-    meta.append(element("dt", label), description);
-  }
+  const meta = element("dl", "", "initiative-details");
+  const description = element("dd");
+  description.append(actors);
+  meta.append(element("dt", "Themen"), element("dd", initiative.topics.map(topic => initiativeTopics[topic]).join(" · ")),
+    element("dt", initiative.actorLabel ?? "Eingebracht von"), description);
   const sources = element("ul", "", "initiative-sources");
   for (const [title, href] of initiative.sources) {
     const item = element("li");
     item.append(link(title, href));
     sources.append(item);
   }
-  card.append(result, heading, element("p", initiative.summary), meta,
-    element("p", initiative.resultNote), element("h4", "Quellen"), sources);
-  if (initiative.relatedItem) card.append(link("Zur Vertragszusage", "#vorhaben/" + initiative.relatedItem));
-  return card;
+  const links = element("div", "", "initiative-links");
+  links.append(link("Direktlink zur Initiative", "#initiativen/" + initiative.id));
+  if (initiative.relatedItem) links.append(link("Zur Vertragszusage", "#vorhaben/" + initiative.relatedItem));
+  content.append(element("p", initiative.summary), meta, element("p", initiative.resultNote),
+    element("h4", "Quellen"), sources, links);
+  row.append(summary, content);
+  return row;
 }
 
 function initInitiatives() {
-  const origin = $("initiative-origin");
-  const result = $("initiative-result");
+  const search = $("initiative-search");
+  const topic = $("initiative-topic");
   const filters = $("initiative-filters");
-  const cards = $("initiative-cards");
-  for (const [select, options] of [[origin, Object.entries(initiativeOrigins)],
-    [result, Object.entries(initiativeResults)]]) {
-    for (const [value, label] of options) select.add(new Option(label, value));
+  const list = $("initiative-list");
+  const reset = $("initiative-reset");
+  const monthFormat = new Intl.DateTimeFormat("de-DE", {month: "long", year: "numeric", timeZone: "UTC"});
+  const normalize = value => value.toLocaleLowerCase("de").normalize("NFD").replace(/\p{M}/gu, "").replaceAll("ß", "ss");
+  let selectedOrigin = "";
+  let selectedResult = "";
+  for (const [value, label] of Object.entries(initiativeTopics)) topic.add(new Option(label, value));
+  const usedOrigins = new Set(termInitiatives.flatMap(initiative => initiative.origins));
+  const originButtons = Object.entries(initiativeOrigins).filter(([value]) => usedOrigins.has(value)).map(([value, label]) => {
+    const button = element("button", "", "initiative-origin-button");
+    button.type = "button";
+    button.dataset.origin = value;
+    button.setAttribute("aria-controls", list.id);
+    const count = element("span", "", "initiative-origin-count");
+    button.append(element("span", label), count);
+    button.addEventListener("click", () => {
+      selectedOrigin = value === selectedOrigin ? "" : value;
+      render();
+    });
+    $("initiative-origins").append(button);
+    return {button, value, count};
+  });
+  const resultButtons = Object.entries({"": "Alle Ergebnisse", ...initiativeResults}).map(([value, label]) => {
+    const button = element("button", label, "initiative-result");
+    button.type = "button";
+    button.dataset.result = value;
+    button.setAttribute("aria-controls", list.id);
+    button.addEventListener("click", () => {
+      selectedResult = value === selectedResult ? "" : value;
+      render();
+    });
+    $("initiative-results").append(button);
+    return {button, value, label};
+  });
+
+  const months = new Map();
+  const entries = new Map();
+  for (const initiative of termInitiatives.toSorted((a, b) => b.date.localeCompare(a.date))) {
+    const month = initiative.date.slice(0, 7);
+    if (!months.has(month)) {
+      const group = element("section", "", "initiative-month");
+      group.append(element("h3", monthFormat.format(new Date(month + "-01"))));
+      list.append(group);
+      months.set(month, group);
+    }
+    const row = renderInitiative(initiative);
+    months.get(month).append(row);
+    const searchIndex = normalize([initiative.title, initiative.summary, initiative.stage, initiative.resultNote,
+      ...initiative.origins.map(value => initiativeOrigins[value]), ...initiative.actors,
+      ...initiative.topics.map(value => initiativeTopics[value]),
+      ...(initiative.individualApplicants ?? []), ...initiative.sources.map(([label]) => label)].join(" "));
+    entries.set(initiative.id, {initiative, row, month, searchIndex});
   }
-  const chronological = termInitiatives.toSorted((a, b) => b.date.localeCompare(a.date));
+
   function render() {
-    const matching = chronological.filter(initiative =>
-      (!origin.value || initiative.origins.includes(origin.value)) &&
-      (!result.value || initiative.result === result.value));
-    $("initiative-count").textContent = matching.length
-      ? `${formatNumber.format(matching.length)} von ${formatNumber.format(chronological.length)} Initiativen`
+    const terms = normalize(search.value).trim().replace(/\bdrs\.?(?=\s)/g, "drucksache").split(/\s+/u).filter(Boolean);
+    const totals = new Map(resultButtons.map(({value}) => [value, 0]));
+    const originTotals = new Map(originButtons.map(({value}) => [value, 0]));
+    const visibleMonths = new Set();
+    let visible = 0;
+    for (const {initiative, row, month, searchIndex} of entries.values()) {
+      const matches = (!topic.value || initiative.topics.includes(topic.value)) &&
+        terms.every(term => searchIndex.includes(term));
+      const matchesOrigin = !selectedOrigin || initiative.origins.includes(selectedOrigin);
+      const matchesResult = !selectedResult || initiative.result === selectedResult;
+      if (matches && matchesOrigin) {
+        totals.set("", totals.get("") + 1);
+        totals.set(initiative.result, totals.get(initiative.result) + 1);
+      }
+      if (matches && matchesResult) {
+        for (const value of initiative.origins) originTotals.set(value, originTotals.get(value) + 1);
+      }
+      row.hidden = !(matches && matchesOrigin && matchesResult);
+      if (!row.hidden) {
+        visibleMonths.add(month);
+        visible++;
+      }
+    }
+    for (const [month, group] of months) group.hidden = !visibleMonths.has(month);
+    const largestOrigin = Math.max(1, ...originTotals.values());
+    for (const {button, value, count} of originButtons) {
+      const total = originTotals.get(value);
+      count.textContent = formatNumber.format(total);
+      button.style.setProperty("--origin-share", `${(total / largestOrigin) * 100}%`);
+      button.setAttribute("aria-pressed", String(value === selectedOrigin));
+    }
+    for (const {button, value, label} of resultButtons) {
+      button.textContent = `${label} · ${formatNumber.format(totals.get(value))}`;
+      button.setAttribute("aria-pressed", String(value === selectedResult));
+    }
+    $("initiative-count").textContent = visible
+      ? `${formatNumber.format(visible)} von ${formatNumber.format(entries.size)} Initiativen`
       : "Keine Initiative passt zu diesen Filtern.";
-    cards.replaceChildren(...matching.map(renderInitiative));
+    reset.hidden = !terms.length && !topic.value && !selectedOrigin && !selectedResult;
   }
-  filters.addEventListener("change", render);
-  filters.addEventListener("reset", () => queueMicrotask(render));
+  function clearFilters() {
+    search.value = topic.value = selectedOrigin = selectedResult = "";
+    render();
+  }
+  search.addEventListener("input", render);
+  topic.addEventListener("change", render);
+  filters.addEventListener("submit", event => event.preventDefault());
+  filters.addEventListener("reset", event => {
+    event.preventDefault();
+    clearFilters();
+    search.focus();
+  });
   render();
+  return id => {
+    const entry = entries.get(id);
+    if (!entry) return;
+    if (entry.row.hidden) clearFilters();
+    entry.row.open = true;
+    return entry.row.querySelector("summary");
+  };
 }
 
 function resetList() {
@@ -999,7 +1100,7 @@ function route() {
   const showingDetail = hash.startsWith("#vorhaben/");
   const showingEditor = hash === "#redaktion";
   const showingMethodology = hash === "#methodik";
-  const showingInitiatives = hash === "#initiativen";
+  const showingInitiatives = hash === "#initiativen" || hash.startsWith("#initiativen/");
   for (const section of overview) section.hidden = showingDetail || showingEditor || showingMethodology || showingInitiatives;
   $("detail").hidden = !showingDetail;
   $("redaktion").hidden = !showingEditor;
@@ -1018,14 +1119,15 @@ function route() {
   document.title = showingMethodology ? "Methodik · Regierungsmonitor"
     : showingEditor ? "Redaktion ausprobieren · Regierungsmonitor"
     : showingInitiatives ? "Initiativen in der Wahlperiode · Regierungsmonitor" : "Regierungsmonitor · Ziselin";
-  const section = hash && document.getElementById(hash.slice(1));
+  const section = showingInitiatives ? $("initiativen") : hash && document.getElementById(hash.slice(1));
   const backToOrigin = returnView && (hash === returnView.hash || hash === returnView.sourceHash);
   if (backToOrigin) {
     const trigger = returnView.trigger.isConnected ? returnView.trigger : $("card-" + lastDetailId);
     (trigger ?? section?.querySelector("h2") ?? $("list-title")).focus({preventScroll: true});
     window.scrollTo(0, returnView.scroll);
   } else if (section) {
-    const target = hash === "#vorhaben" && lastDetailId ? $("card-" + lastDetailId) : undefined;
+    const target = showingInitiatives ? openInitiative(hash.slice("#initiativen/".length))
+      : hash === "#vorhaben" && lastDetailId ? $("card-" + lastDetailId) : undefined;
     (target ?? section.querySelector("h1, h2"))?.focus({preventScroll: true});
     (target ?? section).scrollIntoView({block: target ? "nearest" : "start"});
   }
@@ -1052,7 +1154,7 @@ restoreFilters();
 renderProgress();
 renderChapterComparison();
 initTimeline();
-initInitiatives();
+const openInitiative = initInitiatives();
 renderLocalTimeline();
 route();
 $("term-date").dateTime = project.target;
