@@ -2,6 +2,8 @@
 
 ## Unveröffentlicht
 
+- Die Umsetzungsprüfung in Sachsen-Anhalt erfasst auch die konkreten Wahlvorhaben zu Kultur und Integration sowie Schulbildung.
+- Die konkreten Wahlvorhaben zu Familie und Kindern sowie Einwanderung und Rückkehrpolitik in Sachsen-Anhalt haben erste Umsetzungsbewertungen mit Belegen und offenen Nachweisen.
 - Sachsen-Anhalt nutzt dieselben interaktiven Ansichten wie Mecklenburg-Vorpommern für Umsetzungsraster, Kapitelvergleich, Register, Detailkarten und Zeitachse.
 - Sachsen-Anhalt erhält ein nach Programmkapiteln gegliedertes Wahlprogrammregister mit Prüfkriterien und PDF-Fundstellen. Die angekündigte Regierungserklärung steht als offener Prüfauftrag unter „Termine“.
 - Die Deutschlandkarte führt zur MV-Ansicht und zur Vorschau für Sachsen-Anhalt. Die Länderübersicht zeigt die nächsten Landtagswahlen mit einem Countdown in ganzen Tagen.

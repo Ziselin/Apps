@@ -112,7 +112,8 @@ function renderEvent(event, showDate = true) {
     article.append(element("p", "Lokaler Beleg aus dem Pilot · Bewertung nach V2 steht aus.", "meta"));
     if (event.status) article.append(element("p", "Frühere Begründung: " + event.reason));
   } else if (event.status) {
-    article.append(badge(event.status, byId.get(event.item)), element("p", event.reason));
+    article.append(badge(event.status, byId.get(event.item)));
+    if (event.reason !== event.evidence) article.append(element("p", event.reason));
   }
   return article;
 }
@@ -868,7 +869,7 @@ function renderTimelineEntries(container, entries) {
 }
 
 function initTimeline() {
-  const reviewTypes = new Set(["Dokumentenprüfung", "Quellenprüfung", "Haushalts- und Quellenprüfung"]);
+  const reviewTypes = new Set(["Dokumentenprüfung", "Quellenprüfung", "Haushalts- und Quellenprüfung", "Bestandsprüfung"]);
   const entries = {
     deadlines: [...deadlines.map(([year, id, label, date]) => ({year, id, label, date})), ...(project.appointments ?? [])]
       .sort((a, b) => a.year.localeCompare(b.year) || Number(!a.date) - Number(!b.date)

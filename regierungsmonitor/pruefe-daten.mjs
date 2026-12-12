@@ -212,11 +212,45 @@ if (stCoveredChapters.size !== 17 || stRefs.size !== 323 || Object.keys(stSectio
   errors.push("Sachsen-Anhalt: Das Wahlprogrammregister muss alle 17 Kapitel und 323 nummerierten Abschnitte abdecken.");
 }
 
+const mvSourceCount = sourceCount;
+const {stReviews, stInitialCount} = runInContext(
+  read("st26/umsetzungsstand.js") + "\n;({stReviews: publishedReviews, stInitialCount: stReviewRows.length})",
+  createContext({}), {filename: "st26/umsetzungsstand.js", timeout: 5000}
+);
+const stTypes = new Map(stGoalRows.map(([id, , , , , type]) => [id, type]));
+let stReviewCount = 0;
+for (const [id, reviews] of Object.entries(stReviews)) {
+  if (!stTypes.has(id) || stTypes.get(id) === "L" || !Array.isArray(reviews) || !reviews.length) {
+    errors.push(`${id}: Sachsen-Anhalt-Prüfung ohne passendes Vorhaben oder ohne Prüfeintrag.`);
+    continue;
+  }
+  let lastReviewed;
+  for (const [index, review] of reviews.entries()) {
+    const label = `${id}, Prüfung ${index + 1}`;
+    stReviewCount++;
+    requireText(review, ["type", "text", "evidence", "reason"], label);
+    if (!publishableStatuses.has(review.status)) errors.push(`${label}: Ungültiger Umsetzungsstatus.`);
+    if (!validDate(review.date) || !validDate(review.reviewed) || review.date > review.reviewed ||
+        (lastReviewed && review.reviewed < lastReviewed)) {
+      errors.push(`${label}: Ereignis- und Prüfdatum müssen gültig und chronologisch sein.`);
+    }
+    lastReviewed = review.reviewed;
+    checkSource(review.sourceTitle, review.url, `${label}, Hauptquelle`);
+    checkSourceList(review.relatedSources, `${label}, ergänzende Belege`);
+    if (["noEvidence", "active", "partial"].includes(review.status)) requireText(review, ["open"], label);
+  }
+}
+if (Object.keys(stReviews).length < stInitialCount) errors.push("Sachsen-Anhalt: Mehrfache ID in der Erstprüfung.");
+for (const [id, chapter, , , , type, measurement] of stGoalRows) {
+  if (chapter <= 3 && isCoreItem({type, measurement: "M" + measurement}) && !stReviews[id]) {
+    errors.push(`${id}: Umsetzungsbewertung für konkretes Vorhaben in einem geprüften Kapitel fehlt.`);
+  }
+}
 if (errors.length) {
   console.error(errors.map(error => `- ${error}`).join("\n"));
   console.error(`${errors.length} Fehler im Regierungsmonitor.`);
   process.exitCode = 1;
 } else {
-  console.log(`Regierungsmonitor: ${items.length} Registereinträge, ${coreItems.length} konkrete Vorhaben mit Vertragsmarkierungen, ${reviewCount} Prüfungen und ${sourceCount} Quellenverweise geprüft, darunter ${pressCount} Presselinks.`);
-  console.log(`Sachsen-Anhalt: ${stGoalRows.length} Einträge, ${stRefs.size} Programmabschnitte und die zugehörige PDF-Fassung geprüft.`);
+  console.log(`Regierungsmonitor: ${items.length} Registereinträge, ${coreItems.length} konkrete Vorhaben mit Vertragsmarkierungen, ${reviewCount} Prüfungen und ${mvSourceCount} Quellenverweise geprüft, darunter ${pressCount} Presselinks.`);
+  console.log(`Sachsen-Anhalt: ${stGoalRows.length} Einträge, ${stRefs.size} Programmabschnitte, ${stReviewCount} Prüfungen und ${sourceCount - mvSourceCount} Quellenverweise geprüft.`);
 }

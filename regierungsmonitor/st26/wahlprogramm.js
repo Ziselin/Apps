@@ -4,7 +4,6 @@ const contractUrl = "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-A
 const contractChapters = stChapters.map(([roman, title]) => roman + ". " + title);
 const shortChapters = contractChapters;
 const deadlines = [];
-const publishedReviews = {};
 const contractHighlights = Object.fromEntries(stGoalRows.map(([id, , section]) => [id, stSectionMarks[section]]));
 
 const project = {
