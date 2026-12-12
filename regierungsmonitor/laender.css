@@ -1,0 +1,94 @@
+.hub-hero {
+  display: grid;
+  grid-template-columns: minmax(0, .87fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: center;
+  padding-block: clamp(.5rem, 2vw, 2rem);
+  margin-bottom: clamp(2.5rem, 6vw, 4.5rem);
+}
+.hub-intro { container-type: inline-size; }
+.hub-intro h1, .state-preview h1 {
+  margin: 0;
+  font: bold clamp(2.35rem, 7.3vw, 5.2rem)/1.01 var(--display);
+  letter-spacing: -.055em;
+  overflow-wrap: anywhere;
+}
+.hub-intro h1 { font-size: clamp(1.9rem, 10.15cqw, 4rem); }
+.hub-intro > p, .preview-intro {
+  max-width: 39ch;
+  margin: 1.15rem 0 1.65rem;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}
+.hub-year { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.hub-year label { display: inline; margin: 0; font-size: .88rem; font-weight: 650; }
+.hub-year select { width: auto; margin: 0; }
+.hub-map {
+  margin: 0;
+  padding: clamp(.85rem, 2vw, 1.6rem);
+  background-color: #e9eee9;
+  border: 1px solid #bec9c2;
+  border-top: 3px solid var(--ink);
+}
+.hub-map svg { display: block; width: min(100%, 20rem); margin-inline: auto; overflow: visible; }
+.map-state { fill: #c9d3ca; fill-rule: evenodd; stroke: #f7faf6; stroke-width: 1.2; stroke-linejoin: round; }
+.map-link { cursor: pointer; }
+.map-link.is-active .map-state { fill: #006d64; }
+.map-link.is-preview .map-state { fill: #9c4d2a; }
+.map-link text { fill: white; text-anchor: middle; dominant-baseline: middle; font-weight: 750; font-size: 15px; pointer-events: none; }
+.map-link:is(:hover, :focus-visible) .map-state { stroke: #15344a; stroke-width: 3.5; filter: brightness(1.16); }
+.map-key { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.05rem; margin-top: .5rem; font-size: .85rem; }
+.map-key span { display: inline-flex; gap: .4rem; align-items: center; }
+.map-dot { display: inline-block; width: .68rem; height: .68rem; background: var(--accent); }
+.map-dot.is-preview { background: #9c4d2a; }
+
+.hub-states .section-note { max-width: 76ch; }
+.hub-state-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2rem;
+  margin: 1rem 0 1.1rem;
+  padding: 0;
+  list-style: none;
+}
+.hub-state {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  gap: .5rem 1rem;
+  align-items: start;
+  padding: .85rem 0;
+  border-top: 1px solid var(--line);
+}
+.hub-state:is(.is-active, .is-preview) { border-top: 3px solid var(--accent); }
+.hub-state.is-preview { border-color: #9c4d2a; }
+.state-name { font-weight: 740; overflow-wrap: anywhere; }
+.state-arrow { margin-inline-start: .4em; display: inline-block; }
+.state-detail, .state-election { display: block; color: var(--muted); font-size: .82rem; }
+.state-countdown { text-align: end; }
+.day-count { font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.state-election time { white-space: nowrap; }
+.hub-sources { margin-top: 1.2rem; }
+
+.state-preview > .eyebrow { margin-top: 1.25rem; margin-bottom: .45rem; }
+.state-preview .preview-intro { max-width: 60ch; margin-bottom: .45rem; }
+.preview-basis { margin-top: 2.4rem; }
+.preview-documents { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
+.preview-documents article { background: var(--sheet); padding: clamp(.95rem, 3vw, 1.45rem); border: 1px solid var(--line); border-top: 3px solid var(--ink); }
+.preview-documents h3 { margin-top: .45rem; }
+.preview-documents a { font-weight: 650; }
+
+@media (max-width: 850px) {
+  .hub-state-list { column-gap: 1rem; }
+  .hub-state { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
+  .state-countdown { text-align: start; }
+}
+@media (max-width: 650px) {
+  .hub-hero, .hub-state-list, .preview-documents { grid-template-columns: minmax(0, 1fr); }
+  .state-preview h1 { font-size: clamp(2.35rem, 8.6vw, 3.7rem); }
+  .hub-map svg { width: min(100%, 18rem); }
+  .hub-state { grid-template-columns: minmax(0, 1fr) minmax(0, max-content); }
+  .state-countdown { text-align: end; }
+}
+@media (max-width: 380px) {
+  .hub-state { grid-template-columns: minmax(0, 1fr); }
+  .state-countdown { text-align: start; }
+}

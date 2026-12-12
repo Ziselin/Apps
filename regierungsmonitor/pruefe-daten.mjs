@@ -3,8 +3,8 @@ import {createHash} from "node:crypto";
 import {createContext, runInContext} from "node:vm";
 
 const read = file => readFileSync(new URL(file, import.meta.url), "utf8");
-const page = read("index.html");
-const scripts = [...page.matchAll(/<script\b[^>]*\bsrc="([^"/]+\.js)"/gu)]
+const page = read("mv26/index.html");
+const scripts = [...page.matchAll(/<script\b[^>]*\bsrc="\.\.\/([^"/]+\.js)"/gu)]
   .map(([, file]) => file);
 const monitor = scripts.indexOf("monitor.js");
 if (monitor === -1) throw new Error("Der Einstieg monitor.js fehlt in index.html.");

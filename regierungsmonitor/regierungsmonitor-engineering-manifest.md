@@ -2,13 +2,16 @@
 
 ## Präambel
 
-Der Regierungsmonitor begleitet politische Vorhaben einer Regierung. Das Vertragsregister erfasst Zusagen aus dem Koalitionsvertrag Mecklenburg-Vorpommerns 2026–2031. Die öffentliche Ansicht erklärt die Zusagen und macht Entwicklungen mit Belegen nachvollziehbar. Der Redaktionsablauf richtet sich an Schülerinnen und Schüler ab Klasse 10 und ihre Lehrkräfte.
+Der Regierungsmonitor begleitet politische Vorhaben in den Bundesländern. Die Länderübersicht verlinkt die erfassten Wahlperioden. Das erste Vertragsregister erfasst Zusagen aus dem Koalitionsvertrag Mecklenburg-Vorpommerns 2026–2031. Die öffentliche Ansicht erklärt die Zusagen und macht Entwicklungen mit Belegen nachvollziehbar. Der Redaktionsablauf richtet sich an Schülerinnen und Schüler ab Klasse 10 und ihre Lehrkräfte.
 
 ## Geltung und Arbeitsweise
 
 Dieses Manifest ergänzt das Organisationsmanifest von Ziselin. Die App verantwortet ihr Vorhabenmodell, die Statuseinstufung und den Redaktionsablauf.
 
 - Vorhaben enthalten eine Vertragsfundstelle und ein konkretes Prüfkriterium. Veröffentlichte Entwicklungen enthalten Ereignisdatum, Quelle und Angabe zur belegten Aussage. Eine Statusänderung enthält eine Begründung.
+- Der Hub unter `/regierungsmonitor/` verwaltet Wahljahre, Länderansichten und den Wahlkalender in `laender.js`. Ältere MV-Direktlinks behalten beim Wechsel nach `/regierungsmonitor/mv26/` ihre Filter und Anker. Grenzen der Übersichtskarte stammen aus den Natural-Earth-Daten des Repositories.
+- Der Wahl-Countdown zählt Berliner Kalendertage. Solange ein Termin offen ist, kennzeichnet die Übersicht den Sonntag nahe dem fünften Jahrestag der letzten Wahl als Richtdatum. Bei einer offiziellen Festlegung wird er durch den Wahltag ersetzt.
+- Die Länderansicht Sachsen-Anhalt unterscheidet Wahlprogramm, Regierungszusagen nach Amtsantritt und deren belegte Umsetzung. Die Vorschau verlinkt das Wahlprogramm und die angekündigte Regierungserklärung.
 - Pressebeiträge in `pressestimmen.js` brauchen einen konkreten Bezug zum Vorhaben, ein belegtes Veröffentlichungsdatum und einen Direktlink. Die Detailkarte zeigt Beitragstyp, Herausgeber und eine kurze Einordnung. Die Presseliste fließt nicht automatisch in die Umsetzungsbewertung ein.
 - Der Dokumentviewer öffnet die feste PDF-Fassung des Koalitionsvertrags an der verlinkten Seite. Bei konkreten Vorhaben markiert er eindeutig zugeordnete Passagen. Bei paraphrasierten Registertexten steht der abgeglichene Originalwortlaut in `vertragswortlaut.json`. Nach Änderungen an Wortlaut, Seiten oder PDF werden die Markierungen mit `python regierungsmonitor/erstelle-vertragsfundstellen.py` (mit installiertem `pdfplumber`) neu erzeugt und mit dem Datencheck geprüft.
 - Der Kernbestand umfasst Umsetzungs- und Zielwertzusagen (U/Z) mit hoher oder sehr hoher Messbarkeit (M3–M4). Dauerzusagen, Prüfaufträge, Initiativen, Entwicklungsabsichten und Leitbilder bleiben nach Kapiteln auffindbar und werden separat gezählt. Leitbilder erhalten keinen Umsetzungsstatus.

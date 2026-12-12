@@ -1255,7 +1255,7 @@ function route() {
   if (showingEditor && !$("editor").hasChildNodes()) renderEditor();
   document.title = showingImprint ? "Impressum · Regierungsmonitor"
     : showingEditor ? "Redaktion ausprobieren · Regierungsmonitor"
-    : showingInitiatives ? "Initiativen in der Wahlperiode · Regierungsmonitor" : "Regierungsmonitor · Ziselin";
+    : showingInitiatives ? "Initiativen in der Wahlperiode · Regierungsmonitor" : "Mecklenburg-Vorpommern 2026–2031 · Regierungsmonitor";
   const section = showingInitiatives ? $("initiativen") : hash && document.getElementById(hash.slice(1));
   const backToOrigin = returnView && (hash === returnView.hash || hash === returnView.sourceHash);
   if (contractReturn?.hash === hash) {
