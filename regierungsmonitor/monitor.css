@@ -36,6 +36,8 @@ nav { justify-content: space-between; padding-block: .85rem; }
 nav a { font-size: .92rem; font-weight: 680; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 .brand { font: bold 1.65rem/1 var(--display); letter-spacing: -.05em; color: var(--ink); }
+.nav-brand { display: flex; align-items: baseline; gap: .55rem; color: var(--muted); }
+.nav-brand .app-name { color: var(--ink); }
 main { padding-block: 1.8rem; }
 main > section { margin-bottom: clamp(2.6rem, 6vw, 4.7rem); scroll-margin-top: 1.2rem; }
 h1, h2, h3, h4 { line-height: 1.18; }
@@ -54,10 +56,10 @@ strong, .chapter-total, .timeline-date { font-variant-numeric: tabular-nums; }
   align-items: center;
   gap: clamp(1.4rem, 5vw, 4.4rem);
   margin-bottom: 1.35rem;
-  padding: clamp(.85rem, 2.5vw, 1.85rem) 0 clamp(1rem, 2.5vw, 1.9rem);
+  padding: clamp(.5rem, 1.8vw, 1.25rem) 0 clamp(.85rem, 1.8vw, 1.35rem);
 }
-.hero-location { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .33rem; }
-.hero-term { display: inline-flex; align-items: center; gap: .6rem; white-space: nowrap; }
+.hero-copy { container-type: inline-size; }
+.hero-term { display: flex; align-items: center; gap: .6rem; }
 .hero-term img {
   display: block;
   width: auto;
@@ -67,9 +69,10 @@ strong, .chapter-total, .timeline-date { font-variant-numeric: tabular-nums; }
   transform: rotate(-8deg);
 }
 .hero h1 {
-  margin: .05em 0 .17em;
-  font: 700 clamp(2.6rem, 7.1vw, 5.65rem)/.98 var(--display);
-  letter-spacing: -.068em;
+  margin: .1em 0 .27em;
+  font: 700 clamp(2rem, 4vw, 3.75rem)/1.02 var(--display);
+  font-size: clamp(2rem, 7cqi, 3.75rem);
+  letter-spacing: -.055em;
 }
 .hero-intro { max-width: 50ch; margin: 0; font-size: clamp(1rem, 1.8vw, 1.18rem); }
 .register-summary {
@@ -448,7 +451,7 @@ footer a:last-child { margin-inline-start: auto; }
   .nav-links a { font-size: .83rem; }
   main { padding-top: .75rem; }
   .hero { display: block; margin-bottom: 1.05rem; padding-block: .42rem .65rem; }
-  .hero h1 { font-size: clamp(2.15rem, 9.9vw, 3.4rem); }
+  .hero h1 { font-size: clamp(2.1rem, 9.4vw, 3.2rem); }
   .register-summary { gap: .4rem .8rem; align-items: center; margin-top: 1rem; padding: .65rem; transform: none; box-shadow: .2rem .23rem 0 #bacdc1; }
   .register-summary strong { font-size: 1.8rem; }
   .register-summary span { font-size: .68rem; }
@@ -472,5 +475,5 @@ footer a:last-child { margin-inline-start: auto; }
   .detail-content { padding-top: 1.25rem; }
 }
 @media (max-width: 360px) {
-  .hero-location { font-size: .75rem; letter-spacing: .045em; }
+  .hero-term { font-size: .75rem; letter-spacing: .045em; }
 }

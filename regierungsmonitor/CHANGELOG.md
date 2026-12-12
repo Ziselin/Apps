@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Mecklenburg-Vorpommern steht als Hauptüberschrift im Einstieg. Der App-Name steht neben „ziselin“ in der Kopfzeile.
 - Die Zeitachse gruppiert Vertragstermine und belegte Entwicklungen nach Jahren. Sie lassen sich filtern, durchscrollen und einzeln aufklappen.
 - Die Methodik hat eine eigene Ansicht mit Rücklink, Erklärungen zu M0 bis M4 und einem aufklappbaren Nachschlagebereich für die Statusbegriffe.
 - Umsetzungsstand und Kapitelvergleich haben eine durchgehende dunkelblaue Oberkante und einen dezenten Schatten.
