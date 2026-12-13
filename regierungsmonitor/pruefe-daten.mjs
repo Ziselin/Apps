@@ -19,8 +19,10 @@ const {items, chapterTexts, types, measurements, statuses, isCoreItem, published
   "({items: project.items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights, pressCoverage, pressTypes})", context
 );
 const stRegister = read("st26/zielregister.js");
-const {stChapters, stGoalRows, stSectionMarks} = runInContext(
-  stRegister + "\n;({stChapters, stGoalRows, stSectionMarks})", context, {filename: "st26/zielregister.js"}
+runInContext(stRegister, context, {filename: "st26/zielregister.js"});
+runInContext(read("st26/erklaertexte.js"), context, {filename: "st26/erklaertexte.js"});
+const {stChapters, stGoalRows, stGoalMarks, stExplanations} = runInContext(
+  "({stChapters, stGoalRows, stGoalMarks, stExplanations})", context
 );
 
 const errors = [];
@@ -198,18 +200,28 @@ for (const [id, chapter, ref, page, last, type, measurement, title, criterion] o
       !isText(title) || !isText(criterion)) {
     errors.push(`${id}: Ungültiger oder nicht eindeutig zugeordneter Eintrag aus dem Wahlprogramm Sachsen-Anhalt.`);
   }
-  const mark = stSectionMarks[ref]?.[page];
-  if (!Array.isArray(mark) || !mark.length || mark.some(box => !Array.isArray(box) || box.length !== 4 ||
-    box.some(value => !Number.isFinite(value) || value < 0 || value > 1) || box[0] >= box[2] || box[1] >= box[3])) {
-    errors.push(`${id}: Fehlende oder ungültige Markierung des Programmabschnitts auf Seite ${page}.`);
+  if (!isText(stExplanations[id]) || stExplanations[id].trim() === title) {
+    errors.push(`${id}: Eigenständiger Erklärtext fehlt.`);
+  }
+  const marks = Object.entries(stGoalMarks[id] ?? {});
+  if (!marks.length) errors.push(`${id}: Markierung im Wahlprogramm fehlt.`);
+  for (const [markedPage, boxes] of marks) {
+    if (!/^[1-9]\d*$/u.test(markedPage) || Number(markedPage) < page || Number(markedPage) > last ||
+        !Array.isArray(boxes) || !boxes.length || boxes.some(box => !Array.isArray(box) || box.length !== 4 ||
+          box.some(value => !Number.isFinite(value) || value < 0 || value > 1) || box[0] >= box[2] || box[1] >= box[3])) {
+      errors.push(`${id}: Ungültige Markierung im Wahlprogramm auf Seite ${markedPage}.`);
+    }
   }
   stPreviousPage = page;
   stCoveredChapters.add(chapter);
   stIds.add(id);
   stRefs.add(ref);
 }
-if (stCoveredChapters.size !== 17 || stRefs.size !== 323 || Object.keys(stSectionMarks).length !== stRefs.size) {
+if (stCoveredChapters.size !== 17 || stRefs.size !== 323) {
   errors.push("Sachsen-Anhalt: Das Wahlprogrammregister muss alle 17 Kapitel und 323 nummerierten Abschnitte abdecken.");
+}
+if (Object.keys(stGoalMarks).length !== stIds.size || Object.keys(stExplanations).length !== stIds.size) {
+  errors.push("Sachsen-Anhalt: PDF-Markierungen und Erklärtexte müssen genau den Einträgen im Wahlprogrammregister entsprechen.");
 }
 
 const mvSourceCount = sourceCount;

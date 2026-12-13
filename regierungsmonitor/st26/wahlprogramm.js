@@ -4,7 +4,7 @@ const contractUrl = "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-A
 const contractChapters = stChapters.map(([roman, title]) => roman + ". " + title);
 const shortChapters = contractChapters;
 const deadlines = [];
-const contractHighlights = Object.fromEntries(stGoalRows.map(([id, , section]) => [id, stSectionMarks[section]]));
+const contractHighlights = stGoalMarks;
 
 const project = {
   id: "st-2026",
@@ -17,7 +17,7 @@ const project = {
   documentStartPage: 1,
   documentOptions: {
     pdfUrl: new URL("wahlprogramm-afd-sachsen-anhalt-2026.pdf", location.href).href,
-    markLabel: "Überschrift des Programmabschnitts gelb markiert"
+    markLabel: "Fundstelle im Programmtext gelb markiert"
   },
   sourceHeading: "Fundstellen im Wahlprogramm",
   promiseOrigin: "Wahlversprechen der AfD",
@@ -36,6 +36,7 @@ const project = {
   }],
   items: stGoalRows.map(([id, chapter, sourceSection, first, last, type, measurement, title, criterion]) => ({
     id, chapter, sourceSection, type, measurement: "M" + measurement, title, criterion,
+    explanation: stExplanations[id],
     pages: [first === last ? String(first) : `${first}–${last}`],
     note: ""
   }))

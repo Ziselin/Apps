@@ -272,7 +272,7 @@ function renderDetail(id) {
     for (const [, term, definition] of terms) definitions.append(element("dt", term), element("dd", definition));
     content.append(definitions);
   }
-  if (item.explanation) {
+  if (item.explanation && item.promise) {
     const register = element("details", "", "register-text");
     register.append(element("summary", "Zusage laut Zielregister"), element("p", item.promise));
     content.append(register);
