@@ -23,6 +23,8 @@
 .hub-year label { display: inline; margin: 0; font-size: .88rem; font-weight: 650; }
 .hub-year select { width: auto; margin: 0; }
 .hub-map {
+  --map-active: #a9cec2;
+  --map-preview: #e1baa5;
   margin: 0;
   padding: clamp(.85rem, 2vw, 1.6rem);
   background-color: #e9eee9;
@@ -30,16 +32,24 @@
   border-top: 3px solid var(--ink);
 }
 .hub-map svg { display: block; width: min(100%, 20rem); margin-inline: auto; overflow: visible; }
-.map-state { fill: #c9d3ca; fill-rule: evenodd; stroke: #f7faf6; stroke-width: 1.2; stroke-linejoin: round; }
+.map-region { --map-emphasis: #a1b5a6; }
+.map-state { fill: var(--map-fill, #ccd6ce); fill-rule: evenodd; stroke: #f7faf6; stroke-width: 1.2; stroke-linejoin: round; }
 .map-link { cursor: pointer; }
-.map-link.is-active .map-state { fill: #006d64; }
-.map-link.is-preview .map-state { fill: #9c4d2a; }
-.map-link text { fill: white; text-anchor: middle; dominant-baseline: middle; font-weight: 750; font-size: 15px; pointer-events: none; }
-.map-link:is(:hover, :focus-visible) .map-state { stroke: #15344a; stroke-width: 3.5; filter: brightness(1.16); }
+.map-link.is-active { --map-fill: var(--map-active); --map-emphasis: var(--accent); }
+.map-link.is-preview { --map-fill: var(--map-preview); --map-emphasis: #9c4d2a; }
+.map-link text { fill: #173c34; text-anchor: middle; dominant-baseline: middle; font-weight: 750; font-size: 15px; pointer-events: none; }
+.map-link.is-preview text { fill: #62371f; }
+.map-link:focus-visible { outline: none; }
+.map-link:focus-visible .map-state { fill: var(--map-emphasis); stroke: var(--ink); stroke-width: 2; }
+.map-link:focus-visible text { fill: white; }
+@media (hover: hover) {
+  .map-region:hover .map-state { fill: var(--map-emphasis); }
+  .map-link:hover text { fill: white; }
+}
 .map-key { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.05rem; margin-top: .5rem; font-size: .85rem; }
 .map-key span { display: inline-flex; gap: .4rem; align-items: center; }
-.map-dot { display: inline-block; width: .68rem; height: .68rem; background: var(--accent); }
-.map-dot.is-preview { background: #9c4d2a; }
+.map-dot { display: inline-block; width: .68rem; height: .68rem; background: var(--map-active); border: 1px solid #6b9b8a; }
+.map-dot.is-preview { background: var(--map-preview); border-color: #9c4d2a; }
 
 .hub-states .section-note { max-width: 76ch; }
 .hub-state-list {

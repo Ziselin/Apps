@@ -21,6 +21,9 @@ const states = [
   {id: "th", name: "Thüringen", last: "2024-09-01", period: "Herbst 2029"}
 ];
 
+// Regulärer Wahlzeitraum laut Bundeswahlleiterin, bis ein Wahltag feststeht.
+const federalElection = {id: "bund", name: "Bundestagswahl", window: ["2029-01-26", "2029-03-25"]};
+
 const monitors = {
   2026: {
     mv: {path: "mv26", status: "active", detail: "Koalitionsvertrag 2026–2031"},
@@ -53,6 +56,7 @@ function redirectLegacyView() {
 
 function electionDate(state) {
   if (state.election) return Date.parse(state.election);
+  if (state.window) return Date.parse(state.window[0]);
   const anniversary = new Date(state.last);
   anniversary.setUTCFullYear(anniversary.getUTCFullYear() + 5);
   const weekday = anniversary.getUTCDay();
@@ -78,6 +82,7 @@ function drawMap(entries) {
   for (const state of [...states].sort((a, b) => Number(Boolean(entries[a.id])) - Number(Boolean(entries[b.id])))) {
     const monitor = entries[state.id];
     const area = document.createElementNS(svgNs, monitor ? "a" : "g");
+    area.classList.add("map-region");
     area.dataset.state = state.id;
     if (monitor) {
       area.classList.add("map-link", "is-" + monitor.status);
@@ -106,8 +111,9 @@ function drawMap(entries) {
 }
 
 function drawList(entries, today) {
-  const rows = [...states].sort((a, b) => Number(Boolean(entries[b.id])) - Number(Boolean(entries[a.id])));
-  const items = rows.map(state => {
+  const rows = [...states, federalElection].map(state => ({state, election: electionDate(state)}))
+    .sort((a, b) => a.election - b.election || a.state.name.localeCompare(b.state.name, "de"));
+  const items = rows.map(({state, election}) => {
     const item = html("li", "hub-state");
     item.dataset.state = state.id;
     const monitor = entries[state.id];
@@ -125,16 +131,21 @@ function drawList(entries, today) {
       heading.append(html("span", "state-detail", detail));
     }
     const countdown = html("div", "state-countdown");
-    const election = electionDate(state);
-    const date = html("time", "", dateFormat.format(election));
-    date.dateTime = new Date(election).toISOString().slice(0, 10);
-    const count = html("strong", "day-count", countdownText(election, today, Boolean(state.election)));
-    count.dataset.election = election;
-    count.dataset.confirmed = String(Boolean(state.election));
-    countdown.append(count);
     const schedule = html("span", "state-election");
-    schedule.append(state.election ? "Wahltag " : "Richtdatum ", date);
-    if (!state.election) schedule.append(" · " + state.period);
+    if (state.window && !state.election) {
+      countdown.append(html("strong", "day-count", "Wahltag offen"));
+      const end = Date.parse(state.window[1]);
+      schedule.textContent = dateFormat.formatRange(election, end);
+    } else {
+      const date = html("time", "", dateFormat.format(election));
+      date.dateTime = new Date(election).toISOString().slice(0, 10);
+      const count = html("strong", "day-count", countdownText(election, today, Boolean(state.election)));
+      count.dataset.election = election;
+      count.dataset.confirmed = String(Boolean(state.election));
+      countdown.append(count);
+      schedule.append(state.election ? "Wahltag " : "Richtdatum ", date);
+      if (!state.election) schedule.append(" · " + state.period);
+    }
     countdown.append(schedule);
     item.append(heading, countdown);
     return item;
@@ -163,7 +174,7 @@ if (!redirectLegacyView()) {
     const date = Date.parse(berlinDate.format(new Date()));
     if (date === today) return;
     today = date;
-    for (const count of list.querySelectorAll(".day-count")) {
+    for (const count of list.querySelectorAll(".day-count[data-election]")) {
       count.textContent = countdownText(Number(count.dataset.election), today, count.dataset.confirmed === "true");
     }
   };

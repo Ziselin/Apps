@@ -35,8 +35,16 @@ nav, .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: .55r
 nav { justify-content: space-between; padding-block: .85rem; }
 nav a { font-size: .92rem; font-weight: 680; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
-.brand { font: bold 1.65rem/1 var(--display); letter-spacing: -.05em; color: var(--ink); }
-.nav-brand { display: flex; align-items: baseline; gap: .55rem; color: var(--muted); }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  font: bold 1.65rem/1 var(--display);
+  letter-spacing: -.05em;
+  color: var(--ink);
+}
+.brand img { flex: none; width: 2rem; height: 2rem; object-fit: contain; }
+.nav-brand { display: flex; align-items: center; gap: .55rem; color: var(--muted); }
 .nav-brand .app-name { color: var(--ink); }
 main { padding-block: 1.8rem; }
 main > section { margin-bottom: clamp(2.6rem, 6vw, 4.7rem); scroll-margin-top: 1.2rem; }
