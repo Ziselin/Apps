@@ -613,20 +613,38 @@ const termInitiatives = [
     ]
   },
   {
+    id: "landesregierung-verfassungsschutzakten-afd-2026",
+    title: "Verfassungsschutzakten zur AfD-Beobachtung anfordern",
+    topics: ["interior"],
+    origins: ["government"],
+    actors: ["Matthias Büttner, Minister für Inneres und Heimat"],
+    actorLabel: "Angestoßen von",
+    date: "2026-12-11",
+    stage: "Akten nach Angaben des Innenministers angefordert",
+    summary: "Innenminister Matthias Büttner erklärte am 11. Dezember, er habe beim Landesverfassungsschutz die Akten zur Beobachtung des AfD-Landesverbands angefordert. Er wolle die Unterlagen sichten und bewerten.",
+    result: "open",
+    resultNote: "Büttner sagte, er erwarte die Akten bis zum 17. Dezember. Ob die Unterlagen übergeben wurden und welche Schritte daraus folgen, ist bisher nicht belegt.",
+    sources: [
+      ["ZDFheute · Angaben zur Aktenanforderung auf der Pressekonferenz vom 11. Dezember", "https://www.zdfheute.de/politik/deutschland/afd-sachsen-anhalt-verfassungsschutz-akten-100.html"],
+      ["MDR · Bericht zur Pressekonferenz der Landesregierung", "https://www.mdr.de/nachrichten/sachsen-anhalt/politik/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"]
+    ]
+  },
+  {
     id: "lvg-27-26-wahlverfahren",
     title: "Nein-Stimmen bei mehreren Kandidaten für das Ministerpräsidentenamt ermöglichen",
     topics: ["parliament"],
     origins: ["beforeGovernment"],
     actors: ["Acht Abgeordnete des Landtags"],
     actorLabel: "Antrag gestellt von",
-    date: "2026-12-07",
-    stage: "Landesverfassungsgericht hat eine einstweilige Anordnung erlassen",
+    date: "2026-12-11",
+    stage: "Hauptsacheverhandlung auf den 15. Februar 2027 verlegt",
     summary: "Acht Abgeordnete wandten sich gegen Stimmzettel zur Ministerpräsidentenwahl, auf denen bei mehreren Kandidaten keine ausdrückliche Nein-Stimme vorgesehen war.",
     result: "partial",
-    resultNote: "Das Gericht entschied vorläufig, dass ein dritter Wahlgang mit mehreren Wahlvorschlägen nur mit einer Nein-Option vor der Hauptsacheentscheidung stattfinden durfte. Die ersten beiden Wahlgänge blieben unberührt. Die Entscheidung in der Hauptsache steht aus.",
+    resultNote: "Nach der einstweiligen Anordnung hätte ein dritter Wahlgang mit mehreren Wahlvorschlägen vor der Hauptsacheentscheidung nur mit einer Nein-Option stattfinden dürfen. Die Wahl endete im zweiten Wahlgang. Das Gericht verlegte die Verhandlung vom 15. Dezember auf den 15. Februar 2027 um 14 Uhr. Die Entscheidung in der Hauptsache steht aus.",
     sources: [
       ["Landesverfassungsgericht · Eingang des Organstreitantrags", "https://mj.sachsen-anhalt.de/landesverfassungsgericht/2026/12/04/eingang-eines-antrags-im-organstreitverfahren-und-auf-erlass-einer-einstweiligen-anordnung-701316"],
-      ["Landesverfassungsgericht · Einstweilige Anordnung vom 6. Dezember", "https://mj.sachsen-anhalt.de/landesverfassungsgericht/2026/12/07/erlass-einer-einstweiligen-anordnung-im-organstreitverfahren-um-die-wahl-eines-ministerpraesidenten-701685"]
+      ["Landesverfassungsgericht · Einstweilige Anordnung vom 6. Dezember", "https://mj.sachsen-anhalt.de/landesverfassungsgericht/2026/12/07/erlass-einer-einstweiligen-anordnung-im-organstreitverfahren-um-die-wahl-eines-ministerpraesidenten-701685"],
+      ["Landesverfassungsgericht · Terminverlegung im Verfahren LVG 27/26, Mitteilung vom 11. Dezember", "https://presse.sachsen-anhalt.de/landesverfassungsgericht/2026/12/11/verlegung-des-termins-zur-muendlichen-verhandlung-ueber-die-hauptsache-in-dem-organstreitverfahren-lvg-27-26"]
     ]
   },
   {
@@ -637,13 +655,14 @@ const termInitiatives = [
     actors: ["Peter Kurth, Minister für Finanzen und Wirtschaft"],
     actorLabel: "Erlassen von",
     date: "2026-12-12",
-    stage: "Erlass in Kraft, Ausnahmen für Einstellungen bekanntgegeben",
+    stage: "Erlass gilt, Gespräche über weitere Personalausnahmen angekündigt",
     summary: "Das Finanzministerium hat die Haushaltsführung am 10. Dezember weiter eingeschränkt. Grundsätzlich sind nur rechtlich zwingende Ausgaben zulässig. Der Minister kann in begründeten Fällen Ausnahmen zulassen.",
     result: "successful",
-    resultNote: "Die zusätzlichen Ausgaberegeln gelten. Die Landesregierung hat Ausnahmen für bestimmte Lehrkräfteeinstellungen bekanntgegeben. Die Höhe der tatsächlichen Einsparungen ist noch offen.",
+    resultNote: "Die zusätzlichen Ausgaberegeln gelten. Die Landesregierung hat Ausnahmen für bestimmte Lehrkräfteeinstellungen bekanntgegeben. Für den 14. und 15. Dezember hat das Kabinett Gespräche über weitere Personalregelungen für Schulen und Polizei angekündigt. Weitere Ausnahmen und die Höhe der tatsächlichen Einsparungen sind noch offen.",
     sources: [
       ["Finanzministerium Sachsen-Anhalt · Erlass zur Haushaltsführung vom 10. Dezember", "https://mf.sachsen-anhalt.de/news/article/landeshaushalt-weitere-einschraenkungen-in-der-haushaltsfuehrung"],
-      ["MDR · Bericht zur Pressekonferenz und zu den Ausnahmen", "https://www.mdr.de/nachrichten/sachsen-anhalt/politik/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"]
+      ["MDR · Bericht zur Pressekonferenz und zu den Ausnahmen", "https://www.mdr.de/nachrichten/sachsen-anhalt/politik/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"],
+      ["Staatskanzlei · Kabinettsmitteilung vom 11. Dezember zu Bildung und Polizei", "https://presse.sachsen-anhalt.de/staatskanzlei/2026/12/11/kabinett-haushaltssperre-wird-nicht-zu-sachwidrigen-ergebnissen-im-personalbereich-bildung-und-polizei-fuehren"]
     ]
   },
   {
