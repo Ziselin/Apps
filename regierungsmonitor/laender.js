@@ -5,7 +5,7 @@
 const states = [
   {id: "bw", name: "Baden-Württemberg", last: "2026-03-08", period: "Frühjahr 2031"},
   {id: "by", name: "Bayern", last: "2023-10-08", period: "Herbst 2028"},
-  {id: "be", name: "Berlin", last: "2026-09-20", period: "Herbst 2031"},
+  {id: "be", name: "Berlin", last: "2026-09-20", period: "Herbst 2031", label: [315, 172], marker: true},
   {id: "bb", name: "Brandenburg", last: "2024-09-22", period: "Herbst 2029"},
   {id: "hb", name: "Bremen", election: "2027-05-30"},
   {id: "hh", name: "Hamburg", last: "2025-03-02", period: "Frühjahr 2030"},
@@ -26,6 +26,7 @@ const federalElection = {id: "bund", name: "Bundestagswahl", window: ["2029-01-2
 
 const monitors = {
   2026: {
+    be: {path: "be26", status: "preview"},
     mv: {path: "mv26", status: "active", detail: "Koalitionsvertrag 2026–2031"},
     st: {path: "st26", status: "active", detail: "Wahlprogramm 2026 und Regierungserklärung"}
   }
@@ -97,9 +98,18 @@ function drawMap(entries) {
     boundary.setAttribute("d", statePaths[state.id]);
     area.append(title, boundary);
     if (monitor && state.label) {
+      const [x, y] = state.label;
+      if (state.marker) {
+        const marker = document.createElementNS(svgNs, "circle");
+        marker.classList.add("map-state", "map-marker");
+        marker.setAttribute("cx", x);
+        marker.setAttribute("cy", y);
+        marker.setAttribute("r", "16");
+        area.append(marker);
+      }
       const label = document.createElementNS(svgNs, "text");
-      label.setAttribute("x", state.label[0]);
-      label.setAttribute("y", state.label[1]);
+      label.setAttribute("x", x);
+      label.setAttribute("y", y);
       label.setAttribute("aria-hidden", "true");
       label.textContent = state.id.toUpperCase();
       area.append(label);

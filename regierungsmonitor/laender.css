@@ -34,6 +34,7 @@
 .hub-map svg { display: block; width: min(100%, 20rem); margin-inline: auto; overflow: visible; }
 .map-region { --map-emphasis: #a1b5a6; }
 .map-state { fill: var(--map-fill, #ccd6ce); fill-rule: evenodd; stroke: #f7faf6; stroke-width: 1.2; stroke-linejoin: round; }
+.map-marker { stroke-width: 1.7; }
 .map-link { cursor: pointer; }
 .map-link.is-active { --map-fill: var(--map-active); --map-emphasis: var(--accent); }
 .map-link.is-preview { --map-fill: var(--map-preview); --map-emphasis: #9c4d2a; }
