@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- In Mecklenburg-Vorpommern öffnen alle Detailkarten eine markierte Passage im Koalitionsvertrag. Der Datencheck prüft die Fundstellen und Erklärtexte für das gesamte Register.
 - Sachsen-Anhalts Detailkarten erklären alle Wahlvorhaben und öffnen im Wahlprogramm die zum Eintrag passende markierte Textstelle.
 - Die Bewertungen zu Gesundheit und Pflege schließen die erste Prüfung aller konkreten Wahlvorhaben in Sachsen-Anhalt ab.
 - Die Umsetzungsprüfung in Sachsen-Anhalt erfasst auch die konkreten Wahlvorhaben zu Medien sowie Finanzen und Steuern.

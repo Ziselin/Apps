@@ -230,11 +230,14 @@ function renderDetail(id) {
   }
   const source = element("section", "", "detail-sources");
   const sourceList = element("ul", "", "source-list");
+  const marked = Object.keys(contractHighlights[item.id] ?? {}).map(Number);
+  const linkedPages = new Set();
   for (const pages of item.pages) {
-    const row = element("li");
     const [first, last = first] = pages.match(/\d+/g).map(Number);
-    const marked = Object.keys(contractHighlights[item.id] ?? {}).map(Number);
     const page = marked.find(number => number >= first && number <= last) ?? first;
+    if (linkedPages.has(page)) continue;
+    linkedPages.add(page);
+    const row = element("li");
     const reference = item.sourceSection ? " · Abschnitt " + item.sourceSection : "";
     row.append(link(documentName + reference + " · S. " + pages, `#vertrag/${page}/${item.id}`));
     sourceList.append(row);

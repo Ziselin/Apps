@@ -204,7 +204,7 @@ const stateTexts = {
     "Gemeinden, Städte und Landkreise sollen Hilfe bekommen, um ihre Handlungsfähigkeit in Krisen zu planen und die vorgesehenen Maßnahmen umzusetzen.",
     "Beratungs- oder Förderunterlagen zeigen die Unterstützung. Erstellte kommunale Pläne und umgesetzte Maßnahmen belegen, wo sie genutzt wird."],
   "MV26-12-090": ["Einheitliche Software für Einsatzleitung und Katastrophenschutz prüfen",
-    "Das Land will untersuchen, ob Einsatzkräfte und zuständige Verwaltungen ein gemeinsames System nutzen können, das auch mit Polizei und Brandschutz zusammenarbeitet.",
+    "Das Land will eine einheitliche Software prüfen, mit der Einsatzkräfte und Behörden Einsätze leiten und verwalten können. Die Software für den Katastrophenschutz soll mit den Systemen von Polizei und Brandschutz zusammenarbeiten.",
     "Ein dokumentiertes Prüfergebnis bewertet Anforderungen und Kompatibilität der Systeme. Eine Beschaffung oder Inbetriebnahme bleibt ein eigener Schritt."],
   "MV26-12-091": ["Ein digitales Lagebild für den Bevölkerungsschutz nutzen",
     "Zuständige Stellen sollen bei Krisen auf eine gemeinsame digitale Übersicht zugreifen können, um Informationen abzugleichen und sich zu orientieren.",

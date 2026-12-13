@@ -33,7 +33,7 @@ const healthTexts = {
     "Menschen sollen für erste medizinische Hilfe oder Arzneimittel möglichst wohnortnah eine Hausarztpraxis und eine Apotheke erreichen können.",
     "Förderentscheidungen, regionale Standortdaten und Angaben zur Erreichbarkeit zeigen, welche Angebote gestützt werden und wie sich die Versorgung entwickelt."],
   "MV26-05-017": ["Mehr Mitsprache und fachärztliche Hilfe bei Versorgungslücken anstoßen",
-    "Das Land will einen Sitz im Zulassungsausschuss. Es setzt sich außerdem dafür ein, dass Krankenhäuser zwei Jahre lang ambulant fachärztlich versorgen dürfen, wenn im Umkreis von 35 Kilometern ein entsprechender Sitz seit sechs Monaten frei ist.",
+    "Das Land will in dem Gremium mitentscheiden, das Arztpraxen zur Versorgung gesetzlich Versicherter zulässt. Außerdem soll ein Krankenhaus zwei Jahre lang ambulant fachärztlich behandeln dürfen, wenn im Umkreis von 35 Kilometern ein entsprechender Praxissitz sechs Monate lang unbesetzt bleibt.",
     "Eine dokumentierte Initiative oder Stellungnahme vertritt beide Forderungen einschließlich der genannten Fristen und Entfernung. Eine Rechtsänderung wird getrennt erfasst."],
   "MV26-05-019": ["Für wirtschaftlich tragfähige Apotheken vor Ort eintreten",
     "Das Land setzt sich beim Bund für faire Wettbewerbsbedingungen ein, damit Apotheken vor Ort wirtschaftlich arbeiten und Medikamente bedarfsgerecht bereitstellen können.",

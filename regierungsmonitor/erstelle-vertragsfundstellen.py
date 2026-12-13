@@ -34,6 +34,18 @@ def page_words(page):
     ]
 
 
+def combine_rectangles(rectangles):
+    merged = []
+    for box in sorted(rectangles, key=lambda value: (value[1], value[0])):
+        prior = merged[-1] if merged else None
+        if prior and box[1] == prior[1] and box[0] <= prior[2]:
+            prior[2] = max(prior[2], box[2])
+            prior[3] = max(prior[3], box[3])
+        else:
+            merged.append(box)
+    return merged
+
+
 def mark_passage(words, phrase, page_sizes):
     # Suche über Zeilenumbrüche und Silbentrennung hinweg, im angegebenen Seitenbereich.
     indexed_words = []
@@ -74,22 +86,35 @@ def main():
         for line in (ROOT / "zielregister.js").read_text(encoding="utf-8").splitlines()
         if line.startswith('  ["MV26-')
     ]
-    core = [entry for entry in entries if entry[4] in ("U", "Z") and entry[5] in ("M3", "M4")]
-    requested = sorted({page for *_, references, _, _ in core for ref in references for page in pages_of(ref)})
+    requested = sorted({page for *_, references, _, _ in entries for ref in references for page in pages_of(ref)})
     with pdfplumber.open(PDF) as pdf:
-        book = {number: page_words(pdf.pages[number - 1]) for number in requested}
-        sizes = {number: (pdf.pages[number - 1].width, pdf.pages[number - 1].height) for number in requested}
+        book, sizes = {}, {}
+        for number in requested:
+            page = pdf.pages[number - 1]
+            book[number] = page_words(page)
+            sizes[number] = page.width, page.height
+            page.close()
 
     markings = {}
-    for item_id, _, _, promise, _, _, _, references, _, _ in core:
-        for reference in references:
+    missing = []
+    for item_id, _, _, promise, _, _, _, references, _, _ in entries:
+        rectangles = defaultdict(list)
+        for reference in dict.fromkeys(references):
             words = [word for number in pages_of(reference) for word in book[number]]
-            quote = verified.get(item_id, {}).get(reference, promise)
-            match = mark_passage(words, quote, sizes)
-            if match:
-                markings.setdefault(item_id, {}).update(match)
-            else:
-                print(f"{item_id} S. {reference}: {quote}")
+            quotes = verified.get(item_id, {}).get(reference, promise)
+            if isinstance(quotes, str):
+                quotes = [quotes]
+            for quote in quotes:
+                match = mark_passage(words, quote, sizes)
+                if not match:
+                    missing.append(f"{item_id} S. {reference}: {quote}")
+                    continue
+                for number, boxes in match.items():
+                    rectangles[number].extend(boxes)
+        markings[item_id] = {page: combine_rectangles(boxes) for page, boxes in sorted(rectangles.items())}
+
+    if missing:
+        raise SystemExit("Vertragsstellen fehlen oder sind nicht eindeutig:\n" + "\n".join(missing))
 
     lines = ",\n".join(f"  {json.dumps(key)}: {json.dumps(value, separators=(',', ':'))}" for key, value in markings.items())
     digest = hashlib.sha256(PDF.read_bytes()).hexdigest()
@@ -99,7 +124,7 @@ def main():
         encoding="utf-8",
         newline="\n",
     )
-    print(f"{len(markings)} von {len(core)} Vorhaben mit Markierung")
+    print(f"{len(markings)} von {len(entries)} Einträgen mit Markierung")
 
 
 if __name__ == "__main__":

@@ -141,7 +141,7 @@ const environmentTexts = {
     "Das Land will untersuchen, ob Klimaleistungen von Agrar- und Waldflächen nach europäischen Regeln zertifiziert und für einen Zertifikatehandel nutzbar gemacht werden können.",
     "Ein dokumentiertes Prüfergebnis bewertet Flächeneignung, Bilanzierung, rechtliche Voraussetzungen und den möglichen Zugang zum Handel."],
   "MV26-11-058": ["Kommunen bei ihren Klimaschutzkonzepten unterstützen",
-    "Städte und Gemeinden sollen bei den gesetzlich vorgesehenen Konzepten Hilfe bekommen, etwa beim Ermitteln von Emissionen und beim Planen von Maßnahmen.",
+    "Landkreise, kreisfreie Städte und große kreisangehörige Städte müssen nach dem Klimaverträglichkeitsgesetz ab 2030 Klimaschutzkonzepte erstellen oder fortschreiben. Dafür sollen sie Mittel vom Bund und vom Land erhalten.",
     "Beratungs- oder Förderunterlagen zeigen, welche Kommunen Unterstützung erhalten. Veröffentlichte Konzepte belegen, wo sie praktisch genutzt wurde."],
   "MV26-11-061": ["Eine gemeinsame Strategie gegen Nährstoff- und Schadstoffeinträge in die Ostsee anstoßen",
     "Das Land will mit Akteuren auf Bundes- und Landesebene eine Strategie unterstützen, die den Eintrag belastender Stoffe in die Ostsee senkt.",

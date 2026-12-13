@@ -36,7 +36,7 @@ const financeTexts = {
     "Das Land will systematisch prüfen, welche Aufgaben Vorrang haben, wer sie erfüllen soll und wo Aufgaben oder Strukturen vereinfacht oder abgebaut werden können.",
     "Ein dokumentiertes Prüfergebnis nennt die untersuchten Bereiche, Prioritäten und Vorschläge für Änderungen. Entscheidungen und tatsächlicher Abbau lassen sich anschließend verfolgen."],
   "MV26-21-018": ["Bis 2031 netto 1.000 Verwaltungsstellen abbauen",
-    "Bis zum Ende der Wahlperiode soll die öffentliche Verwaltung außerhalb von Polizei und Schule mit 1.000 Stellen weniger auskommen.",
+    "Bis zum Ende der Wahlperiode sollen in der öffentlichen Verwaltung 1.000 Stellen wegfallen. Polizei und Schulen sind ausgenommen. Beim Abbau soll berücksichtigt werden, welche Beschäftigten altersbedingt ausscheiden.",
     "Ein Vergleich der Stellenpläne mit einem dokumentierten Ausgangsstand zeigt netto mindestens 1.000 Stellen weniger bis 2031. Polizei und Schule bleiben bei beiden Ständen aus der Rechnung."],
   "MV26-21-019": ["Verbeamtung auf hoheitliche Aufgaben und Lehrkräfte begrenzen",
     "Das Land will neue Verbeamtungen auf zwei Gruppen begrenzen: Menschen mit eng gefassten staatlichen Entscheidungs- oder Eingriffsbefugnissen, etwa bei Polizei, Steuerverwaltung und Justiz, sowie Lehrkräfte.",

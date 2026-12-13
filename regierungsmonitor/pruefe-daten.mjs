@@ -4,7 +4,7 @@ import {createContext, runInContext} from "node:vm";
 
 const read = file => readFileSync(new URL(file, import.meta.url), "utf8");
 const page = read("mv26/index.html");
-const scripts = [...page.matchAll(/<script\b[^>]*\bsrc="\.\.\/([^"/]+\.js)"/gu)]
+const scripts = [...page.matchAll(/<script\b[^>]*\bsrc="\.\.\/([^"/]+\.js)(?:\?[^"\n]*)?"/gu)]
   .map(([, file]) => file);
 const monitor = scripts.indexOf("monitor.js");
 if (monitor === -1) throw new Error("Der Einstieg monitor.js fehlt in index.html.");
@@ -75,12 +75,25 @@ function checkSourceList(sources, label) {
 for (const item of items) {
   const label = item.id || "Registereintrag ohne ID";
   requireText(item, ["id", "title", "promise", "explanation", "criterion"], label);
+  if (isText(item.explanation) && item.explanation.trim() === item.title) {
+    errors.push(`${label}: Der Erklärtext muss über den Kartentitel hinausgehen.`);
+  }
   if (itemsById.has(item.id)) errors.push(`${label}: ID kommt mehrfach im Register vor.`);
   itemsById.set(item.id, item);
   if (!Object.hasOwn(types, item.type)) errors.push(`${label}: unbekannter Zusagetyp.`);
   if (!Object.hasOwn(measurements, item.measurement)) errors.push(`${label}: unbekannte Messbarkeitsstufe.`);
-  if (!Array.isArray(item.pages) || item.pages.length === 0 || !item.pages.every(isText)) {
-    errors.push(`${label}: Vertragsfundstelle fehlt.`);
+  if (!Array.isArray(item.pages) || item.pages.length === 0 ||
+      !item.pages.every(ref => typeof ref === "string" && /^[1-9]\d*(?:[–-][1-9]\d*)?$/u.test(ref)) ||
+      new Set(item.pages).size !== item.pages.length) {
+    errors.push(`${label}: Vertragsfundstelle fehlt, ist ungültig oder kommt mehrfach vor.`);
+  } else {
+    const markedPages = Object.keys(contractHighlights[item.id] ?? {}).map(Number);
+    for (const reference of item.pages) {
+      const [from, to = from] = reference.match(/\d+/g).map(Number);
+      if (!markedPages.some(number => number >= from && number <= to)) {
+        errors.push(`${label}: Keine markierte Passage zur Vertragsfundstelle S. ${reference}.`);
+      }
+    }
   }
   checkSourceList(item.sources, `${label}, ergänzende Quellen der Karte`);
 }
@@ -129,9 +142,6 @@ for (const [id, reviews] of Object.entries(publishedReviews)) {
 const coreItems = items.filter(isCoreItem);
 for (const item of coreItems) {
   if (!assessed.has(item.id)) errors.push(`${item.id}: Umsetzungsbewertung für konkretes Vorhaben fehlt.`);
-  if (!Object.keys(contractHighlights[item.id] ?? {}).length) {
-    errors.push(`${item.id}: Markierte Vertragsfundstelle fehlt.`);
-  }
 }
 
 let pressCount = 0;
@@ -165,8 +175,8 @@ if (read("vertragsfundstellen.js").split(/\r?\n/, 1)[0] !==
 }
 for (const [id, pages] of Object.entries(contractHighlights)) {
   const item = itemsById.get(id);
-  if (!item || !isCoreItem(item)) {
-    errors.push(`${id}: Markierung für ein unbekanntes oder nicht konkretes Vorhaben.`);
+  if (!item) {
+    errors.push(`${id}: Markierung für einen unbekannten Registereintrag.`);
     continue;
   }
   const ranges = item.pages.map(ref => ref.match(/\d+/g).map(Number));
@@ -263,6 +273,6 @@ if (errors.length) {
   console.error(`${errors.length} Fehler im Regierungsmonitor.`);
   process.exitCode = 1;
 } else {
-  console.log(`Regierungsmonitor: ${items.length} Registereinträge, ${coreItems.length} konkrete Vorhaben mit Vertragsmarkierungen, ${reviewCount} Prüfungen und ${mvSourceCount} Quellenverweise geprüft, darunter ${pressCount} Presselinks.`);
+  console.log(`Regierungsmonitor: ${items.length} Registereinträge mit Erklärtexten und Vertragsmarkierungen, ${coreItems.length} konkrete Vorhaben, ${reviewCount} Prüfungen und ${mvSourceCount} Quellenverweise geprüft, darunter ${pressCount} Presselinks.`);
   console.log(`Sachsen-Anhalt: ${stGoalRows.length} Einträge, ${stRefs.size} Programmabschnitte, ${stReviewCount} Prüfungen und ${sourceCount - mvSourceCount} Quellenverweise geprüft.`);
 }
