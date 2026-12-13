@@ -4,7 +4,7 @@ const initiativeOrigins = {
   civic: "Bürgerschaft",
   government: "Landesregierung",
   coalition: "Koalitionsfraktionen",
-  governing: "Regierungsfraktion",
+  governing: "Fraktion der Regierungspartei",
   opposition: "Opposition",
   beforeGovernment: "Fraktionen vor Regierungsbildung",
   local: "Kommunen",
