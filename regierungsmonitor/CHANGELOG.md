@@ -2,7 +2,8 @@
 
 ## Unveröffentlicht
 
-- In Sachsen-Anhalt stuft die Nachprüfung fünf zuvor als umgesetzt markierte Vorhaben als teilweise umgesetzt ein. Die verkleinerte Regierung und die bereits vor dem Regierungswechsel belegte Digital- und KI-Förderung erfüllen ihre Prüfkriterien.
+- In Sachsen-Anhalt stuft die Nachprüfung fünf zuvor als umgesetzt markierte Vorhaben als teilweise umgesetzt ein. Die verkleinerte Regierung erfüllt ihr Prüfkriterium.
+- Die Digital- und KI-Förderung in Sachsen-Anhalt gilt als teilweise umgesetzt. Das präzisierte Prüfkriterium verlangt Belege für das Förderangebot der neuen Landesregierung und tatsächliche Bewilligungen an kleine und mittlere Unternehmen.
 - 22 MV-Fundstellen zeigen die eigentliche Zusage mit ihrem Kontext. Überflüssige Zusatzlinks entfallen und betroffene Sprungziele führen direkt zum relevanten Text.
 - In Mecklenburg-Vorpommern öffnen alle Detailkarten eine markierte Passage im Koalitionsvertrag. Der Datencheck prüft die Fundstellen und Erklärtexte für das gesamte Register.
 - Sachsen-Anhalts Detailkarten erklären alle Wahlvorhaben und öffnen im Wahlprogramm die zum Eintrag passende markierte Textstelle.

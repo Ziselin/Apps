@@ -203,7 +203,7 @@ const stExplanations = {
   "ST26-09-010": "Wer einen Handwerksmeisterabschluss anstrebt, soll unabhängig vom Alter von den Kosten der Meisterausbildung entlastet werden.",
   "ST26-09-010-B": "Zusätzlich zur Entlastung bei den Ausbildungskosten soll es je nach Alter beim Meisterabschluss eine Prämie von 5.000, 2.500 oder 1.000 Euro geben.",
   "ST26-09-011": "Das Land soll Unternehmen bei der Suche nach einer Nachfolge unterstützen, damit Betriebe bei einem Eigentümerwechsel weitergeführt werden können.",
-  "ST26-09-012": "Eine Landesstrategie soll Unternehmen dabei helfen, digitale Technik und KI einzusetzen. Im Mittelpunkt stehen konkrete Möglichkeiten der Förderung und Unterstützung.",
+  "ST26-09-012": "Kleine und mittlere Unternehmen sollen Unterstützung bekommen, wenn sie ihre Technik modernisieren, Abläufe digitalisieren oder künstliche Intelligenz einsetzen. Das Wahlprogramm lässt offen, ob das Land dafür bestehende Förderung fortführt, verändert oder ein neues Angebot schafft.",
   "ST26-09-013": "Ein neues Gütesiegel soll Produkte aus Sachsen-Anhalt besser erkennbar machen. Dafür wären Herkunfts- und Vergaberegeln festzulegen.",
   "ST26-09-014": "Das Land soll seine touristischen Angebote mit einem neuen Konzept gezielter entwickeln und vermarkten. Dazu gehören die im Programm benannten Regionen und Angebote.",
   "ST26-10-001": "Sachsen-Anhalt soll auf Bundesebene dafür eintreten, dass die Förderung erneuerbarer Energien und ihr Vorrang bei der Einspeisung in das Stromnetz entfallen.",
