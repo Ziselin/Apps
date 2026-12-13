@@ -16,8 +16,6 @@ const legacyIds = {
   jugendstrategie: "MV26-06-070",
   kita: "MV26-02-001"
 };
-const pilotTopics = [...new Set(Object.entries(legacyIds)
-  .filter(([alias]) => alias !== "kita").map(([, id]) => id))];
 
 const chapterTexts = {
   ...economyTexts, ...kitaTexts, ...schoolTexts, ...scienceTexts, ...healthTexts,

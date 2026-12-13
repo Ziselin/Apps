@@ -26,29 +26,6 @@ let limit = pageSize;
 let lastDetailId;
 let returnView;
 let filterSearch;
-const storageKey = "ziselin-monitor-" + project.id;
-let state = {drafts: {}, events: []};
-try {
-  const saved = JSON.parse(localStorage.getItem(storageKey));
-  if (saved?.drafts && Array.isArray(saved.events)) {
-    state = {
-      drafts: Object.fromEntries(Object.entries(saved.drafts).map(([key, draft]) => [
-        key, pilotAliases[draft.item]
-          ? {...draft, item: pilotAliases[draft.item], submitted: false, status: "", reason: "",
-            note: [draft.note, "Entwurf aus dem Pilot. Bitte prüfe ihn anhand des aktuellen V2-Kriteriums."].filter(Boolean).join(" ")}
-          : draft
-      ])),
-      events: saved.events.map(event => pilotAliases[event.item] ?
-        {...event, item: pilotAliases[event.item], pilot: event.item} : event)
-        .filter(event => byId.has(event.item))
-    };
-  }
-} catch { /* The demo can run in memory if storage is unavailable. */ }
-
-function save() {
-  try { localStorage.setItem(storageKey, JSON.stringify(state)); return true; }
-  catch { return false; }
-}
 
 function element(tag, value, className) {
   const node = document.createElement(tag);
@@ -112,10 +89,7 @@ function renderEvent(event, showDate = true) {
     }
     article.append(sources);
   }
-  if (event.pilot) {
-    article.append(element("p", "Lokaler Beleg aus dem Pilot · Bewertung nach V2 steht aus.", "meta"));
-    if (event.status) article.append(element("p", "Frühere Begründung: " + event.reason));
-  } else if (event.status) {
+  if (event.status) {
     article.append(badge(event.status, byId.get(event.item)));
     if (event.reason !== event.evidence) article.append(element("p", event.reason));
   }
@@ -207,23 +181,7 @@ function renderDetail(id) {
     return heading;
   }
   lastDetailId = item.id;
-  const status = current(item);
   const events = publishedEvents.filter(event => event.item === item.id);
-  const localEvents = state.events.filter(event => event.item === item.id);
-  const reviewed = status.reviewed;
-  const evidence = element("section", "", "detail-evidence");
-  evidence.append(element("h2", "Was ist bisher belegt?"));
-  if (item.type === "L") {
-    evidence.append(element("p", "Leitbilder geben eine politische Richtung vor."));
-  } else {
-    evidence.append(badge(status.status, item), element("p", status.reason),
-      element("p", reviewed ? "Zuletzt geprüft am " + formatDate(reviewed) : "Noch kein Prüfdatum.", "meta"));
-    if (status.url) {
-      const sourceLabel = status.status === "noEvidence" ? "Geprüfte Quelle" : "Beleg";
-      evidence.append(link(sourceLabel + " · " + status.sourceTitle, status.url, item.id));
-    }
-    if (status.open) evidence.append(element("h3", "Was fehlt noch?"), element("p", status.open));
-  }
   const measurement = element("section", "", "measurement");
   const [level, meaning] = measurements[item.measurement];
   measurement.append(element("h2", "Messbarkeit"), element("p", item.measurement + " · " + level, "measure-level"),
@@ -262,13 +220,6 @@ function renderDetail(id) {
   }
   const chronology = element("div", "", "detail-history");
   showEvents(chronology, events.sort((a, b) => Number(isUndatedReview(a)) - Number(isUndatedReview(b)) || byDate(a, b)));
-  if (localEvents.length) {
-    const preview = element("details");
-    const localHistory = element("div");
-    showEvents(localHistory, localEvents.sort(byDate));
-    preview.append(element("summary", "Lokale Vorschau"), localHistory);
-    chronology.append(preview);
-  }
   const intro = element("div", "", "detail-intro");
   intro.append(element("p", contractChapters[item.chapter], "eyebrow"), heading,
     element("p", [project.promiseOrigin, types[item.type].name, item.id].filter(Boolean).join(" · "), "meta"));
@@ -290,11 +241,46 @@ function renderDetail(id) {
   }
   const graphic = detailGraphic(item);
   if (graphic) content.append(graphic);
-  content.append(measurement, source, element("h2", "Entwicklungen und Belege"), chronology);
+  const evidenceHeading = element("h2", "Entwicklungen und Belege");
+  evidenceHeading.id = "detail-evidence-title";
+  evidenceHeading.tabIndex = -1;
+  content.append(measurement, source, evidenceHeading, chronology);
   const press = renderPressCoverage(item.id);
   if (press) content.append(press);
-  panel.append(intro, evidence, content);
+  panel.append(intro);
+  if (item.type !== "L") panel.append(renderDetailStatus(item, events.length > 0));
+  panel.append(content);
   return heading;
+}
+
+function renderDetailStatus(item, hasEvidence) {
+  const review = current(item);
+  const summary = element("section", "", "detail-status");
+  const heading = element("h2", "Umsetzungsstand");
+  heading.id = "detail-status-title";
+  summary.setAttribute("aria-labelledby", heading.id);
+  const header = element("div", "", "detail-status-header");
+  header.append(heading, badge(review.status, item));
+  summary.append(header);
+  if (review.status === "unchecked") return summary;
+
+  summary.append(element("p", review.reason));
+  if (review.open && review.status !== "done") {
+    const open = element("p", "", "detail-status-open");
+    open.append(element("strong", "Offen"), element("span", review.open));
+    summary.append(open);
+  }
+  const meta = element("div", "", "detail-status-meta");
+  if (review.reviewed) {
+    const time = element("time", formatDate(review.reviewed));
+    time.dateTime = review.reviewed;
+    const checked = element("span", "", "meta");
+    checked.append("Geprüft am ", time);
+    meta.append(checked);
+  }
+  if (hasEvidence) meta.append(link("Zu den Belegen", `#vorhaben/${item.id}/belege`));
+  summary.append(meta);
+  return summary;
 }
 
 function byDate(a, b) { return b.date.localeCompare(a.date); }
@@ -362,170 +348,11 @@ function renderPublic(focusNew = false) {
   if (focusNew) $("card-" + visible[limit - pageSize]?.id)?.focus({preventScroll: true});
 }
 
-function field(form, label, name, tag, type, required = true) {
-  const wrapper = element("label", label);
-  const node = element(tag);
-  node.name = name;
-  if (type) node.type = type;
-  node.required = required;
-  wrapper.append(node);
-  form.append(wrapper);
-  return node;
-}
-
-function feedback(message) { $("notice").textContent = message; }
-
 function button(name, action) {
   const node = element("button", name);
   node.type = "button";
   node.addEventListener("click", action);
   return node;
-}
-
-function showStudent(container) {
-  container.append(element("h3", "Meine Themen"), element("p", "Bildung und Jugend"));
-  const keys = [...pilotTopics, ...Object.keys(legacyIds)
-    .filter(key => state.drafts[key] && pilotTopics.includes(legacyIds[key]))];
-  const pick = field(container, "Vorhaben", "item", "select");
-  for (const key of keys) {
-    const item = byId.get(legacyIds[key] ?? key);
-    const draft = state.drafts[key];
-    const title = legacyIds[key] ? item.title + " · Pilotentwurf (" + key + ")" : item.title;
-    option(pick, title + (draft ? " · " + (draft.submitted ? "Eingereicht" : "Entwurf") : ""), key);
-  }
-  const form = element("form");
-  pick.addEventListener("change", () => edit());
-  container.append(form);
-
-  function edit() {
-    const key = pick.value;
-    const item = byId.get(legacyIds[key] ?? key);
-    const draft = state.drafts[key];
-    form.replaceChildren(element("h3", "Entwicklung hinzufügen"));
-    if (draft?.submitted) {
-      form.append(element("p", "Dein Entwurf wartet auf die Prüfung."));
-      form.onsubmit = null;
-      return;
-    }
-    if (draft?.note) form.append(element("p", "Hinweis der Lehrkraft: " + draft.note, "callout"));
-    field(form, "Was ist passiert? Beschreibe das Ereignis kurz.", "text", "textarea").maxLength = 1000;
-    field(form, "Datum des Ereignisses", "date", "input", "date");
-    const type = field(form, "Art der Entwicklung", "type", "select");
-    for (const value of ["Ankündigung", "Entwurf", "Beschluss", "Inkrafttreten", "Praktische Umsetzung", "Prüfung oder Bericht", "Sonstiges"]) option(type, value, value);
-    field(form, "Link zur Quelle", "url", "input", "url");
-    field(form, "Titel der Quelle", "sourceTitle", "input", "text").maxLength = 200;
-    field(form, "Was belegt die Quelle?", "evidence", "textarea").maxLength = 1000;
-    const status = field(form, "Ändert sich dadurch der Stand?", "status", "select", null, false);
-    option(status, "Stand bleibt", "");
-    const local = state.events.findLast(event => event.item === item.id && !event.pilot && event.status);
-    for (const value of Object.keys(statuses)) {
-      if (value !== (local ?? current(item)).status) option(status, statusLabel(value, item), value);
-    }
-    const criterion = element("p", "Prüfkriterium: " + item.criterion, "callout");
-    form.append(criterion);
-    const reason = field(form, "Warum ändert sich der Stand?", "reason", "textarea", null, false);
-    reason.maxLength = 1000;
-    for (const input of form.elements) if (draft?.[input.name] && input.name) input.value = draft[input.name];
-    const preview = element("div", "", "event");
-    preview.hidden = true;
-    const actions = element("div", "", "actions");
-    const submit = element("button", "Zur Prüfung einreichen");
-    actions.append(button("Vorschau", () => {
-      const event = validate();
-      if (!event) return;
-      preview.hidden = false;
-      preview.replaceChildren(element("h4", "Vorschau auf der öffentlichen Seite"));
-      const body = element("div");
-      showEvents(body, [event]);
-      preview.append(body);
-    }), submit);
-    form.append(actions, preview);
-
-    function sync() {
-      criterion.hidden = !status.value;
-      reason.parentElement.hidden = !status.value;
-      reason.required = Boolean(status.value);
-    }
-    function read() {
-      return {item: item.id, note: draft?.note, ...Object.fromEntries([...new FormData(form)].map(([key, value]) => [key, value.trim()]))};
-    }
-    function validate() {
-      const event = read();
-      const url = URL.canParse(event.url) ? new URL(event.url) : null;
-      if (!form.reportValidity()) return null;
-      if (!url || !["http:", "https:"].includes(url.protocol)) {
-        feedback("Bitte gib einen Link an, der mit https:// oder http:// beginnt.");
-        form.elements.url.focus();
-        return null;
-      }
-      if (!event.text || !event.sourceTitle || !event.evidence || (event.status && !event.reason)) {
-        feedback("Bitte fülle alle sichtbaren Textfelder aus.");
-        return null;
-      }
-      return event;
-    }
-    sync();
-    form.oninput = () => {
-      sync();
-      preview.hidden = true;
-      state.drafts[key] = read();
-      pick.selectedOptions[0].textContent = item.title + " · Entwurf";
-      feedback(save() ? "Entwurf gespeichert." : "Entwurf bleibt bis zum Schließen der Seite im Speicher.");
-    };
-    form.onsubmit = event => {
-      event.preventDefault();
-      const draft = validate();
-      if (!draft) return;
-      state.drafts[key] = {...draft, submitted: true};
-      const saved = save();
-      pick.selectedOptions[0].textContent = item.title + " · Eingereicht";
-      edit();
-      form.querySelector("h3").tabIndex = -1;
-      form.querySelector("h3").focus();
-      feedback(saved ? "Zur Prüfung eingereicht." : "Für diese Sitzung zur Prüfung eingereicht.");
-    };
-  }
-  edit();
-}
-
-function showReviewer(container) {
-  container.append(element("h3", "Eingereichte Entwicklungen"));
-  const submissions = Object.entries(state.drafts).filter(([, draft]) => draft.submitted && byId.has(draft.item));
-  if (!submissions.length) container.append(element("p", "Zurzeit wartet keine Entwicklung auf Prüfung."));
-  for (const [key, draft] of submissions) {
-    const item = byId.get(draft.item);
-    const card = element("article", "", "event");
-    const preview = element("div");
-    showEvents(preview, [draft]);
-    card.append(element("h4", item.title), element("p", "Prüfkriterium: " + item.criterion), preview);
-    const note = field(card, "Hinweis zur Überarbeitung", "note", "textarea", null, false);
-    note.maxLength = 1000;
-    const actions = element("div", "", "actions");
-    actions.append(button("Lokal freigeben", () => {
-      const {note, submitted, ...event} = draft;
-      state.events.push({...event, reviewed: new Date().toISOString()});
-      delete state.drafts[key];
-      const saved = save();
-      renderLocalTimeline();
-      renderEditor();
-      feedback(saved ? "In der lokalen Vorschau freigegeben." : "Für diese Sitzung lokal freigegeben.");
-    }), button("Mit Hinweis zurückgeben", () => {
-      if (!note.value.trim()) { feedback("Bitte beschreibe kurz, was überarbeitet werden soll."); note.focus(); return; }
-      state.drafts[key] = {...draft, submitted: false, note: note.value.trim()};
-      const saved = save();
-      renderEditor();
-      feedback(saved ? "Zur Überarbeitung zurückgegeben." : "Für diese Sitzung zur Überarbeitung zurückgegeben.");
-    }));
-    card.append(actions);
-    container.append(card);
-  }
-}
-
-function renderEditor() {
-  const container = $("editor");
-  container.replaceChildren();
-  if ($("role").value === "student") showStudent(container);
-  else showReviewer(container);
 }
 
 function renderTouchStatus(status, label, items, total) {
@@ -914,12 +741,6 @@ function initTimeline() {
   setMode(mode);
 }
 
-function renderLocalTimeline() {
-  if (!$("local-news")) return;
-  $("local-news").hidden = state.events.length === 0;
-  renderTimelineEntries($("news"), timelineDevelopments(state.events));
-}
-
 function updateTermCountdown() {
   if (project.dayCountdown) {
     const today = new Intl.DateTimeFormat("sv-SE", {timeZone: "Europe/Berlin"}).format(new Date());
@@ -1187,7 +1008,6 @@ $("more").addEventListener("click", () => {
   limit += pageSize;
   renderPublic(true);
 });
-$("role")?.addEventListener("change", () => { feedback(""); renderEditor(); });
 
 const overview = document.querySelectorAll("[data-overview]");
 let contractReader;
@@ -1242,16 +1062,13 @@ function route() {
   if (location.search !== filterSearch) restoreFilters();
   const hash = location.hash;
   const showingDetail = hash.startsWith("#vorhaben/");
-  const editor = $("redaktion");
   const imprint = $("impressum");
   const initiatives = $("initiativen");
-  const showingEditor = Boolean(editor && hash === "#redaktion");
   const showingImprint = Boolean(imprint && (hash === "#impressum" || hash === "#methodik"));
   const showingInitiatives = Boolean(initiatives && (hash === "#initiativen" || hash.startsWith("#initiativen/")));
   const showingContract = hash === "#vertrag" || hash.startsWith("#vertrag/");
-  for (const section of overview) section.hidden = showingDetail || showingEditor || showingImprint || showingInitiatives || showingContract;
+  for (const section of overview) section.hidden = showingDetail || showingImprint || showingInitiatives || showingContract;
   $("detail").hidden = !showingDetail;
-  if (editor) editor.hidden = !showingEditor;
   if (imprint) imprint.hidden = !showingImprint;
   if (initiatives) initiatives.hidden = !showingInitiatives;
   $("vertrag").hidden = !showingContract;
@@ -1261,12 +1078,17 @@ function route() {
   }
   currentContractHash = undefined;
   if (showingDetail) {
-    const itemId = hash.slice("#vorhaben/".length);
+    const evidenceRoute = hash.endsWith("/belege");
+    const itemId = hash.slice("#vorhaben/".length, evidenceRoute ? -"/belege".length : undefined);
     if (returnView?.itemId !== itemId) returnView = undefined;
     const heading = renderDetail(itemId);
     document.title = heading.textContent + " · Regierungsmonitor";
     if (contractReturn?.hash === hash) {
       restoreContractSource($("detail"));
+    } else if (evidenceRoute && $("detail-evidence-title")) {
+      const evidenceHeading = $("detail-evidence-title");
+      evidenceHeading.focus({preventScroll: true});
+      evidenceHeading.scrollIntoView();
     } else {
       heading.focus({preventScroll: true});
       $("detail").scrollIntoView();
@@ -1274,9 +1096,7 @@ function route() {
     contractReturn = undefined;
     return;
   }
-  if (showingEditor && !$("editor").hasChildNodes()) renderEditor();
   document.title = showingImprint ? "Impressum · Regierungsmonitor"
-    : showingEditor ? "Redaktion ausprobieren · Regierungsmonitor"
     : showingInitiatives ? "Initiativen in der Wahlperiode · Regierungsmonitor" : project.title + " · Regierungsmonitor";
   const section = showingInitiatives ? initiatives : hash && $(project.anchors?.[hash.slice(1)] ?? hash.slice(1));
   const backToOrigin = returnView && (hash === returnView.hash || hash === returnView.sourceHash);
@@ -1318,7 +1138,6 @@ renderProgress();
 renderChapterComparison();
 initTimeline();
 const openInitiative = $("initiativen") ? initInitiatives() : undefined;
-renderLocalTimeline();
 route();
 $("term-date").dateTime = project.target;
 $("term-date").textContent = formatDate(project.target);
