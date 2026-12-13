@@ -12,7 +12,7 @@ const stReviewSources = {
   constitution: ["Landtag · Landesverfassung, Artikel 11", "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Verfassung_02.pdf#page=10"],
   youth: ["Landesjugendamt · Aufgaben und laufende Programme", "https://las.sachsen-anhalt.de/themen/landesjugendamt"],
   kita: ["Landtag · Beschluss zum Antrag auf einen Stufenplan für beitragsfreie Kitas", "https://www.landtag.sachsen-anhalt.de/artikel/kita-gebuehren"],
-  agenda: ["Landtag · Tagesordnung für den 15. Dezember 2026, TOP 3", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1"],
+  agenda: ["Landtag · Tagesordnung für den 15. und 16. Dezember 2026", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1"],
   meals: ["Sozialministerium · Arbeitshilfe Bildung und Teilhabe: gemeinschaftliche Mittagsverpflegung", "https://ms.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MS/MS/5_BuT/21-06-_Arbeitshilfe_BuT_AEnderungsfassung.pdf#page=13"],
   museum: ["Stiftsberg Quedlinburg · Eintrittsregelung des Schlossmuseums", "https://www.stiftsberg-quedlinburg.de/stiftsberg/aktuelles/meldungen/Das-Herz-des-Welterbes-oeffnet-wieder.php"],
   sports: ["Landessportbund · Vereinsgutscheine für Erstklässler 2025/26", "https://www.lsb-sachsen-anhalt.de/aktuelles/detailansicht/vereinsgutscheine-auch-im-schuljahr-2025-26"],
@@ -65,6 +65,8 @@ const stReviewSources = {
   exams: ["Landesinstitut für Schulqualität · Prüfungen und zentrale Leistungserhebungen", "https://lisa.sachsen-anhalt.de/schulqualitaet/pruefungen-zentrale-leistungserhebungen"],
   schoolBulletin: ["Landesbildungsserver · Inhaltsübersicht der Schulverwaltungsblätter", "https://www.bildung-lsa.de/informationsportal/schule/schulrecht/schulverwaltungsblaetter.html"],
   mathsCompetition: ["Landes-Mathematikolympiade · Auszeichnungen und Ergebnisse", "https://mo.elemente.org/preistraeger/"],
+  languageCompetition: ["IHK Magdeburg · Landespreise im Bundeswettbewerb Fremdsprachen 2026", "https://www.ihk.de/magdeburg/bildung/veranstaltungen/neu-veranstaltungen/bundeswettbewerb-fremdsprachen-7075472"],
+  scienceCompetition: ["Stiftung Jugend forscht · Landeswettbewerb Sachsen-Anhalt 2026", "https://www.jugend-forscht.de/presse/pressemitteilungen/archiv/jugend-forscht-mit-wollfett-boersensimulationsplattform-und-wasserstroemungen-zum-erfolg.html"],
   stateCompetition: ["Innenministerium · Auszeichnungen im landesweiten Mal- und Zeichenwettbewerb 2026", "https://mi.sachsen-anhalt.de/ministerium-fuer-inneres-und-sport/2026/11/26/innenministerin-zeichnet-gewinnerinnen-und-gewinner-des-mal-und-zeichenwettbewerbs-aus-699366"],
   curricula: ["Landesinstitut für Schulqualität · Gültige Lehrpläne und Rahmenrichtlinien", "https://lisa.sachsen-anhalt.de/schulqualitaet/lehrplaene-rahmenrichtlinien"],
   localStudies: ["Landesinstitut für Schulqualität · Entwurf für den Sachunterricht, Anhörung März 2026", "https://lisa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MK/LISA/Unterricht/Lehrplaene/GS/Anhoerung_2026/FLP_GS_Sachunt_Anh_2026.pdf#page=21"],
@@ -185,6 +187,7 @@ const stReviewSources = {
   successionLoan: ["Investitionsbank Sachsen-Anhalt · Nachfolgedarlehen für kleine und mittlere Unternehmen", "https://www.ib-sachsen-anhalt.de/de/unternehmen/investieren-finanzieren/ib-nachfolgedarlehen-fuer-kmu"],
   enterpriseDigitalFunding: ["Investitionsbank Sachsen-Anhalt · Digital Innovation und Bewilligungsstand", "https://www.ib-sachsen-anhalt.de/de/unternehmen/digitalisieren/digital-innovation"],
   fundedDigitalProjects: ["Digitalministerium · Realisierte Projekte der Strategie Sachsen-Anhalt Digital 2030, 2025/26", "https://mid.sachsen-anhalt.de/digitales/sachsenanhalt-digital-2030/page/realisierte-projekte-in-sachsenanhalt-20252026"],
+  businessAiAwards: ["Digitalministerium · Förderbescheide für Digital- und KI-Projekte vom 16. Juli 2025", "https://mid.sachsen-anhalt.de/fileadmin/tsa_rssinclude/ressort_16_07_2025_pressemitteilung_land-foerdert-digitalisierungsprojekte-mit-rund-443-000-euro.pdf#page=1"],
   localOrigin: ["Landesverwaltungsamt · Herkunftsschutz für Agrarerzeugnisse und Lebensmittel", "https://lvwa.sachsen-anhalt.de/das-lvwa/landwirtschaft-umwelt/agrarwirtschaft-laendliche-raeume-fischerei-forst-und-jagdhoheit/herkunftsschutz-fuer-agrarerzeugnisse-und-lebensmittel"],
   regionalMarket: ["Marktplatz Sachsen-Anhalt · Teilnahme- und Herkunftsregeln", "https://www.marktplatz-sachsen-anhalt.com/mitmachen/marktplatz-regeln/"],
   tourismMasterplan: ["Tourismusnetzwerk Sachsen-Anhalt · Masterplan Tourismus 2027 und Umsetzungsbericht April 2026", "https://www.tourismusnetzwerk-sachsen-anhalt.de/struktur-strategie/masterplan-2027"],
@@ -202,6 +205,7 @@ const stReviewSources = {
   outageSupport: ["Land Sachsen-Anhalt · Landeskonzept und Förderung für Katastrophenschutz-Leuchttürme", "https://sachsen-anhalt.de/pressemitteilung/land-unterstuetzt-kommunen-beim-aufbau-von-katastrophenschutzleuchttuermen"],
   outagePlans: ["MDR · Notfallvorsorge bei längeren Stromausfällen in Sachsen-Anhalt", "https://www.mdr.de/nachrichten/sachsen-anhalt/stromausfall-notfallplan-stadtwerke-netzbetreiber-krankenhaeuser-106.html"],
   windSolarResearch: ["Stiftung Kulturlandschaft Sachsen-Anhalt · Gefördertes Forschungsprojekt BiWiBi", "https://stiftung-kulturlandschaft-sachsen-anhalt.de/project/bifaciale-solarmodule-und-artenvielfalt/"],
+  windSolarResearchScope: ["Helmholtz-Zentrum für Umweltforschung · Forschungsschwerpunkte des Projekts BiWiBi", "https://www.ufz.de/index.php?de=47575"],
   solarResearch: ["Forschungszentrum Agri-Photovoltaik · Forschungsfragen und Finanzierung durch Land und EU", "https://www.agripvplus.org/de/ueber-uns"],
   spendingFreeze: ["Finanzministerium · Erlass zur Haushaltsführung vom 10. Dezember 2026", "https://sachsen-anhalt.de/ministerium-der-finanzen/2026/12/10/landeshaushalt-weitere-einschraenkungen-in-der-haushaltsfuehrung-702404"],
   climateFunding: ["Umweltportal Sachsen-Anhalt · Förderangebote einschließlich Sachsen-Anhalt KLIMA III", "https://umwelt.sachsen-anhalt.de/de/foerderung"],
@@ -257,6 +261,8 @@ const stReviewSources = {
   floodplainSachau: ["Landesbetrieb für Hochwasserschutz · Deichrückverlegung Sachau-Priesitz", "https://lhw.sachsen-anhalt.de/planen-bauen/massnahmen-deichrueckverlegungen-und-flutpolder/umsetzung-der-massnahme-deichrueckverlegung-deich-sachau-priesitz"],
   floodplainLoedderitz: ["Landesamt für Umweltschutz · Abschluss der Deichrückverlegung Lödderitzer Forst", "https://lau.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MWU/Klimaschutz/00_Startseite_Klimawandel/220330_Dritter_Umsetzungsbericht_bf.pdf#page=62"],
   cabinetOath: ["Landtag Sachsen-Anhalt · Vereidigung der neuen Minister", "https://www.landtag.sachsen-anhalt.de/artikel/landesregierung"],
+  cabinetRoster: ["Landtag Sachsen-Anhalt · Vorstellung des Kabinetts Siegmund am 8. Dezember 2026", "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"],
+  previousCabinetDepartments: ["Landtag Sachsen-Anhalt · Bisherige Geschäftsbereiche der Landesregierung", "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Rechtsgrundlagen/Gesetze_9._WP/05._Geschaeftsbereiche_Landesregierung_GeschB-LR_.pdf#page=1"],
   cabinetReshuffle: ["MDR · Verkleinerung der Landesregierung von neun auf acht Ressorts", "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/parlament-mehrheit,afd-regierung-was-geht-allein-100.html"],
   newCabinet: ["MDR · Ressortzuschnitt des Kabinetts Siegmund", "https://www.mdr.de/nachrichten/sachsen-anhalt/politik/afd-landesregierung-ministerpraesident-minister,siegmunds-kabinett-akt-100.html"],
   stateGdp: ["Statistisches Landesamt · Bruttoinlandsprodukt Sachsen-Anhalts im ersten Halbjahr 2026", "https://statistik.sachsen-anhalt.de/daten-und-veroeffentlichungen/pressemitteilungen/2026/09/256/2026-2025-bruttoinlandsprodukt-in-sachsen-anhalt-im-1-halbjahr-2026-gewachsen"],
@@ -561,20 +567,36 @@ const stReviewRows = [
   ["17-017-B", "partial", ["statePandemicPlan", "pandemicReport", "pandemicCommission"], "Sachsen-Anhalt hat 2020 einen Influenza-Pandemierahmenplan mit Zuständigkeiten und Maßnahmen veröffentlicht. Die Regierungskommission Pandemievorsorge hat später Empfehlungen für künftige epidemische und pandemische Situationen erarbeitet.", "Ein bestehender Plan für Influenza und fachliche Vorarbeiten sind belegt. Ein neu veröffentlichter, verbindlich eingeführter Landesplan für weitere schwere Epidemien ist aus diesen Quellen nicht ersichtlich.", "Ein veröffentlichter und in Kraft gesetzter oder offiziell eingeführter Krisenplan, der für schwere Epidemien Zuständigkeiten, Auslösekriterien und Schutzmaßnahmen konkret festlegt."]
 ];
 
-const publishedReviews = Object.fromEntries(stReviewRows.map(([id, status, sources, evidence, reason, open, date, type]) => {
-  const [main, ...related] = sources.map(source => stReviewSources[source]);
-  const [sourceTitle, url] = main;
-  return ["ST26-" + id, [{
-    date: date ?? stReviewDate,
-    reviewed: stReviewDate,
-    type: type ?? "Bestandsprüfung",
-    text: evidence,
-    evidence: reason,
-    sourceTitle,
-    url,
-    status,
-    reason,
-    ...(open ? {open} : {}),
-    ...(related.length ? {relatedSources: related} : {})
-  }]];
-}));
+const stReviewRechecks = [
+  ["02-042", "partial", ["returns", "returnGrant"], "Das Landesverwaltungsamt bietet bereits über das Landesprogramm Rückkehr finanzielle Hilfen für freiwillig ausreisende Personen an. Die Richtlinie beschreibt die Zielgruppe und das Verfahren.", "Das bestehende Landesangebot erfüllt einen Teil der Zusage. Die Quellen belegen keine Neuauflage oder gezielte Erweiterung des Programms für die im Wahlprogramm angesprochenen ausreisepflichtigen Personen.", "Eine beschlossene und praktisch zugängliche Neuauflage oder Erweiterung mit Angaben zu Zielgruppe, Förderleistungen und Finanzierung. Nutzungs- und Ausreisezahlen können anschließend zeigen, ob das Angebot mehr Menschen erreicht."],
+  ["04-006", "partial", ["mathsCompetition", "languageCompetition", "scienceCompetition"], "Für Mathematik, Fremdsprachen und naturwissenschaftliche Forschung sind landesweite Wettbewerbsrunden und Auszeichnungen aus der Zeit vor dem Regierungswechsel dokumentiert.", "Die drei Wettbewerbsbereiche sind im Bestand belegt. Ein Ausbau des Angebots oder zusätzliche Auszeichnungen für herausragende Leistungen in regulären Prüfungen gehen aus den geprüften Quellen bisher nicht hervor.", "Ein Vergleich der Wettbewerbsangebote vor und nach der angekündigten Erweiterung sowie dokumentierte neue Preise oder Belobigungen für herausragende Leistungen in regulären Prüfungen."],
+  ["04-023", "partial", ["schoolHiring", "spendingFreeze", "educationPlans"], "Das Bildungsministerium meldete zum Schuljahresbeginn 2026/27 für das Kalenderjahr bis dahin 1.223 gewonnene Lehrkräfte und 108 aktive Schulverwaltungsassistenzen. Der Haushaltserlass vom 10. Dezember sieht grundsätzlich einen Einstellungsstopp mit möglichen Ausnahmen vor.", "Personalgewinnung und praktische Verwaltungshilfe waren bereits vor dem Regierungswechsel vorhanden. Die angekündigte bundesweite Anwerbekampagne und der weitergehende Bürokratieabbau im Schulbetrieb sind damit nicht belegt.", "Eine tatsächlich gestartete bundesweite Anwerbekampagne mit Einstellungsdaten sowie angewandte Änderungen an Verwaltungsaufgaben oder Abläufen, die Lehrkräfte entlasten."],
+  ["09-011", "partial", ["successionLoan", "successionCases", "masterBusinessGrant"], "Das Nachfolgedarlehen unterstützt Betriebsübernahmen. Die Meistergründungsprämie kann auch bei Übernahmen im Handwerk eingesetzt werden. Das Nachfolgenetzwerk dokumentiert abgeschlossene Übergaben.", "Finanzierung und Vermittlung bestehender Betriebsnachfolgen sind belegt. Die Quellen zeigen noch kein umgesetztes Sicherungskonzept, das Nachwuchsgewinnung, Ausbildung, Meisterqualifizierung und Betriebsübergabe wie angekündigt miteinander verbindet.", "Ein eingeführtes Sicherungskonzept mit aufeinander abgestimmten Maßnahmen und Nachweise über geförderte Übergaben, bei denen diese Maßnahmen zusammenspielen."],
+  ["09-012", "done", ["businessAiAwards", "enterpriseDigitalFunding", "digital"], "Das Land dokumentiert Förderbescheide aus der Strategie Sachsen-Anhalt Digital 2030 an Unternehmen, darunter für ein KI-Labor und ein KI-Projekt zur Erfassung von Verkehrsschildern. Die Investitionsbank führt ein Förderangebot für Digitalisierungsinvestitionen kleiner und mittlerer Unternehmen.", "Landesstrategie, Förderinstrumente für Unternehmen und konkrete Bewilligungen für KI-Projekte sind belegt. Diese Umsetzung stammt aus der Zeit vor dem Regierungswechsel und wird als erreichter Ausgangsstand eingeordnet.", ""],
+  ["10-022", "partial", ["windSolarResearchScope", "windSolarResearch", "solarResearch"], "BiWiBi untersuchte kombinierte Wind- und Solarnutzung unter anderem mit ökologischen Fragestellungen. Das von Land und EU geförderte Forschungszentrum Agri-Photovoltaik untersucht unter anderem Auswirkungen auf Pflanzen und die Artenvielfalt.", "Geförderte Forschung zu Umweltfolgen und gesellschaftlicher Akzeptanz ist belegt. Die geprüften Projektunterlagen weisen keine Untersuchung der im Wahlprogramm zusätzlich genannten Auswirkungen der Anlagen auf Menschen nach, etwa zu Gesundheit oder Wohlbefinden.", "Projektunterlagen zu tatsächlich beauftragter oder geförderter Forschung, die neben den belegten ökologischen Fragen auch Auswirkungen der Anlagen auf Menschen untersucht."],
+  ["14-002", "done", ["cabinetRoster", "previousCabinetDepartments", "cabinetReshuffle", "cabinetOath"], "Die bisherige amtliche Geschäftsbereichsliste führt neun Ressorts einschließlich Staatskanzlei. Der Landtag dokumentiert am 8. Dezember das neue Kabinett mit acht Ressortleitungen einschließlich des Chefs der Staatskanzlei. Der Ministerpräsident wird bei beiden Zahlen nicht als eigenes Ressort gezählt.", "Die Ressortzahl ist bei gleicher Zählweise durch den neuen Zuschnitt von neun auf acht gesunken. Damit ist das Kriterium erfüllt.", ""]
+];
+
+const publishedReviews = {};
+for (const [rows, reviewed, defaultType] of [
+  [stReviewRows, stReviewDate, "Bestandsprüfung"],
+  [stReviewRechecks, "2026-12-13", "Redaktionelle Nachprüfung"]
+]) {
+  for (const [id, status, sources, evidence, reason, open, date, type] of rows) {
+    const [main, ...related] = sources.map(source => stReviewSources[source]);
+    const [sourceTitle, url] = main;
+    (publishedReviews["ST26-" + id] ??= []).push({
+      date: date ?? reviewed,
+      reviewed,
+      type: type ?? defaultType,
+      text: evidence,
+      evidence: reason,
+      sourceTitle,
+      url,
+      status,
+      reason,
+      ...(open ? {open} : {}),
+      ...(related.length ? {relatedSources: related} : {})
+    });
+  }
+}
