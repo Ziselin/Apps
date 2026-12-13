@@ -29,6 +29,14 @@ const pressCoverage = {
       context: "Die Ministerin nennt für Horte den 1. August 2027 als Termin für die Absenkung von 22 auf 21 Kinder je Fachkraft."
     }
   ],
+  "MV26-03-004": [
+    {
+      date: "2026-12-12", type: "report", publisher: "NDR",
+      title: "Kritik vom Landesschülerrat: Zu viele Schulabgänger ohne Berufsreife",
+      url: "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/kritik-vom-landesschuelerrat-zu-viele-schulabgaenger-ohne-berufsreife,schule-672.html",
+      context: "Der Landesschülerrat fordert angesichts vieler Schulabgänge ohne Berufsreife gezieltere Förderung und mehr Schulsozialarbeit. Bildungsministerin Stefanie Drese kündigt für Januar ein Gespräch mit dem Rat an."
+    }
+  ],
   "MV26-03-035": [
     {
       date: "2026-09-17", type: "release", publisher: "Bildungsministerium MV",
@@ -81,6 +89,14 @@ const pressCoverage = {
       context: "Der Bericht beschreibt zwei der Neubauten und die Absicht des Landes, die Polizeiarbeit vor Ort zu stärken."
     }
   ],
+  "MV26-19-009": [
+    {
+      date: "2026-12-10", type: "report", publisher: "NDR",
+      title: "Deutsch-polnische Projekte bekommen Geld von der Europäischen Union",
+      url: "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/deutsch-polnische-projekte-bekommen-geld-von-der-europaeischen-union,mvregioneubrandenburg-6100.html",
+      context: "Der Verein Grenzland aus Löcknitz erhält EU-Fördermittel für Ausstellungen und zweisprachige Veranstaltungen mit einer Stettiner Kunstinstitution."
+    }
+  ],
   "MV26-21-091": [
     {
       date: "2026-11-17", type: "release", publisher: "Staatskanzlei MV",
@@ -101,6 +117,22 @@ const pressCoverage = {
       title: "Schwesig erläutert die geplante Bündelung von Förderprogrammen",
       url: "https://land-mv.de/aktuelles/presse/pressemitteilung/schwesig-wir-brauchen-einen-wirksamen-tankpreisdeckel",
       context: "Die Ministerpräsidentin kündigt an, dass die Förderbank die Umsetzung der bislang auf 28 Bewilligungsstellen verteilten Programme bündeln soll."
+    }
+  ],
+  "ST26-14-002": [
+    {
+      date: "2026-12-12", type: "report", publisher: "MDR",
+      title: "AfD-Regierung macht Ausnahmen bei Ausgaben und fordert Verfassungsschutzakten",
+      url: "https://www.mdr.de/nachrichten/sachsen-anhalt/politik/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html",
+      context: "Ministerpräsident Ulrich Siegmund zählt den Wegfall eines Ministeriums auf der ersten Pressekonferenz seiner Regierung zu den bereits umgesetzten Vorhaben."
+    }
+  ],
+  "ST26-15-003": [
+    {
+      date: "2026-12-10", type: "report", publisher: "ZDFheute",
+      title: "AfD-Fraktion beantragt Kündigung von Rundfunkverträgen",
+      url: "https://www.zdfheute.de/politik/deutschland/afd-medien-staatsvertraege-sachsen-anhalt-kuendigung-100.html",
+      context: "Die AfD-Fraktion hat beantragt, die Rundfunkstaatsverträge zum Ende des Jahres 2029 zu kündigen. Der Antrag steht zur Beratung im Landtag an."
     }
   ]
 };

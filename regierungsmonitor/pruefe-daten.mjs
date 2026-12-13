@@ -144,29 +144,6 @@ for (const item of coreItems) {
   if (!assessed.has(item.id)) errors.push(`${item.id}: Umsetzungsbewertung für konkretes Vorhaben fehlt.`);
 }
 
-let pressCount = 0;
-for (const [id, entries] of Object.entries(pressCoverage)) {
-  if (!itemsById.has(id) || !Array.isArray(entries) || !entries.length) {
-    errors.push(`${id}: Presseliste ohne bekanntes Vorhaben oder ohne Einträge.`);
-    continue;
-  }
-  const links = new Set();
-  for (const [index, entry] of entries.entries()) {
-    const label = `${id}, Presselink ${index + 1}`;
-    if (!isRecord(entry)) {
-      errors.push(`${label}: Eintrag muss ein Objekt sein.`);
-      continue;
-    }
-    if (!validDate(entry.date)) errors.push(`${label}: gültiges Veröffentlichungsdatum fehlt.`);
-    if (!Object.hasOwn(pressTypes, entry.type)) errors.push(`${label}: unbekannte Beitragsart.`);
-    requireText(entry, ["publisher", "context"], label);
-    checkSource(entry.title, entry.url, label);
-    if (links.has(entry.url)) errors.push(`${label}: URL ist beim Vorhaben schon eingetragen.`);
-    links.add(entry.url);
-    pressCount++;
-  }
-}
-
 const pdf = readFileSync(new URL("koalitionsvertrag-mv-2026-2031.pdf", import.meta.url));
 const digest = createHash("sha256").update(pdf).digest("hex");
 if (read("vertragsfundstellen.js").split(/\r?\n/, 1)[0] !==
@@ -268,11 +245,38 @@ for (const [id, , , , , type, measurement] of stGoalRows) {
     errors.push(`${id}: Umsetzungsbewertung für konkretes Vorhaben in Sachsen-Anhalt fehlt.`);
   }
 }
+const stSourceCount = sourceCount - mvSourceCount;
+let mvPressCount = 0;
+let stPressCount = 0;
+for (const [id, entries] of Object.entries(pressCoverage)) {
+  const isMv = itemsById.has(id);
+  if ((!isMv && !stIds.has(id)) || !Array.isArray(entries) || !entries.length) {
+    errors.push(`${id}: Presseliste ohne bekanntes Vorhaben oder ohne Einträge.`);
+    continue;
+  }
+  const links = new Set();
+  for (const [index, entry] of entries.entries()) {
+    const label = `${id}, Presselink ${index + 1}`;
+    if (!isRecord(entry)) {
+      errors.push(`${label}: Eintrag muss ein Objekt sein.`);
+      continue;
+    }
+    if (!validDate(entry.date)) errors.push(`${label}: gültiges Veröffentlichungsdatum fehlt.`);
+    if (!Object.hasOwn(pressTypes, entry.type)) errors.push(`${label}: unbekannte Beitragsart.`);
+    requireText(entry, ["publisher", "context"], label);
+    checkSource(entry.title, entry.url, label);
+    if (links.has(entry.url)) errors.push(`${label}: URL ist beim Vorhaben schon eingetragen.`);
+    links.add(entry.url);
+    if (isMv) mvPressCount++;
+    else stPressCount++;
+  }
+}
 if (errors.length) {
   console.error(errors.map(error => `- ${error}`).join("\n"));
   console.error(`${errors.length} Fehler im Regierungsmonitor.`);
   process.exitCode = 1;
 } else {
-  console.log(`Regierungsmonitor: ${items.length} Registereinträge mit Erklärtexten und Vertragsmarkierungen, ${coreItems.length} konkrete Vorhaben, ${reviewCount} Prüfungen und ${mvSourceCount} Quellenverweise geprüft, darunter ${pressCount} Presselinks.`);
-  console.log(`Sachsen-Anhalt: ${stGoalRows.length} Einträge, ${stRefs.size} Programmabschnitte, ${stReviewCount} Prüfungen und ${sourceCount - mvSourceCount} Quellenverweise geprüft.`);
+  console.log(`Mecklenburg-Vorpommern: ${items.length} Registereinträge mit Erklärtexten und Vertragsmarkierungen, ${coreItems.length} konkrete Vorhaben, ${reviewCount} Prüfungen und ${mvSourceCount} Quellenverweise geprüft.`);
+  console.log(`Sachsen-Anhalt: ${stGoalRows.length} Einträge, ${stRefs.size} Programmabschnitte, ${stReviewCount} Prüfungen und ${stSourceCount} Quellenverweise geprüft.`);
+  console.log(`Presselinks: ${mvPressCount} in Mecklenburg-Vorpommern und ${stPressCount} in Sachsen-Anhalt geprüft.`);
 }
