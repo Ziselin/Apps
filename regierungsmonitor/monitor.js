@@ -6,6 +6,7 @@ const documentName = project.documentName ?? "Koalitionsvertrag";
 const byId = new Map(project.items.map(item => [item.id, item]));
 const publishedEvents = Object.entries(publishedReviews).flatMap(([item, reviews]) =>
   reviews.map(review => ({...review, item})));
+const reviewTypes = new Set(["Dokumentenprüfung", "Quellenprüfung", "Haushalts- und Quellenprüfung", "Bestandsprüfung"]);
 const groups = [
   ["core", "Konkrete Vorhaben", isCoreItem],
   ...["B", "P", "I", "E", "L"].map(type => [type, types[type].group, item => item.type === type]),
@@ -95,7 +96,10 @@ function badge(status, item) {
 
 function renderEvent(event, showDate = true) {
   const article = element("article", "", "event");
-  if (showDate) article.append(element("p", formatDate(event.date) + " · " + event.type, "meta"));
+  if (showDate) {
+    const meta = isUndatedReview(event) ? "Beleglage" : formatDate(event.date) + " · " + event.type;
+    article.append(element("p", meta, "meta"));
+  }
   const sourceLabel = event.status === "noEvidence" ? "Geprüfte Quelle" : "Quelle";
   article.append(element("p", event.text), link(sourceLabel + " · " + event.sourceTitle, event.url, event.item),
     element("p", event.evidence, "meta"));
@@ -143,6 +147,10 @@ function renderPressCoverage(itemId) {
 function showEvents(container, events) {
   container.replaceChildren(...events.map(event => renderEvent(event)));
   if (!events.length) container.append(element("p", "Zu diesem Stand liegen noch keine erfassten Belege vor."));
+}
+
+function isUndatedReview(event) {
+  return reviewTypes.has(event.type) && event.date === event.reviewed;
 }
 
 function detailGraphic(item) {
@@ -253,7 +261,7 @@ function renderDetail(id) {
     source.append(element("h3", "Ergänzende Quellen"), additionalSources);
   }
   const chronology = element("div", "", "detail-history");
-  showEvents(chronology, events.sort(byDate));
+  showEvents(chronology, events.sort((a, b) => Number(isUndatedReview(a)) - Number(isUndatedReview(b)) || byDate(a, b)));
   if (localEvents.length) {
     const preview = element("details");
     const localHistory = element("div");
@@ -872,7 +880,6 @@ function renderTimelineEntries(container, entries) {
 }
 
 function initTimeline() {
-  const reviewTypes = new Set(["Dokumentenprüfung", "Quellenprüfung", "Haushalts- und Quellenprüfung", "Bestandsprüfung"]);
   const entries = {
     deadlines: [...deadlines.map(([year, id, label, date]) => ({year, id, label, date})), ...(project.appointments ?? [])]
       .sort((a, b) => a.year.localeCompare(b.year) || Number(!a.date) - Number(!b.date)

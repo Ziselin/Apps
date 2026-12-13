@@ -2194,7 +2194,7 @@ const publishedReviews = {
   "MV26-15-041": [{
     date: "2026-12-02",
     reviewed: "2026-12-11",
-    type: "Quellenprüfung",
+    type: "Beratungsangebot angekündigt",
     text: "Das Land kündigte eine Zusammenarbeit mit Dataport an. Sechs Kultureinrichtungen sollen bei der Entwicklung von Digitalstrategien unterstützt werden. Die Landesregierung nennt außerdem Digitalisierungsangebote, die es bereits gibt.",
     sourceTitle: "Kulturministerium M-V · Angekündigtes Beratungsangebot für Kultureinrichtungen",
     url: "https://land-mv.de/aktuelles/presse/pressemitteilung/digitalisierung-eroeffnet-neue-perspektiven-fuer-kunst-und-kultur",
@@ -2208,7 +2208,7 @@ const publishedReviews = {
   }, {
     date: "2026-12-11",
     reviewed: "2026-12-12",
-    type: "Quellenprüfung",
+    type: "Bewerbung geöffnet",
     text: "Das Kulturministerium hat die Bewerbung für eine Digitalberatung geöffnet. Bis zum 15. Januar 2027 können sich Kultureinrichtungen in Mecklenburg-Vorpommern um einen von sechs Plätzen bewerben.",
     sourceTitle: "Kulturministerium M-V · Ausschreibung für Digitalstrategien, 11. Dezember 2026",
     url: "https://land-mv.de/aktuelles/presse/pressemitteilung/drese-digitalisierung-eroeffnet-neue-perspektiven-fuer-die-kultur",
@@ -2560,12 +2560,12 @@ const publishedReviews = {
     ]
   }],
   "MV26-21-005": [{
-    date: "2026-12-11",
+    date: "2025-12-30",
     reviewed: "2026-12-11",
-    type: "Dokumentenprüfung",
-    text: "Das Land hat im Haushaltsgesetz 2026/27 ein Verfahren für die zentrale Nachbesetzung verankert. Es nennt bestätigte Modernisierungs- und Optimierungskonzepte als Grundlage.",
-    sourceTitle: "Finanzministerium M-V · Haushaltsgesetz 2026/27, § 8a zum zentralen Nachbesetzungsverfahren",
-    url: "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=19",
+    type: "Haushaltsgesetz verkündet",
+    text: "Das am 30. Dezember 2025 verkündete Haushaltsgesetz 2026/27 verankert ein zentrales Nachbesetzungsverfahren. Es nennt bestätigte Modernisierungs- und Optimierungskonzepte als Grundlage.",
+    sourceTitle: "GVOBl. M-V 2025, Nr. 26 · § 8a Haushaltsgesetz 2026/27",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/69366#page=15",
     evidence: "Die gesetzliche Regelung konkretisiert eine Maßnahme zur Steuerung von Personal und Verwaltungsmodernisierung. Eine Bund-Länder-Vereinbarung vom Juni 2026 sieht weitere Schritte beim Bürokratieabbau vor.",
     status: "active",
     reason: "Einzelmaßnahmen sind belegt. Ein gemeinsames Landesprogramm, das Haushaltskonsolidierung und Modernisierung mit Zuständigkeiten und Fristen verbindet, ist noch nicht nachgewiesen.",
