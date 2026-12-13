@@ -72,6 +72,36 @@ function checkSourceList(sources, label) {
   }
 }
 
+function checkInitiatives(initiativesContext, items, land) {
+  const {termInitiatives, initiativeOrigins, initiativeTopics, initiativeResults} = runInContext(
+    "({termInitiatives, initiativeOrigins, initiativeTopics, initiativeResults})", initiativesContext
+  );
+  const ids = new Set();
+  for (const initiative of termInitiatives) {
+    const label = `${land}, Initiative ${initiative.id}`;
+    requireText(initiative, ["id", "title", "stage", "summary", "resultNote"], label);
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/u.test(initiative.id) || ids.has(initiative.id)) {
+      errors.push(`${label}: ungültiger oder doppelter Direktlink.`);
+    }
+    ids.add(initiative.id);
+    if (!validDate(initiative.date)) errors.push(`${label}: Verfahrensdatum fehlt oder ist ungültig.`);
+    if (!Object.hasOwn(initiativeResults, initiative.result)) errors.push(`${label}: unbekanntes Ergebnis.`);
+    for (const [field, values, names] of [["Ursprung", initiative.origins, initiativeOrigins], ["Themen", initiative.topics, initiativeTopics]]) {
+      if (!Array.isArray(values) || !values.length || values.some(value => !Object.hasOwn(names, value)) ||
+          new Set(values).size !== values.length) {
+        errors.push(`${label}: ${field} fehlen oder sind ungültig.`);
+      }
+    }
+    if (!Array.isArray(initiative.actors) || !initiative.actors.length || !initiative.actors.every(isText)) {
+      errors.push(`${label}: Beteiligte fehlen oder sind ungültig.`);
+    }
+    if (initiative.relatedItem && !items.has(initiative.relatedItem)) errors.push(`${label}: verlinktes Vorhaben fehlt.`);
+    if (!initiative.sources?.length) errors.push(`${label}: Quellen fehlen.`);
+    checkSourceList(initiative.sources, label);
+  }
+  return termInitiatives.length;
+}
+
 for (const item of items) {
   const label = item.id || "Registereintrag ohne ID";
   requireText(item, ["id", "title", "promise", "explanation", "criterion"], label);
@@ -271,6 +301,12 @@ for (const [id, entries] of Object.entries(pressCoverage)) {
     else stPressCount++;
   }
 }
+const stInitiativeContext = createContext({});
+for (const file of ["initiativen-raster.js", "st26/initiativen.js"]) {
+  runInContext(read(file), stInitiativeContext, {filename: file, timeout: 5000});
+}
+const mvInitiativeCount = checkInitiatives(context, itemsById, "Mecklenburg-Vorpommern");
+const stInitiativeCount = checkInitiatives(stInitiativeContext, stIds, "Sachsen-Anhalt");
 if (errors.length) {
   console.error(errors.map(error => `- ${error}`).join("\n"));
   console.error(`${errors.length} Fehler im Regierungsmonitor.`);
@@ -279,4 +315,5 @@ if (errors.length) {
   console.log(`Mecklenburg-Vorpommern: ${items.length} Registereinträge mit Erklärtexten und Vertragsmarkierungen, ${coreItems.length} konkrete Vorhaben, ${reviewCount} Prüfungen und ${mvSourceCount} Quellenverweise geprüft.`);
   console.log(`Sachsen-Anhalt: ${stGoalRows.length} Einträge, ${stRefs.size} Programmabschnitte, ${stReviewCount} Prüfungen und ${stSourceCount} Quellenverweise geprüft.`);
   console.log(`Presselinks: ${mvPressCount} in Mecklenburg-Vorpommern und ${stPressCount} in Sachsen-Anhalt geprüft.`);
+  console.log(`Initiativen: ${mvInitiativeCount} in Mecklenburg-Vorpommern und ${stInitiativeCount} in Sachsen-Anhalt geprüft.`);
 }

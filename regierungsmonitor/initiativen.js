@@ -1,36 +1,6 @@
 "use strict";
 
-const initiativeOrigins = {
-  civic: "Bürgerschaft",
-  government: "Landesregierung",
-  coalition: "Koalitionsfraktionen",
-  opposition: "Opposition",
-  local: "Kommunen",
-  associations: "Verbände und Vereine",
-  institutions: "Öffentliche Einrichtungen"
-};
-
-const initiativeResults = {
-  open: "Noch offen",
-  successful: "Erfolgreich",
-  partial: "Teilweise erfolgreich",
-  unsuccessful: "Ohne Erfolg beendet"
-};
-
-const initiativeTopics = {
-  parliament: "Parlament und Demokratie",
-  interior: "Inneres und Justiz",
-  health: "Gesundheit und Pflege",
-  social: "Soziales, Ehrenamt und Gleichstellung",
-  culture: "Kultur und Medien",
-  economy: "Wirtschaft und Arbeit",
-  agriculture: "Landwirtschaft und Verbraucherschutz",
-  environment: "Umwelt und Energie",
-  housing: "Bauen und Wohnen",
-  finance: "Finanzen",
-  migration: "Flucht und Migration",
-  europe: "Europa und internationale Zusammenarbeit"
-};
+const initiativeTopics = commonInitiativeTopics;
 
 const coalitionApplicants = ["SPD", "Die Linke", "Bündnis 90/Die Grünen"];
 const octoberPlenary = "https://www.dokumentation.landtag-mv.de/parldok/dokument/72331";

@@ -1015,7 +1015,9 @@ function renderInitiative(initiative) {
   }
   const links = element("div", "", "initiative-links");
   links.append(link("Direktlink zur Initiative", "#initiativen/" + initiative.id));
-  if (initiative.relatedItem) links.append(link("Zur Vertragszusage", "#vorhaben/" + initiative.relatedItem));
+  if (initiative.relatedItem) {
+    links.append(link(project.initiativeRelatedLabel ?? "Zur Vertragszusage", "#vorhaben/" + initiative.relatedItem));
+  }
   content.append(element("p", initiative.summary), meta, element("p", initiative.resultNote),
     element("h4", "Quellen"), sources, links);
   row.append(summary, content);
@@ -1032,7 +1034,10 @@ function initInitiatives() {
   const normalize = value => value.toLocaleLowerCase("de").normalize("NFD").replace(/\p{M}/gu, "").replaceAll("ß", "ss");
   let selectedOrigin = "";
   let selectedResult = "";
-  for (const [value, label] of Object.entries(initiativeTopics)) topic.add(new Option(label, value));
+  const usedTopics = new Set(termInitiatives.flatMap(initiative => initiative.topics));
+  for (const [value, label] of Object.entries(initiativeTopics)) {
+    if (usedTopics.has(value)) topic.add(new Option(label, value));
+  }
   const usedOrigins = new Set(termInitiatives.flatMap(initiative => initiative.origins));
   const originButtons = Object.entries(initiativeOrigins).filter(([value]) => usedOrigins.has(value)).map(([value, label]) => {
     const button = element("button", "", "initiative-origin-button");

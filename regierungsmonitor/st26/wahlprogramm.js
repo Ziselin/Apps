@@ -20,6 +20,7 @@ const project = {
     markLabel: "Fundstelle im Programmtext gelb markiert"
   },
   sourceHeading: "Fundstellen im Wahlprogramm",
+  initiativeRelatedLabel: "Zum Wahlvorhaben",
   promiseOrigin: "Wahlversprechen der AfD",
   uncheckedReason: "Die Übernahme durch die Landesregierung und der Umsetzungsstand sind noch zu prüfen.",
   deadlineLabels: ["ausgewählter Termin", "ausgewählte Termine"],

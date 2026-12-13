@@ -11,10 +11,12 @@
   <script defer src="zielregister.js?v=st26-digitalfoerderung-1"></script>
   <script defer src="erklaertexte.js?v=st26-digitalfoerderung-1"></script>
   <script defer src="../bewertungsraster.js"></script>
-  <script defer src="wahlprogramm.js?v=st26-fundstellen-1"></script>
+  <script defer src="wahlprogramm.js?v=st26-initiativen-1"></script>
   <script defer src="umsetzungsstand.js?v=st26-digitalfoerderung-1"></script>
   <script defer src="../pressestimmen.js?v=2026-12-13"></script>
-  <script defer src="../monitor.js?v=st26-fundstellen-1"></script>
+  <script defer src="../initiativen-raster.js"></script>
+  <script defer src="initiativen.js?v=st26-initiativen-1"></script>
+  <script defer src="../monitor.js?v=initiativen-2"></script>
 </head>
 <body>
   <a class="skip-link" href="#vorhaben">Zum Register springen</a>
@@ -23,7 +25,7 @@
       <a class="brand" href="../../index.html"><img src="../../assets/ziselin-bild-flach.svg" width="32" height="32" alt="">ziselin</a>
       <a class="app-name" href="../index.html"><span aria-hidden="true">/</span>Regierungsmonitor</a>
     </div>
-    <div class="nav-links"><a href="../index.html#laender">Bundesländer</a><a href="#kapitelvergleich">Kapitel</a><a href="#vorhaben">Vorhaben</a><a href="#entwicklungen">Zeitachse</a><a href="../mv26/index.html#impressum">Impressum</a></div>
+    <div class="nav-links"><a href="../index.html#laender">Bundesländer</a><a href="#kapitelvergleich">Kapitel</a><a href="#vorhaben">Vorhaben</a><a href="#entwicklungen">Zeitachse</a><a href="#initiativen">Initiativen</a><a href="../mv26/index.html#impressum">Impressum</a></div>
   </nav></header>
   <main>
     <section id="start" class="hero" aria-labelledby="title" data-overview>
@@ -116,6 +118,28 @@
         </article>
       </div>
       <p class="meta"><a href="https://www.landtag.sachsen-anhalt.de/4-sitzungsperiode-1">Wahl des Ministerpräsidenten und Vereidigung des Kabinetts am 8. Dezember 2026</a></p>
+    </section>
+    <section id="initiativen" aria-labelledby="initiative-title" hidden>
+      <a class="view-back" href="#start"><span aria-hidden="true">←</span>Zurück zum Regierungsmonitor</a>
+      <div class="chapter-sheet">
+        <h2 id="initiative-title" tabindex="-1">Initiativen in der Wahlperiode</h2>
+        <p class="section-note">Eine Auswahl landespolitischer Initiativen aus der 9. Wahlperiode in Sachsen-Anhalt.</p>
+        <section class="initiative-origins" aria-labelledby="initiative-origins-title">
+          <h3 id="initiative-origins-title">Ursprung der erfassten Initiativen</h3>
+          <div id="initiative-origins" class="initiative-origin-bars" role="group" aria-label="Nach Ursprung filtern" aria-describedby="initiative-origin-note"></div>
+          <p id="initiative-origin-note" class="meta">Der Ursprung bezieht sich auf den Zeitpunkt der Einbringung. Initiativen mit mehreren Ursprüngen zählen bei jedem davon.</p>
+        </section>
+        <form id="initiative-filters" class="initiative-filters" aria-label="Initiativen filtern">
+          <label for="initiative-search">Initiativen suchen<input id="initiative-search" type="search" placeholder="Thema, Name oder Drucksache"></label>
+          <label for="initiative-topic">Thema<select id="initiative-topic"><option value="">Alle Themen</option></select></label>
+          <div id="initiative-results" class="initiative-results" role="group" aria-label="Nach Ergebnis filtern"></div>
+        </form>
+        <div class="initiative-list-tools">
+          <p id="initiative-count" class="meta" role="status" aria-atomic="true"></p>
+          <button type="reset" form="initiative-filters" class="text-button" id="initiative-reset" hidden>Filter zurücksetzen</button>
+        </div>
+        <div id="initiative-list" class="initiative-list"></div>
+      </div>
     </section>
     <section id="vertrag" class="contract-view" aria-labelledby="contract-title" hidden>
       <h2 id="contract-title" tabindex="-1">Wahlprogramm Sachsen-Anhalt 2026</h2>

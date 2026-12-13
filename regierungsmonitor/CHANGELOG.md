@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 
+- Sachsen-Anhalt erhält eine Initiativenübersicht mit Filtern, Verfahrensständen, Quellen und acht ersten Fällen aus dem Landtag.
 - In Sachsen-Anhalt stuft die Nachprüfung fünf zuvor als umgesetzt markierte Vorhaben als teilweise umgesetzt ein. Die verkleinerte Regierung erfüllt ihr Prüfkriterium.
 - Die Digital- und KI-Förderung in Sachsen-Anhalt gilt als teilweise umgesetzt. Das präzisierte Prüfkriterium verlangt Belege für das Förderangebot der neuen Landesregierung und tatsächliche Bewilligungen an kleine und mittlere Unternehmen.
 - 22 MV-Fundstellen zeigen die eigentliche Zusage mit ihrem Kontext. Überflüssige Zusatzlinks entfallen und betroffene Sprungziele führen direkt zum relevanten Text.
