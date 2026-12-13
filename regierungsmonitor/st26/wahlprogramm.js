@@ -1,7 +1,7 @@
 "use strict";
 
 const contractUrl = "https://afd-lsa.de/wp-content/uploads/2026/07/AfD_Sachsen-Anhalt_Regierungsprogramm_2026_230726-web.pdf";
-const contractChapters = stChapters.map(([roman, title]) => roman + ". " + title);
+const contractChapters = stChapters.map(([, title]) => title);
 const shortChapters = contractChapters;
 const deadlines = [];
 const contractHighlights = stGoalMarks;

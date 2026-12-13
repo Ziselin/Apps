@@ -70,11 +70,19 @@ strong, .chapter-total, .timeline-date { font-variant-numeric: tabular-nums; }
 .hero-term { display: flex; align-items: center; gap: .6rem; }
 .hero-term img {
   display: block;
+  flex: none;
   width: auto;
   height: clamp(1.5rem, 3vw, 1.75rem);
   filter: grayscale(1);
   opacity: .72;
   transform: rotate(-8deg);
+}
+.hero-initiatives {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  margin-inline-start: .2rem;
+  white-space: nowrap;
 }
 .hero h1 {
   margin: .1em 0 .27em;
