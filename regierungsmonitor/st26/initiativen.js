@@ -6,6 +6,8 @@ const initiativeTopics = {
   municipal: "Kommunen und Verwaltung"
 };
 
+const stConstituentPlenary = "https://www.landtag.sachsen-anhalt.de/1-sitzungsperiode";
+const stOctoberPlenary = "https://www.landtag.sachsen-anhalt.de/2-sitzungsperiode-1";
 const stNovemberPlenary = "https://www.landtag.sachsen-anhalt.de/3-sitzungsperide";
 const stDecemberAgenda = "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1";
 const stPrintRoot = "https://www.landtag.sachsen-anhalt.de/fileadmin/files/drs/wp9/drs/";
@@ -88,11 +90,13 @@ const termInitiatives = [
     stage: "Landtag hat den Antrag angenommen",
     summary: "Die beiden Fraktionen wollten die Entlastung für Familien mit mehreren Kindern zunächst fortführen. Ab 2029 soll beitragsfreie Kinderbetreuung für alle Familien eingeführt werden, wobei das Land die Einnahmeausfälle der Kommunen ausgleichen soll.",
     result: "successful",
-    resultNote: "Der beantragte Auftrag an die Landesregierung wurde am 18. November beschlossen. Für die Beitragsfreiheit braucht es noch eine wirksame gesetzliche Regelung und eine gesicherte Finanzierung.",
+    resultNote: "Der Landtag beschloss den beantragten Auftrag am 18. November. Der gesonderte Gesetzentwurf 9/63 zur Fortführung des Bonus bis Ende 2028 steht zur zweiten Beratung an. Für die Beitragsfreiheit ab 2029 fehlen noch eine gesetzliche Regelung und eine gesicherte Finanzierung.",
     relatedItem: "ST26-01-013",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/62", stPrintRoot + "d0062ran.pdf"],
-      ["Landtag Sachsen-Anhalt · Abstimmung über den Geschwisterbonus und den Übergang zur Beitragsfreiheit", "https://www.landtag.sachsen-anhalt.de/artikel/kita-gebuehren"]
+      ["Landtag Sachsen-Anhalt · Beschluss zum Geschwisterbonus, Drucksache 9/121", stPrintRoot + "d0121vbs.pdf"],
+      ["Landtag Sachsen-Anhalt · Abstimmung über den Geschwisterbonus und den Übergang zur Beitragsfreiheit", "https://www.landtag.sachsen-anhalt.de/artikel/kita-gebuehren"],
+      ["Landtag Sachsen-Anhalt · Zweite Beratung zum Gesetzentwurf, TOP 3 d", stDecemberAgenda + "#section-inner-tops03-4782"]
     ]
   },
   {
@@ -143,6 +147,519 @@ const termInitiatives = [
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/81", stPrintRoot + "d0081gge.pdf"],
       ["Landtag Sachsen-Anhalt · Novemberplenum, Ergebnis zu TOP 5", stNovemberPlenary]
+    ]
+  },
+  {
+    id: "landtag-9-11",
+    title: "Vorschlagsrecht für das Landtagspräsidium ändern",
+    topics: ["parliament"],
+    origins: ["beforeGovernment"],
+    actors: ["AfD-Fraktion"],
+    date: "2026-10-06",
+    stage: "Landtag hat eine geänderte Fassung beschlossen",
+    summary: "Die AfD-Fraktion wollte in der Geschäftsordnung festlegen, dass die stärkste Fraktion eine Person für das Landtagspräsidentenamt vorschlägt. Die Fraktionen sollten auch eine andere Verteilung der Vorschlagsrechte vereinbaren können.",
+    result: "partial",
+    resultNote: "Der Landtag überwies den Antrag an den Ältestenrat und nahm dessen Beschlussempfehlung noch am selben Tag an. Das Vorschlagsrecht der stärksten Fraktion gilt für den ersten Wahlgang. Bei einem zweiten Wahlgang können alle Fraktionen Vorschläge machen.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Änderungsantrag, Drucksache 9/11", stPrintRoot + "d0011aae.pdf"],
+      ["Landtag Sachsen-Anhalt · Beschlossene Fassung, Drucksache 9/18", stPrintRoot + "d0018vbs.pdf"],
+      ["Landtag Sachsen-Anhalt · Ergebnis der konstituierenden Sitzung, TOP 6 a", stConstituentPlenary + "#section-inner-tops05-4739"]
+    ]
+  },
+  {
+    id: "landtag-9-31",
+    title: "Einen Landesvorstoß für Verhandlungen zum Ukrainekrieg anstoßen",
+    topics: ["europe"],
+    origins: ["beforeGovernment"],
+    actors: ["AfD-Fraktion", "BSW-Fraktion"],
+    date: "2026-10-14",
+    stage: "Landtag hat den Antrag angenommen",
+    summary: "AfD und BSW beantragten, dass sich Sachsen-Anhalt unter anderem über den Bundesrat für einen Waffenstillstand und Friedensverhandlungen mit Russland einsetzt.",
+    result: "successful",
+    resultNote: "Der Landtag hat den Auftrag an die Landesregierung beschlossen. Ob diese den geforderten Bundesratsvorstoß eingereicht hat, ist mit der Abstimmung noch nicht belegt.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/31", stPrintRoot + "d0031ran.pdf"],
+      ["Landtag Sachsen-Anhalt · Beschluss, Drucksache 9/45", stPrintRoot + "d0045vbs.pdf"],
+      ["Landtag Sachsen-Anhalt · Ergebnis vom 14. Oktober, TOP 1", stOctoberPlenary + "#section-inner-tops03-4747"]
+    ]
+  },
+  {
+    id: "landtag-9-38",
+    title: "Die Unterstützung der Ukraine bekräftigen",
+    topics: ["europe"],
+    origins: ["beforeGovernment"],
+    actors: ["SPD-Fraktion", "Fraktion Bündnis 90/Die Grünen"],
+    date: "2026-10-14",
+    stage: "Nach Annahme des Hauptantrags gegenstandslos",
+    summary: "SPD und Grüne wollten die Solidarität mit der Ukraine bekräftigen und gewaltsame Grenzverschiebungen zurückweisen. Sie brachten dazu einen Alternativantrag zu 9/31 ein.",
+    result: "unsuccessful",
+    resultNote: "Nach Annahme von 9/31 erklärte der Landtag den Alternativantrag für gegenstandslos. Es gab keine gesonderte Sachabstimmung über ihn.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Alternativantrag, Drucksache 9/38", stPrintRoot + "d0038iaa.pdf"],
+      ["Landtag Sachsen-Anhalt · Ergebnis vom 14. Oktober, TOP 1", stOctoberPlenary + "#section-inner-tops03-4747"]
+    ]
+  },
+  {
+    id: "landtag-9-39",
+    title: "Russlands Angriff verurteilen und zivile Hilfe für die Ukraine sichern",
+    topics: ["europe"],
+    origins: ["beforeGovernment"],
+    actors: ["Fraktion Die Linke"],
+    date: "2026-10-14",
+    stage: "Nach Annahme des Hauptantrags gegenstandslos",
+    summary: "Die Linke beantragte, den russischen Angriff zu verurteilen, diplomatische Verhandlungen voranzutreiben und die zivile Hilfe zu sichern.",
+    result: "unsuccessful",
+    resultNote: "Nach Annahme von 9/31 erklärte der Landtag den Alternativantrag für gegenstandslos. Es gab keine gesonderte Sachabstimmung über ihn.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Alternativantrag, Drucksache 9/39", stPrintRoot + "d0039daa.pdf"],
+      ["Landtag Sachsen-Anhalt · Ergebnis vom 14. Oktober, TOP 1", stOctoberPlenary + "#section-inner-tops03-4747"]
+    ]
+  },
+  {
+    id: "landtag-9-40",
+    title: "Die Ukraine unterstützen und Sachsen-Anhalts Sicherheit stärken",
+    topics: ["europe", "interior"],
+    origins: ["beforeGovernment"],
+    actors: ["CDU-Fraktion"],
+    date: "2026-10-14",
+    stage: "Nach Annahme des Hauptantrags gegenstandslos",
+    summary: "Die CDU legte einen eigenen Antrag zur Unterstützung der Ukraine, zur Förderung eines gerechten Friedens und zum Schutz Sachsen-Anhalts vor.",
+    result: "unsuccessful",
+    resultNote: "Nach Annahme von 9/31 erklärte der Landtag den Alternativantrag für gegenstandslos. Es gab keine gesonderte Sachabstimmung über ihn.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Alternativantrag, Drucksache 9/40", stPrintRoot + "d0040caa.pdf"],
+      ["Landtag Sachsen-Anhalt · Ergebnis vom 14. Oktober, TOP 1", stOctoberPlenary + "#section-inner-tops03-4747"]
+    ]
+  },
+  {
+    id: "landtag-9-41",
+    title: "Schulsozialarbeit gesetzlich absichern",
+    topics: ["education", "social"],
+    origins: ["beforeGovernment"],
+    actors: ["Fraktion Bündnis 90/Die Grünen"],
+    date: "2026-11-18",
+    stage: "Nach erster Beratung an die Ausschüsse überwiesen",
+    summary: "Die Grünen wollen Schulsozialarbeit dauerhaft in der Kinder- und Jugendhilfe des Landes verankern und die Förderung gesetzlich regeln.",
+    result: "open",
+    resultNote: "Der Bildungsausschuss berät den Entwurf und den dazu eingebrachten Entschließungsantrag der Linken federführend. Ein Gesetzesbeschluss steht aus.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/41", stPrintRoot + "d0041gge.pdf"],
+      ["Landtag Sachsen-Anhalt · Entschließungsantrag der Linken, Drucksache 9/55", stPrintRoot + "d0055gea.pdf"],
+      ["Landtag Sachsen-Anhalt · Überweisung, TOP 4 a", stNovemberPlenary + "#section-inner-tops04-4758"]
+    ]
+  },
+  {
+    id: "landtag-9-43",
+    title: "Informationssicherheit der Landesverwaltung gesetzlich regeln",
+    topics: ["municipal", "interior"],
+    origins: ["government"],
+    actors: ["Landesregierung unter Sven Schulze", "Ministerium für Infrastruktur und Digitales"],
+    actorLabel: "Vorgelegt von",
+    date: "2026-11-18",
+    stage: "Nach erster Beratung an die Ausschüsse überwiesen",
+    summary: "Der Regierungsentwurf sieht verbindliche Vorgaben für die Informationssicherheit des Landes vor. Er soll Zuständigkeiten und den Umgang mit Sicherheitsvorfällen regeln.",
+    result: "open",
+    resultNote: "Der Ausschuss für Infrastruktur und Digitales berät den Entwurf federführend, der Finanzausschuss wirkt mit. Ein Gesetzesbeschluss ist noch offen.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/43", stPrintRoot + "d0043lge.pdf"],
+      ["Landtag Sachsen-Anhalt · Überweisung, TOP 10", stNovemberPlenary + "#section-inner-tops07-4764"]
+    ]
+  },
+  {
+    id: "landtag-9-44",
+    title: "Kita-Geschwisterregelung bis Ende 2031 verlängern",
+    topics: ["education", "social", "finance"],
+    origins: ["beforeGovernment"],
+    actors: ["Fraktion Die Linke"],
+    date: "2026-12-04",
+    stage: "Ausschuss empfiehlt Ablehnung",
+    summary: "Die Linke will die Entlastung von Familien mit mehreren Kindern bis Ende 2031 sichern und die Zahlungen an Kommunen an steigende Personalkosten anpassen.",
+    result: "open",
+    resultNote: "Der Sozialausschuss empfiehlt, den Entwurf und den zugehörigen Entschließungsantrag abzulehnen. Die zweite Beratung ist für den 15. Dezember vorgesehen.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/44", stPrintRoot + "d0044dge.pdf"],
+      ["Landtag Sachsen-Anhalt · Entschließungsantrag, Drucksache 9/46", stPrintRoot + "d0046dea.pdf"],
+      ["Landtag Sachsen-Anhalt · Beschlussempfehlung, Drucksache 9/152", stPrintRoot + "d0152vbe.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 3 a", stDecemberAgenda + "#section-inner-tops03-4782"]
+    ]
+  },
+  {
+    id: "landtag-9-58",
+    title: "Strom-, Gas- und Wärmesperren für Privathaushalte verhindern",
+    topics: ["social", "environment"],
+    origins: ["beforeGovernment"],
+    actors: ["Fraktion Die Linke"],
+    date: "2026-11-18",
+    stage: "Landtag hat den Antrag abgelehnt",
+    summary: "Die Linke wollte ein Verbot von Versorgungssperren bei Zahlungsrückständen über den Bundesrat anstoßen und einen Härtefallfonds des Landes einrichten.",
+    result: "unsuccessful",
+    resultNote: "Der Landtag lehnte sowohl den Antrag als auch den Änderungsantrag der Grünen ab.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/58", stPrintRoot + "d0058dan.pdf"],
+      ["Landtag Sachsen-Anhalt · Ergebnis, TOP 6", stNovemberPlenary + "#section-inner-tops06-4760"]
+    ]
+  },
+  {
+    id: "landtag-9-59",
+    title: "Freiwilligendienste verbessern und Schülerproteste gegen Wehrpflicht ermöglichen",
+    topics: ["education", "social"],
+    origins: ["beforeGovernment"],
+    actors: ["BSW-Fraktion"],
+    date: "2026-12-11",
+    stage: "Beratung für den 16. Dezember vorgesehen",
+    summary: "Das BSW beantragt unter anderem bessere Bedingungen in Freiwilligendiensten. Schülerinnen und Schüler sollen ohne schulische Sanktionen gegen die Wehrpflicht demonstrieren können.",
+    result: "open",
+    resultNote: "Über diesen Antrag ist noch nicht entschieden. Ein ähnlicher Antrag der Linken (9/87) wurde bereits im November abgelehnt.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/59", stPrintRoot + "d0059ban.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 18", stDecemberAgenda + "#section-inner-tops17-4797"]
+    ]
+  },
+  {
+    id: "landtag-9-60",
+    title: "Die geplante Rüstungsansiedlung in Sangerhausen verhindern",
+    topics: ["economy", "interior"],
+    origins: ["beforeGovernment"],
+    actors: ["BSW-Fraktion"],
+    date: "2026-11-12",
+    stage: "Unternehmen sagt Ansiedlung ab, Landtagsberatung nicht weiterverfolgt",
+    summary: "Die BSW-Fraktion wollte die geplante Ansiedlung verhindern. Ihr Antrag forderte von der Landesregierung unter anderem, die Öffentlichkeit über das Projekt zu informieren und freiwillige Landesförderung für neue Rüstungsansiedlungen bis zu einer dokumentierten Prüfung auszusetzen.",
+    result: "partial",
+    resultNote: "Elbit Systems sagte die Ansiedlung ab. Das BSW kündigte daraufhin an, den Antrag nicht auf die Tagesordnung setzen zu lassen. Ein Landtagsbeschluss zu den weiteren Forderungen und ein ursächlicher Beitrag des Antrags zur Absage sind nicht belegt.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/60", stPrintRoot + "d0060ban.pdf"],
+      ["MDR · Absage des Unternehmens und Reaktion des BSW", "https://www.tagesschau.de/inland/regional/sachsenanhalt/ruestung-ansiedlung-investition-absage,sangerhausen-absage-elbit-100.html"]
+    ]
+  },
+  {
+    id: "landtag-9-63",
+    title: "Kita-Geschwisterbonus bis Ende 2028 gesetzlich verlängern",
+    topics: ["education", "social", "finance"],
+    origins: ["beforeGovernment"],
+    actors: ["AfD-Fraktion", "BSW-Fraktion"],
+    date: "2026-12-04",
+    stage: "Ausschuss empfiehlt Annahme",
+    summary: "AfD und BSW wollen die befristete Entlastung von Familien mit mehreren Kindern bis Ende 2028 im Kinderförderungsgesetz fortschreiben. Der Entwurf regelt den Übergang, während der gesonderte Antrag 9/62 auch die Beitragsfreiheit ab 2029 zum Ziel hat.",
+    result: "open",
+    resultNote: "Der Sozialausschuss empfiehlt die Annahme. Der Landtag soll am 15. Dezember in zweiter Beratung entscheiden.",
+    relatedItem: "ST26-01-013",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/63", stPrintRoot + "d0063rge.pdf"],
+      ["Landtag Sachsen-Anhalt · Beschlussempfehlung, Drucksache 9/155", stPrintRoot + "d0155vbe.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 3 d", stDecemberAgenda + "#section-inner-tops03-4782"]
+    ]
+  },
+  {
+    id: "landtag-9-71",
+    title: "Kita-Geschwisterbonus und Qualitätsmittel bis Ende 2029 sichern",
+    topics: ["education", "social", "finance"],
+    origins: ["beforeGovernment"],
+    actors: ["Fraktion Bündnis 90/Die Grünen"],
+    date: "2026-12-04",
+    stage: "Ausschuss empfiehlt Ablehnung",
+    summary: "Die Grünen wollen die Beitragsentlastung bis Ende 2029 verlängern und die Unterstützung der Kommunen, die Fachberatung und zusätzliches Personal in Kitas mit besonderem Förderbedarf weiter sichern.",
+    result: "open",
+    resultNote: "Der Sozialausschuss empfiehlt die Ablehnung. Die zweite Beratung ist für den 15. Dezember vorgesehen.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/71", stPrintRoot + "d0071gge.pdf"],
+      ["Landtag Sachsen-Anhalt · Beschlussempfehlung, Drucksache 9/153", stPrintRoot + "d0153vbe.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 3 b", stDecemberAgenda + "#section-inner-tops03-4782"]
+    ]
+  },
+  {
+    id: "landtag-9-76",
+    title: "Schifffahrt auf Elbe und Saale bei Niedrigwasser sichern",
+    topics: ["environment", "economy"],
+    origins: ["beforeGovernment"],
+    actors: ["CDU-Fraktion"],
+    date: "2026-11-18",
+    stage: "An die Ausschüsse überwiesen",
+    summary: "Die CDU will, dass Sachsen-Anhalt bei Bund und Anrainerländern auf einen verbindlichen Maßnahmen- und Finanzierungsplan für die Bundeswasserstraßen Elbe und Saale drängt.",
+    result: "open",
+    resultNote: "Der Infrastruktur- und der Umweltausschuss beraten den Antrag. Ein Beschluss des Landtags steht aus.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/76", stPrintRoot + "d0076can.pdf"],
+      ["Landtag Sachsen-Anhalt · Überweisung, TOP 3", stNovemberPlenary + "#section-inner-tops03-4757"]
+    ]
+  },
+  {
+    id: "landtag-9-84",
+    title: "Die neue Pflegefachassistenzausbildung im Land umsetzen",
+    topics: ["health", "education"],
+    origins: ["government"],
+    actors: ["Landesregierung unter Sven Schulze", "Bildungsministerium"],
+    actorLabel: "Vorgelegt von",
+    date: "2026-11-18",
+    stage: "Nach erster Beratung an die Ausschüsse überwiesen",
+    summary: "Der Gesetzentwurf passt das Landesrecht an die bundesrechtlich geregelte Pflegefachassistenzausbildung an und legt Zuständigkeiten in Sachsen-Anhalt fest.",
+    result: "open",
+    resultNote: "Sozial- und Bildungsausschuss beraten den Entwurf. Ein Gesetzesbeschluss steht aus.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/84", stPrintRoot + "d0084lge.pdf"],
+      ["Landtag Sachsen-Anhalt · Überweisung, TOP 12", stNovemberPlenary + "#section-inner-tops09-4766"]
+    ]
+  },
+  {
+    id: "landtag-9-87",
+    title: "Ein Bundesratsvorhaben für bessere Freiwilligendienste anstoßen",
+    topics: ["education", "social"],
+    origins: ["beforeGovernment"],
+    actors: ["Fraktion Die Linke"],
+    date: "2026-11-19",
+    stage: "Landtag hat den Antrag abgelehnt",
+    summary: "Die Linke wollte eine Bundesratsinitiative für bessere Freiwilligendienste und mehr Raum für Schülerproteste und Beratung zur Wehrdienstverweigerung.",
+    result: "unsuccessful",
+    resultNote: "Der Landtag lehnte den Antrag und den Änderungsantrag der SPD ab. Der ähnliche BSW-Antrag 9/59 ist ein eigener Vorgang.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/87", stPrintRoot + "d0087dan.pdf"],
+      ["Landtag Sachsen-Anhalt · Abstimmung, TOP 9 b", stNovemberPlenary + "#section-inner-tops13-4763"]
+    ]
+  },
+  {
+    id: "landtag-9-88",
+    title: "Klima- und Artenschutz gemeinsam stärken",
+    topics: ["environment", "agriculture"],
+    origins: ["beforeGovernment"],
+    actors: ["SPD-Fraktion"],
+    date: "2026-11-19",
+    stage: "Landtag hat den Antrag abgelehnt",
+    summary: "Die SPD schlug Maßnahmen für erneuerbare Energien, Hochwasser- und Dürreschutz sowie für Wälder und Moore vor. Sie wollte außerdem regelmäßig prüfen lassen, welche Ziele das Land erreicht.",
+    result: "unsuccessful",
+    resultNote: "Der Landtag lehnte das Maßnahmenpaket ab.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/88", stPrintRoot + "d0088san.pdf"],
+      ["Landtag Sachsen-Anhalt · Abstimmung, TOP 7 b", stNovemberPlenary + "#section-inner-tops11-4761"]
+    ]
+  },
+  {
+    id: "landtag-9-89",
+    title: "Ein eigenes Landesprogramm für Schulsozialarbeit auflegen",
+    topics: ["education", "social"],
+    origins: ["beforeGovernment"],
+    actors: ["SPD-Fraktion"],
+    date: "2026-11-18",
+    stage: "An die Ausschüsse überwiesen",
+    summary: "Die SPD beantragt ein Landesprogramm für dauerhaft verlässliche Schulsozialarbeit. Es soll die bestehenden Angebote absichern und an den Bedarf der Schulen anpassen.",
+    result: "open",
+    resultNote: "Der Bildungsausschuss berät den Antrag federführend. Über das Programm und seine Finanzierung ist noch nicht entschieden.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/89", stPrintRoot + "d0089san.pdf"],
+      ["Landtag Sachsen-Anhalt · Überweisung, TOP 4 b", stNovemberPlenary + "#section-inner-tops04-4758"]
+    ]
+  },
+  {
+    id: "landtag-9-91",
+    title: "Kita-Entlastung bis Ende 2027 und Qualitätsförderung sichern",
+    topics: ["education", "social", "finance"],
+    origins: ["beforeGovernment"],
+    actors: ["SPD-Fraktion"],
+    date: "2026-12-04",
+    stage: "Ausschuss empfiehlt Ablehnung",
+    summary: "Die SPD will die Beitragsentlastung für Familien mit mehreren Kindern um ein Jahr verlängern. Ihr Entwurf sieht außerdem Unterstützung für Kommunen, pädagogische Beratung und Personal für Kitas mit besonderem Bedarf vor.",
+    result: "open",
+    resultNote: "Der Sozialausschuss empfiehlt, den Entwurf und den zugehörigen Entschließungsantrag abzulehnen. Die zweite Beratung ist für den 15. Dezember vorgesehen.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/91", stPrintRoot + "d0091sge.pdf"],
+      ["Landtag Sachsen-Anhalt · Früherer SPD-Entwurf zum selben Anliegen, Drucksache 9/47", stPrintRoot + "d0047sge.pdf"],
+      ["Landtag Sachsen-Anhalt · Entschließungsantrag, Drucksache 9/109", stPrintRoot + "d0109sea.pdf"],
+      ["Landtag Sachsen-Anhalt · Beschlussempfehlung, Drucksache 9/154", stPrintRoot + "d0154vbe.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 3 c", stDecemberAgenda + "#section-inner-tops03-4782"]
+    ]
+  },
+  {
+    id: "landtag-9-127",
+    title: "Über den Digitalen Medien-Staatsvertrag im Landtag entscheiden",
+    topics: ["culture", "parliament"],
+    origins: ["beforeGovernment"],
+    actors: ["Fraktion Die Linke"],
+    date: "2026-12-11",
+    stage: "Entscheidung des Plenums für den 16. Dezember vorgesehen",
+    summary: "Der zuständige Ausschuss hat sich gegen den Entwurf des Digitalen Medien-Staatsvertrags ausgesprochen. Die Linke verlangt, dass das Plenum darüber entscheidet.",
+    result: "open",
+    resultNote: "Das Entscheidungsverlangen steht auf der Tagesordnung. Die Stellungnahme des Ausschusses nimmt die Entscheidung des Plenums nicht vorweg.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Entscheidungsverlangen, Drucksache 9/127", stPrintRoot + "d0127dev.pdf"],
+      ["Landtag Sachsen-Anhalt · Stellungnahme, Drucksache 9/98", stPrintRoot + "d0098vun.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 16", stDecemberAgenda + "#section-inner-tops15-4795"]
+    ]
+  },
+  {
+    id: "landtag-9-139",
+    title: "Gebäudevermessung für Eigentümer vereinfachen",
+    topics: ["housing", "municipal"],
+    origins: ["government"],
+    actors: ["Landesregierung unter Sven Schulze"],
+    actorLabel: "Vorgelegt von",
+    date: "2026-12-11",
+    stage: "Erste Beratung für den 15. Dezember vorgesehen",
+    summary: "Die frühere Landesregierung will die kostenpflichtige Vermessungspflicht für Eigentümer aufheben. Das Land soll Gebäudeänderungen für das Kataster von Amts wegen erfassen, vor allem mit hochaufgelösten Luftbildern.",
+    result: "open",
+    resultNote: "Der Gesetzentwurf steht zur ersten Beratung an. Über die Abschaffung der Vermessungspflicht ist noch nicht entschieden.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/139", stPrintRoot + "d0139lge.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 12", stDecemberAgenda + "#section-inner-tops08-4791"]
+    ]
+  },
+  {
+    id: "landtag-9-140",
+    title: "Das Gesetz zum Normenkontrollrat aufheben",
+    topics: ["municipal", "finance"],
+    origins: ["beforeGovernment"],
+    actors: ["CDU-Fraktion"],
+    date: "2026-12-11",
+    stage: "Erste Beratung für den 15. Dezember vorgesehen",
+    summary: "Die CDU will das Gesetz über den Normenkontrollrat aufheben, bevor sich das Gremium konstituiert. Sie begründet dies unter anderem mit den erwarteten Haushaltsbelastungen.",
+    result: "open",
+    resultNote: "Der Gesetzentwurf steht zur ersten Beratung an. Das Gesetz ist damit noch nicht aufgehoben.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/140", stPrintRoot + "d0140cge.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 13", stDecemberAgenda + "#section-inner-tops09-4792"]
+    ]
+  },
+  {
+    id: "landtag-9-159",
+    title: "Eine Reformkommission für den öffentlich-rechtlichen Rundfunk einsetzen",
+    topics: ["culture"],
+    origins: ["beforeGovernment"],
+    actors: ["Fraktion Bündnis 90/Die Grünen"],
+    date: "2026-12-11",
+    stage: "Beratung für den 16. Dezember vorgesehen",
+    summary: "Die Grünen wollen eine Kommission mit Beteiligung aller Landtagsfraktionen. Sie soll Vorschläge zur journalistischen Qualität, zum Einsatz der Beitragsmittel und zu effizienteren Strukturen machen.",
+    result: "open",
+    resultNote: "Über die Einsetzung der Kommission ist noch nicht entschieden.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/159", stPrintRoot + "d0159gan.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 11 b", stDecemberAgenda + "#section-inner-tops14-4790"]
+    ]
+  },
+  {
+    id: "landtag-9-160",
+    title: "Kunstfreiheit und unabhängige Kulturförderung schützen",
+    topics: ["culture", "parliament"],
+    origins: ["beforeGovernment"],
+    actors: ["Fraktion Bündnis 90/Die Grünen"],
+    date: "2026-12-11",
+    stage: "Beratung für den 16. Dezember vorgesehen",
+    summary: "Die Grünen wollen Kulturförderung fachlich und transparent vergeben und vor parteipolitischer Einflussnahme schützen. Staatlich vorgegebene Bekenntniserklärungen sollen keine Fördervoraussetzung sein.",
+    result: "open",
+    resultNote: "Der Antrag steht zur Beratung an. Ein Landtagsbeschluss liegt noch nicht vor.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/160", stPrintRoot + "d0160gan.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 9", stDecemberAgenda + "#section-inner-tops12-4788"]
+    ]
+  },
+  {
+    id: "landtag-9-161",
+    title: "Die Altersvorsorge für Landtagsabgeordnete neu regeln",
+    topics: ["parliament", "finance"],
+    origins: ["beforeGovernment"],
+    actors: ["Fraktion Bündnis 90/Die Grünen"],
+    date: "2026-12-11",
+    stage: "Erste Beratung für den 15. Dezember vorgesehen",
+    summary: "Die Grünen wollen ab 2028 monatliche Vorsorgebeiträge für die Abgeordneten. Die Beiträge sollen eine freiwillige gesetzliche Rentenversicherung oder eine andere eigene Altersvorsorge finanzieren.",
+    result: "open",
+    resultNote: "Der Gesetzentwurf steht zur ersten Beratung an. Eine neue Regelung ist noch nicht beschlossen.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/161", stPrintRoot + "d0161gge.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 15", stDecemberAgenda + "#section-inner-tops011-4794"]
+    ]
+  },
+  {
+    id: "landtag-9-182",
+    title: "Wegfall der Bundesförderung für das Festspiel in Bad Lauchstädt ausgleichen",
+    topics: ["culture", "finance"],
+    origins: ["governing"],
+    actors: ["AfD-Fraktion"],
+    date: "2026-12-11",
+    stage: "Beratung für den 16. Dezember vorgesehen",
+    summary: "Die AfD-Fraktion beantragt, ab 2027 ausfallende Bundesmittel von jährlich 150.000 Euro für das Festspiel der deutschen Sprache vollständig aus dem Landeshaushalt auszugleichen.",
+    result: "open",
+    resultNote: "Der konkrete Landesfinanzierungsantrag steht zur Beratung an. Eine Bewilligung ist noch nicht belegt.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/182", stPrintRoot + "d0182aan.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 19", stDecemberAgenda + "#section-inner-tops18-4798"]
+    ]
+  },
+  {
+    id: "landtag-9-185",
+    title: "Im Bundesrat eine solidarische Pflegevollversicherung anstoßen",
+    topics: ["health", "social"],
+    origins: ["opposition"],
+    actors: ["Fraktion Die Linke"],
+    date: "2026-12-11",
+    stage: "Beratung für den 16. Dezember vorgesehen",
+    summary: "Die Linke will, dass das Land dem geplanten Bundesgesetz zur Neuordnung der Pflege nicht zustimmt und im Bundesrat eine Pflegevollversicherung anstößt, in die alle Einkommensgruppen einzahlen.",
+    result: "open",
+    resultNote: "Der Landtag hat über den Antrag noch nicht entschieden. Das geforderte Handeln im Bundesrat steht aus.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/185", stPrintRoot + "d0185dan.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 10", stDecemberAgenda + "#section-inner-tops13-4789"]
+    ]
+  },
+  {
+    id: "landtag-9-188",
+    title: "Kinder psychisch erkrankter Eltern gezielt unterstützen",
+    topics: ["health", "social"],
+    origins: ["opposition"],
+    actors: ["SPD-Fraktion"],
+    date: "2026-12-11",
+    stage: "Beratung für den 16. Dezember vorgesehen",
+    summary: "Die SPD will zunächst klären lassen, welche Hilfen es im Land gibt und wie sie finanziert werden. Anschließend sollen leicht zugängliche Angebote für betroffene Kinder eingerichtet und im Haushalt abgesichert werden.",
+    result: "open",
+    resultNote: "Der Antrag steht zur Beratung an. Ein Landtagsbeschluss, neue Hilfsangebote und ihre Finanzierung stehen aus.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/188", stPrintRoot + "d0188san.pdf"],
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 20", stDecemberAgenda + "#section-inner-tops19-4799"]
+    ]
+  },
+  {
+    id: "lvg-27-26-wahlverfahren",
+    title: "Nein-Stimmen bei mehreren Kandidaten für das Ministerpräsidentenamt ermöglichen",
+    topics: ["parliament"],
+    origins: ["beforeGovernment"],
+    actors: ["Acht Abgeordnete des Landtags"],
+    actorLabel: "Antrag gestellt von",
+    date: "2026-12-07",
+    stage: "Landesverfassungsgericht hat eine einstweilige Anordnung erlassen",
+    summary: "Acht Abgeordnete wandten sich gegen Stimmzettel zur Ministerpräsidentenwahl, auf denen bei mehreren Kandidaten keine ausdrückliche Nein-Stimme vorgesehen war.",
+    result: "partial",
+    resultNote: "Das Gericht entschied vorläufig, dass ein dritter Wahlgang mit mehreren Wahlvorschlägen nur mit einer Nein-Option vor der Hauptsacheentscheidung stattfinden durfte. Die ersten beiden Wahlgänge blieben unberührt. Die Entscheidung in der Hauptsache steht aus.",
+    sources: [
+      ["Landesverfassungsgericht · Eingang des Organstreitantrags", "https://mj.sachsen-anhalt.de/landesverfassungsgericht/2026/12/04/eingang-eines-antrags-im-organstreitverfahren-und-auf-erlass-einer-einstweiligen-anordnung-701316"],
+      ["Landesverfassungsgericht · Einstweilige Anordnung vom 6. Dezember", "https://mj.sachsen-anhalt.de/landesverfassungsgericht/2026/12/07/erlass-einer-einstweiligen-anordnung-im-organstreitverfahren-um-die-wahl-eines-ministerpraesidenten-701685"]
+    ]
+  },
+  {
+    id: "landesregierung-haushaltssperre-2026",
+    title: "Ausgaben des Landes kurzfristig begrenzen",
+    topics: ["finance", "municipal"],
+    origins: ["government"],
+    actors: ["Peter Kurth, Minister für Finanzen und Wirtschaft"],
+    actorLabel: "Erlassen von",
+    date: "2026-12-12",
+    stage: "Erlass in Kraft, Ausnahmen für Einstellungen bekanntgegeben",
+    summary: "Das Finanzministerium hat die Haushaltsführung am 10. Dezember weiter eingeschränkt. Grundsätzlich sind nur rechtlich zwingende Ausgaben zulässig. Der Minister kann in begründeten Fällen Ausnahmen zulassen.",
+    result: "successful",
+    resultNote: "Die zusätzlichen Ausgaberegeln gelten. Die Landesregierung hat Ausnahmen für bestimmte Lehrkräfteeinstellungen bekanntgegeben. Die Höhe der tatsächlichen Einsparungen ist noch offen.",
+    sources: [
+      ["Finanzministerium Sachsen-Anhalt · Erlass zur Haushaltsführung vom 10. Dezember", "https://mf.sachsen-anhalt.de/news/article/landeshaushalt-weitere-einschraenkungen-in-der-haushaltsfuehrung"],
+      ["MDR · Bericht zur Pressekonferenz und zu den Ausnahmen", "https://www.mdr.de/nachrichten/sachsen-anhalt/politik/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"]
+    ]
+  },
+  {
+    id: "kulturrat-kulturfoerdergesetz-2026",
+    title: "Die gesetzlichen Grundsätze der Kulturförderung einhalten",
+    topics: ["culture"],
+    origins: ["associations"],
+    actors: ["Deutscher Kulturrat"],
+    actorLabel: "Angestoßen von",
+    date: "2026-12-08",
+    stage: "Öffentliche Forderung an die Landesregierung",
+    summary: "Der Deutsche Kulturrat fordert die neue Landesregierung auf, bei der Vergabe von Fördermitteln die im Kulturfördergesetz festgelegten Grundsätze zu beachten. Dazu zählen künstlerische Freiheit, Vielfalt und Gleichbehandlung.",
+    result: "open",
+    resultNote: "Die Forderung ist veröffentlicht. Eine förmliche Befassung mit dem Appell oder eine konkrete Reaktion der Landesregierung ist bisher nicht belegt.",
+    sources: [
+      ["Deutscher Kulturrat · Forderung vom 8. Dezember", "https://www.kulturrat.de/presse/pressemitteilung/sachsen-anhalt-kultur-in-gefahr/"]
     ]
   }
 ];
