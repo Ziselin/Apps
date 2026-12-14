@@ -300,6 +300,15 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
 .press-list li { padding-block: .7rem; border-top: 1px solid var(--line); }
 .press-list li p { margin: 0; }
 .press-list li a { display: inline-block; margin-block: .15rem; font-weight: 650; }
+.detail-comments { border-top: 1px solid var(--line); margin-top: 1.5rem; padding-top: .8rem; }
+.detail-comments summary { cursor: pointer; color: var(--accent); font-weight: 700; }
+.comment-list { list-style: none; padding: 0; }
+.comment-list li { border-bottom: 1px solid var(--line); padding-block: .55rem; }
+.comment-text { white-space: pre-wrap; margin-block: .25rem; }
+.comment-form { display: grid; gap: .65rem; margin-top: 1rem; }
+.comment-form textarea { width: 100%; padding: .55rem .65rem; font: inherit; color: inherit; background: var(--sheet); border: 1px solid #8e9b9b; border-radius: .2rem; resize: vertical; }
+.comment-form button { justify-self: start; }
+.comment-form .meta { margin: 0; }
 .detail-status {
   grid-column: 2;
   grid-row: 3;

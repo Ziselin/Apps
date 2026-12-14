@@ -1,0 +1,17 @@
+name = "regierungsmonitor-kommentare"
+main = "worker.mjs"
+compatibility_date = "2026-12-14"
+workers_dev = true
+preview_urls = false
+
+[build]
+command = "node register.mjs"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "regierungsmonitor-kommentare"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["17 3 * * *"]
