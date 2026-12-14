@@ -169,7 +169,7 @@ function renderDetail(id) {
   panel.replaceChildren();
   const item = byId.get(pilotAliases[id] ?? id);
   const backLabels = {"#entwicklungen": "← Zurück zur Zeitachse", "#umsetzungsstand": "← Zurück zum Statusraster",
-    "#initiativen": "← Zurück zu den Initiativen"};
+    "#initiativen": "← Zurück zu den Initiativen", "#pressestimmen": "← Zurück zu den Pressestimmen"};
   const back = link(backLabels[returnView?.hash] ?? "← Zurück zum Register", returnView?.hash ?? "#vorhaben");
   back.className = "detail-back";
   panel.append(back);
@@ -663,7 +663,15 @@ function timelineDevelopments(events) {
   }));
 }
 
-function renderTimelineEntries(container, entries) {
+function renderTimelineContent(content, entry, item) {
+  const description = entry.event ? renderEvent(entry.event, false)
+    : element("p", item ? item.explanation ?? item.promise : entry.description);
+  content.append(description);
+  if (item) content.append(link("Zum Vorhaben", "#vorhaben/" + item.id));
+  if (entry.source) content.append(link(...entry.source));
+}
+
+function renderTimelineEntries(container, entries, renderContent = renderTimelineContent) {
   const years = new Map();
   for (const entry of entries) {
     if (!years.has(entry.year)) years.set(entry.year, []);
@@ -693,11 +701,7 @@ function renderTimelineEntries(container, entries) {
       details.append(summary);
       details.addEventListener("toggle", () => {
         const content = element("div", "", "timeline-entry-content");
-        const description = entry.event ? renderEvent(entry.event, false)
-          : element("p", item ? item.explanation ?? item.promise : entry.description);
-        content.append(description);
-        if (item) content.append(link("Zum Vorhaben", "#vorhaben/" + item.id));
-        if (entry.source) content.append(link(...entry.source));
+        renderContent(content, entry, item);
         details.append(content);
       }, {once: true});
       row.append(details);
@@ -741,6 +745,56 @@ function initTimeline() {
   });
   years.addEventListener("change", update);
   setMode(mode);
+}
+
+function pressArticleKey(url) {
+  const key = new URL(url);
+  key.hash = "";
+  for (const name of [...key.searchParams.keys()]) {
+    if (/^(utm_.+|fbclid|gclid)$/i.test(name)) key.searchParams.delete(name);
+  }
+  key.searchParams.sort();
+  return key.href;
+}
+
+function renderPressTimelineContent(content, entry) {
+  content.append(link("Beitrag bei " + entry.publisher + " lesen", entry.url));
+  const goals = element("ul", "", "press-timeline-goals");
+  for (const [id, context] of entry.goals) {
+    const row = element("li");
+    row.append(link(byId.get(id).title, "#vorhaben/" + id), element("p", context));
+    goals.append(row);
+  }
+  content.append(goals);
+}
+
+function initPressTimeline() {
+  const articles = new Map();
+  for (const [id, entries] of Object.entries(pressCoverage)) {
+    if (!byId.has(id)) continue;
+    for (const entry of entries) {
+      const key = pressArticleKey(entry.url);
+      if (!articles.has(key)) {
+        articles.set(key, {...entry, year: entry.date.slice(0, 4), label: formatDate(entry.date),
+          status: entry.publisher + " · " + pressTypes[entry.type], goals: new Map()});
+      }
+      const goals = articles.get(key).goals;
+      if (!goals.has(id)) goals.set(id, entry.context);
+    }
+  }
+  const entries = [...articles.values()].sort((a, b) => byDate(a, b) || a.title.localeCompare(b.title, "de"));
+  const years = $("press-timeline-year");
+  const choices = new Set(entries.map(entry => entry.year));
+  for (const year of choices) option(years, year, year);
+  $("press-timeline-controls").hidden = choices.size < 2;
+  function update() {
+    const rows = entries.filter(entry => !years.value || entry.year === years.value);
+    renderTimelineEntries($("press-timeline-feed"), rows, renderPressTimelineContent);
+    const label = rows.length === 1 ? "Beitrag" : "Beiträge";
+    $("press-timeline-count").textContent = formatNumber.format(rows.length) + " " + label + " · Neueste zuerst";
+  }
+  years.addEventListener("change", update);
+  update();
 }
 
 function updateTermCountdown() {
@@ -995,12 +1049,11 @@ $("search-all").addEventListener("click", () => {
   $("list-title").focus();
 });
 document.addEventListener("click", event => {
-  const trigger = event.target.closest("#cards .card, .progress-cell, #progress-touch a[href^='#vorhaben/'], #entwicklungen a[href^='#vorhaben/'], #initiativen a[href^='#vorhaben/']");
+  const trigger = event.target.closest("#cards .card, .progress-cell, :is(#progress-touch, #entwicklungen, #initiativen, #pressestimmen) a[href^='#vorhaben/']");
   if (!trigger || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   returnView = {
     itemId: trigger.hash.slice("#vorhaben/".length),
-    hash: trigger.closest("#cards") ? "#vorhaben" : trigger.closest("#umsetzungsstand") ? "#umsetzungsstand"
-      : trigger.closest("#initiativen") ? "#initiativen" : "#entwicklungen",
+    hash: trigger.closest("#cards") ? "#vorhaben" : "#" + trigger.closest("main > section").id,
     sourceHash: location.hash,
     scroll: window.scrollY,
     trigger
@@ -1139,6 +1192,7 @@ restoreFilters();
 renderProgress();
 renderChapterComparison();
 initTimeline();
+if ($("press-timeline-feed") && typeof pressCoverage !== "undefined") initPressTimeline();
 const openInitiative = $("initiativen") ? initInitiatives() : undefined;
 route();
 $("term-date").dateTime = project.target;

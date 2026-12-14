@@ -465,7 +465,7 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
 .timeline-modes button[aria-pressed="false"]:hover { background: #e4eee7; }
 .timeline-controls label { display: flex; align-items: center; gap: .5rem; }
 .timeline-controls select { width: auto; }
-#timeline-count { margin: .55rem 0; }
+:is(#timeline-count, #press-timeline-count) { margin: .55rem 0; }
 .timeline-feed {
   max-height: min(29rem, 62vh);
   overflow: auto;
@@ -518,6 +518,9 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
 .timeline-entry-content { padding: .15rem 1rem .75rem; }
 .timeline-entry-content > p { margin: .4rem 0 .65rem; }
 .timeline-entry-content > a { color: var(--accent); font-weight: 650; }
+.press-timeline-goals { margin: .75rem 0 0; padding-inline-start: 1.15rem; }
+.press-timeline-goals li + li { margin-top: .55rem; }
+.press-timeline-goals p { margin: .1rem 0 0; }
 .timeline-date { display: block; font-size: .82rem; font-weight: 750; color: var(--rust); }
 .initiative-origins { margin-block: 1rem .85rem; }
 .initiative-origins h3 { margin-bottom: .4rem; font-size: .95rem; }
@@ -727,7 +730,7 @@ footer a:last-child { margin-inline-start: auto; }
   :is(.hero-intro, .hub-intro > p, .section-note, .preview-documents article > p,
       .card > p:not(.meta), .detail-content > p:not(.meta), .detail-status > p:not(.meta),
       .measurement > p:not(.meta, .measure-level), .register-text > p, .glossary > dd,
-      .event > p:not(.meta), .press-list li > p:not(.meta), .timeline-entry-content > p,
+      .event > p:not(.meta), .press-list li > p:not(.meta), .timeline-entry-content > p, .press-timeline-goals p,
       .initiative-content > p, .imprint section > p:not(.meta)) {
     text-align: justify;
     text-align-last: start;
