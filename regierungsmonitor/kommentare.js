@@ -1,7 +1,7 @@
 "use strict";
 
-function renderMvComments(item) {
-  const service = document.querySelector('meta[name="mv-comments-api"]')?.content;
+function renderComments(item) {
+  const service = document.querySelector('meta[name="comments-api"]')?.content;
   if (!URL.canParse(service) || new URL(service).protocol !== "https:") return;
   const endpoint = new URL(service);
   endpoint.searchParams.set("goal", item.id);

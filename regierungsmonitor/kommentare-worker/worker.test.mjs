@@ -7,11 +7,14 @@ import worker from "./worker.mjs";
 const origin = "https://ziselin.com";
 const service = "https://comments.example.workers.dev";
 const goal = "MV26-03-073";
+const stGoal = "ST26-01-013";
 
-function setup(t) {
+function setup(t, beforeMigration) {
   const sqlite = new DatabaseSync(":memory:");
   t.after(() => sqlite.close());
   sqlite.exec(readFileSync(new URL("./migrations/0001_kommentare.sql", import.meta.url), "utf8"));
+  beforeMigration?.(sqlite);
+  sqlite.exec(readFileSync(new URL("./migrations/0002_bundeslaender.sql", import.meta.url), "utf8"));
   const DB = {
     prepare(sql) {
       const statement = sqlite.prepare(sql);
@@ -33,13 +36,14 @@ function setup(t) {
     headers: {Origin: origin, "Content-Type": "application/json", "CF-Connecting-IP": "192.0.2.1"},
     body: JSON.stringify({goal, body, ...extra})
   });
-  const moderate = (action, status = "pending", trusted = true) => request("/admin?status=" + status, {
+  const moderate = (action, status = "pending", trusted = true, country = "", id = 1) =>
+    request("/admin?status=" + status + (country ? "&land=" + country : ""), {
     method: "POST",
     headers: {Origin: trusted ? service : origin},
-    body: new URLSearchParams({action, id: "1"})
+    body: new URLSearchParams({action, id: String(id)})
   }, {access});
-  const published = async () => {
-    const response = await request("/api/comments?goal=" + goal);
+  const published = async (item = goal) => {
+    const response = await request("/api/comments?goal=" + item);
     assert.equal(response.status, 200);
     return (await response.json()).entries;
   };
@@ -71,10 +75,10 @@ test("Einreichungen sind bis zur Freigabe privat und lassen sich wieder ausblend
   assert.deepEqual(await published(), []);
 });
 
-test("Akzeptiert nur gültige MV-Vorhaben und begrenzt Einreichungen", async t => {
+test("Akzeptiert nur gültige Vorhaben und begrenzt Einreichungen", async t => {
   const {request, submit, sqlite, env} = setup(t);
   assert.equal((await submit("Hinweis", {goal: "MV26-99-999"})).status, 400);
-  assert.equal((await submit("Hinweis", {goal: "ST26-01-013"})).status, 400);
+  assert.equal((await submit("Hinweis", {goal: "ST26-99-999"})).status, 400);
   assert.equal((await submit("Hinweis", {source: "javascript:alert(1)"})).status, 400);
   assert.equal((await submit("Hinweis", {source: {trim: 1}})).status, 400);
   assert.equal((await submit(" ")).status, 400);
@@ -88,6 +92,36 @@ test("Akzeptiert nur gültige MV-Vorhaben und begrenzt Einreichungen", async t =
   sqlite.exec("UPDATE comments SET created_at = '2020-01-01'");
   await worker.scheduled(null, env);
   assert.equal(sqlite.prepare("SELECT COUNT(*) AS n FROM comments WHERE rate_key IS NOT NULL").get().n, 0);
+});
+
+test("Bestehende MV-Kommentare bleiben erhalten; die Länderfilter trennen Anzeige und Freigabe", async t => {
+  const {request, submit, moderate, published, access} = setup(t, sqlite => {
+    sqlite.prepare("INSERT INTO comments (goal, body, created_at) VALUES (?, ?, ?)")
+      .run(goal, "Bereits in MV vorhanden", new Date().toISOString());
+  });
+  assert.equal((await submit("Neu in Sachsen-Anhalt", {goal: stGoal})).status, 201);
+  const admin = async (query = "") => {
+    const response = await request("/admin" + query, {}, {access});
+    assert.equal(response.status, 200);
+    return response.text();
+  };
+  const both = await admin();
+  assert.match(both, /Bereits in MV vorhanden/);
+  assert.match(both, /Neu in Sachsen-Anhalt/);
+  const mv = await admin("?land=mv");
+  assert.match(mv, /Bereits in MV vorhanden/);
+  assert.doesNotMatch(mv, /Neu in Sachsen-Anhalt/);
+  const st = await admin("?land=st");
+  assert.doesNotMatch(st, /Bereits in MV vorhanden/);
+  assert.match(st, /st26\/#vorhaben\/ST26-01-013/);
+  assert.match(st, /status=published&amp;land=st/);
+  assert.equal((await request("/admin?land=be", {}, {access})).status, 400);
+  assert.match((await moderate("publish", "pending", true, "mv", 2)).headers.get("Location"), /result=already-reviewed$/);
+  assert.deepEqual(await published(stGoal), []);
+  assert.match((await moderate("publish", "pending", true, "st", 2)).headers.get("Location"), /land=st&result=published$/);
+  assert.equal((await published(stGoal))[0].body, "Neu in Sachsen-Anhalt");
+  assert.deepEqual(await published(), []);
+  assert.match(await admin("?status=published&land=st"), /Neu in Sachsen-Anhalt/);
 });
 
 test("Passwortzugang verlangt die konfigurierte E-Mail und ein gültiges Passwort", async t => {

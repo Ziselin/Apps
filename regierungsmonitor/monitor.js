@@ -247,7 +247,7 @@ function renderDetail(id) {
   content.append(measurement, source, evidenceHeading, chronology);
   const press = renderPressCoverage(item.id);
   if (press) content.append(press);
-  const comments = typeof renderMvComments === "function" && renderMvComments(item);
+  const comments = typeof renderComments === "function" && renderComments(item);
   if (comments) content.append(comments);
   panel.append(intro);
   if (item.type !== "L") panel.append(renderDetailStatus(item, events.length > 0));
