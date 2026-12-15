@@ -7160,5 +7160,162 @@ const publishedReviews = {
       ["Bundestag · Aktuelle Mietrechtsnovelle", "https://dip.bundestag.de/vorgang/334559"],
       ["Land · Verzeichnis der Bundesratsanträge", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
     ]
+  }],
+  "MV26-08-029": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Förderaufruf des Landes für 2027 erleichtert finanzschwachen Gemeinden den Erwerb und die Sanierung bestimmter Altbauten. In Sternberg bestätigte das Landesförderinstitut nach Angaben der Sanierungsträgerin 2026 den Abschluss der langjährigen Altstadtsanierung. Im Schweriner Stadtteil Neu Zippendorf begann 2026 mit Landesförderung der Ersatzneubau auf einem bereits bebauten Standort.",
+    sourceTitle: "Land · Förderaufruf 2027, PDF-S. 4",
+    url: "https://land-mv.de/sites/default/files/2026-09/Programmaufruf%20St%C3%A4dtebauf%C3%B6rderung%202027.pdf#page=4",
+    evidence: "Der Förderaufruf des Landes für 2027 erleichtert finanzschwachen Gemeinden den Erwerb und die Sanierung bestimmter Altbauten. In Sternberg bestätigte das Landesförderinstitut nach Angaben der Sanierungsträgerin 2026 den Abschluss der langjährigen Altstadtsanierung. Im Schweriner Stadtteil Neu Zippendorf begann 2026 mit Landesförderung der Ersatzneubau auf einem bereits bebauten Standort. Offen sind landesweite Vergleichsdaten zu Fördermitteln, Wohnungen und Flächen, aus denen sich ein stärkeres Gewicht der Innenentwicklung gegenüber der Erschließung unbebauter Standorte ablesen lässt.",
+    status: "partial",
+    reason: "Der Förderaufruf des Landes für 2027 erleichtert finanzschwachen Gemeinden den Erwerb und die Sanierung bestimmter Altbauten. In Sternberg bestätigte das Landesförderinstitut nach Angaben der Sanierungsträgerin 2026 den Abschluss der langjährigen Altstadtsanierung. Im Schweriner Stadtteil Neu Zippendorf begann 2026 mit Landesförderung der Ersatzneubau auf einem bereits bebauten Standort.",
+    open: "Landesweite Vergleichsdaten zu Fördermitteln, Wohnungen und Flächen, aus denen sich ein stärkeres Gewicht der Innenentwicklung gegenüber der Erschließung unbebauter Standorte ablesen lässt.",
+    relatedSources: [
+      ["LGE · Abschluss der Altstadtsanierung Sternberg", "https://www.lge-mv.de/aktuelles/erfolgreiche-stadterneuerung-und-bezahlbares-wohnen-sternberg"],
+      ["NDR · Baustart in Neu Zippendorf", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/baustart-fuer-neue-wohnbloecke-im-schweriner-stadtteil-neu-zippendorf%2Cmvregioschwerin-5362.html"]
+    ]
+  }],
+  "MV26-08-030": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land erfasst Brachflächen und Altlasten und führt Förderinstrumente für deren Sanierung und Wiedernutzung. Das Umweltministerium nannte im Juli 2026 bereits 39 Photovoltaikanlagen auf stillgelegten Deponien oder Deponieabschnitten. Das belegt eine Form der Nachnutzung bereits beanspruchter Flächen.",
+    sourceTitle: "Land · Brachflächen und Nachnutzungspotenziale",
+    url: "https://www.regierung-mv.de/Landesregierung/lm/Umwelt/Boden/Sanierung-devastierter-Flaechen",
+    evidence: "Das Land erfasst Brachflächen und Altlasten und führt Förderinstrumente für deren Sanierung und Wiedernutzung. Das Umweltministerium nannte im Juli 2026 bereits 39 Photovoltaikanlagen auf stillgelegten Deponien oder Deponieabschnitten. Das belegt eine Form der Nachnutzung bereits beanspruchter Flächen. Offen sind eine Übersicht zu neu aktivierten Flächen und Leerständen nach Nutzungsart, ihre Größe und nachvollziehbare Einzelprüfungen der städtebaulichen, sozialen und ökologischen Eignung einschließlich Klimaanpassung.",
+    status: "partial",
+    reason: "Das Land erfasst Brachflächen und Altlasten und führt Förderinstrumente für deren Sanierung und Wiedernutzung. Das Umweltministerium nannte im Juli 2026 bereits 39 Photovoltaikanlagen auf stillgelegten Deponien oder Deponieabschnitten. Das belegt eine Form der Nachnutzung bereits beanspruchter Flächen.",
+    open: "Eine Übersicht zu neu aktivierten Flächen und Leerständen nach Nutzungsart, ihre Größe und nachvollziehbare Einzelprüfungen der städtebaulichen, sozialen und ökologischen Eignung einschließlich Klimaanpassung.",
+    relatedSources: [
+      ["Land · Altlastenbearbeitung", "https://www.land-mv.de/seite/altlastenbearbeitung"],
+      ["Land · Photovoltaik auf Deponien", "https://www.regierung-mv.de/Landesregierung/lm/Aktuell/?id=222069&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-08-031": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Landesamt stellt Gemeinden einen Leitfaden für die Landschaftsplanung bereit. Das Bauministerium hat 2026 landeseinheitliche Anwendungshinweise zum Bau-Turbo veröffentlicht. Beide helfen bei konkreten Planungsfragen.",
+    sourceTitle: "LUNG · Leitfaden für Gemeinden",
+    url: "https://www.lung.mv-regierung.de/fachinformationen/natur-und-landschaft/landschaftsplanung/kommunale-landschaftsplanung/",
+    evidence: "Das Landesamt stellt Gemeinden einen Leitfaden für die Landschaftsplanung bereit. Das Bauministerium hat 2026 landeseinheitliche Anwendungshinweise zum Bau-Turbo veröffentlicht. Beide helfen bei konkreten Planungsfragen. Offen sind auf kleine Gemeinden zugeschnittene, wiederverwendbare Vorlagen für die Ortsentwicklung und Daten dazu, welche Gemeinden sie einsetzen und ob sie damit Planungsaufwand sparen.",
+    status: "partial",
+    reason: "Das Landesamt stellt Gemeinden einen Leitfaden für die Landschaftsplanung bereit. Das Bauministerium hat 2026 landeseinheitliche Anwendungshinweise zum Bau-Turbo veröffentlicht. Beide helfen bei konkreten Planungsfragen.",
+    open: "Auf kleine Gemeinden zugeschnittene, wiederverwendbare Vorlagen für die Ortsentwicklung und Daten dazu, welche Gemeinden sie einsetzen und ob sie damit Planungsaufwand sparen.",
+    relatedSources: [
+      ["Land · Anwendungshinweise zum Bau-Turbo", "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Inneres%20und%20Bau/Inhalte/Bau/FAQ%20MV%20Bau-Turbo.pdf#page=1"]
+    ]
+  }],
+  "MV26-08-032": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Schwerin beschloss 2025 Leitlinien für Konzeptvergaben und bevorzugte Erbbaurechte. In einer Erbbaurechtsausschreibung für den Franzosenweg gewichtete die Stadt 2026 das Konzept mit 70 Prozent und den Erbbauzins mit 30 Prozent. Zum Konzept zählen unter anderem soziale, ökologische und baukulturelle Aspekte.",
+    sourceTitle: "Schwerin · Beschluss der Leitlinien",
+    url: "https://m.schwerin.de/mein-schwerin/leben/planen-bauen/stadtplanung/stadtentwicklung/weitere-konzepte-rahmenplaene/index.html",
+    evidence: "Schwerin beschloss 2025 Leitlinien für Konzeptvergaben und bevorzugte Erbbaurechte. In einer Erbbaurechtsausschreibung für den Franzosenweg gewichtete die Stadt 2026 das Konzept mit 70 Prozent und den Erbbauzins mit 30 Prozent. Zum Konzept zählen unter anderem soziale, ökologische und baukulturelle Aspekte. Offen sind Zuschläge und vertraglich gesicherte Gemeinwohlbindungen, weitere Verfahren im Land und eine entsprechende Praxis bei landeseigenen Grundstücken.",
+    status: "partial",
+    reason: "Schwerin beschloss 2025 Leitlinien für Konzeptvergaben und bevorzugte Erbbaurechte. In einer Erbbaurechtsausschreibung für den Franzosenweg gewichtete die Stadt 2026 das Konzept mit 70 Prozent und den Erbbauzins mit 30 Prozent. Zum Konzept zählen unter anderem soziale, ökologische und baukulturelle Aspekte.",
+    open: "Zuschläge und vertraglich gesicherte Gemeinwohlbindungen, weitere Verfahren im Land und eine entsprechende Praxis bei landeseigenen Grundstücken.",
+    relatedSources: [
+      ["Schwerin · Ausschreibung und Gewichtung, PDF-S. 3", "https://www.schwerin.de/export/sites/default/.galleries/Dokumente/ZGM/Ausschreibung-Franzosenweg-20.pdf#page=3"]
+    ],
+    checklist: [
+      { title: "Eine Kommune hat Leitlinien für Konzeptvergaben beschlossen", detail: "Schwerin dokumentiert den Beschluss zu den Leitlinien.", source: 0 },
+      { title: "Eine konkrete Ausschreibung gewichtet die Qualität des Nutzungskonzepts höher als das finanzielle Gebot", detail: "Die Ausschreibung am Franzosenweg legt die Gewichtung offen.", source: 1 },
+      { title: "Zuschläge, vertraglich gesicherte Gemeinwohlbindungen und weitere Anwendungen bei Kommunen und Land sind dokumentiert", detail: "Offen bleiben dokumentierte Zuschläge, vertragliche Bindungen und weitere Anwendungen." }
+    ]
+  }],
+  "MV26-08-036": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land änderte 2026 die Landesbauordnung. Nach Angaben der SPD-Landtagsfraktion wurden Fachverbände, Kommunen und die Bau- und Wohnungswirtschaft vorab um Vorschläge gebeten. Die neue Sozialwohnungsrichtlinie bündelt Abläufe in einem Förderweg. Auf der Bauministerkonferenz verständigten sich Bund und Länder auf gemeinsame Arbeit an kostensteigernden Vorgaben.",
+    sourceTitle: "Land · Landesbauordnung 2026",
+    url: "https://land-mv.de/aktuelles/publikationen-downloads/publikation/landesbauordnung-mecklenburg-vorpommern-lbauo-m-v",
+    evidence: "Das Land änderte 2026 die Landesbauordnung. Nach Angaben der SPD-Landtagsfraktion wurden Fachverbände, Kommunen und die Bau- und Wohnungswirtschaft vorab um Vorschläge gebeten. Die neue Sozialwohnungsrichtlinie bündelt Abläufe in einem Förderweg. Auf der Bauministerkonferenz verständigten sich Bund und Länder auf gemeinsame Arbeit an kostensteigernden Vorgaben. Offen sind konkrete Änderungen technischer Standards und vergleichbare Daten zu Baukosten, Verfahrensdauer und Nachweisaufwand.",
+    status: "partial",
+    reason: "Das Land änderte 2026 die Landesbauordnung. Nach Angaben der SPD-Landtagsfraktion wurden Fachverbände, Kommunen und die Bau- und Wohnungswirtschaft vorab um Vorschläge gebeten. Die neue Sozialwohnungsrichtlinie bündelt Abläufe in einem Förderweg. Auf der Bauministerkonferenz verständigten sich Bund und Länder auf gemeinsame Arbeit an kostensteigernden Vorgaben.",
+    open: "Konkrete Änderungen technischer Standards und vergleichbare Daten zu Baukosten, Verfahrensdauer und Nachweisaufwand.",
+    relatedSources: [
+      ["SPD-Landtagsfraktion · Beteiligung vor der Novelle", "https://www.spd-fraktion-mv.de/aktuelles/pressemitteilungen/weniger-buerokratie-mehr-tempo-landtag-beschliesst-neue-landesbauordnung"],
+      ["Land · Vereinheitlichung der Wohnraumförderung", "https://land-mv.de/aktuelles/presse/pressemitteilung/wohnungsbau-sozial-neue-regelungen-fuer-mecklenburg-vorpommern"],
+      ["Bauministerkonferenz · Beschlussübersicht", "https://www.bauministerkonferenz.de/verzeichnis.aspx?id=3547&o=759O3547"]
+    ]
+  }],
+  "MV26-08-039": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Ende 2025 verkündete Denkmalschutznovelle verpflichtet dazu, bei Entscheidungen auch berechtigte Belange wie energetische Verbesserungen, Klimaanpassung und Barrierefreiheit zu berücksichtigen. In Sternberg dokumentiert die Sanierungsträgerin die Modernisierung historischer Bausubstanz und die Nutzung sanierter Häuser für bezahlbares Wohnen. Die Landesförderung für Denkmale konzentriert sich auf Erhaltung und denkmalbedingten Mehraufwand.",
+    sourceTitle: "Gesetzblatt · Neue Abwägungsbelange nach § 6, PDF-S. 5",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/69366#page=5",
+    evidence: "Die Ende 2025 verkündete Denkmalschutznovelle verpflichtet dazu, bei Entscheidungen auch berechtigte Belange wie energetische Verbesserungen, Klimaanpassung und Barrierefreiheit zu berücksichtigen. In Sternberg dokumentiert die Sanierungsträgerin die Modernisierung historischer Bausubstanz und die Nutzung sanierter Häuser für bezahlbares Wohnen. Die Landesförderung für Denkmale konzentriert sich auf Erhaltung und denkmalbedingten Mehraufwand. Offen ist, wie die Behörden tragfähige Umnutzungen regelmäßig ermöglichen und ob sich Aufwand und Finanzierung in der Praxis verbessern.",
+    status: "partial",
+    reason: "Die Ende 2025 verkündete Denkmalschutznovelle verpflichtet dazu, bei Entscheidungen auch berechtigte Belange wie energetische Verbesserungen, Klimaanpassung und Barrierefreiheit zu berücksichtigen. In Sternberg dokumentiert die Sanierungsträgerin die Modernisierung historischer Bausubstanz und die Nutzung sanierter Häuser für bezahlbares Wohnen. Die Landesförderung für Denkmale konzentriert sich auf Erhaltung und denkmalbedingten Mehraufwand.",
+    open: "Wie die Behörden tragfähige Umnutzungen regelmäßig ermöglichen und ob sich Aufwand und Finanzierung in der Praxis verbessern.",
+    relatedSources: [
+      ["LGE · Altstadtsanierung und Wohnen in Sternberg", "https://www.lge-mv.de/aktuelles/erfolgreiche-stadterneuerung-und-bezahlbares-wohnen-sternberg"],
+      ["Verwaltungsportal · Fördervoraussetzungen für Denkmale", "https://web05720.pvm.imv.de/de/verwaltung-politik/verwaltungsleistungen_basis/Foerderung-Zuwendung-des-Landes-zur-Erhaltung-von-Denkmalen-beantragen/"]
+    ]
+  }],
+  "MV26-08-040-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Denkmalschutznovelle sieht für geringfügige oder gleichförmige Maßnahmen Vereinbarungen zur vereinfachten Beteiligung der Denkmal- und Bauaufsichtsbehörden vor. Der Landkreis Nordwestmecklenburg beschreibt die Einbindung der Denkmalfachbehörde in das Bauverfahren und benennt die untere Behörde als Anlaufstelle für Vorhabenträger.",
+    sourceTitle: "Gesetzblatt · Beteiligungsverfahren nach § 7, PDF-S. 6",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/69366#page=6",
+    evidence: "Die Denkmalschutznovelle sieht für geringfügige oder gleichförmige Maßnahmen Vereinbarungen zur vereinfachten Beteiligung der Denkmal- und Bauaufsichtsbehörden vor. Der Landkreis Nordwestmecklenburg beschreibt die Einbindung der Denkmalfachbehörde in das Bauverfahren und benennt die untere Behörde als Anlaufstelle für Vorhabenträger. Offen sind tatsächlich abgeschlossene Vereinbarungen, dokumentierte frühzeitige Abstimmungen und Daten zu Bearbeitungsdauer und Nachforderungen.",
+    status: "partial",
+    reason: "Die Denkmalschutznovelle sieht für geringfügige oder gleichförmige Maßnahmen Vereinbarungen zur vereinfachten Beteiligung der Denkmal- und Bauaufsichtsbehörden vor. Der Landkreis Nordwestmecklenburg beschreibt die Einbindung der Denkmalfachbehörde in das Bauverfahren und benennt die untere Behörde als Anlaufstelle für Vorhabenträger.",
+    open: "Tatsächlich abgeschlossene Vereinbarungen, dokumentierte frühzeitige Abstimmungen und Daten zu Bearbeitungsdauer und Nachforderungen.",
+    relatedSources: [
+      ["Landkreis Nordwestmecklenburg · Zuständigkeiten und Ablauf", "https://www.nordwestmecklenburg.de/de/denkmalschutz-und-denkmalliste-detail/leistung/1072/wohnort/3018/untere_denkmalschutzbehoerde___denkmalschutz_und_denkmalpflege.html"]
+    ],
+    checklist: [
+      { title: "Das Gesetz sieht vereinfachende Vereinbarungen für bestimmte Maßnahmen vor", detail: "§ 7 Abs. 8 ermöglicht vereinfachende Vereinbarungen für bestimmte Maßnahmen.", source: 0 },
+      { title: "Abgeschlossene Vereinbarungen und Beispiele frühzeitiger Abstimmung mit Vorhabenträgern liegen vor", detail: "Offen sind abgeschlossene Vereinbarungen und dokumentierte Abstimmungen." },
+      { title: "Vergleichsdaten zeigen, ob Bearbeitungszeiten und Nachforderungen zurückgehen", detail: "Offen sind Vergleichsdaten zu Bearbeitungszeit und Nachforderungen." }
+    ]
+  }],
+  "MV26-08-042": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Bauministerkonferenz der Länder hat sich im September 2026 dafür ausgesprochen, kostensteigernde Standards und Normen zu überarbeiten. Das Bundeskabinett beschloss im Dezember den Entwurf zum Gebäudetyp E, der einfachere Bauweisen ermöglichen soll. Die gemeinsame Länderposition belegt einen Schritt in Richtung einfacherer Anforderungen.",
+    sourceTitle: "Bauministerkonferenz · Beschlüsse der 149. Sitzung",
+    url: "https://www.bauministerkonferenz.de/verzeichnis.aspx?id=3547&o=759O3547",
+    evidence: "Die Bauministerkonferenz der Länder hat sich im September 2026 dafür ausgesprochen, kostensteigernde Standards und Normen zu überarbeiten. Das Bundeskabinett beschloss im Dezember den Entwurf zum Gebäudetyp E, der einfachere Bauweisen ermöglichen soll. Die gemeinsame Länderposition belegt einen Schritt in Richtung einfacherer Anforderungen. Offen ist ein konkret dokumentierter Beitrag von MV gegen eine bestimmte neue oder höhere Bauanforderung, etwa in einer Stellungnahme zum Bundesentwurf oder in der Normungsarbeit.",
+    status: "partial",
+    reason: "Die Bauministerkonferenz der Länder hat sich im September 2026 dafür ausgesprochen, kostensteigernde Standards und Normen zu überarbeiten. Das Bundeskabinett beschloss im Dezember den Entwurf zum Gebäudetyp E, der einfachere Bauweisen ermöglichen soll. Die gemeinsame Länderposition belegt einen Schritt in Richtung einfacherer Anforderungen.",
+    open: "Ein konkret dokumentierter Beitrag von MV gegen eine bestimmte neue oder höhere Bauanforderung, etwa in einer Stellungnahme zum Bundesentwurf oder in der Normungsarbeit.",
+    relatedSources: [
+      ["Architekturblatt · Bericht zur Konferenz", "https://www.architekturblatt.de/149-bauministerkonferenz-in-berlin-wohnen-bezahlbar-halten-bauen-einfacher-machen-staedte-zukunftsfest-gestalten/"],
+      ["Bundesregierung · Kabinettsentwurf zum Gebäudetyp E", "https://www.bundesregierung.de/breg-de/aktuelles/gebaeudetyp-e-2463364"]
+    ]
+  }],
+  "MV26-08-043": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land fördert standardisierte Musterfeuerwehrhäuser. In Rukieten fand im November 2026 das erste Richtfest statt. Der Auftragnehmer dokumentiert die industrielle Vorfertigung für das Serienprogramm. In Tentzerow wurde ein Bestandsgebäude mit vorgefertigten Elementen seriell saniert.",
+    sourceTitle: "Land · Richtfest in Rukieten",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/richtfest-rukieten-musterfeuerwehrgeraetehaus-nimmt-gestalt",
+    evidence: "Das Land fördert standardisierte Musterfeuerwehrhäuser. In Rukieten fand im November 2026 das erste Richtfest statt. Der Auftragnehmer dokumentiert die industrielle Vorfertigung für das Serienprogramm. In Tentzerow wurde ein Bestandsgebäude mit vorgefertigten Elementen seriell saniert. Offen sind gemessene Zeit- und Kostenvorteile gegenüber vergleichbaren Vorhaben, die Verbreitung im Wohnungsbau und konkrete Projekte mit wiederverwendeten Bauteilen.",
+    status: "partial",
+    reason: "Das Land fördert standardisierte Musterfeuerwehrhäuser. In Rukieten fand im November 2026 das erste Richtfest statt. Der Auftragnehmer dokumentiert die industrielle Vorfertigung für das Serienprogramm. In Tentzerow wurde ein Bestandsgebäude mit vorgefertigten Elementen seriell saniert.",
+    open: "Gemessene Zeit- und Kostenvorteile gegenüber vergleichbaren Vorhaben, die Verbreitung im Wohnungsbau und konkrete Projekte mit wiederverwendeten Bauteilen.",
+    relatedSources: [
+      ["Auftragnehmer · Rahmenvertrag und Vorfertigung", "https://www.goldbeck.de/unternehmen/newsroom/news/rahmenvertrag-goldbeck-baut-bis-zu-58-feuerwehrgebaeude-in-mecklenburg-vorpommern"],
+      ["Gebäudeforum · Serielle Sanierung in Tentzerow", "https://www.gebaeudeforum.de/best-practice/pilot-in-mv-seriell-saniert-mit-stroh"]
+    ],
+    checklist: [
+      { title: "Ein standardisierter Musterbau aus dem Landesprogramm hat die Rohbauphase bis zum Richtfest erreicht", detail: "Das Land dokumentiert das Richtfest für das Musterfeuerwehrhaus in Rukieten.", source: 0 },
+      { title: "Ein abgeschlossenes serielles Sanierungsprojekt an einem Wohngebäude in MV ist dokumentiert", detail: "Das Gebäudeforum dokumentiert die abgeschlossene serielle Sanierung in Tentzerow.", source: 2 },
+      { title: "Vergleichbare Bauzeit- und Kostendaten sowie umgesetzte Vorhaben mit wiederverwendeten Bauteilen liegen vor", detail: "Offen sind Vergleichsdaten und praktische Nachweise für den Einsatz wiederverwendeter Bauteile." }
+    ]
   }]
 };
