@@ -3535,5 +3535,302 @@ const publishedReviews = {
       ["Landesförderinstitut M-V · Förderportal und Online-Antrag", "https://www.lfi-mv.de/faq-foerderportal/"],
       ["Landesregierung M-V · Digitale Antragstellung für Bauvorhaben", "https://land-mv.de/seite/bauformulare"]
     ]
+  }],
+  "MV26-02-001": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Beitragsfreiheit wird in den aktuellen Informationen des Landes und des Landkreises als geltende Regelung ausgewiesen.",
+    sourceTitle: "Land · FAQ",
+    url: "https://www.land-mv.de/thema/kindertagesfoerderung",
+    evidence: "Für November bis Mitte Dezember 2026 führen das Land und der Landkreis Nordwestmecklenburg die Freistellung von regulären Elternbeiträgen als laufende Regelung. Eine Stichprobe tatsächlicher Abrechnungen im Berichtszeitraum fehlt. Verpflegungskosten gehören nicht zum Prüfkriterium.",
+    status: "partial",
+    reason: "Die Beitragsfreiheit wird in den aktuellen Informationen des Landes und des Landkreises als geltende Regelung ausgewiesen.",
+    open: "Stichproben zu tatsächlich erhobenen regulären Elternbeiträgen im Zeitraum November bis Mitte Dezember.",
+    relatedSources: [
+      ["Landkreis · Hortbetreuung", "https://www.nordwestmecklenburg.de/de/kindertagesstaetten-und-kindertagespflege-detail/leistung/343/hortbetreuung.html"]
+    ]
+  }],
+  "MV26-02-008": [{
+    date: "2026-12-08",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Ministerium berichtet über regionale Runde Tische zur Kita-Standortplanung.",
+    sourceTitle: "Bildungsministerium · Runde Tische",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/drese-gute-betreuungsangebote-mecklenburg-vorpommern-sichern-und",
+    evidence: "Für den 8. Dezember 2026 berichtet die Ministerin von gemeinsamer Arbeit mit Kommunen und Trägern an standortbezogenen Lösungen an regionalen Runden Tischen. Für die Abdeckung fehlen datierte Protokolle oder Beratungsberichte nach Region.",
+    status: "partial",
+    reason: "Das Ministerium berichtet über regionale Runde Tische zur Kita-Standortplanung.",
+    open: "Datierte Beratungsberichte oder Protokolle zeigen, welche Regionen erreicht und welche Standorte beraten wurden."
+  }],
+  "MV26-02-013": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Landesrahmenvertrag und Arbeitshilfen sind öffentlich zugänglich.",
+    sourceTitle: "LAGuS · Landesrahmenvertrag",
+    url: "https://www.lagus.mv-regierung.de/LJA/Personaleinsatz-Kita/",
+    evidence: "Das LAGuS stellt Vertrag und Arbeitshilfen bereit. Die Auswertung ist als Aufgabe des für 2027 vorgesehenen Kita-Pakts benannt. Es fehlen eine dokumentierte Beauftragung oder Durchführung der zugesagten Evaluation und später ihr Ergebnis.",
+    status: "noEvidence",
+    reason: "Landesrahmenvertrag und Arbeitshilfen sind öffentlich zugänglich.",
+    open: "Dokumentierte Beauftragung oder Durchführung der Evaluation und ein veröffentlichter Ergebnisbericht.",
+    relatedSources: [
+      ["Paritätischer · Zukunftspakt", "https://www.paritaet-mv.de/fachinformationen/details/landesregierung-und-iniatioren-des-volksbegehrens-verstaendigen-sich-auf-zukunftsplan-kita"]
+    ]
+  }],
+  "MV26-02-014": [{
+    date: "2026-07-21",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die verkündete KiföG-Novelle ändert unter anderem Fachkraft-Kind-Verhältnisse.",
+    sourceTitle: "GVOBl. 2026 Nr. 21, S. 760",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=80",
+    evidence: "Die veröffentlichte KiföG-Novelle regelt unter anderem Fachkraft-Kind-Verhältnisse. Die im Vertrag gesondert genannte Prüfung eines gesetzlichen Mindestpersonalschlüssels ist im Quellenstand nur als Aufgabe benannt. Ein Prüfauftrag mit Arbeitsstand oder ein Ergebnisbericht zu dieser Option fehlt.",
+    status: "noEvidence",
+    reason: "Die verkündete KiföG-Novelle ändert unter anderem Fachkraft-Kind-Verhältnisse.",
+    open: "Ein gesonderter Arbeitsstand oder Ergebnisbericht zur Prüfung eines gesetzlichen Mindestpersonalschlüssels.",
+    relatedSources: [
+      ["Koalitionsvertrag · Prüfauftrag, PDF-S. 36", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=36"]
+    ]
+  }],
+  "MV26-02-015": [{
+    date: "2026-12-08",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Für die Standortplanung nutzt das Land eine Bevölkerungsprognose und arbeitet mit Kommunen und Trägern.",
+    sourceTitle: "Bildungsministerium · Prognose und Planung",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/drese-gute-betreuungsangebote-mecklenburg-vorpommern-sichern-und",
+    evidence: "Das Ministerium berichtet am 8. Dezember über die landesweite Prognose bis 2040 und die Arbeit mit Kommunen und Trägern an Standortlösungen. Vergleichbare regionale Personalprognosen, beschlossene Maßnahmen und Berichte zur Beschäftigungswirkung bleiben offen.",
+    status: "active",
+    reason: "Für die Standortplanung nutzt das Land eine Bevölkerungsprognose und arbeitet mit Kommunen und Trägern.",
+    open: "Regionale Personalprognosen, beschlossene Maßnahmen und Nachweise über ihre Beschäftigungswirkung."
+  }],
+  "MV26-02-017": [{
+    date: "2026-07-21",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Novelle regelt die digitale Erfassung der tatsächlichen An- und Abwesenheiten ab 2027.",
+    sourceTitle: "GVOBl. 2026 Nr. 21, S. 762",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=82",
+    evidence: "Die Novelle schreibt die digitale Erfassung der tatsächlichen An- und Abwesenheiten ab 2027 vor. Der Erhebungsrahmen ist damit gesetzlich festgelegt. Eine Auswertung der erhobenen Daten, die möglichen Anpassungsbedarf ableitet, steht aus.",
+    status: "active",
+    reason: "Die Novelle regelt die digitale Erfassung der tatsächlichen An- und Abwesenheiten ab 2027.",
+    open: "Eine Auswertung tatsächlich erhobener Daten und ein daraus abgeleitetes Ergebnis zum Anpassungsbedarf.",
+    relatedSources: [
+      ["Landtag · Drucksache 8/6314, Begründung zur Erhebung", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70614#page=41"]
+    ],
+    checklist: [
+      { title: "Erfassung der tatsächlichen Betreuungszeiten gesetzlich geregelt", detail: "Die Änderung legt den Beginn der digitalen Erfassung ab 2027 fest.", source: 0 },
+      { title: "Erfasste Betreuungszeiten ausgewertet", detail: "Eine Veröffentlichung legt die Ergebnisse der Auswertung vor." },
+      { title: "Änderungsbedarf dokumentiert", detail: "Aus dem Bericht geht hervor, ob und welche Änderungen nötig sind." }
+    ]
+  }],
+  "MV26-02-020": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land stellt die verbindliche Bildungskonzeption bereit.",
+    sourceTitle: "Land · Frühkindliche Bildung",
+    url: "https://land-mv.de/seite/fruehkindliche-bildung",
+    evidence: "Das Land veröffentlicht die verbindliche Bildungskonzeption und erläutert ihre Anwendung. Eine beauftragte oder laufende Evaluation dieser Konzeption und das zugesagte Ergebnis waren in den geprüften Materialien nicht dokumentiert.",
+    status: "noEvidence",
+    reason: "Das Land stellt die verbindliche Bildungskonzeption bereit.",
+    open: "Ein dokumentierter Auftrag oder Arbeitsstand der Evaluation und ein veröffentlichtes Ergebnis."
+  }],
+  "MV26-02-021": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Quellen dokumentieren einzelne Übergangsformate und fachlichen Austausch.",
+    sourceTitle: "Schwerin · Vorlesetag",
+    url: "https://mobil.schwerin.de/news/vorlesetag-2026/",
+    evidence: "Die Grundschule Nord in Neubrandenburg dokumentiert ein Übergangsprojekt mit Kita-Kindern als Ausgangsstand. Schwerin kündigte für den 20. November 2026 ein gemeinsames Vorleseangebot an. Der Grundschulverband hatte für den 3. Dezember einen Fachaustausch zu Übergangsmodellen angesetzt. Durchführung, Reichweite und gegenüber dem Bestand verstetigte Kooperationen bleiben zu belegen.",
+    status: "active",
+    reason: "Die Quellen dokumentieren einzelne Übergangsformate und fachlichen Austausch.",
+    open: "Nachweise zur Durchführung der angekündigten Formate, zur Reichweite und zu dauerhaft ausgebauten Kooperationen.",
+    relatedSources: [
+      ["Grundschulverband · Fachaustausch", "https://grundschulverband.de/termine/kloenschnack-im-norden-schulvorbereitung-ist-teamsache-aber-spielen-kita-und-grundschule-im-selben-team/"],
+      ["Service-Learning · Praxisbeispiel Neubrandenburg", "https://www.servicelearning.de/mut-mach-aktionen"]
+    ]
+  }],
+  "MV26-02-022": [{
+    date: "2026-11-20",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Lesereise MV belegt ein landesweites Angebot zur frühen Sprach- und Leseförderung.",
+    sourceTitle: "Bildungsministerium · Lesereise MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/drese-lesefoerderung-beginnt-lange-vor-der-einschulung",
+    evidence: "Am 20. November nennt das Ministerium die „Lesereise MV“ als landesweites Angebot für Vier- bis Fünfjährige mit Lernplattform und Fortbildungen. Belegt ist der Teil zur frühen Sprach- und Leseförderung. Für frühe Mathematik und Medienkompetenz fehlen gesonderte Angebote mit Reichweitenangaben.",
+    status: "partial",
+    reason: "Die Lesereise MV belegt ein landesweites Angebot zur frühen Sprach- und Leseförderung.",
+    open: "Konkrete Angebote zur frühen Mathematik und Medienbildung samt Angaben zu ihrer Reichweite.",
+    checklist: [
+      { title: "Landesweites Angebot zur frühen Sprach- und Leseförderung dokumentiert", detail: "Die Lesereise MV richtet sich an Vier- bis Fünfjährige.", source: 0 },
+      { title: "Frühe Mathematikangebote samt Reichweite belegt", detail: "Unterlagen zeigen die teilnehmenden Einrichtungen oder Kinder." },
+      { title: "Angebote zur frühen Medienbildung samt Reichweite belegt", detail: "Unterlagen zeigen die teilnehmenden Einrichtungen oder Kinder." }
+    ]
+  }],
+  "MV26-02-026": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert einen Sprachpilot und beschreibt bestehende Einschulungsuntersuchungen.",
+    sourceTitle: "Land · Spracherprobung",
+    url: "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=222666&processor=processor.sa.pressemitteilung",
+    evidence: "In Sprach-Kitas wird ein Instrument zur Sprachstandserfassung erprobt. Die Hinweise zur Einschulung beschreiben die Nutzung von Beobachtungen und schulärztlichen Ergebnissen. Ein auf die zugesagte Verknüpfung bezogenes Prüfverfahren oder Ergebnis ist daraus nicht ersichtlich.",
+    status: "noEvidence",
+    reason: "Das Land dokumentiert einen Sprachpilot und beschreibt bestehende Einschulungsuntersuchungen.",
+    open: "Ein Arbeitsstand oder Ergebnis, das ausdrücklich die Verknüpfung von Spracherfassung und ärztlichen Untersuchungen prüft.",
+    relatedSources: [
+      ["Land · Übergang in die Schule", "https://mecklenburg-vorpommern.de/seite/mein-kind-kommt-die-schule"]
+    ]
+  }],
+  "MV26-02-028": [{
+    date: "2026-11-02",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Prüfung einer Kita-Pflicht bei Förderbedarf wurde öffentlich angekündigt.",
+    sourceTitle: "Landtagsportal · dpa vom 2. November",
+    url: "https://www.landtag-mv.de/dpa-ticker/dpa-mitteilung?cHash=de9aa87f1157cf62ef3f851acfb5b1ac&tx_w3dpa_dpalist%5Baction%5D=detail&tx_w3dpa_dpalist%5Bcontroller%5D=Dpa&tx_w3dpa_dpalist%5Buid%5D=8256",
+    evidence: "Am 2. November wurde die Prüfung öffentlich angekündigt. Die Ankündigung und die separate Erprobung der Sprachstandserfassung belegen kein dokumentiertes Verfahren zur Prüfung einer Pflicht. Es fehlen Beauftragung, Arbeitsstand oder ein Ergebnis für die betroffene Gruppe.",
+    status: "noEvidence",
+    reason: "Die Prüfung einer Kita-Pflicht bei Förderbedarf wurde öffentlich angekündigt.",
+    open: "Eine Beauftragung, ein dokumentierter Arbeitsstand oder ein Prüfergebnis für die betroffene Gruppe.",
+    relatedSources: [
+      ["Land · Spracherprobung", "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=222666&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-02-029-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Für 2026 sind 118 Sprach-Kitas und 140 Sprachfachkräfte dokumentiert.",
+    sourceTitle: "Land · Sprach-Kitas und Fachkräfte",
+    url: "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=222666&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land dokumentiert für 2026 die Weiterführung von 118 Sprach-Kitas mit 140 Sprachfachkräften. Für den Übergang in die laufende Wahlperiode fehlen aktuelle Stellenübersichten, Förderbescheide oder Trägerberichte, die den Fortbestand der vorgesehenen Stellen bestätigen.",
+    status: "partial",
+    reason: "Für 2026 sind 118 Sprach-Kitas und 140 Sprachfachkräfte dokumentiert.",
+    open: "Aktuelle Stellenübersichten, Förderbescheide oder Trägerberichte bestätigen den Fortbestand der vorgesehenen Stellen."
+  }],
+  "MV26-02-030": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Förderrichtlinie und Trägerinformationen belegen die Grundlage und ein fortgeführtes Zentrum vor Ort.",
+    sourceTitle: "Träger · KiFaZ Gipfelstürmer",
+    url: "https://ill-ev.de/kita/landkreis-rostock/kita-gipfelstuermer",
+    evidence: "Die Landesrichtlinie ermöglicht die Unterstützung bestehender Kinder- und Familienzentren. Für November und Dezember 2026 dokumentiert ein Träger in Neubukow laufende Arbeit und geplante Angebote. Eine vollständige Liste der im Zeitraum weiter betriebenen und finanzierten Zentren samt Angeboten fehlt.",
+    status: "partial",
+    reason: "Förderrichtlinie und Trägerinformationen belegen die Grundlage und ein fortgeführtes Zentrum vor Ort.",
+    open: "Eine landesweite Übersicht der im Prüfzeitraum weiter betriebenen und finanzierten Zentren samt Angeboten.",
+    relatedSources: [
+      ["Amtsblatt · KiFaZ-Richtlinie ab S. 15 der PDF", "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/AmtsBl.M-V/Amtsblatt%20M-V%20Nr.%2021%20v.%2026.5.2025.pdf#page=15"]
+    ]
+  }],
+  "MV26-02-031-B": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Ein Landkreis dokumentiert das Verfahren zur Feststellung individueller Unterstützungsbedarfe.",
+    sourceTitle: "Landkreis · Teilhabe- oder Gesamtplanverfahren",
+    url: "https://service.kreis-lup.de/dienstleistungen/-/egov-bis-detail/dienstleistung/496940/show",
+    evidence: "Der Landkreis Ludwigslust-Parchim beschreibt im aktuellen Leistungsangebot, wie er den individuellen Bedarf auch für Kita-Unterstützung ermittelt. Für November bis Mitte Dezember fehlen anonymisierte Praxisberichte aus mehreren Regionen, insbesondere bei gruppenbezogener Unterstützung.",
+    status: "partial",
+    reason: "Ein Landkreis dokumentiert das Verfahren zur Feststellung individueller Unterstützungsbedarfe.",
+    open: "Anonymisierte Praxisberichte aus mehreren Regionen, auch zur Bedarfsermittlung bei gruppenbezogener Unterstützung."
+  }],
+  "MV26-02-034": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Eine Rostocker Handreichung und ein für Schwerin angekündigtes Angebot dokumentieren Übergangsformate.",
+    sourceTitle: "Universität Rostock · Handreichung, PDF-S. 16",
+    url: "https://www.sopaed.uni-rostock.de/storages/uni-rostock/Alle_PHF/ISER/Bilder/KIT/Dateien/KIT_Handreichung_UEbergang.pdf#page=16",
+    evidence: "Die Rostocker Handreichung dokumentiert ein gemeinsames Verfahren von Kita, Grundschule und Hort als Ausgangsstand. Für November bis Mitte Dezember kündigte Schwerin eine Zusammenarbeit zwischen Kita und Grundschule beim Vorlesetag an. Aktuelle Vor-Ort-Nachweise, die die Hortbeteiligung mit abdecken, fehlen.",
+    status: "partial",
+    reason: "Eine Rostocker Handreichung und ein für Schwerin angekündigtes Angebot dokumentieren Übergangsformate.",
+    open: "Aktuelle Praxisnachweise, dass Kita, Grundschule und Hort den Übergang gemeinsam gestalten.",
+    relatedSources: [
+      ["Schwerin · Vorlesetag", "https://mobil.schwerin.de/news/vorlesetag-2026/"]
+    ]
+  }],
+  "MV26-02-036": [{
+    date: "2026-07-21",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die wissenschaftlichen Evaluationen sind für 2027 und 2031 gesetzlich vorgesehen.",
+    sourceTitle: "GVOBl. 2026 Nr. 21, § 36 KiföG",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=83",
+    evidence: "Die KiföG-Novelle legt wissenschaftliche Evaluationen der Betreuungsbedarfe und der Regelungen zum Ganztagsanspruch für 2027 und 2031 fest. Das ist ein verbindlicher Vorlauf. Die Ergebnisse der Evaluation und daraus abgeleitete Folgemaßnahmen fehlen.",
+    status: "active",
+    reason: "Die wissenschaftlichen Evaluationen sind für 2027 und 2031 gesetzlich vorgesehen.",
+    open: "Veröffentlichte Ergebnisse für beide vorgesehenen Evaluationen und dokumentierte Folgemaßnahmen.",
+    checklist: [
+      { title: "Evaluationen für 2027 und 2031 gesetzlich vorgesehen", detail: "§ 36 KiföG nennt beide Jahre für die wissenschaftliche Evaluation.", source: 0 },
+      { title: "Ergebnisse zur Einführung des Ganztags veröffentlicht", detail: "Die Untersuchungen legen Befunde zum Bedarf und zur Umsetzung vor." },
+      { title: "Folgemaßnahmen aus den Ergebnissen dokumentiert", detail: "Ein Beschluss oder Bericht legt dar, welche Schritte aus den Ergebnissen folgen." }
+    ]
+  }],
+  "MV26-02-038": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Gesetz und Handreichung legen Zusammenarbeit und Koordination verbindlich an.",
+    sourceTitle: "GVOBl. 2026 Nr. 21, § 7a KiföG",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=80",
+    evidence: "Für das Schuljahr 2026/27 sind Vereinbarungen und Ganztagskoordination zwischen Hort und Schule vorgeschrieben. Die Handreichung beschreibt die Einbeziehung weiterer Akteure. Für den Zeitraum November bis Mitte Dezember fehlen tatsächliche Vereinbarungen und Praxisberichte darüber, wie externe Partner und Kinder beteiligt wurden.",
+    status: "active",
+    reason: "Gesetz und Handreichung legen Zusammenarbeit und Koordination verbindlich an.",
+    open: "Tatsächliche Vereinbarungen und Praxisberichte über die Beteiligung von Hort, Schule, externen Partnern und Kindern.",
+    relatedSources: [
+      ["Land · Handreichung zum Ganztag, S. 17", "https://land-mv.de/sites/default/files/2026-09/1%29%20NEU%21%20Handreichung%20Umsetzung%20Rechtsanspruch%20Ganztagsf%C3%B6rderung_b.pdf#page=17"]
+    ]
+  }],
+  "MV26-02-N001": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Zwei Träger veröffentlichten als Ausgangsstand konkrete Programme für die Herbstferien 2026.",
+    sourceTitle: "Hort in Rostock · Termine",
+    url: "https://www.michaelshof.de/michaelschule/hort/termine.html",
+    evidence: "Träger in Rostock und Greifswald veröffentlichten für die Herbstferien 2026 konkrete Betreuungsangebote. Es fehlen flächendeckendere Angaben über Standorte und Schließzeiten für die Weihnachtsferien vom 21. Dezember bis 2. Januar.",
+    status: "partial",
+    reason: "Zwei Träger veröffentlichten als Ausgangsstand konkrete Programme für die Herbstferien 2026.",
+    open: "Angaben zu Standorten und Schließzeiten in den Weihnachtsferien sowie Belege zur tatsächlichen Verfügbarkeit.",
+    relatedSources: [
+      ["Hort in Greifswald · Herbstferienplan", "https://www.montessori-schule-greifswald.de/beitrag/allgemein/herbstferien-im-hort-helsinkiring-kl-1-3/"],
+      ["Land · Ferientermine", "https://www.land-mv.de/seite/ferientermine"]
+    ]
+  }],
+  "MV26-02-N002": [{
+    date: "2026-07-21",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Reguläre Elternbeiträge für die Ferienhortbetreuung sind gesetzlich ausgeschlossen.",
+    sourceTitle: "GVOBl. 2026 Nr. 21, S. 759",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=79",
+    evidence: "Der beitragsfreie Ferienhort ist gesetzlich verankert. Für die Herbstferien 2026 und die bevorstehenden Weihnachtsferien fehlen tatsächliche Abrechnungs- oder Trägernachweise zum Ausbleiben regulärer Elternbeiträge.",
+    status: "partial",
+    reason: "Reguläre Elternbeiträge für die Ferienhortbetreuung sind gesetzlich ausgeschlossen.",
+    open: "Abrechnungen oder Trägernachweise bestätigen die Beitragsfreiheit im jeweils geprüften Ferienzeitraum.",
+    relatedSources: [
+      ["Bildungsministerium · Hortbetreuung", "https://www.regierung-mv.de/Landesregierung/bm/Kindertagesfoerderung/Hortbetreuung/"]
+    ],
+    checklist: [
+      { title: "Beitragsfreiheit gesetzlich verankert", detail: "Das Gesetz belegt die Regelung für reguläre Elternbeiträge.", source: 0 },
+      { title: "Beitragsfreiheit in der Abrechnung bestätigt", detail: "Trägerberichte oder Stichproben belegen die tatsächliche Abrechnung im geprüften Ferienzeitraum." }
+    ]
+  }],
+  "MV26-02-042": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das LAGuS dokumentiert die für 2026 ausgewählten Niederdeutsch-Kitas.",
+    sourceTitle: "LAGuS · Vorhaben Niederdeutsch-Kitas",
+    url: "https://www.lagus.mv-regierung.de/Foerderungen/MV/",
+    evidence: "Das LAGuS bestätigt, dass die geförderten Niederdeutsch-Kitas des Haushaltsjahres 2026 feststehen. Für den laufenden Zeitraum fehlen ein vergleichbarer Nachweis für Schwimmstarter-Kitas und Trägerberichte zur tatsächlichen Fortführung der geförderten Angebote.",
+    status: "partial",
+    reason: "Das LAGuS dokumentiert die für 2026 ausgewählten Niederdeutsch-Kitas.",
+    open: "Vergleichbare Nachweise zu Schwimmstarter-Kitas sowie Trägerberichte zur tatsächlichen Fortführung der Profile."
   }]
 };
