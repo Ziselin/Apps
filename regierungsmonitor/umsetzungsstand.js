@@ -14,7 +14,11 @@ const publishedReviews = {
     evidence: "Das Gesetz sieht den Schlüssel ab 1. Januar 2027 vor. Bei Personalmangel kann unter den im Gesetz genannten Voraussetzungen bis Ende Juli 2029 der bisherige Schlüssel gelten.",
     status: "active",
     reason: "Der künftige Schlüssel ist gesetzlich geregelt. Für den Zielwert zählt auch seine tatsächliche Anwendung in den Krippen.",
-    open: "Personaldaten oder Aufsichtsberichte ab Januar 2027, einschließlich Angaben zu genutzten Ausnahmen."
+    open: "Personaldaten oder Aufsichtsberichte ab Januar 2027, einschließlich Angaben zu genutzten Ausnahmen.",
+    checklist: [
+      {title: "Krippenschlüssel 1:5 gesetzlich geregelt", detail: "Das verkündete Gesetz sieht den neuen Schlüssel ab Januar 2027 vor und lässt befristete Ausnahmen zu.", source: 0},
+      {title: "Anwendung in den Krippen belegt", detail: "Es fehlen Personaldaten oder Aufsichtsberichte zum Schlüssel und zu genutzten Ausnahmen."}
+    ]
   }],
   "MV26-02-003": [{
     date: "2026-07-21",
@@ -26,7 +30,11 @@ const publishedReviews = {
     evidence: "Das Gesetz sieht den Schlüssel ab 1. August 2027 vor. Bei Personalmangel kann unter den im Gesetz genannten Voraussetzungen bis Ende Juli 2029 der bisherige Schlüssel gelten.",
     status: "active",
     reason: "Der künftige Schlüssel ist gesetzlich geregelt. Für den Zielwert zählt auch seine tatsächliche Anwendung in den Horten.",
-    open: "Personaldaten oder Aufsichtsberichte ab August 2027, einschließlich Angaben zu genutzten Ausnahmen."
+    open: "Personaldaten oder Aufsichtsberichte ab August 2027, einschließlich Angaben zu genutzten Ausnahmen.",
+    checklist: [
+      {title: "Hortschlüssel 1:21 gesetzlich geregelt", detail: "Das verkündete Gesetz sieht den neuen Schlüssel ab August 2027 vor und lässt befristete Ausnahmen zu.", source: 0},
+      {title: "Anwendung in den Horten belegt", detail: "Es fehlen Personaldaten oder Aufsichtsberichte zum Schlüssel und zu genutzten Ausnahmen."}
+    ]
   }],
   "MV26-02-004": [{
     date: "2026-05-27",
@@ -262,7 +270,11 @@ const publishedReviews = {
     evidence: "Das Portal beschreibt Vereinbarungen und Maßnahmen des früheren Pakts, etwa bei der Lehrkräftegewinnung.",
     status: "noEvidence",
     reason: "Der Vorgängerpakt ist belegt. Für den im Vertrag genannten Bildungspakt 2036 lag in den geprüften Quellen kein Nachweis seines Inkrafttretens vor.",
-    open: "Ein unterzeichneter und in Kraft gesetzter Pakt 2036 sowie Berichte zur praktischen Umsetzung der darin vereinbarten Maßnahmen."
+    open: "Ein unterzeichneter und in Kraft gesetzter Pakt 2036 sowie Berichte zur praktischen Umsetzung der darin vereinbarten Maßnahmen.",
+    checklist: [
+      {title: "Bildungspakt für Gute Schule 2036 in Kraft", detail: "Die geprüfte Fundstelle beschreibt den Vorgängerpakt. Für den neuen Pakt fehlt der Nachweis des Inkrafttretens."},
+      {title: "Vereinbarte Maßnahmen umgesetzt", detail: "Es fehlen Berichte, die zeigen, welche Maßnahmen des neuen Pakts praktisch umgesetzt wurden."}
+    ]
   }],
   "MV26-03-077": [{
     date: "2026-12-11",
@@ -311,7 +323,12 @@ const publishedReviews = {
     evidence: "Die Meldung vom 7. September 2026 bestätigt die Unterzeichnung der Kooperationsvereinbarung. Das Vorhaben richtet sich an rund 16.000 Lehrkräfte und Schulbeschäftigte.",
     status: "active",
     reason: "Die Kooperation belegt einen konkreten Vorbereitungsschritt. Die genannte Zahl beschreibt den vorgesehenen Nutzerkreis.",
-    open: "Ein belegter Pilotstart im Schuljahr 2027/28 und später Nutzungs- oder Freischaltdaten zum funktionsfähigen Zugang für alle Lehrkräfte."
+    open: "Ein belegter Pilotstart im Schuljahr 2027/28 und später Nutzungs- oder Freischaltdaten zum funktionsfähigen Zugang für alle Lehrkräfte.",
+    checklist: [
+      {title: "Zusammenarbeit zur Entwicklung vereinbart", detail: "Land und IT-Partner haben die Kooperationsvereinbarung unterzeichnet.", source: 0},
+      {title: "Erprobung im Schuljahr 2027/28 gestartet", detail: "Es fehlt ein Nachweis zum tatsächlichen Pilotstart."},
+      {title: "Funktionsfähiger Arbeitsplatz für alle Lehrkräfte bereitgestellt", detail: "Es fehlen Nutzungs- oder Freischaltdaten für alle Lehrkräfte."}
+    ]
   }],
   "MV26-03-102": [{
     date: "2026-12-01",
@@ -732,6 +749,12 @@ const publishedReviews = {
     open: "Ein öffentlicher Soll-Ist-Abgleich je Versorgungsziel mit Karten und Betriebsnachweisen, die zeigen, welche Leistungen tatsächlich erreichbar sind.",
     relatedSources: [
       ["Landesregierung · Zielbild Geburtshilfe und Pädiatrie 2030, Gesamtfassung", "https://land-mv.de/aktuelles/publikationen-downloads/publikation/zielbild-geburtshilfe-und-paediatrie"]
+    ],
+    checklist: [
+      {title: "Zielbild veröffentlicht", detail: "Die Landesregierung hat das Zielbild mit den vorgesehenen Versorgungszielen veröffentlicht.", source: 1},
+      {title: "Erreichbarkeit und gleichwertige Versorgung nachgewiesen", detail: "Es fehlen Fahrzeitkarten zur Erreichbarkeit innerhalb von 40 Pkw-Minuten und Nachweise über Alternativen in Regionen mit längeren Wegen."},
+      {title: "Zusammenarbeit in der Versorgung dokumentiert", detail: "Es fehlen dokumentierte Versorgungspfade und Übergaben zwischen Praxen, Kliniken und Hebammen."},
+      {title: "Angebote für Notfälle nachgewiesen", detail: "Es fehlen Betriebs- und Fortbildungsnachweise zu geburtshilflichen und kinderärztlichen Notfällen."}
     ]
   }],
   "MV26-05-078": [{

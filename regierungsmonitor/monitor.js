@@ -127,6 +127,31 @@ function renderPressCoverage(itemId) {
   return section;
 }
 
+function renderChecklist(item) {
+  const review = current(item);
+  const steps = review.checklist ?? item.steps?.map(title => ({title}));
+  if (!steps || steps.length < 2) return;
+
+  const sources = [[review.sourceTitle, review.url], ...(review.relatedSources ?? [])];
+  const list = element("ul", "", "criterion-checklist");
+  list.setAttribute("role", "list");
+  for (const step of steps) {
+    const source = Number.isInteger(step.source) ? sources[step.source] : undefined;
+    const row = element("li");
+    const icon = element("span", source ? "✓" : "", "criterion-check");
+    icon.setAttribute("aria-hidden", "true");
+    if (source) icon.classList.add("is-checked");
+    const content = element("div");
+    const label = source ? "Belegt" : step.detail ? "Offen" : "Noch nicht einzeln geprüft";
+    content.append(element("strong", step.title), element("span", label, "criterion-state"));
+    if (step.detail) content.append(element("p", step.detail));
+    if (source) content.append(link("Beleg · " + source[0], source[1], item.id));
+    row.append(icon, content);
+    list.append(row);
+  }
+  return list;
+}
+
 function showEvents(container, events) {
   container.replaceChildren(...events.map(event => renderEvent(event)));
   if (!events.length) container.append(element("p", "Zu diesem Stand liegen noch keine erfassten Belege vor."));
@@ -195,11 +220,8 @@ function renderDetail(id) {
   const [level, meaning] = measurements[item.measurement];
   measurement.append(element("h2", "Messbarkeit"), element("p", item.measurement + " · " + level, "measure-level"),
     element("p", meaning, "meta"), element("h3", types[item.type].question), element("p", item.criterion));
-  if (item.steps) {
-    const list = element("ul");
-    for (const step of item.steps) list.append(element("li", step));
-    measurement.append(list);
-  }
+  const checklist = renderChecklist(item);
+  if (checklist) measurement.append(checklist);
   if (item.note.startsWith("Bedingung") && !item.explanation) {
     measurement.append(element("p", "Die Zusage ist an eine Bedingung geknüpft. Maßgeblich ist der Wortlaut an der Vertragsfundstelle.", "meta"));
   }

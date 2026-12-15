@@ -349,6 +349,32 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
 .measure-level { margin-block: .4rem; font-weight: 750; color: var(--violet); }
 .measurement ul, .source-list { padding-inline-start: 1.25rem; }
 .measurement li + li, .source-list li + li { margin-top: .35rem; }
+.measurement .criterion-checklist {
+  list-style: none;
+  margin: .85rem 0 0;
+  padding: 0;
+}
+.criterion-checklist li {
+  display: grid;
+  grid-template-columns: 1.15rem minmax(0, 1fr);
+  align-items: start;
+  gap: .55rem;
+  padding-block: .55rem;
+  border-top: 1px solid #d5cadd;
+}
+.criterion-check {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  margin-top: .18rem;
+  border: 1px solid var(--muted);
+  border-radius: .15rem;
+  font: 750 .85rem/1 system-ui, sans-serif;
+}
+.criterion-check.is-checked { background: #d7ecdf; border-color: #10513c; color: #10513c; }
+.criterion-state { margin-inline-start: .55rem; color: var(--muted); font-size: .82rem; }
+.criterion-checklist p { margin: .15rem 0 0; font-size: .9rem; }
+.criterion-checklist a { font-size: .85rem; }
 .type-context { color: var(--muted); }
 .register-text summary, .methodology summary { color: var(--accent); cursor: pointer; }
 .detail-graphic { margin: 1.65rem 0; padding-block: .8rem; border-block: 1px dashed #97988b; }

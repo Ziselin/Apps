@@ -72,6 +72,30 @@ function checkSourceList(sources, label) {
   }
 }
 
+function checkChecklist(review, label) {
+  const {checklist} = review;
+  if (checklist === undefined) return;
+  if (!review.status || !Array.isArray(checklist) || checklist.length < 2) {
+    errors.push(`${label}: Eine Checkliste braucht eine Bewertung und mindestens zwei Prüfschritte.`);
+    return;
+  }
+  const titles = new Set();
+  for (const [index, step] of checklist.entries()) {
+    const location = `${label}, Prüfschritt ${index + 1}`;
+    if (!isRecord(step)) {
+      errors.push(`${location}: Prüfschritt ist ungültig.`);
+      continue;
+    }
+    requireText(step, ["title", "detail"], location);
+    if (titles.has(step.title)) errors.push(`${location}: Doppelter Prüfschritt.`);
+    titles.add(step.title);
+    if (step.source !== undefined &&
+        (!Number.isInteger(step.source) || step.source < 0 || step.source > (review.relatedSources?.length ?? 0))) {
+      errors.push(`${location}: Der Beleg muss auf eine Quelle dieser Bewertung verweisen.`);
+    }
+  }
+}
+
 function checkInitiatives(initiativesContext, items, land) {
   const {termInitiatives, initiativeOrigins, initiativeTopics, initiativeResults} = runInContext(
     "({termInitiatives, initiativeOrigins, initiativeTopics, initiativeResults})", initiativesContext
@@ -157,6 +181,7 @@ for (const [id, reviews] of Object.entries(publishedReviews)) {
     }
     checkSource(review.sourceTitle, review.url, `${label}, Hauptquelle`);
     checkSourceList(review.relatedSources, `${label}, ergänzende Belege`);
+    checkChecklist(review, label);
 
     if (review.status === undefined) continue;
     if (!publishableStatuses.has(review.status) || item?.type === "L") {
@@ -266,6 +291,7 @@ for (const [id, reviews] of Object.entries(stReviews)) {
     lastReviewed = review.reviewed;
     checkSource(review.sourceTitle, review.url, `${label}, Hauptquelle`);
     checkSourceList(review.relatedSources, `${label}, ergänzende Belege`);
+    checkChecklist(review, label);
     if (["noEvidence", "active", "partial"].includes(review.status)) requireText(review, ["open"], label);
   }
 }
