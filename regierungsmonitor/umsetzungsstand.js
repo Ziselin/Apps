@@ -4024,5 +4024,233 @@ const publishedReviews = {
     relatedSources: [
       ["VHS-Verband · Kursleitertag", "https://www.vhs-verband-mv.de/kurssuche/kurs/KI-Kursleiter-Tag-Greifswald/26-2-818"]
     ]
+  }],
+  "MV26-03-046": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der erste DigitalPakt erreichte nach Angaben des Landes alle öffentlichen und freien Schulen. Schwerin dokumentiert die kommunale Umsetzung.",
+    sourceTitle: "Land · DigitalPakt Schule",
+    url: "https://land-mv.de/seite/digitalpakt",
+    evidence: "Das Land meldet eine Förderung aller öffentlichen und freien Schulen durch den ersten DigitalPakt und nennt Netze, digitale Arbeitsgeräte und Lernmedien als Schwerpunkte der zweiten Runde. Schwerin dokumentiert die Umsetzung seines Medienentwicklungsplans für 24 städtische Schulen. Offen sind landesweit vergleichbare Daten zu Anschlüssen, verfügbarer Ausstattung und ihrer tatsächlichen Nutzung.",
+    status: "partial",
+    reason: "Der erste DigitalPakt erreichte nach Angaben des Landes alle öffentlichen und freien Schulen. Schwerin dokumentiert die kommunale Umsetzung.",
+    open: "Landesweit vergleichbare Daten nach Schulträgern zu Anschlüssen, verfügbarer Ausstattung und ihrer tatsächlichen Nutzung im Unterricht.",
+    relatedSources: [
+      ["Land · Schwerpunkte des DigitalPakts 2.0", "https://www.regierung-mv.de/Aktuell/?id=223079&processor=processor.sa.pressemitteilung"],
+      ["Stadt Schwerin · Digitalisierung der Schulen", "https://neu.schwerin.de/mein-schwerin/lernen/schulen/digitalisierung-der-schulen/"]
+    ],
+    checklist: [
+      { title: "Landesweite Förderung und kommunales Umsetzungsbeispiel dokumentiert", detail: "Das Land meldet die Förderung aller Schulen. Schwerin dokumentiert seinen Medienentwicklungsplan und die Umsetzung.", source: 0 },
+      { title: "Anschlüsse und verfügbare Ausstattung je Schulträger erfasst", detail: "Vergleichbare Daten zeigen, welche Schulen angeschlossen sind und welche Ausstattung sie tatsächlich nutzen können." },
+      { title: "Regelmäßiger Einsatz nach Schulart belegt", detail: "Unterrichtsberichte oder Nutzungsdaten zeigen den tatsächlichen Einsatz an den verschiedenen Schularten." }
+    ]
+  }],
+  "MV26-03-048": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Landesgeförderte Anlaufstellen sind verfügbar. Die RAA und das IQ M-V haben eine Fallberatung für Lehrkräfte angeboten.",
+    sourceTitle: "Beratungsnetzwerk · Angebote für Schulen",
+    url: "https://www.beratungsnetzwerk-mv.de/beratungsangebote/fuer-schulen-kitas-und-andere-paedagogische-einrichtungen",
+    evidence: "Das Beratungsnetzwerk nennt landesgeförderte Anlaufstellen. Die RAA bot mit dem IQ M-V für den 1. Dezember eine Fallberatung zu Extremismus für Lehrkräfte im Schulamtsbereich Schwerin an. Offen sind Durchführung und Reichweite der Beratung, anonymisierte Beispiele konkreter Unterstützung sowie Schutz- und Eskalationswege auch für weiteres Schulpersonal.",
+    status: "partial",
+    reason: "Landesgeförderte Anlaufstellen sind verfügbar. Die RAA und das IQ M-V haben eine Fallberatung für Lehrkräfte angeboten.",
+    open: "Nachweise zu Durchführung und Reichweite, anonymisierte Beispiele konkreter Unterstützung sowie Schutz- und Eskalationswege auch für weiteres Schulpersonal.",
+    relatedSources: [
+      ["RAA · Fallberatung", "https://www.raa-mv.de/termine/extremismusphaenomene-an-schule-handlungsoptionen-und-hilfsangebote-fuer-lehrkraefte-schulamtsbereich-schwerin-4/"]
+    ]
+  }],
+  "MV26-03-052": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Müritzeum und der Ökologische Schulort Wismar dokumentieren weiter zugängliche Angebote.",
+    sourceTitle: "Müritzeum · Schulklassenangebote",
+    url: "https://www.mueritzeum.de/ihr-besuch/angebote-fuer-kinder-und-schueler/",
+    evidence: "Das Müritzeum führt weiterhin Angebote für Schulklassen. Die Stadt Wismar beschreibt den Ökologischen Schulort als zugänglichen Lernort mit Winterbetrieb. Offen sind ein Vergleich mit dem bisherigen Gesamtangebot und Angaben zu aktueller Buchbarkeit oder Fortführung an weiteren Lernorten.",
+    status: "partial",
+    reason: "Das Müritzeum und der Ökologische Schulort Wismar dokumentieren weiter zugängliche Angebote.",
+    open: "Ein Vergleich mit dem bisherigen Gesamtangebot und aktuelle Buchbarkeits- oder Durchführungsnachweise für weitere Lernorte.",
+    relatedSources: [
+      ["Stadt Wismar · Ökologischer Schulort", "https://www.wismar.de/B%C3%BCrgerservice/Adressen-Kontakte/%C3%96SW-%C3%96kologischer-Schulort-Wismar.php?FID=136.240.1"]
+    ]
+  }],
+  "MV26-03-054": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das MINTforum dokumentiert die Unterstützung im Ausgangsstand sowie laufende Netzwerkarbeit im November.",
+    sourceTitle: "MINTforum · Herbsttreffen",
+    url: "https://www.mintforum-mv.de/gemeinsam-mint-bildung-gestalten-erstes-von-drei-regionalen-herbsttreffen-in-warnemuende/",
+    evidence: "Die Projektträger dokumentieren die Unterstützung des Bildungsministeriums für das Schülerforschungsnetzwerk seit 2020 und die Mitgründung des MINTforums durch das Ministerium. Das Herbsttreffen in Warnemünde belegt laufende Netzwerkarbeit. Offen sind aktuelle Förderentscheidungen für Lernangebote und die Unterstützung des Forums im neuen Berichtszeitraum.",
+    status: "partial",
+    reason: "Das MINTforum dokumentiert die Unterstützung im Ausgangsstand sowie laufende Netzwerkarbeit im November.",
+    open: "Aktuelle Förderentscheidungen für Lernangebote und Nachweise über die fortgesetzte Unterstützung des Forums im neuen Berichtszeitraum.",
+    relatedSources: [
+      ["MINTforum · Träger und Partner", "https://www.mintforum-mv.de/ueber-uns/"],
+      ["MINTforum · Schülerforschungsnetzwerk", "https://www.mintforum-mv.de/angebot/mint-schuelerforschungsnetzwerk/"]
+    ]
+  }],
+  "MV26-03-055": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Kooperationsvereinbarung und der Beginn der Arbeit in drei Gruppen sind dokumentiert. Eine dritte Runde war für November angesetzt.",
+    sourceTitle: "MINTforum · Kooperationsvereinbarung",
+    url: "https://www.mintforum-mv.de/mitmachen-beim-schuelerwettbewerb-wer-zuechtet-den-schoensten-kristall/",
+    evidence: "Das MINTforum dokumentiert die Kooperationsvereinbarung mit Landesministerien und den Start dreier Arbeitsgruppen im September. Für den 25. November war das dritte Treffen zur weiteren Ausarbeitung angesetzt. Offen sind ein datierter Arbeitsstand aus dieser Runde und daraus hervorgegangene Maßnahmen mit Zuständigkeiten.",
+    status: "active",
+    reason: "Die Kooperationsvereinbarung und der Beginn der Arbeit in drei Gruppen sind dokumentiert. Eine dritte Runde war für November angesetzt.",
+    open: "Ein datierter neuer Arbeitsstand mit priorisierten Handlungsfeldern sowie Folgemaßnahmen und deren Zuständigkeiten.",
+    relatedSources: [
+      ["MINTforum · Arbeitsgruppen und Termin", "https://www.mintforum-mv.de/termine/mehr-mint-wagen-3-treffen-der-arbeitsgruppen/"]
+    ],
+    checklist: [
+      { title: "Kooperationsvereinbarung und begonnene Arbeit der drei Gruppen dokumentiert", detail: "An der Vereinbarung sind Landesministerien beteiligt. Das MINTforum berichtet über laufende Arbeitsgruppen.", source: 0 },
+      { title: "Datierter Arbeitsstand mit priorisierten Handlungsfeldern vorgelegt", detail: "Ein dokumentierter Zwischenstand zeigt die priorisierten Ziele für die Landesstrategie." },
+      { title: "Folgemaßnahmen und Zuständigkeiten dokumentiert", detail: "Aus dem Arbeitsstand abgeleitete Schritte und die jeweils Verantwortlichen sind nachvollziehbar." }
+    ]
+  }],
+  "MV26-03-056": [{
+    date: "2026-10-29",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert Genehmigungen für Klassenfahrten im Jahr 2027 und erhöhte Mittel für Reisekosten von Lehrkräften.",
+    sourceTitle: "Land · Genehmigungen und Mittel",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/land-hat-anzahl-klassenfahrten-erhoeht",
+    evidence: "Das Land meldete Ende Oktober die Genehmigung der rund 1.500 Klassenfahrten für 2027, die die Voraussetzungen erfüllen, und ein höheres Reisekostenbudget für Lehrkräfte. Der Bildungsserver beschreibt weiterhin Studienfahrten. Offen sind Belege zur konkreten Förderung von Studienfahrten und zur Nutzung der bewilligten Unterstützung bei Klassenfahrten 2027.",
+    status: "partial",
+    reason: "Das Land dokumentiert Genehmigungen für Klassenfahrten im Jahr 2027 und erhöhte Mittel für Reisekosten von Lehrkräften.",
+    open: "Belege für die konkrete Förderung von Studienfahrten und für die Nutzung der bewilligten Unterstützung bei Klassenfahrten 2027.",
+    relatedSources: [
+      ["Bildungsserver · Schulfahrten", "https://bildung-mv.de/schule/schulwanderungen-und-klassenfahrten/"]
+    ]
+  }],
+  "MV26-03-058": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Sechs Modellschulen erprobten das Angebot „Lebenspraxis“. Das Land hat Materialien für die Einführung an Grundschulen veröffentlicht.",
+    sourceTitle: "Land · Erprobung und Start",
+    url: "https://www.regierung-mv.de/Aktuell/?id=220197&processor=processor.sa.pressemitteilung",
+    evidence: "Das Ministerium dokumentiert sechs Modellschulen für „Lebenspraxis“ und stellte eine Handreichung für die Einführung an Grundschulen ab 2026/27 bereit. Damit sind Unterrichtsinhalte und eine praktische Erprobung belegt. Offen sind Berichte über die tatsächliche Durchführung seit dem Übergang in den Regelbetrieb und über Angebote an weiterführenden Schulen.",
+    status: "partial",
+    reason: "Sechs Modellschulen erprobten das Angebot „Lebenspraxis“. Das Land hat Materialien für die Einführung an Grundschulen veröffentlicht.",
+    open: "Berichte über die Durchführung im Regelbetrieb an Grundschulen und über neu eingeführte oder ausgebaute Angebote an weiterführenden Schulen.",
+    relatedSources: [
+      ["Land · Handreichung, PDF-S. 9", "https://land-mv.de/sites/default/files/2026-10/Handreichung%20Lebenspraxis.pdf#page=9"]
+    ]
+  }],
+  "MV26-03-060": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Kreis dokumentiert behördenübergreifende Abstimmung zur Prävention. Ein Gymnasium hat eine Maßnahme mit der Polizei in seinen Schuljahresplan aufgenommen.",
+    sourceTitle: "Landkreis · Aktivitäten des Präventionsrats 2026",
+    url: "https://www.kreis-vg.de/Landkreis/Kommunaler-Pr%C3%A4ventionsrat/",
+    evidence: "Der Kreis Vorpommern-Greifswald dokumentiert im November eine Fachtagung und die weitere Abstimmung mit der Polizei. Der Schuljahresplan des Gymnasiums Kühlungsborn sieht für November polizeiliche Gewaltprävention in einer Klasse vor. Offen sind Durchführung und Reichweite der Maßnahmen an Schulen sowie dokumentierte Zuständigkeiten und der Vergleich zum bisherigen Angebot.",
+    status: "active",
+    reason: "Der Kreis dokumentiert behördenübergreifende Abstimmung zur Prävention. Ein Gymnasium hat eine Maßnahme mit der Polizei in seinen Schuljahresplan aufgenommen.",
+    open: "Nachweise für die Durchführung und Reichweite an Schulen, dokumentierte Zuständigkeiten und ein Vergleich mit dem bisherigen Angebot.",
+    relatedSources: [
+      ["Gymnasium Kühlungsborn · Schuljahresplan, PDF-S. 5", "https://gykl.de/wp-content/uploads/2026/09/Schuljahresarbeitsplan_2026_2027-4.pdf#page=5"]
+    ]
+  }],
+  "MV26-03-063": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land nennt das Schwimmkonzept als geltende Grundlage. Eine Rostocker Grundschule dokumentiert ihr örtliches Schwimmangebot.",
+    sourceTitle: "Bildungsserver · Schulsport",
+    url: "https://www.bildung-mv.de/unterricht/schulsport/",
+    evidence: "Der Bildungsserver führt das Schwimmkonzept weiterhin als Grundlage des Schulsports und stellt Material zur Leistungsbewertung bereit. Die Grundschule am Margaretenplatz dokumentiert ein örtliches Unterrichtsangebot. Für eine weitergehende Bewertung fehlen aktuelle Berichte der Schulämter über die Anwendung des Konzepts und die erreichten Schulen.",
+    status: "partial",
+    reason: "Das Land nennt das Schwimmkonzept als geltende Grundlage. Eine Rostocker Grundschule dokumentiert ihr örtliches Schwimmangebot.",
+    open: "Aktuelle Berichte der Schulämter über die Anwendung des Konzepts und die erreichten Schulen.",
+    relatedSources: [
+      ["Rostocker Grundschule · Schuljahr", "https://www.grundschule-am-margaretenplatz.de/schuljahr/"]
+    ]
+  }],
+  "MV26-03-064": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Teilnahmebedingungen der DLRG belegen den vorgesehenen Vermittlungsweg über die Schulen.",
+    sourceTitle: "Land · Programm",
+    url: "https://www.land-mv.de/seite/landesprogramm-mv-kann-schwimmen",
+    evidence: "Land und DLRG dokumentieren ein laufendes Zusatzprogramm bis Ende 2026. Bei den DLRG-Kursen ist ein Elternbrief der Schule Teilnahmevoraussetzung. Damit ist der vorgesehene Vermittlungsweg belegt. Offen sind Angaben dazu, welche Schulen tatsächlich vermittelt oder bei der Durchführung mitgewirkt haben.",
+    status: "partial",
+    reason: "Teilnahmebedingungen der DLRG belegen den vorgesehenen Vermittlungsweg über die Schulen.",
+    open: "Kurs- oder Kooperationsberichte zeigen, welche Schulen tatsächlich vermittelt und gegebenenfalls bei der Durchführung mitgewirkt haben.",
+    relatedSources: [
+      ["DLRG · Teilnahme und Elternbrief", "https://mv.dlrg.de/lehrgaenge/schwimmausbildung/mv-kann-schwimmen/"]
+    ],
+    checklist: [
+      { title: "Vermittlungsweg über den Elternbrief dokumentiert", detail: "Für die Teilnahme an den DLRG-Kursen ist ein Elternbrief der Schule vorgesehen.", source: 1 },
+      { title: "Beteiligte Schulen und tatsächliche Vermittlungen belegt", detail: "Kursberichte zeigen, welche Schulen Kinder vermittelt haben." },
+      { title: "Beiträge zur Kursdurchführung dokumentiert", detail: "Soweit Schulen bei der Durchführung mitwirken, zeigen Kurs- oder Kooperationsberichte ihre konkrete Beteiligung." }
+    ]
+  }],
+  "MV26-03-068": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert Aktivitäten in Kitas und Schulen. In Greifswald ist im Wintersemester 2026/27 ein Hochschulangebot ausgewiesen.",
+    sourceTitle: "Land · Schülerwort",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/abstimmung-ueber-das-niederdeutsche-schuelerwort",
+    evidence: "Das Land nennt Niederdeutsch-Aktivitäten in Kitas und Schulen und dokumentiert den Schülerwort-Wettbewerb im November. Für das Wintersemester 2026/27 weist die Universität Greifswald eine Lehrveranstaltung zur Vermittlung aus. Offen sind Reichweite und Förderentscheidungen je Bildungsstufe, insbesondere in Ausbildung und Erwachsenenbildung, sowie ein nachvollziehbarer Vergleich zum Ausgangsstand.",
+    status: "partial",
+    reason: "Das Land dokumentiert Aktivitäten in Kitas und Schulen. In Greifswald ist im Wintersemester 2026/27 ein Hochschulangebot ausgewiesen.",
+    open: "Reichweite und Förderentscheidungen je Bildungsstufe, insbesondere in Ausbildung und Erwachsenenbildung, sowie ein Vergleich zum bisherigen Angebot.",
+    relatedSources: [
+      ["Universität Greifswald · Plattdeutsch in der Praxis", "https://his.uni-greifswald.de/qisserver/rds?menuid=editlectures&moduleCall=webInfo&publishConfFile=webInfo&publishSubDir=veranstaltung&publishid=77924&state=verpublish&status=init&vmfile=no&xmlheader="]
+    ]
+  }],
+  "MV26-03-070": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Ein Europaschulnetz und zentrale Unterstützung sind dokumentiert. Eine Schule hat einen Erasmus-Austausch für November ausgewiesen.",
+    sourceTitle: "Land · 24 Europaschulen",
+    url: "https://www.europa-mv.de/Service/Presse/?id=219640&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land beziffert den Ausgangsstand auf 24 Europaschulen. Die Landeskoordinierung beschreibt Unterstützung für europäische Projekte. Eine Schule in Hagenow führt einen Erasmus-Austausch mit Griechenland im November im Kalender. Offen sind ein Durchführungsbericht und vergleichbare aktuelle Zahlen zu Erasmus+-Projekten, beteiligten Schulen und dem Europaschulnetz.",
+    status: "partial",
+    reason: "Ein Europaschulnetz und zentrale Unterstützung sind dokumentiert. Eine Schule hat einen Erasmus-Austausch für November ausgewiesen.",
+    open: "Ein Durchführungsbericht zum Austausch und vergleichbare aktuelle Zahlen zum Europaschulnetz, zu Erasmus+-Projekten und zu beteiligten Schulen.",
+    relatedSources: [
+      ["Europe Direct · Koordinierung", "https://www.eiz-rostock.de/europe-direct/unterwegs-in-mecklenburg-vorpommern/"],
+      ["Schule in Hagenow · Kalender", "https://www.evangelische-schule-hagenow.de/"]
+    ]
+  }],
+  "MV26-03-072": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Schule Karlshagen dokumentiert einen Schüleraustausch. In Torgelow entwickelten Berufsschulen gemeinsame Ausbildungsinhalte weiter.",
+    sourceTitle: "Landkreis · Lehrkräftetreffen in Torgelow",
+    url: "https://www.kreis-vg.de/Landkreis/Grenz%C3%BCberschreitende-Ausbildung-im-Fokus-Deutsch-polnisches-Lehrkr%C3%A4ftetreffen-in-Torgelow-Kolejne-spotkanie-nauczycieli-szk%C3%B3-322-zawodowych-z-Polski-i-z-Niemiec-w-Torgelow.php?object=tx,3079.47782.1",
+    evidence: "Das Amtsblatt Usedom-Nord dokumentiert einen durchgeführten Schüleraustausch der Schule Karlshagen mit ihrer Partnerschule in Stettin. Der Kreis Vorpommern-Greifswald berichtet über gemeinsam weiterentwickelte Ausbildungsinhalte beim Lehrkräftetreffen in Torgelow vom 16. bis 18. November. Offen sind ein landesweiter Vergleich der Partnerschaften und Belege für den Umfang des Ausbaus.",
+    status: "partial",
+    reason: "Die Schule Karlshagen dokumentiert einen Schüleraustausch. In Torgelow entwickelten Berufsschulen gemeinsame Ausbildungsinhalte weiter.",
+    open: "Ein landesweiter Vergleich der Partnerschaften und ein Nachweis dazu, in welchem Umfang gemeinsame Aktivitäten ausgebaut wurden.",
+    relatedSources: [
+      ["Amt Usedom-Nord · Schüleraustausch, PDF-S. 23", "https://amtusedomnord.de/wp-content/uploads/2026/11/Amtsblatt-November-2026.pdf#page=23"]
+    ]
+  }],
+  "MV26-03-076": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Schulgesetz ermöglicht Verwaltungspersonal. Eine gesonderte Bedarfserhebung für Schulleitungen ist öffentlich bislang nicht belegt.",
+    sourceTitle: "Koalitionsvertrag · PDF-S. 43",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=43",
+    evidence: "Das Schulgesetz eröffnet den Einsatz von Verwaltungspersonal. In den gesichteten Unterlagen fehlt eine dokumentierte Prüfung, die den Bedarf der Schulleitungen an Personal, Zeit oder anderen Mitteln erhebt und Bereitstellungsoptionen bewertet. Offen sind Prüfauftrag oder Arbeitsstand und später das Ergebnis.",
+    status: "noEvidence",
+    reason: "Das Schulgesetz ermöglicht Verwaltungspersonal. Eine gesonderte Bedarfserhebung für Schulleitungen ist öffentlich bislang nicht belegt.",
+    open: "Ein dokumentierter Prüfauftrag oder Arbeitsstand sowie ein Ergebnis zu Personal-, Zeit- und Sachmittelbedarf und möglichen Bereitstellungswegen.",
+    relatedSources: [
+      ["§ 100 SchulG", "https://www.landesrecht.online/MV/SchulG/100"]
+    ]
   }]
 };
