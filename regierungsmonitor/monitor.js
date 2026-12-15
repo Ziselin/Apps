@@ -7,6 +7,8 @@ const byId = new Map(project.items.map(item => [item.id, item]));
 const publishedEvents = Object.entries(publishedReviews).flatMap(([item, reviews]) =>
   reviews.map(review => ({...review, item})));
 const reviewTypes = new Set(["Dokumentenprüfung", "Quellenprüfung", "Haushalts- und Quellenprüfung", "Bestandsprüfung"]);
+const monitorStatuses = {...statuses,
+  notApplicable: ["Kein Abschlusskriterium", "Leitbilder geben eine politische Richtung vor. Ein überprüfbarer Abschluss lässt sich daraus nicht ableiten."]};
 const groups = [
   ["core", "Konkrete Vorhaben", isCoreItem],
   ...["B", "P", "I", "E", "L"].map(type => [type, types[type].group, item => item.type === type]),
@@ -53,12 +55,10 @@ function formatDate(value) {
 }
 
 function current(item) {
+  if (item.type === "L") return {status: "notApplicable", reason: monitorStatuses.notApplicable[1]};
   return publishedReviews[item.id]?.findLast(event => event.status) ||
-    {status: "unchecked", reason: project.uncheckedReason ?? "Die erste Prüfung nach dem Kriterium des Zielregisters V2 steht aus."};
-}
-
-function showsStatus(item, status) {
-  return item.type !== "L" && (status !== "unchecked" || isCoreItem(item));
+    {status: "unchecked", reason: (isCoreItem(item) && project.uncheckedReason) ||
+      "Zu diesem Eintrag ist noch keine redaktionelle Bewertung veröffentlicht."};
 }
 
 function matchesSearch(terms, id, index) {
@@ -73,7 +73,7 @@ function statusLabel(status, item) {
     return done[item.type] ?? statuses.done[0];
   }
   if (status === "partial" && item.type === "U") return "Teilweise umgesetzt";
-  return statuses[status][0];
+  return monitorStatuses[status][0];
 }
 
 function badge(status, item) {
@@ -259,7 +259,7 @@ function renderDetail(id) {
   const comments = typeof renderComments === "function" && renderComments(item);
   if (comments) content.append(comments);
   panel.append(intro);
-  if (showsStatus(item, current(item).status)) panel.append(renderDetailStatus(item, events.length > 0));
+  panel.append(renderDetailStatus(item, events.length > 0));
   panel.append(content);
   return heading;
 }
@@ -273,9 +273,8 @@ function renderDetailStatus(item, hasEvidence) {
   const header = element("div", "", "detail-status-header");
   header.append(heading, badge(review.status, item));
   summary.append(header);
-  if (review.status === "unchecked") return summary;
-
   summary.append(element("p", review.reason));
+  if (review.status === "unchecked" || review.status === "notApplicable") return summary;
   if (review.open && review.status !== "done") {
     const open = element("p", "", "detail-status-open");
     open.append(element("strong", "Offen"), element("span", review.open));
@@ -311,13 +310,11 @@ function renderCard(item) {
   card.dataset.kind = ["U", "Z"].includes(item.type) ? "core" : item.type;
   const descriptions = [type.id];
   const review = current(item);
-  if (showsStatus(item, review.status)) {
-    const stateBadge = badge(review.status, item);
-    stateBadge.id = "status-" + item.id;
-    descriptions.push(stateBadge.id);
-    card.append(stateBadge);
-    if (review.reviewed) card.append(element("span", "Geprüft am " + formatDate(review.reviewed), "meta"));
-  }
+  const stateBadge = badge(review.status, item);
+  stateBadge.id = "status-" + item.id;
+  descriptions.push(stateBadge.id);
+  card.append(stateBadge);
+  if (review.reviewed) card.append(element("span", "Geprüft am " + formatDate(review.reviewed), "meta"));
   card.setAttribute("aria-describedby", descriptions.join(" "));
   return card;
 }
@@ -329,7 +326,7 @@ function renderPublic(focusNew = false) {
   const status = $("status").value;
   const [, groupLabel, matchesGroup] = groups.find(([id]) => id === group);
   const matching = project.items.filter(item => (chapter === "" || chapter === String(item.chapter)) &&
-    (!status || (showsStatus(item, status) && current(item).status === status)));
+    (!status || current(item).status === status));
   const filtered = matching.filter(matchesGroup);
   const results = filtered.filter(item => matchesSearch(terms, item.id));
   if (!focusNew) {
@@ -339,7 +336,7 @@ function renderPublic(focusNew = false) {
     $("register-matches").textContent = formatNumber.format(results.length) + (results.length === 1 ? " Eintrag" : " Einträge");
     $("timeline-matches").textContent = formatNumber.format(timelineCount) + (timelineCount === 1 ? " Zeitachseneintrag" : " Zeitachseneinträge");
     $("press-matches").textContent = formatNumber.format(pressCount) + (pressCount === 1 ? " Pressebeitrag" : " Pressebeiträge");
-    renderProgress(results.filter(isCoreItem));
+    renderProgress(results);
   }
   const visible = results.slice(0, limit);
   const count = formatNumber.format(results.length);
@@ -415,73 +412,85 @@ function renderTouchStatus(status, label, items, total) {
     });
     content.append(preview, register);
   } else {
-    content.append(element("p", "Derzeit gehört kein Vorhaben zu diesem Status.", "meta"));
+    content.append(element("p", "Derzeit gehört kein Eintrag zu diesem Status.", "meta"));
   }
   details.append(content);
   return details;
 }
 
 function renderProgress(entries) {
-  const order = ["done", "partial", "active", "withdrawn", "noEvidence", "unchecked"];
-  const labels = {done: "Umgesetzt oder Zielwert erreicht", partial: "Teilweise erfüllt"};
+  const ratedStatuses = ["done", "partial", "active", "withdrawn", "noEvidence"];
+  const openStatuses = ["unchecked", "notApplicable"];
+  const order = [...ratedStatuses, ...openStatuses];
+  const byStatus = new Map(order.map(status => [status, []]));
+  for (const item of entries) byStatus.get(current(item).status).push(item);
   const grid = $("progress-grid");
   const readout = $("progress-readout");
   const touch = $("progress-touch");
   const legend = $("progress-legend");
+  const openLegend = $("progress-open-legend");
   grid.replaceChildren();
   touch.replaceChildren();
   legend.replaceChildren();
+  openLegend.replaceChildren();
   readout.textContent = "";
   $("progress-desktop").hidden = entries.length === 0;
   touch.hidden = entries.length === 0;
   if (!entries.length) {
-    $("progress-coverage").textContent = "Keine konkreten Vorhaben in dieser Auswahl.";
+    $("progress-coverage").textContent = "Keine Einträge in dieser Auswahl.";
     return;
   }
-  const checked = entries.filter(item => current(item).status !== "unchecked").length;
-  const cells = [];
+  const assessable = entries.length - byStatus.get("notApplicable").length;
+  const checked = assessable - byStatus.get("unchecked").length;
+  const cells = document.createDocumentFragment();
   for (const status of order) {
-    const items = entries.filter(item => current(item).status === status);
-    const label = labels[status] ?? statuses[status][0];
-    if (!checked && !items.length) continue;
-    if (items.length || (status !== "unchecked" && status !== "withdrawn")) {
+    const items = byStatus.get(status);
+    const isOpenStatus = openStatuses.includes(status);
+    const label = status === "done" && entries.every(isCoreItem)
+      ? "Umgesetzt oder Zielwert erreicht" : monitorStatuses[status][0];
+    if (!items.length && (isOpenStatus || !checked)) continue;
+    if (items.length || status !== "withdrawn") {
       touch.append(renderTouchStatus(status, label, items, entries.length));
     }
-    if (status !== "unchecked") {
-      const key = button(label + " · " + formatNumber.format(items.length),
-        () => filterProgressStatus(status));
-      key.className = "badge " + status;
-      key.disabled = items.length === 0;
-      key.setAttribute("aria-pressed", String($("status").value === status));
-      const legendItem = element("li");
-      legendItem.append(key);
-      legend.append(legendItem);
-    }
+    const key = button(label + " · " + formatNumber.format(items.length),
+      () => filterProgressStatus(status));
+    key.className = "badge " + status;
+    key.disabled = items.length === 0;
+    key.setAttribute("aria-pressed", String($("status").value === status));
+    const legendItem = element("li");
+    legendItem.append(key);
+    (isOpenStatus ? openLegend : legend).append(legendItem);
 
     for (const item of items) {
-      const description = item.title + " · " + statusLabel(status, item);
+      const description = item.title + " · " + types[item.type].name + " · " + statusLabel(status, item);
       const cell = link("", "#vorhaben/" + item.id);
       cell.className = "progress-cell " + status;
       cell.setAttribute("aria-label", description);
-      cell.tabIndex = cells.length === 0 ? 0 : -1;
-      cell.addEventListener("pointerenter", () => { readout.textContent = description; });
-      cell.addEventListener("focus", () => {
-        grid.querySelector('[tabindex="0"]').tabIndex = -1;
-        cell.tabIndex = 0;
-        readout.textContent = description;
-      });
-      grid.append(cell);
-      cells.push(cell);
+      cell.tabIndex = cells.childElementCount === 0 ? 0 : -1;
+      cells.append(cell);
     }
   }
-  $("progress-coverage").textContent = formatNumber.format(checked) + " von " +
-    formatNumber.format(entries.length) + " konkreten Vorhaben geprüft" +
-    (checked === 0 && entries.length ? " · Noch nicht geprüft" : "");
+  grid.append(cells);
+  grid.scrollTop = 0;
+  const guide = assessable ? formatNumber.format(checked) + " von " + formatNumber.format(assessable) + " geprüft" : "";
+  const unassessed = byStatus.get("notApplicable").length;
+  const note = unassessed ? formatNumber.format(unassessed) + " ohne Abschlusskriterium" : "";
+  $("progress-coverage").textContent = [guide, note].filter(Boolean).join(" · ");
 }
 
 function initProgress() {
   const grid = $("progress-grid");
   const readout = $("progress-readout");
+  grid.addEventListener("pointerover", event => {
+    if (event.target.matches(".progress-cell")) readout.textContent = event.target.getAttribute("aria-label");
+  });
+  grid.addEventListener("focusin", event => {
+    const cell = event.target;
+    if (!cell.matches(".progress-cell")) return;
+    grid.querySelector('[tabindex="0"]').tabIndex = -1;
+    cell.tabIndex = 0;
+    readout.textContent = cell.getAttribute("aria-label");
+  });
   grid.addEventListener("pointerleave", () => {
     readout.textContent = grid.contains(document.activeElement)
       ? document.activeElement.getAttribute("aria-label") : "";
@@ -493,6 +502,7 @@ function initProgress() {
     const cells = [...grid.children];
     const columns = getComputedStyle(grid).gridTemplateColumns.split(" ").length;
     const index = cells.indexOf(event.target);
+    if (index < 0) return;
     const offsets = {ArrowLeft: -1, ArrowRight: 1, ArrowUp: -columns, ArrowDown: columns,
       Home: -index, End: cells.length - index - 1};
     if (!Object.hasOwn(offsets, event.key)) return;
@@ -576,7 +586,7 @@ function summarizeChapter(title, chapter) {
   const segments = chapterCategories.map(([kind, label, matches]) => {
     const items = entries.filter(matches);
     const count = items.length;
-    const checked = items.filter(item => current(item).status !== "unchecked").length;
+    const checked = items.filter(item => !["unchecked", "notApplicable"].includes(current(item).status)).length;
     const fulfilled = items.filter(item => current(item).status === "done").length;
     const result = {core: "umgesetzt oder Zielwert erreicht", B: "für den Prüfzeitraum belegt",
       P: "Prüfungen abgeschlossen", I: "Schritte des Landes belegt"}[kind];
@@ -910,7 +920,7 @@ const groupButtons = new Map(groups.map(([id, title, matches]) => {
   $("counts").append(control);
   return [id, control];
 }));
-for (const [value, [title, description]] of Object.entries(statuses)) {
+for (const [value, [title, description]] of Object.entries(monitorStatuses)) {
   option($("status"), title, value);
   $("status-guide")?.append(element("dt", title), element("dd", description));
 }
@@ -922,8 +932,6 @@ for (const [code, [label, meaning]] of Object.entries(measurements).reverse()) {
 function selectGroup(kind) {
   group = groupButtons.has(kind) ? kind : "all";
   for (const [key, control] of groupButtons) control.setAttribute("aria-pressed", String(key === group));
-  if (group === "L") $("status").value = "";
-  $("status").disabled = group === "L";
   resetList();
 }
 

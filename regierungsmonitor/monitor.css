@@ -384,6 +384,7 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
   margin: .8rem 0 1rem;
   padding: 0;
 }
+.progress-legend:empty { display: none; }
 .progress-legend button { border: 1px solid currentColor; border-radius: 2px; min-height: 2rem; }
 .progress-legend button:disabled { cursor: default; opacity: .8; }
 .progress-legend button:not(:disabled):hover { filter: brightness(.92); }
@@ -392,6 +393,8 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
   display: grid;
   grid-template-columns: repeat(24, minmax(0, 1fr));
   max-width: 49rem;
+  max-block-size: min(29rem, 62vh);
+  overflow: auto;
   gap: clamp(.18rem, .45vw, .36rem);
 }
 .progress-cell {
@@ -401,6 +404,11 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
   background: #e7e5df;
 }
 .progress-cell:hover { box-shadow: inset 0 0 0 2px var(--ink); }
+.progress-cell:focus-visible { outline-offset: -3px; }
+.badge.notApplicable::before { content: "◇"; }
+.progress-cell.notApplicable {
+  background: repeating-linear-gradient(135deg, var(--sheet) 0 3px, #d6d3ca 3px 4px);
+}
 .progress-cell:is(.done, .active, .partial, .withdrawn) { border-color: currentColor; }
 .progress-cell.noEvidence { background: #f0d7a1; border-color: #8d6320; }
 .progress-readout { min-height: 1.6em; margin: .5rem 0 0; }
@@ -416,6 +424,7 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
 .progress-status.active { --progress-track: #e0e9fa; --progress-fill: #3c65a4; }
 .progress-status.withdrawn { --progress-track: #f6e1de; --progress-fill: #842e24; }
 .progress-status.noEvidence { --progress-track: #f6e6c6; --progress-fill: #9c6213; }
+.progress-status.notApplicable { --progress-fill: #77736a; }
 .progress-status[open] > summary { background: color-mix(in srgb, var(--progress-track) 46%, var(--sheet)); }
 .progress-status-summary {
   display: grid;
