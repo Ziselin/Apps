@@ -7,7 +7,7 @@
   <title>Mecklenburg-Vorpommern 2026–2031 · Regierungsmonitor</title>
   <link rel="canonical" href="https://ziselin.com/regierungsmonitor/mv26/">
   <link rel="icon" href="../../assets/regierungsmonitor-icon.svg">
-  <link rel="stylesheet" href="../monitor.css?v=pressespiegel-1">
+  <link rel="stylesheet" href="../monitor.css?v=gemeinsame-suche-1">
   <script defer src="../zielregister.js?v=mv26-fundstellen-3"></script>
   <script defer src="../erklaertexte-praeambel-wirtschaft.js"></script>
   <script defer src="../erklaertexte-kita.js?v=mv26-fundstellen-2"></script>
@@ -39,7 +39,7 @@
   <script defer src="../pressestimmen.js?v=presse-bestandsaufnahme-1"></script>
   <script defer src="../vertragsfundstellen.js?v=mv26-fundstellen-3"></script>
   <script defer src="../kommentare.js?v=laender-1"></script>
-  <script defer src="../monitor.js?v=pressespiegel-1"></script>
+  <script defer src="../monitor.js?v=gemeinsame-suche-1"></script>
 </head>
 <body>
   <a class="skip-link" href="#vorhaben">Zum Register springen</a>
@@ -70,19 +70,6 @@
         </div>
       </aside>
     </section>
-    <section id="umsetzungsstand" class="chapter-sheet progress-sheet" aria-labelledby="progress-title" data-overview>
-      <div class="section-head">
-        <h2 id="progress-title" tabindex="-1">Umsetzungsstand</h2>
-        <p id="progress-coverage" class="meta"></p>
-      </div>
-      <div class="progress-desktop">
-        <p class="section-note" id="progress-guide">Jede Kachel steht für ein konkretes Vorhaben. Kacheln öffnen die Details, die Legende filtert das Register.</p>
-        <ul id="progress-legend" class="progress-legend" aria-label="Status mit Anzahl"></ul>
-        <div id="progress-grid" class="progress-grid" role="group" aria-labelledby="progress-title" aria-describedby="progress-guide"></div>
-        <p id="progress-readout" class="progress-readout meta"></p>
-      </div>
-      <div id="progress-touch" class="progress-touch" role="group" aria-labelledby="progress-title"></div>
-    </section>
     <section id="kapitelvergleich" class="chapter-sheet" aria-labelledby="chapter-title" data-overview>
       <div class="section-head">
         <h2 id="chapter-title" tabindex="-1">Kapitel im Vergleich</h2>
@@ -94,19 +81,40 @@
       <div id="chapter-table" class="chapter-table" role="region" aria-label="Kapitelvergleich als Tabelle" tabindex="0" hidden></div>
       <button type="button" class="text-button" id="toggle-chapters" aria-controls="chapter-chart" aria-expanded="false">Alle Kapitel anzeigen</button>
     </section>
-    <section id="vorhaben" class="register" aria-labelledby="list-title" tabindex="-1" data-overview>
-      <div class="section-head"><h2 id="list-title" tabindex="-1">Das Register</h2><p id="coverage" class="meta"></p></div>
-      <div id="register-chapter-bar" class="chapter-bar register-chapter-bar" role="group" aria-label="Zusagetypen im Kapitel" hidden></div>
+    <section id="vorhaben" class="register" aria-labelledby="filter-title" tabindex="-1" data-overview>
+      <div class="section-head"><h2 id="filter-title" tabindex="-1">Suche und Filter</h2><p id="coverage" class="meta"></p></div>
       <div class="filters">
-        <label>Suche in der Auswahl<input id="search" type="search" placeholder="Schulbau, Wohngeld, MV26-…" autocomplete="off"></label>
+        <label>Suchbegriff<input id="search" type="search" placeholder="Schulbau, Wohngeld, MV26-…" autocomplete="off"></label>
         <label>Kapitel<select id="topic"><option value="">Alle Kapitel</option></select></label>
         <label>Status<select id="status"><option value="">Alle Status</option></select></label>
       </div>
       <div id="counts" class="counts" role="group" aria-label="Art der Zusage"></div>
       <div class="register-result">
-        <p id="result-count" role="status"></p>
+        <ul class="search-matches" aria-label="Treffer nach Bereich" aria-live="polite">
+          <li><a href="#suchergebnisse" id="register-matches">Einträge</a></li>
+          <li><a href="#entwicklungen" id="timeline-matches">Zeitachseneinträge</a></li>
+          <li><a href="#pressestimmen" id="press-matches">Pressebeiträge</a></li>
+        </ul>
         <button type="button" class="text-button" id="clear-filters" hidden>Filter zurücksetzen</button>
       </div>
+      <div id="register-chapter-bar" class="chapter-bar register-chapter-bar" role="group" aria-label="Zusagetypen im Kapitel" hidden></div>
+    </section>
+    <section id="umsetzungsstand" class="chapter-sheet progress-sheet" aria-labelledby="progress-title" data-overview>
+      <div class="section-head">
+        <h2 id="progress-title" tabindex="-1">Umsetzungsstand</h2>
+        <p id="progress-coverage" class="meta"></p>
+      </div>
+      <div class="progress-desktop" id="progress-desktop">
+        <p class="section-note" id="progress-guide">Jede Kachel steht für ein konkretes Vorhaben. Kacheln öffnen die Details, die Legende filtert die aktuelle Auswahl.</p>
+        <ul id="progress-legend" class="progress-legend" aria-label="Status mit Anzahl"></ul>
+        <div id="progress-grid" class="progress-grid" role="group" aria-labelledby="progress-title" aria-describedby="progress-guide"></div>
+        <p id="progress-readout" class="progress-readout meta"></p>
+      </div>
+      <div id="progress-touch" class="progress-touch" role="group" aria-labelledby="progress-title"></div>
+    </section>
+    <section id="suchergebnisse" aria-labelledby="list-title" data-overview>
+      <h2 id="list-title" tabindex="-1">Das Register</h2>
+      <p id="result-count" role="status"></p>
       <div id="empty-results" class="empty-results" hidden>
         <h3>Keine passenden Einträge</h3>
         <p>Prüfe den Suchbegriff oder ändere Kapitel, Status oder Art der Zusage.</p>
