@@ -5376,5 +5376,285 @@ const publishedReviews = {
     relatedSources: [
       ["Bundestag · Eintrag der Initiative im Lobbyregister", "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0025156"]
     ]
+  }],
+  "MV26-05-003": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "BioCon Valley dokumentiert für den 6. November die Gründung eines Netzwerks für digitale Gesundheitsanwendungen mit Universitätsmedizin und Unternehmen. Die vom Land beauftragte Branchenkonferenz im Juni ist ein weiterer Nachweis für den Austausch.",
+    sourceTitle: "BioCon Valley · Netzwerkgründung",
+    url: "https://www.bioconvalley.org/aktuelles/details/news/gemeinsam-ki-in-die-praxis-bringen/?cHash=d26417befc42aedd4adfd91d04c2a2a0&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News",
+    evidence: "BioCon Valley dokumentiert für den 6. November die Gründung eines Netzwerks für digitale Gesundheitsanwendungen mit Universitätsmedizin und Unternehmen. Die vom Land beauftragte Branchenkonferenz im Juni ist ein weiterer Nachweis für den Austausch. Offen sind gemeinsam umgesetzte Vorhaben mit Tourismuspartnern sowie Berichte über Ergebnisse und Fortführung der Kooperation.",
+    status: "partial",
+    reason: "BioCon Valley dokumentiert für den 6. November die Gründung eines Netzwerks für digitale Gesundheitsanwendungen mit Universitätsmedizin und Unternehmen. Die vom Land beauftragte Branchenkonferenz im Juni ist ein weiterer Nachweis für den Austausch.",
+    open: "Gemeinsam umgesetzte Vorhaben mit Tourismuspartnern sowie Berichte über Ergebnisse und Fortführung der Kooperation.",
+    relatedSources: [
+      ["BioCon Valley · Branchenkonferenz", "https://www.bioconvalley.org/gesundheitsland-mecklenburg-vorpommern/nationale-branchenkonferenz-gesundheitswirtschaft/"]
+    ]
+  }],
+  "MV26-05-007": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Krankenhausplan und bestehendes Versorgungsnetz bilden den Ausgangsstand. Am 15. Dezember wurden die neuen Leistungsgruppen zugewiesen. Das Ministerium hat dabei nach eigenen Angaben die Erreichbarkeit der Grund- und Notfallversorgung berücksichtigt.",
+    sourceTitle: "Land · Planungsgrundsätze",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/krankenhausreform-mv-versorgung-der-flaeche-sichern-qualitaet",
+    evidence: "Krankenhausplan und bestehendes Versorgungsnetz bilden den Ausgangsstand. Am 15. Dezember wurden die neuen Leistungsgruppen zugewiesen. Das Ministerium hat dabei nach eigenen Angaben die Erreichbarkeit der Grund- und Notfallversorgung berücksichtigt. Offen sind regionale Fahrzeiten, tatsächlich verfügbare rund um die Uhr besetzte Angebote und Veränderungen der Kapazität ab Januar 2027.",
+    status: "partial",
+    reason: "Krankenhausplan und bestehendes Versorgungsnetz bilden den Ausgangsstand. Am 15. Dezember wurden die neuen Leistungsgruppen zugewiesen. Das Ministerium hat dabei nach eigenen Angaben die Erreichbarkeit der Grund- und Notfallversorgung berücksichtigt.",
+    open: "Regionale Fahrzeiten, tatsächlich verfügbare rund um die Uhr besetzte Angebote und Veränderungen der Kapazität ab Januar 2027.",
+    relatedSources: [
+      ["NDR · Zuweisung vom 15. Dezember", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/krankenhausreform-kliniken-in-mv-bekommen-post%2Ckrankenhausreform-170.html"]
+    ],
+    checklist: [
+      { title: "Zuweisung der Leistungsgruppen ab Januar 2027 dokumentiert", detail: "Das Land hat nach NDR-Angaben die Bescheide für die neuen Leistungsgruppen am 15. Dezember versandt.", source: 1 },
+      { title: "Grund-, Regel- und Notfallangebote je Region im Betrieb nachgewiesen", detail: "Standortdaten sollen zeigen, welche Leistungen tatsächlich angeboten und besetzt werden." },
+      { title: "Fahrzeiten und verfügbare Kapazitäten mit dem Ausgangsstand verglichen", detail: "Vergleichbare regionale Daten sollen Veränderungen gegenüber 2026 zeigen." }
+    ]
+  }],
+  "MV26-05-008": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Erhalt aller 37 vom Ministerium so bezeichneten Klinikstandorte ist das erklärte Planungsziel. Der Versand der Bescheide ist dokumentiert. Die Stadt Parchim und weitere Beteiligte fordern für ihren Standort eine langfristige Perspektive für die Endoprothetik.",
+    sourceTitle: "Land · Ziel des Standorterhalts",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/krankenhausreform-mv-versorgung-der-flaeche-sichern-qualitaet",
+    evidence: "Der Erhalt aller 37 vom Ministerium so bezeichneten Klinikstandorte ist das erklärte Planungsziel. Der Versand der Bescheide ist dokumentiert. Die Stadt Parchim und weitere Beteiligte fordern für ihren Standort eine langfristige Perspektive für die Endoprothetik. Offen sind eine standortbezogene Übersicht der dauerhaften und befristeten Leistungen sowie Investitionen und Betriebsnachweise.",
+    status: "partial",
+    reason: "Der Erhalt aller 37 vom Ministerium so bezeichneten Klinikstandorte ist das erklärte Planungsziel. Der Versand der Bescheide ist dokumentiert. Die Stadt Parchim und weitere Beteiligte fordern für ihren Standort eine langfristige Perspektive für die Endoprothetik.",
+    open: "Eine standortbezogene Übersicht der dauerhaften und befristeten Leistungen sowie Investitionen und Betriebsnachweise.",
+    relatedSources: [
+      ["NDR · Bescheide", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/krankenhausreform-kliniken-in-mv-bekommen-post%2Ckrankenhausreform-170.html"],
+      ["Stadt Parchim · gemeinsame Erklärung vom 10. Dezember", "https://www.parchim.de/de/news/news-2026/asklepios-klinik/"]
+    ]
+  }],
+  "MV26-05-010": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land unterscheidet Grund- und Regelversorgung von spezialisierten Leistungsgruppen. Die Zuweisungsbescheide setzen die standortbezogene Planung um. Für Hagenow wurde etwa die Endoprothetik neu zugewiesen.",
+    sourceTitle: "Land · Leistungsgruppen",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/krankenhausreform-mv-versorgung-der-flaeche-sichern-qualitaet",
+    evidence: "Das Land unterscheidet Grund- und Regelversorgung von spezialisierten Leistungsgruppen. Die Zuweisungsbescheide setzen die standortbezogene Planung um. Für Hagenow wurde etwa die Endoprothetik neu zugewiesen. Offen sind die tatsächlich erbrachten spezialisierten Leistungen ab 2027 und vergleichbare Daten zu Qualität, Wartezeiten und Erreichbarkeit.",
+    status: "partial",
+    reason: "Das Land unterscheidet Grund- und Regelversorgung von spezialisierten Leistungsgruppen. Die Zuweisungsbescheide setzen die standortbezogene Planung um. Für Hagenow wurde etwa die Endoprothetik neu zugewiesen.",
+    open: "Die tatsächlich erbrachten spezialisierten Leistungen ab 2027 und vergleichbare Daten zu Qualität, Wartezeiten und Erreichbarkeit.",
+    relatedSources: [
+      ["dpa · Beispiele aus den Dezemberbescheiden", "https://www.n-tv.de/regionales/mecklenburg-vorpommern/Klarheit-bei-Krankenhausreform-Das-aendert-sich-in-MV-id31648956.html"]
+    ]
+  }],
+  "MV26-05-012": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Im März kritisierte MV im Bundesrat Einschränkungen bei der Umwandlung von Kliniken in sektorenübergreifende Einrichtungen. Im November unterstützte das Land eine stärkere Verbindung ambulanter und stationärer Notfallversorgung und forderte Mitsprache der Länder bei Notfallzentren. Damit ist der Einsatz für konkrete Teilbereiche dokumentiert.",
+    sourceTitle: "Land · Bundesrat im März",
+    url: "https://www.regierung-mv.de/Landesregierung/wm/Aktuell/?id=218824&processor=processor.sa.pressemitteilung",
+    evidence: "Im März kritisierte MV im Bundesrat Einschränkungen bei der Umwandlung von Kliniken in sektorenübergreifende Einrichtungen. Im November unterstützte das Land eine stärkere Verbindung ambulanter und stationärer Notfallversorgung und forderte Mitsprache der Länder bei Notfallzentren. Damit ist der Einsatz für konkrete Teilbereiche dokumentiert. Offen ist eine aktuelle Bundesinitiative zur weitergehenden regulären ambulanten Öffnung der Krankenhäuser.",
+    status: "partial",
+    reason: "Im März kritisierte MV im Bundesrat Einschränkungen bei der Umwandlung von Kliniken in sektorenübergreifende Einrichtungen. Im November unterstützte das Land eine stärkere Verbindung ambulanter und stationärer Notfallversorgung und forderte Mitsprache der Länder bei Notfallzentren. Damit ist der Einsatz für konkrete Teilbereiche dokumentiert.",
+    open: "Eine aktuelle Bundesinitiative zur weitergehenden regulären ambulanten Öffnung der Krankenhäuser.",
+    relatedSources: [
+      ["Land · Bundesrat zur Notfallreform am 20. November", "https://land-mv.de/aktuelles/presse/pressemitteilung/gute-notfallversorgung-braucht-verlaessliche-strukturen"]
+    ]
+  }],
+  "MV26-05-013": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert in der Notfallversorgung bereits praktizierte Zusammenarbeit zwischen Leistungserbringern und beschreibt den Ausbau. TENNO bringt mit einer unterschriebenen Vereinbarung weitere Partner zusammen.",
+    sourceTitle: "Land · Zusammenarbeit in der Notfallversorgung",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/gute-notfallversorgung-braucht-verlaessliche-strukturen",
+    evidence: "Das Land dokumentiert in der Notfallversorgung bereits praktizierte Zusammenarbeit zwischen Leistungserbringern und beschreibt den Ausbau. TENNO bringt mit einer unterschriebenen Vereinbarung weitere Partner zusammen. Offen sind der Einbezug von Reha und Pflege in laufende Projekte, ihre Nutzung sowie ein Modell oder eine Entscheidung über regionale Versorgungsbudgets. Der Vertrag nennt diese Budgets als Option.",
+    status: "partial",
+    reason: "Das Land dokumentiert in der Notfallversorgung bereits praktizierte Zusammenarbeit zwischen Leistungserbringern und beschreibt den Ausbau. TENNO bringt mit einer unterschriebenen Vereinbarung weitere Partner zusammen.",
+    open: "Der Einbezug von Reha und Pflege in laufende Projekte, ihre Nutzung sowie ein Modell oder eine Entscheidung über regionale Versorgungsbudgets. Der Vertrag nennt diese Budgets als Option.",
+    relatedSources: [
+      ["Schleswig-Holstein · TENNO", "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/II/Presse/PI/2026/Gesundheit/260915_Telemedizin?nn=b86b3c25-ebd5-4bef-8d38-a1683afc9c00"]
+    ]
+  }],
+  "MV26-05-015": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Mecklenburg-Vorpommern und sieben weitere Länder verlangten im März im Bundesrat Nachbesserungen an der Krankenhausreform. MV begründete sie mit den Bedingungen dünn besiedelter Regionen.",
+    sourceTitle: "Land · Bundesrat zum Krankenhausreformanpassungsgesetz",
+    url: "https://www.regierung-mv.de/Landesregierung/wm/Aktuell/?id=218824&processor=processor.sa.pressemitteilung",
+    evidence: "Mecklenburg-Vorpommern und sieben weitere Länder verlangten im März im Bundesrat Nachbesserungen an der Krankenhausreform. MV begründete sie mit den Bedingungen dünn besiedelter Regionen. Offen ist eine konkrete Forderung des Landes an den Bund zur verlässlichen Refinanzierung tariflicher Personalkosten der Krankenhäuser. Die Novemberforderung zur Tarifrefinanzierung betrifft ausdrücklich den Rettungsdienst.",
+    status: "partial",
+    reason: "Mecklenburg-Vorpommern und sieben weitere Länder verlangten im März im Bundesrat Nachbesserungen an der Krankenhausreform. MV begründete sie mit den Bedingungen dünn besiedelter Regionen.",
+    open: "Eine konkrete Forderung des Landes an den Bund zur verlässlichen Refinanzierung tariflicher Personalkosten der Krankenhäuser. Die Novemberforderung zur Tarifrefinanzierung betrifft ausdrücklich den Rettungsdienst.",
+    relatedSources: [
+      ["Land · Tarifkosten des Rettungsdienstes", "https://land-mv.de/aktuelles/presse/pressemitteilung/gute-notfallversorgung-braucht-verlaessliche-strukturen"]
+    ],
+    checklist: [
+      { title: "Anliegen dünn besiedelter Regionen bei der Krankenhausreform beim Bund vorgebracht", detail: "MV und sieben weitere Länder verlangten im März Nachbesserungen an der Krankenhausreform.", source: 0 },
+      { title: "Forderung des Landes zur Refinanzierung tariflicher Personalkosten in Krankenhäusern beim Bund dokumentiert", detail: "Benötigt wird eine an den Bund gerichtete Forderung für die tariflichen Personalkosten der Kliniken." }
+    ]
+  }],
+  "MV26-05-016": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Kassenärztliche Vereinigung nennt im November konkrete Regionen mit Zuschüssen für Hausarztzulassungen und Anstellungen. Das Land hat die Vorabquote auf Pharmazie ausgeweitet. Auf Bundesebene gelten neue Apothekenregeln.",
+    sourceTitle: "KVMV · Förderregionen im November, PDF-S. 19",
+    url: "https://www.kvmv.de/export/sites/default/.galleries/downloadgalerie_kvmv/presse/publikationen_pdfs/journal_pdfs/2026/Journal_November_2026.pdf#page=19",
+    evidence: "Die Kassenärztliche Vereinigung nennt im November konkrete Regionen mit Zuschüssen für Hausarztzulassungen und Anstellungen. Das Land hat die Vorabquote auf Pharmazie ausgeweitet. Auf Bundesebene gelten neue Apothekenregeln. Offen sind bewilligte Förderfälle, gesicherte Standorte und Veränderungen der Erreichbarkeit von Praxen und Apotheken in MV.",
+    status: "partial",
+    reason: "Die Kassenärztliche Vereinigung nennt im November konkrete Regionen mit Zuschüssen für Hausarztzulassungen und Anstellungen. Das Land hat die Vorabquote auf Pharmazie ausgeweitet. Auf Bundesebene gelten neue Apothekenregeln.",
+    open: "Bewilligte Förderfälle, gesicherte Standorte und Veränderungen der Erreichbarkeit von Praxen und Apotheken in MV.",
+    relatedSources: [
+      ["Land · Erweiterte Landarztquote", "https://land-mv.de/seite/landarztquote"],
+      ["BMG · Apothekenreform", "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/bundesgesundheitsministerium-modernisiert-apothekenversorgung"]
+    ]
+  }],
+  "MV26-05-017": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das geltende Bundesrecht gibt dem Land bei bestimmten Entscheidungen ein Mitberatungsrecht und sieht Ermächtigungen vor.",
+    sourceTitle: "Bund · § 96 SGB V",
+    url: "https://www.gesetze-im-internet.de/sgb_5/__96.html",
+    evidence: "Das geltende Bundesrecht gibt dem Land bei bestimmten Entscheidungen ein Mitberatungsrecht und sieht Ermächtigungen vor. In den geprüften Fundstellen fehlt ein vom Land gegenüber dem Bund vertretener Vorschlag für einen Sitz und für die konkrete Kombination aus zwei Jahren, sechsmonatiger Vakanz und 35 Kilometern.",
+    status: "noEvidence",
+    reason: "Das geltende Bundesrecht gibt dem Land bei bestimmten Entscheidungen ein Mitberatungsrecht und sieht Ermächtigungen vor.",
+    open: "In den geprüften Fundstellen fehlt ein vom Land gegenüber dem Bund vertretener Vorschlag für einen Sitz und für die konkrete Kombination aus zwei Jahren, sechsmonatiger Vakanz und 35 Kilometern.",
+    relatedSources: [
+      ["Bund · Ärzte-Zulassungsverordnung", "https://www.gesetze-im-internet.de/zo-_rzte/BJNR005720957.html"],
+      ["Land · Bundesratsabstimmungen", "https://www.land-mv.de/seite/abstimmungsverhalten-von-mv-im-bundesrat"]
+    ]
+  }],
+  "MV26-05-019": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Bundesratsprotokoll vom Juni hält fest, dass MV drei Änderungsanträge eingebracht hat. Die Ministerin begründete diese Arbeit mit der Sicherung von Vor-Ort-Apotheken und kurzen Wegen. Das belegt den Einsatz im Vorlauf der Wahlperiode.",
+    sourceTitle: "Bundesrat · Rede Drese, PDF-S. 30–31",
+    url: "https://dserver.bundestag.de/brp/1066.pdf#page=30",
+    evidence: "Das Bundesratsprotokoll vom Juni hält fest, dass MV drei Änderungsanträge eingebracht hat. Die Ministerin begründete diese Arbeit mit der Sicherung von Vor-Ort-Apotheken und kurzen Wegen. Das belegt den Einsatz im Vorlauf der Wahlperiode. Offen sind eine aktuelle Landesposition zur wirtschaftlichen Tragfähigkeit und zum Wettbewerb mit dem Versandhandel sowie die beobachtbare Wirkung der Bundesreform in MV.",
+    status: "partial",
+    reason: "Das Bundesratsprotokoll vom Juni hält fest, dass MV drei Änderungsanträge eingebracht hat. Die Ministerin begründete diese Arbeit mit der Sicherung von Vor-Ort-Apotheken und kurzen Wegen. Das belegt den Einsatz im Vorlauf der Wahlperiode.",
+    open: "Eine aktuelle Landesposition zur wirtschaftlichen Tragfähigkeit und zum Wettbewerb mit dem Versandhandel sowie die beobachtbare Wirkung der Bundesreform in MV.",
+    relatedSources: [
+      ["BMG · Bundesreform", "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-apothekenreform-pm-22-05-2026"]
+    ]
+  }],
+  "MV26-05-020": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV und Schleswig-Holstein haben mit Klinikpartnern eine Absichtserklärung für TENNO unterzeichnet. Der Krankenhausplan sieht den Beitritt zur Netzvereinbarung bei der Zuweisung des Versorgungsauftrags vor. Ein bereits bestehendes Telenotarzt-Netz ist als Ausgangsstand dokumentiert.",
+    sourceTitle: "Schleswig-Holstein · Absichtserklärung",
+    url: "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/II/Presse/PI/2026/Gesundheit/260915_Telemedizin?nn=b86b3c25-ebd5-4bef-8d38-a1683afc9c00",
+    evidence: "MV und Schleswig-Holstein haben mit Klinikpartnern eine Absichtserklärung für TENNO unterzeichnet. Der Krankenhausplan sieht den Beitritt zur Netzvereinbarung bei der Zuweisung des Versorgungsauftrags vor. Ein bereits bestehendes Telenotarzt-Netz ist als Ausgangsstand dokumentiert. Offen sind TENNO-Förderantrag, Bewilligung, angeschlossene Partner, Nutzung und konkrete Unterstützung für Gemeindeschwestern.",
+    status: "active",
+    reason: "MV und Schleswig-Holstein haben mit Klinikpartnern eine Absichtserklärung für TENNO unterzeichnet. Der Krankenhausplan sieht den Beitritt zur Netzvereinbarung bei der Zuweisung des Versorgungsauftrags vor. Ein bereits bestehendes Telenotarzt-Netz ist als Ausgangsstand dokumentiert.",
+    open: "TENNO-Förderantrag, Bewilligung, angeschlossene Partner, Nutzung und konkrete Unterstützung für Gemeindeschwestern.",
+    relatedSources: [
+      ["Land · Krankenhausplan, PDF-S. 73", "https://land-mv.de/sites/default/files/2026-10/Krankenhausplan%20Mecklenburg-Vorpommern%202026.pdf#page=73"],
+      ["Landkreis Vorpommern-Greifswald · Telenotarzt-Netz", "https://www.kreis-vg.de/media/custom/3079_9903_1.PDF?1767796151=#page=5"]
+    ],
+    checklist: [
+      { title: "Länder und Klinikpartner haben die gemeinsame Absichtserklärung für TENNO unterzeichnet", detail: "Beide Länder, Klinikpartner und Krankenhausgesellschaften haben im September unterschrieben.", source: 0 },
+      { title: "TENNO-Finanzierung und Beginn des Regelbetriebs dokumentiert", detail: "Förderentscheidung und Betriebsaufnahme müssen dokumentiert sein." },
+      { title: "Anbindung weiterer Versorgungsbereiche und tatsächliche Nutzung belegt", detail: "Benötigt werden Angaben zu angeschlossenen Einrichtungen und zur Nutzung." },
+      { title: "Unterstützte Gemeindeschwestern-Standorte und ihre Einbindung belegt", detail: "Benötigt werden benannte Standorte und Vereinbarungen über die Einbindung der Gemeindeschwestern." }
+    ]
+  }],
+  "MV26-05-022-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "KVMV und Land finanzieren gemeinsam Abschnitte des Praktischen Jahres in Hausarztpraxen. Die KVMV dokumentiert regionale Niederlassungsförderung. Über das erweiterte GVUG hat das Land auch einen Zugangsweg für Zahnmedizin und Pharmazie eingerichtet.",
+    sourceTitle: "KVMV · Gemeinsame Nachwuchsförderung",
+    url: "https://www.kvmv.de/nachwuchs/studium/",
+    evidence: "KVMV und Land finanzieren gemeinsam Abschnitte des Praktischen Jahres in Hausarztpraxen. Die KVMV dokumentiert regionale Niederlassungsförderung. Über das erweiterte GVUG hat das Land auch einen Zugangsweg für Zahnmedizin und Pharmazie eingerichtet. Offen sind konkret gemeinsam mit den zuständigen Kammern umgesetzte Hilfen zur Ansiedlung sowie Förder- und Teilnehmendenzahlen für alle Berufsgruppen.",
+    status: "partial",
+    reason: "KVMV und Land finanzieren gemeinsam Abschnitte des Praktischen Jahres in Hausarztpraxen. Die KVMV dokumentiert regionale Niederlassungsförderung. Über das erweiterte GVUG hat das Land auch einen Zugangsweg für Zahnmedizin und Pharmazie eingerichtet.",
+    open: "Konkret gemeinsam mit den zuständigen Kammern umgesetzte Hilfen zur Ansiedlung sowie Förder- und Teilnehmendenzahlen für alle Berufsgruppen.",
+    relatedSources: [
+      ["KVMV · Niederlassungsförderung", "https://www.kvmv.de/mitglieder/niederlassung-anstellung/beratung-foerderung/"],
+      ["Land · Vorabquoten", "https://land-mv.de/seite/landarztquote"]
+    ]
+  }],
+  "MV26-05-022-B": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das allgemeine Landesprogramm für Mikrodarlehen schließt Arzt- und Zahnarztpraxen sowie Apotheken aus. Eine Landtagsantwort dokumentiert die frühere Abwicklung einer Vorgängerrichtlinie durch das Landesförderinstitut.",
+    sourceTitle: "Förderdatenbank des Bundes · Richtlinie und Ausschlüsse",
+    url: "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/mikrodarlehen-fuer-existenzgruender.html",
+    evidence: "Das allgemeine Landesprogramm für Mikrodarlehen schließt Arzt- und Zahnarztpraxen sowie Apotheken aus. Eine Landtagsantwort dokumentiert die frühere Abwicklung einer Vorgängerrichtlinie durch das Landesförderinstitut. Für die neu zugesagte Prüfung fehlt ein Auftrag oder öffentlich dokumentierter Arbeitsstand. Offen ist ein Ergebnis zu Förderinstrument, Zielgruppen und Konditionen.",
+    status: "noEvidence",
+    reason: "Das allgemeine Landesprogramm für Mikrodarlehen schließt Arzt- und Zahnarztpraxen sowie Apotheken aus. Eine Landtagsantwort dokumentiert die frühere Abwicklung einer Vorgängerrichtlinie durch das Landesförderinstitut.",
+    open: "Für die neu zugesagte Prüfung fehlt ein Auftrag oder öffentlich dokumentierter Arbeitsstand. Offen ist ein Ergebnis zu Förderinstrument, Zielgruppen und Konditionen.",
+    relatedSources: [
+      ["Landtag · Frühere Rolle des LFI", "https://www.dokumentation.landtag-mv.de/parldok/dokument/63088/mikrodarlehen_durch_das_landesfoerderinstitut.pdf#page=1"]
+    ]
+  }],
+  "MV26-05-023-B": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Gesundheitsversorgungsunterstützungsgesetz hat die frühere Landarztquote bereits 2026 auf zusätzliche Fachrichtungen, Zahnmedizin und Pharmazie erweitert. Das Land dokumentiert das Bewerbungsverfahren.",
+    sourceTitle: "Land · Erweiterte Landarztquote",
+    url: "https://land-mv.de/seite/landarztquote",
+    evidence: "Das Gesundheitsversorgungsunterstützungsgesetz hat die frühere Landarztquote bereits 2026 auf zusätzliche Fachrichtungen, Zahnmedizin und Pharmazie erweitert. Das Land dokumentiert das Bewerbungsverfahren. Offen sind die angebotenen und besetzten Plätze je Quote und Runde, zusätzliche Änderungen in dieser Wahlperiode und später die Tätigkeit der Absolventinnen und Absolventen in den vorgesehenen Regionen.",
+    status: "partial",
+    reason: "Das Gesundheitsversorgungsunterstützungsgesetz hat die frühere Landarztquote bereits 2026 auf zusätzliche Fachrichtungen, Zahnmedizin und Pharmazie erweitert. Das Land dokumentiert das Bewerbungsverfahren.",
+    open: "Die angebotenen und besetzten Plätze je Quote und Runde, zusätzliche Änderungen in dieser Wahlperiode und später die Tätigkeit der Absolventinnen und Absolventen in den vorgesehenen Regionen.",
+    relatedSources: [
+      ["Gesetz- und Verordnungsblatt · Vorabquoten", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70364#page=2"]
+    ]
+  }],
+  "MV26-05-026": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land finanziert eine kostenlose Kommunalberatung zur Gesundheitsversorgung und hat das Programm bis Juni 2028 verlängert. Der Bürgermeisterbericht aus Röbel dokumentiert das Gespräch mit dem Land über Fördermöglichkeiten für ein geplantes kommunales MVZ.",
+    sourceTitle: "Land · Laufende Kommunalberatung",
+    url: "https://land-mv.de/thema/gesundheitsversorgung-2030",
+    evidence: "Das Land finanziert eine kostenlose Kommunalberatung zur Gesundheitsversorgung und hat das Programm bis Juni 2028 verlängert. Der Bürgermeisterbericht aus Röbel dokumentiert das Gespräch mit dem Land über Fördermöglichkeiten für ein geplantes kommunales MVZ. Offen sind bewilligte Gründungsförderung, vereinfachte Verfahren und die Eröffnung weiterer Zentren im ländlichen Raum.",
+    status: "partial",
+    reason: "Das Land finanziert eine kostenlose Kommunalberatung zur Gesundheitsversorgung und hat das Programm bis Juni 2028 verlängert. Der Bürgermeisterbericht aus Röbel dokumentiert das Gespräch mit dem Land über Fördermöglichkeiten für ein geplantes kommunales MVZ.",
+    open: "Bewilligte Gründungsförderung, vereinfachte Verfahren und die Eröffnung weiterer Zentren im ländlichen Raum.",
+    relatedSources: [
+      ["Land · Verlängerung bis 2028", "https://www.regierung-mv.de/Landesregierung/sm/Aktuell/?id=210177&processor=processor.sa.pressemitteilung"],
+      ["Röbel · Bürgermeisterbericht vom 15. September", "https://ol.wittich.de/titel/3459/ausgabe/20/2026/artikel/00000000000054922815-OL-3459-2026-39-20-0"]
+    ],
+    checklist: [
+      { title: "Landesgeförderte Hilfe für Kommunen bei der Sicherung der ambulanten Versorgung verfügbar", detail: "Das Land fördert ein kostenloses Beratungsangebot für Kommunen mit Fragen zur medizinischen Versorgung.", source: 0 },
+      { title: "Konkrete Förderberatung für ein geplantes kommunales MVZ dokumentiert", detail: "Im September berichtete Röbel über Gespräche mit dem Land zur Förderung seines geplanten Versorgungszentrums.", source: 2 },
+      { title: "Vereinfachte Gründungsverfahren oder bewilligte Gründungsförderung belegt", detail: "Benötigt werden dokumentierte Verfahrensänderungen oder konkrete Förderentscheidungen." },
+      { title: "Betrieb zusätzlicher kommunaler oder gemeinwohlorientierter Zentren im ländlichen Raum nachgewiesen", detail: "Benötigt werden Standort, Trägerschaft und Betriebsaufnahme weiterer Zentren." }
+    ]
+  }],
+  "MV26-05-028": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Gesundheitsministerkonferenz forderte einstimmig im Juni, die Bedarfsplanung für Erwachsene sowie für Kinder und Jugendliche in der Psychotherapie zu trennen. MV hat damit einen Teil des Anliegens mitgetragen.",
+    sourceTitle: "Gesundheitsministerkonferenz · TOP 15.3, insbesondere Nr. 5",
+    url: "https://www.gmkonline.de/beschluesse.html?id=1883&jahr=2026",
+    evidence: "Die Gesundheitsministerkonferenz forderte einstimmig im Juni, die Bedarfsplanung für Erwachsene sowie für Kinder und Jugendliche in der Psychotherapie zu trennen. MV hat damit einen Teil des Anliegens mitgetragen. Offen sind ein landesspezifisch dokumentierter Vorstoß zur ärztlichen Bedarfsplanung und weitere Schritte gegenüber dem Bund in der laufenden Wahlperiode.",
+    status: "partial",
+    reason: "Die Gesundheitsministerkonferenz forderte einstimmig im Juni, die Bedarfsplanung für Erwachsene sowie für Kinder und Jugendliche in der Psychotherapie zu trennen. MV hat damit einen Teil des Anliegens mitgetragen.",
+    open: "Ein landesspezifisch dokumentierter Vorstoß zur ärztlichen Bedarfsplanung und weitere Schritte gegenüber dem Bund in der laufenden Wahlperiode."
+  }],
+  "MV26-05-037": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV hat im Juni einen Bundesratsantrag unter anderem zu Bundesmitteln für die Versorgung von Menschen in der Grundsicherung und zum Schutz wohnortnaher Versorgung mit eingebracht. Im Juli hat das Land auf mögliche Zugangshürden für ländliche Regionen und in der Psychotherapie hingewiesen.",
+    sourceTitle: "Bundesrat · Länderantrag 256/4/26",
+    url: "https://dserver.bundestag.de/brd/2026/0256-4-26.pdf#page=1",
+    evidence: "MV hat im Juni einen Bundesratsantrag unter anderem zu Bundesmitteln für die Versorgung von Menschen in der Grundsicherung und zum Schutz wohnortnaher Versorgung mit eingebracht. Im Juli hat das Land auf mögliche Zugangshürden für ländliche Regionen und in der Psychotherapie hingewiesen. Offen ist eine aktuelle Landesposition in dieser Wahlperiode, die beide Anliegen konkret verbindet. Die Bundesentscheidung ist gesondert nachvollziehbar.",
+    status: "partial",
+    reason: "MV hat im Juni einen Bundesratsantrag unter anderem zu Bundesmitteln für die Versorgung von Menschen in der Grundsicherung und zum Schutz wohnortnaher Versorgung mit eingebracht. Im Juli hat das Land auf mögliche Zugangshürden für ländliche Regionen und in der Psychotherapie hingewiesen.",
+    open: "Eine aktuelle Landesposition in dieser Wahlperiode, die beide Anliegen konkret verbindet. Die Bundesentscheidung ist gesondert nachvollziehbar.",
+    relatedSources: [
+      ["Land · Stellungnahme vom 10. Juli", "https://www.regierung-mv.de/Landesregierung/sm/Service/Presse/?id=221781&processor=processor.sa.pressemitteilung"],
+      ["BMG · Bundesentscheidung", "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-gkv-beitragssatzstabilisierunggesetz-pm-10-07-2026"]
+    ]
   }]
 };
