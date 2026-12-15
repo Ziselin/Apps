@@ -6911,5 +6911,109 @@ const publishedReviews = {
       { title: "Ein gemeinsames Netzwerk führt Programme aus Wirtschaft, Wissenschaft, Verwaltung und Kunst zusammen", detail: "Das landesweite Mentoring-Netzwerk beschreibt seine branchenübergreifende Zusammenarbeit.", source: 1 },
       { title: "Neue Vernetzungsangebote für Frauen in der Landwirtschaft und Daten zur Reichweite der Zusammenarbeit liegen vor", detail: "Offen bleiben zusätzliche Angebote speziell für Frauen in landwirtschaftlichen Betrieben und vergleichbare Angaben zur Nutzung." }
     ]
+  }],
+  "MV26-07-035": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV hat im September für den barrierearmen Ausbau des Hilfenetzes ein Antragsverfahren eröffnet. Nach Angaben des Landes stehen dafür fünf Millionen Euro aus dem Sondervermögen des Bundes zur Verfügung. Die Landesstrategie dokumentiert als Ausgangsstand neun Frauenschutzhäuser und Kinder- und Jugendberatung bei den Interventionsstellen.",
+    sourceTitle: "Land · Investitionsmittel und Antragsstart",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/ausbau-der-frauenschutzhaeuser-mv-kann-beginnen",
+    evidence: "MV hat im September für den barrierearmen Ausbau des Hilfenetzes ein Antragsverfahren eröffnet. Nach Angaben des Landes stehen dafür fünf Millionen Euro aus dem Sondervermögen des Bundes zur Verfügung. Die Landesstrategie dokumentiert als Ausgangsstand neun Frauenschutzhäuser und Kinder- und Jugendberatung bei den Interventionsstellen. Offen sind die bewilligten und fertiggestellten Vorhaben, zusätzliche Unterstützung für Minderjährige in den Häusern und der Nachweis, welche Beratungsangebote für besonders gefährdete Gruppen in welchen Regionen hinzugekommen sind.",
+    status: "partial",
+    reason: "MV hat im September für den barrierearmen Ausbau des Hilfenetzes ein Antragsverfahren eröffnet. Nach Angaben des Landes stehen dafür fünf Millionen Euro aus dem Sondervermögen des Bundes zur Verfügung. Die Landesstrategie dokumentiert als Ausgangsstand neun Frauenschutzhäuser und Kinder- und Jugendberatung bei den Interventionsstellen.",
+    open: "Die bewilligten und fertiggestellten Vorhaben, zusätzliche Unterstützung für Minderjährige in den Häusern und der Nachweis, welche Beratungsangebote für besonders gefährdete Gruppen in welchen Regionen hinzugekommen sind.",
+    relatedSources: [
+      ["Land · Ausgangsstand des Hilfenetzes, PDF-S. 29", "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=29"],
+      ["Frauenhauskoordinierung · Landesprofil MV, PDF-S. 31", "https://www.frauenhauskoordinierung.de/fileadmin/redakteure/Publikationen/Statistik/Camino_Auswertung___8_GewHG_17.11.2026_final.pdf#page=31"]
+    ],
+    checklist: [
+      { title: "Ein Investitionsprogramm für einen barrierearmen Ausbau ist zur Antragstellung geöffnet", detail: "Das Land hat die Antragstellung für Mittel zum barrierearmen Ausbau des Hilfenetzes eröffnet.", source: 0 },
+      { title: "Zusätzliche Unterstützungsangebote für Kinder und Jugendliche in Frauenschutzhäusern sind in Betrieb", detail: "Offen ist, welche zusätzlichen Hilfen für Minderjährige in den Häusern tatsächlich verfügbar sind." },
+      { title: "Ausgebaute Interventions- und Beratungsangebote für besonders gefährdete Gruppen und ihre regionale Reichweite sind dokumentiert", detail: "Benötigt werden Angaben zu neuen Angeboten, Zielgruppen und den Regionen, die davon profitieren." }
+    ]
+  }],
+  "MV26-07-036": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Im Februar 2025 unterstützte MV einen hessischen Entschließungsantrag im Bundesrat. Die Ministerpräsidentin forderte eine dauerhafte Bundesbeteiligung über 2036 hinaus, die mit den Kosten mitwächst. Die Landesregierung nennt in der Begründung ihres Ausführungsgesetzes weiterhin zehn Jahre Bundesbeteiligung ab 2027.",
+    sourceTitle: "Bundesrat · Rede und Unterstützung des Antrags, PDF-S. 18–19",
+    url: "https://dserver.bundestag.de/brp/1051.pdf#page=18",
+    evidence: "Im Februar 2025 unterstützte MV einen hessischen Entschließungsantrag im Bundesrat. Die Ministerpräsidentin forderte eine dauerhafte Bundesbeteiligung über 2036 hinaus, die mit den Kosten mitwächst. Die Landesregierung nennt in der Begründung ihres Ausführungsgesetzes weiterhin zehn Jahre Bundesbeteiligung ab 2027. Offen sind ein erneuter Vorstoß von MV in der laufenden Wahlperiode zur Höhe und Dauer der Finanzierung sowie eine entsprechende Entscheidung des Bundes.",
+    status: "partial",
+    reason: "Im Februar 2025 unterstützte MV einen hessischen Entschließungsantrag im Bundesrat. Die Ministerpräsidentin forderte eine dauerhafte Bundesbeteiligung über 2036 hinaus, die mit den Kosten mitwächst. Die Landesregierung nennt in der Begründung ihres Ausführungsgesetzes weiterhin zehn Jahre Bundesbeteiligung ab 2027.",
+    open: "Ein erneuter Vorstoß von MV in der laufenden Wahlperiode zur Höhe und Dauer der Finanzierung sowie eine entsprechende Entscheidung des Bundes.",
+    relatedSources: [
+      ["Staatskanzlei · Landesposition", "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=208589&processor=processor.sa.pressemitteilung"],
+      ["Landtag · Bisher vorgesehene Finanzierung, PDF-S. 4", "https://www.dokumentation.landtag-mv.de/parldok/dokument/71450#page=4"]
+    ]
+  }],
+  "MV26-07-038": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Landtag unterstützte im November 2025 eine Reform zur sexuellen Belästigung ohne Körperkontakt. Das Bundesjustizministerium legte im November 2026 einen Referentenentwurf vor, der auch längere Verjährungsfristen für Vergewaltigungen und höhere Mindeststrafen für bestimmte schwere Fälle vorsieht.",
+    sourceTitle: "Landtag · Debatte vom 14. November 2025, PDF-S. 53–55",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/68381#page=53",
+    evidence: "Der Landtag unterstützte im November 2025 eine Reform zur sexuellen Belästigung ohne Körperkontakt. Das Bundesjustizministerium legte im November 2026 einen Referentenentwurf vor, der auch längere Verjährungsfristen für Vergewaltigungen und höhere Mindeststrafen für bestimmte schwere Fälle vorsieht. Offen bleibt eine dokumentierte Stellungnahme oder Initiative von MV gegenüber dem Bund zum aktuellen Gesamtentwurf, insbesondere zur Verjährung und zu den vorgeschlagenen Strafverschärfungen. Auch die Entscheidung des Bundes steht aus.",
+    status: "partial",
+    reason: "Der Landtag unterstützte im November 2025 eine Reform zur sexuellen Belästigung ohne Körperkontakt. Das Bundesjustizministerium legte im November 2026 einen Referentenentwurf vor, der auch längere Verjährungsfristen für Vergewaltigungen und höhere Mindeststrafen für bestimmte schwere Fälle vorsieht.",
+    open: "Eine dokumentierte Stellungnahme oder Initiative von MV gegenüber dem Bund zum aktuellen Gesamtentwurf, insbesondere zur Verjährung und zu den vorgeschlagenen Strafverschärfungen. Auch die Entscheidung des Bundes steht aus.",
+    relatedSources: [
+      ["Bundesregierung · Vorstellung des Referentenentwurfs", "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-2-november-2026-2459530"]
+    ]
+  }],
+  "MV26-07-041": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV hat im März 2026 eine Entschließung für ein digitales Gewaltschutzgesetz in den Bundesrat eingebracht. Der Bundesrat hat sie angenommen. MV hat anschließend öffentlich den Entwurf der Bundesregierung mit stärkeren Rechten für Betroffene und zusätzlichen Straftatbeständen unterstützt. Die Bundestagsdrucksache 21/9650 liegt seit 9. Dezember vor.",
+    sourceTitle: "Bundesrat · Antrag MV, Drucksache 170/26",
+    url: "https://dserver.bundestag.de/brd/2026/0170-26.pdf#page=1",
+    evidence: "MV hat im März 2026 eine Entschließung für ein digitales Gewaltschutzgesetz in den Bundesrat eingebracht. Der Bundesrat hat sie angenommen. MV hat anschließend öffentlich den Entwurf der Bundesregierung mit stärkeren Rechten für Betroffene und zusätzlichen Straftatbeständen unterstützt. Die Bundestagsdrucksache 21/9650 liegt seit 9. Dezember vor. Offen sind die Beratungen im Bundestag, die endgültige Fassung und das Inkrafttreten.",
+    status: "done",
+    reason: "MV hat im März 2026 eine Entschließung für ein digitales Gewaltschutzgesetz in den Bundesrat eingebracht. Der Bundesrat hat sie angenommen. MV hat anschließend öffentlich den Entwurf der Bundesregierung mit stärkeren Rechten für Betroffene und zusätzlichen Straftatbeständen unterstützt. Die Bundestagsdrucksache 21/9650 liegt seit 9. Dezember vor.",
+    open: "Die Beratungen im Bundestag, die endgültige Fassung und das Inkrafttreten.",
+    relatedSources: [
+      ["Land · Unterstützung des Bundesentwurfs", "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/mv-wirkt-gesetzentwurf-gegen-digitale-gewalt-vorgelegt"],
+      ["Bundestag · Verfahrensstand vom 14. Dezember", "https://www.bundestag.de/presse/hib/kurzmeldungen-1244984"]
+    ],
+    checklist: [
+      { title: "MV hat eine Entschließung für das Gesetz in den Bundesrat eingebracht", detail: "Drucksache 170/26 dokumentiert den Antrag Mecklenburg-Vorpommerns an den Bundesrat.", source: 0 },
+      { title: "Das Land hat einen konkreten Bundesentwurf mit stärkeren Rechten für Betroffene und zusätzlichen Straftatbeständen unterstützt", detail: "Die Landesregierung befürwortet die vorgeschlagenen Rechte für Betroffene und das Schließen von Strafbarkeitslücken.", source: 1 }
+    ]
+  }],
+  "MV26-07-045": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Familienportal MV informiert zum beruflichen Wiedereinstieg. Das Bundesarbeitsministerium erklärt den bereits bestehenden Weg über die Brückenteilzeit und die Rückkehr zur vorherigen Arbeitszeit für Beschäftigte, welche die Voraussetzungen erfüllen. In den geprüften Unterlagen ist kein konkreter Vorstoß der Landesregierung an den Bund zu einem stärkeren Rückkehrrecht nach der Schwangerschaft belegt.",
+    sourceTitle: "Familieninfo MV · Wiedereinstieg nach Elternzeit",
+    url: "https://www.familieninfo-mv.de/artikel/wiedereinstieg-in-den-beruf/",
+    evidence: "Das Familienportal MV informiert zum beruflichen Wiedereinstieg. Das Bundesarbeitsministerium erklärt den bereits bestehenden Weg über die Brückenteilzeit und die Rückkehr zur vorherigen Arbeitszeit für Beschäftigte, welche die Voraussetzungen erfüllen. In den geprüften Unterlagen ist kein konkreter Vorstoß der Landesregierung an den Bund zu einem stärkeren Rückkehrrecht nach der Schwangerschaft belegt. Offen sind eine dokumentierte Forderung des Landes und die vorgeschlagenen Änderungen am Arbeitsrecht.",
+    status: "noEvidence",
+    reason: "Das Familienportal MV informiert zum beruflichen Wiedereinstieg. Das Bundesarbeitsministerium erklärt den bereits bestehenden Weg über die Brückenteilzeit und die Rückkehr zur vorherigen Arbeitszeit für Beschäftigte, welche die Voraussetzungen erfüllen. In den geprüften Unterlagen ist kein konkreter Vorstoß der Landesregierung an den Bund zu einem stärkeren Rückkehrrecht nach der Schwangerschaft belegt.",
+    open: "Eine dokumentierte Forderung des Landes und die vorgeschlagenen Änderungen am Arbeitsrecht.",
+    relatedSources: [
+      ["Bundesarbeitsministerium · Bestehende Brückenteilzeit", "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Teilzeit-flexible-Arbeitszeit/Teilzeit/Fragen-und-Antworten-Brueckenteilzeit/faq-brueckenteilzeit.html"],
+      ["Land · Verzeichnis der Bundesratsanträge", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
+    ]
+  }],
+  "MV26-07-046": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die frühere Justizministerin warb auf der Justizministerkonferenz für eine Neuregelung außerhalb des Strafrechts und bekräftigte diese Position im Juni 2026. Das dokumentiert den politischen Vorlauf. Im Landesverzeichnis und in den geprüften Bundesratsunterlagen findet sich keine eingebrachte Vorlage, die die zugesagte Entkriminalisierung sowie den Zugang und das Recht auf Konfliktberatung zusammen regelt.",
+    sourceTitle: "Land · Reformposition zur Justizministerkonferenz 2026",
+    url: "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=220902&processor=processor.sa.pressemitteilung",
+    evidence: "Die frühere Justizministerin warb auf der Justizministerkonferenz für eine Neuregelung außerhalb des Strafrechts und bekräftigte diese Position im Juni 2026. Das dokumentiert den politischen Vorlauf. Im Landesverzeichnis und in den geprüften Bundesratsunterlagen findet sich keine eingebrachte Vorlage, die die zugesagte Entkriminalisierung sowie den Zugang und das Recht auf Konfliktberatung zusammen regelt. Offen ist die entsprechende Bundesratsdrucksache mit MV als Antragsteller oder Mitantragsteller.",
+    status: "noEvidence",
+    reason: "Die frühere Justizministerin warb auf der Justizministerkonferenz für eine Neuregelung außerhalb des Strafrechts und bekräftigte diese Position im Juni 2026. Das dokumentiert den politischen Vorlauf. Im Landesverzeichnis und in den geprüften Bundesratsunterlagen findet sich keine eingebrachte Vorlage, die die zugesagte Entkriminalisierung sowie den Zugang und das Recht auf Konfliktberatung zusammen regelt.",
+    open: "Die entsprechende Bundesratsdrucksache mit MV als Antragsteller oder Mitantragsteller.",
+    relatedSources: [
+      ["NDR · Ergebnis des Vorstoßes auf der Justizministerkonferenz 2025", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/justizministerin-bernhardt-mit-reform-vorschlag-zu-218-gescheitert%2Cparagraf218-104.html"],
+      ["Land · Verzeichnis der Bundesratsanträge", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
+    ]
   }]
 };
