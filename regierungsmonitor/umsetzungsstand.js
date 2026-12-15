@@ -4252,5 +4252,478 @@ const publishedReviews = {
     relatedSources: [
       ["§ 100 SchulG", "https://www.landesrecht.online/MV/SchulG/100"]
     ]
+  }],
+  "MV26-03-078": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die GEW kommentiert die angekündigte Absenkung. Für weitere Schularten fehlt ein belegter Prüfstand.",
+    sourceTitle: "Koalitionsvertrag · PDF-S. 43",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=43",
+    evidence: "Der Vertrag sieht eine erste Absenkung zum Schuljahr 2031/32 vor und setzt für die Prüfung weiterer Schularten das Ende der Wahlperiode als Frist. Die GEW kommentiert die Ankündigung. In den gesichteten Unterlagen fehlt ein dokumentierter Beginn der gesonderten Prüfung, etwa eine Beauftragung oder ein Vergleich der Schularten. Das Prüfergebnis und eine spätere Senkung sind gesonderte Schritte.",
+    status: "noEvidence",
+    reason: "Die GEW kommentiert die angekündigte Absenkung. Für weitere Schularten fehlt ein belegter Prüfstand.",
+    open: "Ein Prüfauftrag oder Arbeitsstand zum Vergleich weiterer Schularten und das bis Ende der Wahlperiode erwartete Ergebnis.",
+    relatedSources: [
+      ["GEW · Stellungnahme vom 11. November", "https://www.gew-mv.de/presse/detailseite/bildung-im-koalitionsvertrag-gew-im-wesentlichen-zufrieden-kritik-an-geplanter-erhoehung-der-wochenarbeitszeit"]
+    ]
+  }],
+  "MV26-03-083": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Eine Studie gibt Empfehlungen zum Arbeitszeitmanagement. Die zugesagte gemeinsame Landesprüfung ist noch nicht öffentlich dokumentiert.",
+    sourceTitle: "Universität Göttingen · Studie und Empfehlungen",
+    url: "https://kooperationsstelle.uni-goettingen.de/termine?cHash=218b1c72029906543e92e511d4a258ff&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=102",
+    evidence: "Die Universität Göttingen hat im Oktober eine Studie zur Attraktivität des Lehrberufs in MV und Empfehlungen zum Arbeitszeitmanagement vorgestellt. In den gesichteten Unterlagen fehlt ein Arbeitsstand der zugesagten Landesprüfung beider Fragen mit Vertretungen der Lehrkräfte und Schulleitungen. Später zählt das gemeinsame dokumentierte Ergebnis.",
+    status: "noEvidence",
+    reason: "Eine Studie gibt Empfehlungen zum Arbeitszeitmanagement. Die zugesagte gemeinsame Landesprüfung ist noch nicht öffentlich dokumentiert.",
+    open: "Ein Arbeitsstand und später ein Prüfergebnis zu Arbeitszeiterfassung und Aufgabenprofilen unter Beteiligung der Vertretungen der Lehrkräfte und Schulleitungen.",
+    relatedSources: [
+      ["Koalitionsvertrag · PDF-S. 43", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=43"]
+    ]
+  }],
+  "MV26-03-085": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land führt die Stellenwerbung weiter und hat Schulmessen für den ländlichen Raum angekündigt.",
+    sourceTitle: "Land · landesweite Schulmessen",
+    url: "https://www.lehrer-in-mv.de/lehramt-studieren/schulmessen",
+    evidence: "Das Karriereportal des Landes führt die Stellenwerbung weiter und dokumentiert für November Schulmessen für Studierende mit Schwerpunkt auf Schulen im ländlichen Raum. Offen sind Durchführungs- oder Reichweitenzahlen und konkrete Nachweise zur Ansprache besonders benachteiligter Schulen. Die getrennte Danke-Aktion richtet sich an bereits beschäftigte Lehrkräfte.",
+    status: "partial",
+    reason: "Das Land führt die Stellenwerbung weiter und hat Schulmessen für den ländlichen Raum angekündigt.",
+    open: "Durchführungs- oder Reichweitenzahlen der Aktionen und Nachweise über die Ansprache besonders benachteiligter Schulen.",
+    relatedSources: [
+      ["Land · Stellenwerbung und Danke-Aktion", "https://www.lehrer-in-mv.de/"]
+    ]
+  }],
+  "MV26-03-090": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Ein Schulkonzept zur beruflichen Orientierung ist vorhanden. Eine gesonderte Prüfung im Rahmen der Lehrkräftebildung ist öffentlich nicht dokumentiert.",
+    sourceTitle: "Land · berufliche Orientierung",
+    url: "https://www.land-mv.de/seite/berufliche-orientierung",
+    evidence: "Das Land dokumentiert ein bestehendes Schulkonzept mit beauftragten Lehrkräften. In den gesichteten Unterlagen fehlt ein dokumentierter Beginn der im Vertrag genannten Prüfung im Rahmen der Weiterentwicklung der Lehrkräftebildung. Das erwartete Ergebnis sollte untersuchte Möglichkeiten benennen und zeigen, wie die Aufgabe über Fächer und Ausbildungsphasen hinweg gestärkt werden kann.",
+    status: "noEvidence",
+    reason: "Ein Schulkonzept zur beruflichen Orientierung ist vorhanden. Eine gesonderte Prüfung im Rahmen der Lehrkräftebildung ist öffentlich nicht dokumentiert.",
+    open: "Ein Arbeitsstand und später ein Ergebnis zu den Möglichkeiten, berufliche Orientierung als gemeinsame Aufgabe über Fächer und Ausbildungsphasen hinweg zu stärken.",
+    relatedSources: [
+      ["Koalitionsvertrag · PDF-S. 44", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=44"]
+    ]
+  }],
+  "MV26-03-091": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Eine Seiteneinstiegsqualifizierung ist ausgeschrieben und die Studienordnung für den Mathematik-Quereinstieg liegt vor.",
+    sourceTitle: "Berufsakademie Nord · Seiteneinstiegsqualifizierung",
+    url: "https://ba-nord.de/kurse/seiteneinstieg-lehrberuf-seq/",
+    evidence: "Eine akkreditierte Seiteneinstiegsqualifizierung für Schul- und Fachpraxispädagogik ist für 2026/27 ausgeschrieben. Für den Mathematik-Quereinstieg liegt eine Studienordnung vor. Die Universität Greifswald nennt für die Einschreibung aktuell das Wintersemester 2027/28. Offen sind tatsächliche Teilnahme, weitere Angebote nach Mangelfach und Region sowie der Übergang in den Schuldienst.",
+    status: "partial",
+    reason: "Eine Seiteneinstiegsqualifizierung ist ausgeschrieben und die Studienordnung für den Mathematik-Quereinstieg liegt vor.",
+    open: "Durchführung und Teilnahme der neuen Angebote, weitere Angebote nach Mangelfach und Region sowie der Übergang in den Schuldienst.",
+    relatedSources: [
+      ["Universität Greifswald · Studienordnung", "https://www.uni-greifswald.de/storages/uni-greifswald/2_Studium/2.4_Rund_um_die_Pruefungen/2.4.1_Pruefungs_und_Studienordnungen/Master/Master_of_Education/PSO-MEd-Mathematik_Quereinstieg-LA-2026.pdf#page=2"],
+      ["Universität Greifswald · aktueller Studienstart", "https://www.uni-greifswald.de/studium/vor-dem-studium/lehramt-studieren/"]
+    ],
+    checklist: [
+      { title: "Seiteneinstiegskurs ausgeschrieben", detail: "Die Berufsakademie Nord dokumentiert die akkreditierte Qualifizierung.", source: 0 },
+      { title: "Studienordnung für Mathematik-Quereinstieg veröffentlicht", detail: "Die Universität Greifswald regelt den Zugang und den Studienablauf.", source: 1 },
+      { title: "Durchführung und Teilnahme belegt", detail: "Kurs- oder Hochschulberichte zeigen, dass die Angebote genutzt werden." },
+      { title: "Einsatz nach Fach- und Personalbedarf belegt", detail: "Einstellungsdaten zeigen, in welchen Fächern und Regionen Absolventinnen und Absolventen unterrichten." }
+    ]
+  }],
+  "MV26-03-093": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Karriereportal weist Beförderungsstellen aus. Eine gesonderte Prüfung der Entwicklungsperspektiven nach Schularten ist öffentlich nicht belegt.",
+    sourceTitle: "Land · bestehende Beförderungsstellen",
+    url: "https://www.lehrer-in-mv.de/perspektiven-und-karriere/befoerderungsstellen",
+    evidence: "Das Karriereportal dokumentiert bestehende Beförderungsstellen. Ein gesonderter Arbeitsstand, in dem das Land die Entwicklungsperspektiven verschiedener Schularten und mögliche Änderungen vergleicht, war öffentlich nicht auffindbar. Offen sind Prüfauftrag oder Arbeitsstand und später das Ergebnis.",
+    status: "noEvidence",
+    reason: "Das Karriereportal weist Beförderungsstellen aus. Eine gesonderte Prüfung der Entwicklungsperspektiven nach Schularten ist öffentlich nicht belegt.",
+    open: "Ein Prüfauftrag oder Arbeitsstand und ein Vergleich der Schularten mit möglichen Änderungen bei Entwicklung und Beförderung.",
+    relatedSources: [
+      ["Koalitionsvertrag · PDF-S. 44", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=44"]
+    ]
+  }],
+  "MV26-03-094": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Digitale Landesschule dokumentiert die vorhandenen Fächer und hat ein neues Buchungssystem bereitgestellt.",
+    sourceTitle: "Bildungsserver · Angebote und Buchung",
+    url: "https://www.bildung-mv.de/unterricht/digitalisierung/digitale-landesschule/",
+    evidence: "Das Land dokumentiert bereits hinzugekommene Fächer im Schuljahr 2025/26. Seit 26. Oktober 2026 steht ein Buchungssystem für Vertretungsunterricht und Deutsch als Zweitsprache bereit. Offen sind eine nach Fächern und Schularten aufgeschlüsselte Liste der neuen Angebote 2026/27, Angebote zur beruflichen Orientierung und aktuelle Nutzungszahlen.",
+    status: "active",
+    reason: "Die Digitale Landesschule dokumentiert die vorhandenen Fächer und hat ein neues Buchungssystem bereitgestellt.",
+    open: "Ein Vergleich der neuen Fachangebote nach Jahrgang und Schulart, Angebote zur beruflichen Orientierung und aktuelle Nutzungszahlen.",
+    relatedSources: [
+      ["Land · Ausbau und Nutzung im Ausgangsstand", "https://www.regierung-mv.de/Landesregierung/bm/Presse/Aktuelle-Pressemitteilungen/?id=222533&processor=processor.sa.pressemitteilung"]
+    ],
+    checklist: [
+      { title: "Bestehende Fächer und neues Buchungssystem dokumentiert", detail: "Der Bildungsserver nennt die verfügbaren Fächer und den Start des Buchungssystems am 26. Oktober 2026.", source: 0 },
+      { title: "Neue Fächer nach Schulart und Jahrgang veröffentlicht", detail: "Ein Angebotsvergleich zeigt die Ergänzungen für Schulen." },
+      { title: "Berufliche Orientierung und Nutzung belegt", detail: "Angebots- und Nutzungsdaten zeigen, welche Leistungen tatsächlich genutzt werden." }
+    ]
+  }],
+  "MV26-03-096": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Eigenverantwortung der Schulen ist gesetzlich verankert. Ein Start der Prüfung weiterer Spielräume ist öffentlich nicht dokumentiert.",
+    sourceTitle: "§ 39a SchulG",
+    url: "https://www.landesrecht.online/MV/SchulG/39a",
+    evidence: "§ 39a SchulG regelt bereits die schulische Eigenverantwortung. Für die neu zugesagte Prüfung waren im Zeitraum keine Beauftragung, keine untersuchten Optionen und kein Ergebnis öffentlich dokumentiert. Offen ist, welche zusätzlichen Entscheidungen Schulen selbst treffen könnten und unter welchen Voraussetzungen.",
+    status: "noEvidence",
+    reason: "Die Eigenverantwortung der Schulen ist gesetzlich verankert. Ein Start der Prüfung weiterer Spielräume ist öffentlich nicht dokumentiert.",
+    open: "Ein Prüfbericht, der zusätzliche Spielräume und ihre Voraussetzungen nennt, sowie ein dokumentierter Prüfauftrag oder Arbeitsstand.",
+    relatedSources: [
+      ["Koalitionsvertrag · PDF-S. 44", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=44"]
+    ]
+  }],
+  "MV26-03-098": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land meldet den Beginn eines Piloten zur datengestützten Entwicklung. Der Haushaltsentwurf sieht dafür ein Fortbildungsangebot des IQ M-V vor.",
+    sourceTitle: "Land · Start des Pilots",
+    url: "https://www.regierung-mv.de/Aktuell/?id=223610&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land dokumentiert den Start eines Piloten zur datengestützten Schul- und Unterrichtsentwicklung zum Schuljahr 2026/27. Das IQ M-V verantwortet das Verfahren der externen Schulevaluation. Der Haushaltsentwurf beschreibt ein darauf zugeschnittenes Fortbildungsangebot des Instituts. Offen sind die konkret hinzugekommenen Leistungen, dauerhaft veränderte Zuständigkeiten und ein Bericht zur Nutzung durch Schulen.",
+    status: "active",
+    reason: "Das Land meldet den Beginn eines Piloten zur datengestützten Entwicklung. Der Haushaltsentwurf sieht dafür ein Fortbildungsangebot des IQ M-V vor.",
+    open: "Nachweise über neue Leistungen, dauerhaft veränderte Zuständigkeiten und einen Bericht zur Nutzung durch Schulen.",
+    relatedSources: [
+      ["Bildungsserver · externe Evaluation", "https://www.bildung-mv.de/schule/schulentwicklung/daten-und-evaluation/evaluation/"],
+      ["Landtag · Aufgabenplanung im Haushaltsentwurf", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=82"]
+    ]
+  }],
+  "MV26-03-103": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Grevesmühlen dokumentiert Förderung und den ersten genutzten Bauabschnitt. Die Ausschreibung im November belegt die Fortführung.",
+    sourceTitle: "Land · Schulbauförderung",
+    url: "https://land-mv.de/seite/schulbaufoerderung",
+    evidence: "Das Land führt den Schulcampus Grevesmühlen als gefördertes Schulbauvorhaben. Die Stadt dokumentiert abgerechnete Förderung und die Inbetriebnahme der Regionalen Schule im ersten Bauabschnitt. Die Ausschreibung eines Loses im November belegt die Fortführung des Projekts. Offen sind Förderkriterien und Bewilligungen, aus denen sich eine landesweite Priorität für ländliche Campusmodelle ergibt.",
+    status: "partial",
+    reason: "Grevesmühlen dokumentiert Förderung und den ersten genutzten Bauabschnitt. Die Ausschreibung im November belegt die Fortführung.",
+    open: "Förderkriterien und Bewilligungen, die eine landesweite Priorität für ländliche Campusmodelle erkennen lassen.",
+    relatedSources: [
+      ["Stadt Grevesmühlen · Jahresbericht, PDF-S. 69", "https://www.grevesmuehlen.de/files/bilder/Neuigkeiten/2025%20Neuigkeiten%20allgemein/2025-04/Jahresbericht%20der%20Stadt%20Grevesm%C3%BChlen%202024.pdf#page=69"],
+      ["Vergabebekanntmachung · Bauabschnitt 2", "https://tendigo.de/ausschreibung/stadt-grevesmuehlen-schulcampus-2-ba-neubau-grundschule-25f426ef85"]
+    ]
+  }],
+  "MV26-03-106": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Landesempfehlungen, örtliche Schulregeln und die Umsetzung an einem Gymnasium sind dokumentiert.",
+    sourceTitle: "Bildungsserver · Empfehlungen",
+    url: "https://www.bildung-mv.de/unterricht/digitalisierung/nutzungsempfehlung-digitale-geraete/",
+    evidence: "Das Land hat altersabhängige Empfehlungen veröffentlicht. Rostocker und Wismarer Schulen veröffentlichen eigene Regeln. Der NDR dokumentiert im Dezember die tatsächliche Umsetzung am Gymnasium in Lübz. Offen sind landesweit vergleichbare Nachweise zur Anwendung in verschiedenen Schularten und Jahrgangsstufen.",
+    status: "partial",
+    reason: "Landesempfehlungen, örtliche Schulregeln und die Umsetzung an einem Gymnasium sind dokumentiert.",
+    open: "Vergleichbare Nachweise zur tatsächlichen Anwendung in verschiedenen Schularten und Jahrgangsstufen.",
+    relatedSources: [
+      ["St. Georg Schule Rostock · Nutzungsordnung", "https://www.stgeorg-schule.de/service/downloadbereich"],
+      ["Gerhart-Hauptmann-Gymnasium Wismar · Schulordnung", "https://www.ghg-wismar.com/index.php/schule/schulordnung"],
+      ["NDR · Schulalltag in Lübz", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/schule-ohne-handy-erste-bilanz-nach-drei-monaten,handy-248.html"]
+    ]
+  }],
+  "MV26-03-107": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Einzelne Schulregeln sind veröffentlicht. Der Stichtag 31. Dezember 2026 steht noch bevor.",
+    sourceTitle: "Koalitionsvertrag · PDF-S. 45",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=45",
+    evidence: "Die Empfehlungen des Landes liegen vor und einzelne Schulen haben eigene Regeln veröffentlicht. Die Frist am 31. Dezember liegt nach dem Prüfdatum. Offen ist zum Stichtag eine Übersicht pro Schule über den gültigen Beschluss oder die verbindliche Anwendung der Landesregeln, einschließlich der Grundlage für Schulen ohne eigenen Beschluss.",
+    status: "active",
+    reason: "Einzelne Schulregeln sind veröffentlicht. Der Stichtag 31. Dezember 2026 steht noch bevor.",
+    open: "Je Schule ein gültiger Beschluss zum Stichtag oder ein Nachweis zur verbindlichen Anwendung der Landesregeln samt Grundlage.",
+    relatedSources: [
+      ["Bildungsserver · Regelungsweg", "https://www.bildung-mv.de/unterricht/digitalisierung/nutzungsempfehlung-digitale-geraete/"],
+      ["St. Georg Schule Rostock · Nutzungsordnung", "https://www.stgeorg-schule.de/service/downloadbereich"]
+    ],
+    checklist: [
+      { title: "Empfehlungen und einzelne veröffentlichte Schulregeln dokumentiert", detail: "Der Bildungsserver erläutert das Verfahren. Die St. Georg Schule in Rostock veröffentlicht eigene Regeln.", source: 2 },
+      { title: "Gültige Beschlüsse zum 31. Dezember 2026 pro Schule erfasst", detail: "Ein Abgleich nach Standorten zeigt, welche Schulkonferenzen beschlossen haben." },
+      { title: "Verbindliche Landesregeln ohne eigenen Beschluss nachgewiesen", detail: "Nachweise zeigen, an welchen Schulen die Landesregeln verbindlich gelten und worauf das beruht." }
+    ]
+  }],
+  "MV26-03-108": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land hat eine Evaluation für 2027/28 angekündigt. Der NDR berichtet über erste Erfahrungen an einer Schule.",
+    sourceTitle: "Bildungsserver · geplanter Evaluationszeitpunkt",
+    url: "https://www.bildung-mv.de/unterricht/digitalisierung/nutzungsempfehlung-digitale-geraete/",
+    evidence: "Der Bildungsserver nennt 2027/28 als geplantes Evaluationsjahr. Der NDR dokumentiert erste Erfahrungen an einer Schule. In den geprüften Unterlagen fehlen ein landesweiter Evaluationsauftrag, eine dokumentierte Datenerhebung und der Ergebnisbericht zur Umsetzung und zu den Wirkungen.",
+    status: "noEvidence",
+    reason: "Das Land hat eine Evaluation für 2027/28 angekündigt. Der NDR berichtet über erste Erfahrungen an einer Schule.",
+    open: "Ein dokumentierter Evaluationsauftrag oder Arbeitsstand und ein Bericht, der die Anwendung und beobachteten Wirkungen untersucht.",
+    relatedSources: [
+      ["NDR · Erfahrungen in Lübz", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/schule-ohne-handy-erste-bilanz-nach-drei-monaten,handy-248.html"]
+    ]
+  }],
+  "MV26-03-112-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Planungsverordnung und Standortverzeichnisse für berufliche Schulen dokumentieren die Grundlage und die aktuelle Verteilung.",
+    sourceTitle: "Mitteilungsblatt · Planungsverordnung, PDF-S. 43",
+    url: "https://land-mv.de/sites/default/files/2026-10/2.AK_Mitteilungsblatt_5_2026.pdf#page=43",
+    evidence: "Das Land hat im Juni die Planung für 2026/27 bis 2035/36 geregelt. Das Zuständigkeitsverzeichnis 2026/27 und die Übersicht der Arbeitsagentur zeigen aktuelle Schulstandorte und Einzugsbereiche. Offen sind ein landesweiter Vergleich der Standorte und Bildungsgänge über mehrere Schuljahre und aktuelle Standortentscheidungen, die die regionale Abdeckung nachvollziehbar sichern.",
+    status: "partial",
+    reason: "Die Planungsverordnung und Standortverzeichnisse für berufliche Schulen dokumentieren die Grundlage und die aktuelle Verteilung.",
+    open: "Ein landesweiter Zeitvergleich der Standorte und Bildungsgänge sowie aktuelle Entscheidungen zur Sicherung der regionalen Abdeckung.",
+    relatedSources: [
+      ["Mitteilungsblatt · Verzeichnis 2026/27, PDF-S. 28", "https://land-mv.de/sites/default/files/2026-10/2.AK_Mitteilungsblatt_5_2026.pdf#page=28"],
+      ["Arbeitsagentur · regionale Ausbildungsangebote, PDF-S. 39", "https://www.arbeitsagentur.de/vor-ort/datei/wegweiser_2026_2027_ba285139.pdf#page=39"]
+    ]
+  }],
+  "MV26-04-002": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Hochschulrecht und Zielvereinbarungen decken alle fünf Orte ab.",
+    sourceTitle: "Landeshochschulgesetz · § 1",
+    url: "https://www.umwelt-online.de/regelwerk/allgemei/laender/mv/hschg26.htm",
+    evidence: "Das Hochschulgesetz und die Zielvereinbarungen 2026–2030 decken Rostock, Greifswald, Wismar, Stralsund und Neubrandenburg ab. Der Planungsrahmen umfasst alle fünf Orte. Offen ist ein aktueller Abgleich von Fortbestand und tatsächlich umgesetzten Entwicklungsmaßnahmen an jedem Standort.",
+    status: "partial",
+    reason: "Hochschulrecht und Zielvereinbarungen decken alle fünf Orte ab.",
+    open: "Amtliche Angaben zum Fortbestand im Prüfzeitraum und Berichte über umgesetzte Entwicklungsschritte je Ort.",
+    relatedSources: [
+      ["Landtag · Zustimmung zu den Zielvereinbarungen", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70228/8_124_beschlussprotokoll_8_124#page=8"]
+    ],
+    checklist: [
+      { title: "Alle fünf Standorte vom Planungsrahmen erfasst", detail: "Die Zielvereinbarungen des Landes umfassen die Hochschulen an allen fünf Standorten.", source: 1 },
+      { title: "Fortbestand im Berichtszeitraum je Ort belegt", detail: "Amtliche Standort- und Haushaltsdaten zeigen den Fortbestand." },
+      { title: "Entwicklungsschritte je Standort dokumentiert", detail: "Hochschulberichte zeigen, was an jedem Standort tatsächlich weiterentwickelt wurde." }
+    ]
+  }],
+  "MV26-04-003-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Im Arbeitsprogramm des Wissenschaftsrats ist eine bundesweite Betrachtung dokumentiert. Ein eigenständiger Landesauftrag ist öffentlich nicht belegt.",
+    sourceTitle: "Wissenschaftsrat · Arbeitsprogramm, PDF-S. 15",
+    url: "https://www.wissenschaftsrat.de/download/2026/Arbeitsprogramm.pdf?__blob=publicationFile&v=10#page=15",
+    evidence: "Das Arbeitsprogramm des Wissenschaftsrats bis Januar 2027 enthält eine bundesweite Betrachtung des staatlichen Hochschulsystems. Ein eigener Auftrag des Landes zur Hochschulstruktur in MV und zu den Folgen von KI war öffentlich nicht auffindbar. Maßgeblicher nächster Nachweis ist der Auftrag mit dem Prüfgegenstand. Das Gutachten folgt gesondert.",
+    status: "noEvidence",
+    reason: "Im Arbeitsprogramm des Wissenschaftsrats ist eine bundesweite Betrachtung dokumentiert. Ein eigenständiger Landesauftrag ist öffentlich nicht belegt.",
+    open: "Ein offizieller Auftrag des Landes zur Hochschulstruktur und zu KI-Folgen. Das spätere Gutachten ist ein eigener Meilenstein.",
+    relatedSources: [
+      ["Koalitionsvertrag · PDF-S. 49", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=49"]
+    ]
+  }],
+  "MV26-04-004": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Zielvereinbarungen geben Entwicklungsziele und finanzielle Planungsgrößen vor.",
+    sourceTitle: "Land · Hochschulentwicklung und Vereinbarungen",
+    url: "https://land-mv.de/seite/hochschulentwicklung",
+    evidence: "Die Zielvereinbarungen 2026–2030 geben den Hochschulen Entwicklungsziele und finanzielle Planungsgrößen vor. Der Landtag stimmte ihnen im Januar 2026 zu. Offen bleibt, welche weitergehende Beratung oder Unterstützung einzelne Hochschulen bei konkreten Strategie- oder Haushaltsentscheidungen in der neuen Wahlperiode erhalten.",
+    status: "partial",
+    reason: "Die Zielvereinbarungen geben Entwicklungsziele und finanzielle Planungsgrößen vor.",
+    open: "Nachweise, welche Hochschulen im jeweiligen Strategie- oder Haushaltsprozess weitergehende Unterstützung erhalten.",
+    relatedSources: [
+      ["Landtag · Beschluss", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70228/8_124_beschlussprotokoll_8_124#page=8"]
+    ]
+  }],
+  "MV26-04-005": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Doppelhaushalt und Zielvereinbarungen dokumentieren Landesmittel und finanzielle Planungsgrößen.",
+    sourceTitle: "Land · Haushaltsplan 2026/27",
+    url: "https://land-mv.de/seite/haushaltsplan-20262027",
+    evidence: "Der Doppelhaushalt 2026/27 und die Zielvereinbarungen dokumentieren Landesmittel und finanzielle Planungsgrößen. Für die Beurteilung der auskömmlichen Finanzierung fehlen je Hochschule die tatsächlichen Grundmittel und laufenden Kosten im Zeitvergleich. Die Bund-Länder-Einigung zum Zukunftsvertrag im Dezember betrifft einen gesonderten Finanzierungsbaustein.",
+    status: "partial",
+    reason: "Doppelhaushalt und Zielvereinbarungen dokumentieren Landesmittel und finanzielle Planungsgrößen.",
+    open: "Vergleichbare Angaben zu tatsächlich verfügbaren Grundmitteln und laufenden Kosten nach Hochschulen.",
+    relatedSources: [
+      ["Land · Hochschulentwicklung", "https://land-mv.de/seite/hochschulentwicklung"],
+      ["Land · Beschluss zur Bund-Länder-Finanzierung", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/wissenschaft-bund-und-laender-einigen-sich-auf-langfristige"]
+    ]
+  }],
+  "MV26-04-007": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Selbstverwaltung ist rechtlich geregelt. Der Greifswalder Senat dokumentiert aktuelle Beschlüsse.",
+    sourceTitle: "Land · Landeshochschulgesetz",
+    url: "https://www.land-mv.de/seite/neues-landeshochschulgesetz",
+    evidence: "Das Landeshochschulgesetz regelt die Selbstverwaltung und die hochschulinternen Gremien. Der Greifswalder Senat dokumentiert Beschlüsse vom 18. November. Damit ist die Arbeit eines gewählten Gremiums im Prüfzeitraum greifbar. Offen bleiben vergleichbare aktuelle Nachweise weiterer Hochschulen.",
+    status: "partial",
+    reason: "Die Selbstverwaltung ist rechtlich geregelt. Der Greifswalder Senat dokumentiert aktuelle Beschlüsse.",
+    open: "Berichte über die Tätigkeit oder Wahlen demokratischer Gremien an weiteren Hochschulen im Berichtszeitraum.",
+    relatedSources: [
+      ["Universität Greifswald · Senatsbeschlüsse", "https://www.uni-greifswald.de/universitaet/organisation/leitung-gremien/senat/senatssitzung-ticker/"]
+    ]
+  }],
+  "MV26-04-010": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Rostock stellt Betreuungsmuster und Qualifizierung bereit und hat die erstmalige Wahl eines Graduiertenrats angekündigt.",
+    sourceTitle: "Universität Rostock · Betreuungsvereinbarung",
+    url: "https://www.uni-rostock.de/forschung/nachwuchsfoerderung/karrierewege/promotion/wege-zur-promotion/",
+    evidence: "Rostock stellt Muster für Betreuungsvereinbarungen bereit und bietet Qualifizierung an. Am 19. November kündigte die Universität die erstmalige Wahl eines eigenen Graduiertenrats an, auch für Promovierende der Universitätsmedizin. Offen sind Wahlergebnis und Arbeitsaufnahme sowie Befragungen oder Berichte zu konkreten Verbesserungen bei Betreuung und Arbeitsbedingungen.",
+    status: "partial",
+    reason: "Rostock stellt Betreuungsmuster und Qualifizierung bereit und hat die erstmalige Wahl eines Graduiertenrats angekündigt.",
+    open: "Wahlergebnis und Arbeitsaufnahme des Graduiertenrats sowie belegte Verbesserungen bei Betreuung und Arbeitsbedingungen.",
+    relatedSources: [
+      ["Universität Rostock · Wahl zum Graduiertenrat", "https://www.ief.uni-rostock.de/fakultaet/ueber-uns/news/detailansicht-der-news/n/universitaet-rostock-waehlt-erstmals-graduiertenrat-19112026-295049/"]
+    ]
+  }],
+  "MV26-04-011": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Eckwerte benennen Diversity-Management. Rostock und Greifswald haben konkrete Angebote zu Integration und inklusiver Lehre angekündigt.",
+    sourceTitle: "Landtag · Eckwerte, PDF-S. 37",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/63534/8_4471_eckwerte_der_hochschulentwicklung_2026_bis_2030#page=37",
+    evidence: "Die Eckwerte enthalten einen Auftrag zum Diversity-Management. Rostock betreibt ein International Welcome Center und kündigte im November einen Willkommenstag mit Beratungseinrichtungen an. Greifswald setzte für den Monatswechsel November/Dezember ein internationales Format zu Inklusion und Hochschuldidaktik an. Offen sind Teilnahme und Rückmeldungen der Betroffenen sowie dokumentierte Verbesserungen beim Zugang an mehreren Hochschulen.",
+    status: "partial",
+    reason: "Die Eckwerte benennen Diversity-Management. Rostock und Greifswald haben konkrete Angebote zu Integration und inklusiver Lehre angekündigt.",
+    open: "Teilnahme und Rückmeldungen der Betroffenen sowie dokumentierte Verbesserungen beim Zugang an mehreren Hochschulen.",
+    relatedSources: [
+      ["Universität Rostock · Willkommenstag", "https://www.uni-rostock.de/en/universitaet/vielfalt-und-gleichstellung/stabsstelle-talententwicklung-und-diversitaet/vielfalt/veranstaltungen/events-details/n/willkommenstag-fuer-neue-beschaeftigte-283546/"],
+      ["Universität Greifswald · Austauschformat", "https://www.uni-greifswald.de/international/internationales-profil/kreativeu/kalender-detailansicht/n/blended-intensive-programme-european-dialogue-in-inclusion-and-university-didactics-285146/"]
+    ]
+  }],
+  "MV26-04-012": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "In Rostock und Greifswald sind Mentoringangebote für Doktorandinnen ausgeschrieben, die auch auf Aufgaben in der Wirtschaft vorbereiten.",
+    sourceTitle: "Universität Rostock · Mentoring-Ausschreibung",
+    url: "https://www.uni-rostock.de/universitaet/vielfalt-und-gleichstellung/karrierewegementoring/neue-ausschreibungen-im-karrierewegementoring-wissenschaft-rostock/",
+    evidence: "Rostock und Greifswald haben für Doktorandinnen Mentoring ausgeschrieben, das auch auf Führungsaufgaben in der Wirtschaft vorbereitet. Offen sind dokumentierte Kooperationen mit Unternehmen und Nachweise darüber, wie viele Teilnehmerinnen den Übergang in die Wirtschaft tatsächlich vollziehen.",
+    status: "partial",
+    reason: "In Rostock und Greifswald sind Mentoringangebote für Doktorandinnen ausgeschrieben, die auch auf Aufgaben in der Wirtschaft vorbereiten.",
+    open: "Dokumentierte Kooperationen mit Unternehmen und Nachweise über tatsächliche Übergänge von Teilnehmerinnen in die Wirtschaft.",
+    relatedSources: [
+      ["Universität Greifswald · Mentoring für Doktorandinnen", "https://www.uni-greifswald.de/universitaet/organisation/gleichstellung/mentoring/doktorandinnen/aktuelle-ausschreibung-2026/"]
+    ]
+  }],
+  "MV26-04-013": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Rostock veröffentlicht Zielwerte und Daten zu Neuberufungen auf W2- und W3-Professuren.",
+    sourceTitle: "Universität Rostock · Zielwerte und Berufungen, PDF-S. 6",
+    url: "https://www.uni-rostock.de/storages/uni-rostock/UniHome/Verwaltung/Extranet/Gleichstellungsbeauftragte/Kachel_Kaskadenmodell/2026-09-01_GBA_Kaskadenmodell_zum_01.12.2025_Webseite.pdf#page=6",
+    evidence: "Die Universität Rostock veröffentlicht Zielwerte für 2026–2030 und Zahlen zu neu berufenen Frauen auf W2- und W3-Professuren. Offen sind ein vergleichbarer Zeitverlauf für mehrere Karrierestufen und Nachweise weiterer Hochschulen.",
+    status: "partial",
+    reason: "Rostock veröffentlicht Zielwerte und Daten zu Neuberufungen auf W2- und W3-Professuren.",
+    open: "Vergleichbare Daten zu mehreren Karrierestufen im Zeitverlauf und Nachweise weiterer Hochschulen."
+  }],
+  "MV26-04-014": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Greifswald dokumentiert einen Zuwendungsbescheid bis Juni 2028 und eine Ausschreibung für eine über 2027 hinausreichende Mentoringrunde.",
+    sourceTitle: "Universität Greifswald · Förderzusage",
+    url: "https://www.uni-greifswald.de/universitaet/organisation/gleichstellung/mentoring/news-archiv/news-details/n/abschlussveranstaltung-und-foerderzusage-mentoring-staerkt-frauenkarrieren-in-der-wissenschaft-242665/",
+    evidence: "Greifswald dokumentiert einen Zuwendungsbescheid bis Juni 2028 und eine Ausschreibung für eine 16-monatige Runde ab Februar 2027. Damit sind Finanzierung und ein angekündigtes Angebot über den Jahreswechsel 2027/28 hinaus belegt. Offen bleiben die tatsächliche Durchführung 2028 und entsprechende Nachweise für weitere Programme.",
+    status: "partial",
+    reason: "Greifswald dokumentiert einen Zuwendungsbescheid bis Juni 2028 und eine Ausschreibung für eine über 2027 hinausreichende Mentoringrunde.",
+    open: "Nachweise über die tatsächliche Durchführung 2028 und die Fortführung weiterer Programme.",
+    relatedSources: [
+      ["Universität Greifswald · Ausschreibung", "https://www.uni-greifswald.de/universitaet/organisation/gleichstellung/mentoring/doktorandinnen/aktuelle-ausschreibung-2026/"]
+    ],
+    checklist: [
+      { title: "Förderbescheid bis Juni 2028 dokumentiert", detail: "Die Universität Greifswald nennt Laufzeit und Zuwendung.", source: 0 },
+      { title: "Mentoringrunde über Ende 2027 hinaus ausgeschrieben", detail: "Die ausgeschriebene 16-monatige Runde soll im Februar 2027 beginnen.", source: 1 },
+      { title: "Durchführung 2028 nachgewiesen", detail: "Berichte bestätigen die laufenden Programme und ihre Durchführung im neuen Förderzeitraum." }
+    ]
+  }],
+  "MV26-04-016": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Greifswald hat zwei konkrete Weiterbildungsformate zu Inklusion und Hochschullehre angeboten.",
+    sourceTitle: "Universität Greifswald · Workshop unterstützte Kommunikation",
+    url: "https://www.uni-greifswald.de/studium/ansprechpartner/qualitaet-in-studium-und-lehre/hochschuldidaktik/veranstaltung-detailansicht/n/unterstuetzte-kommunikation-uk-reden-ohne-worte-287818/",
+    evidence: "Greifswald hat im November ein hochschuldidaktisches Angebot zur unterstützten Kommunikation und Ende November ein länderübergreifendes Format zur inklusiven Lehre angeboten. Offen sind Durchführungs- und Nutzungsberichte sowie konkrete Verbesserungen in Studiengängen, bei der Barrierefreiheit und beim Nachteilsausgleich.",
+    status: "partial",
+    reason: "Greifswald hat zwei konkrete Weiterbildungsformate zu Inklusion und Hochschullehre angeboten.",
+    open: "Durchführung und Nutzung sowie konkrete Verbesserungen in Studiengängen, bei Barrierefreiheit und Nachteilsausgleich.",
+    relatedSources: [
+      ["Universität Greifswald · Inklusion und Hochschuldidaktik", "https://www.uni-greifswald.de/international/internationales-profil/kreativeu/kalender-detailansicht/n/blended-intensive-programme-european-dialogue-in-inclusion-and-university-didactics-285146/"]
+    ]
+  }],
+  "MV26-04-017-B": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Landesrechnungshof hat das Instrument früher behandelt. Eine neue Wirksamkeitsprüfung ist öffentlich nicht dokumentiert.",
+    sourceTitle: "Landesrechnungshof · Hochschulsteuerung, PDF-S. 98",
+    url: "https://www.landtag-mv.de/fileadmin/media/Dokumente/Parlamentsdokumente/Drucksachen/6_Wahlperiode/D06-3000/Drs06-3609.pdf#page=98",
+    evidence: "Der Landesrechnungshof hat die Wohnsitzprämie früher im Rahmen einer breiteren Untersuchung behandelt. Für die jetzt zugesagte Wirksamkeitsprüfung waren öffentlich weder ein Auftrag noch ein Arbeitsstand auffindbar. Das neue Prüfergebnis sollte beobachtete Wirkungen und Änderungsmöglichkeiten ausweisen.",
+    status: "noEvidence",
+    reason: "Der Landesrechnungshof hat das Instrument früher behandelt. Eine neue Wirksamkeitsprüfung ist öffentlich nicht dokumentiert.",
+    open: "Ein Arbeitsstand der zugesagten Evaluation und ein Ergebnis zur beobachteten Wirkung und zu möglichen Verbesserungen.",
+    relatedSources: [
+      ["Koalitionsvertrag · PDF-S. 50", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=50"]
+    ]
+  }],
+  "MV26-04-018": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Gebührenfreiheit bis zum anschließenden Master ist gesetzlich geregelt. Hochschulen veröffentlichen die getrennt anfallenden Beiträge.",
+    sourceTitle: "Landeshochschulgesetz · § 6",
+    url: "https://www.umwelt-online.de/regelwerk/allgemei/laender/mv/hschg26.htm",
+    evidence: "§ 6 LHG sichert die Studiengebührenfreiheit bis zum ersten und bei gestuften Studiengängen bis zum zweiten berufsqualifizierenden Abschluss. Die Hochschulen veröffentlichen die getrennt anfallenden Beiträge und Verwaltungsgebühren. Offen sind Stichproben der tatsächlichen Abrechnung in Bachelor- und konsekutiven Masterstudiengängen.",
+    status: "partial",
+    reason: "Die Gebührenfreiheit bis zum anschließenden Master ist gesetzlich geregelt. Hochschulen veröffentlichen die getrennt anfallenden Beiträge.",
+    open: "Stichproben der tatsächlichen Abrechnung in Bachelor- und konsekutiven Masterstudiengängen.",
+    relatedSources: [
+      ["Universität Greifswald · Beiträge und Gebühren", "https://www.uni-greifswald.de/studium/vor-dem-studium/kosten-finanzierung/beitraege-gebuehren/"],
+      ["Hochschule Wismar · Studienkosten", "https://www.hs-wismar.de/studium/vor-dem-studium/faqs-fuer-studieninteressierte/"]
+    ]
+  }],
+  "MV26-04-019": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Universität Rostock hat reformierte Lehramtsstudiengänge eingeführt und dokumentiert wählbare Profilbildung im Lehramt Informatik.",
+    sourceTitle: "Universität Rostock · Start der neuen Studiengänge",
+    url: "https://www.uni-rostock.de/universitaet/kommunikation-und-aktuelles/medieninformationen/detailansicht/n/neue-wege-in-der-lehrkraeftebildung-560-erstsemester-starten-an-der-universitaet-rostock-291445/",
+    evidence: "Die Universität Rostock führte zum Wintersemester 2026/27 reformierte Lehramtsstudiengänge ein. Die Prüfungs- und Studienstruktur im Lehramt Informatik sieht unter anderem einen Bereich zur wählbaren Profilbildung vor. Offen sind Vergleiche der tatsächlich angebotenen und belegten Wahlmodule mit dem früheren Angebot und Nachweise aus weiteren Fächern.",
+    status: "partial",
+    reason: "Die Universität Rostock hat reformierte Lehramtsstudiengänge eingeführt und dokumentiert wählbare Profilbildung im Lehramt Informatik.",
+    open: "Vergleiche der angebotenen und belegten Wahlmodule mit dem früheren Angebot und Nachweise aus weiteren Fächern.",
+    relatedSources: [
+      ["Universität Rostock · Studienstruktur Informatik", "https://www.ief.uni-rostock.de/studiengaenge/staatsexamen-lehramt/informatik-fuer-lehramt-an-gymnasien-regionalen-schulen-gesamtschulen/la-in-grg-spso-2026/"]
+    ]
+  }],
+  "MV26-04-021": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Neubrandenburg eröffnet beruflich Qualifizierten das Probestudium. Vier Personen begannen im ersten Durchgang.",
+    sourceTitle: "Hochschule Neubrandenburg · Probestudium",
+    url: "https://www.hs-nb.de/studium-weiterbildung/vor-dem-studium/bewerbung/probestudium/",
+    evidence: "Die Hochschule Neubrandenburg bietet ein Probestudium mit befristeter Einschreibung für beruflich Qualifizierte an. Das Institut für Weiterbildung dokumentiert vier Studienanfängerinnen und Studienanfänger zum Start im Wintersemester 2026/27. Offen sind vergleichbare Zulassungszahlen im Zeitverlauf, Übergänge in reguläre Studienverläufe und Nachweise aus anderen Hochschulen.",
+    status: "partial",
+    reason: "Neubrandenburg eröffnet beruflich Qualifizierten das Probestudium. Vier Personen begannen im ersten Durchgang.",
+    open: "Vergleichbare Zulassungszahlen, Übergänge ins reguläre Studium und Nachweise über erleichterten Zugang an weiteren Hochschulen.",
+    relatedSources: [
+      ["Institut für Weiterbildung · Immatrikulation und Probestudium", "https://www.ifw-neubrandenburg.de/aktuelles/"]
+    ],
+    checklist: [
+      { title: "Zugangsvoraussetzungen veröffentlicht", detail: "Neubrandenburg erläutert Voraussetzungen und befristete Einschreibung für das Probestudium.", source: 0 },
+      { title: "Zulassungen und Übergänge belegt", detail: "Vergleichbare Angaben zeigen, wer zugelassen wurde und wer ins reguläre Studium übergeht." },
+      { title: "Nutzung an weiteren Hochschulen dokumentiert", detail: "Weitere Hochschulen veröffentlichen Erleichterungen und deren Nutzung." }
+    ]
   }]
 };
