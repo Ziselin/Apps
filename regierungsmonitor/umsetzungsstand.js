@@ -6723,5 +6723,67 @@ const publishedReviews = {
     relatedSources: [
       ["IAT · Profil Olympiastützpunkt MV", "https://sport-iat.de/factsheets/detail/fs-mecklenburg-vorpommern/"]
     ]
+  }],
+  "MV26-06-141": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV unterstützte im September 2026 gemeinsam mit Nordrhein-Westfalen und Sachsen die Bewerbung KölnRheinRuhr mit Rostock-Warnemünde als Segelstandort und Markkleeberg für Kanuslalom. Die Ministerpräsidentin verwies dabei auf die vorhandene Infrastruktur, und die Landesdelegation nahm an der Auswahlveranstaltung des DOSB teil. Der DOSB wählte München mit Kiel als Segelstandort.",
+    sourceTitle: "Mönchengladbach · Gemeinsame Vorstellung der Standorte",
+    url: "https://www.moenchengladbach.de/aktuell-aktiv/newsroom/verkehrsmeldungen/koelnrheinruhr-setzt-auf-segelrevier-warnemuende-fuer-bewerbung-um-olympi-sche-und-paralympische-spiele",
+    evidence: "MV unterstützte im September 2026 gemeinsam mit Nordrhein-Westfalen und Sachsen die Bewerbung KölnRheinRuhr mit Rostock-Warnemünde als Segelstandort und Markkleeberg für Kanuslalom. Die Ministerpräsidentin verwies dabei auf die vorhandene Infrastruktur, und die Landesdelegation nahm an der Auswahlveranstaltung des DOSB teil. Der DOSB wählte München mit Kiel als Segelstandort. Offen ist, ob die neue Landesregierung die ostdeutsche Standortforderung im weiteren Verfahren gegenüber dem DOSB oder dem Bund erneut vertritt.",
+    status: "partial",
+    reason: "MV unterstützte im September 2026 gemeinsam mit Nordrhein-Westfalen und Sachsen die Bewerbung KölnRheinRuhr mit Rostock-Warnemünde als Segelstandort und Markkleeberg für Kanuslalom. Die Ministerpräsidentin verwies dabei auf die vorhandene Infrastruktur, und die Landesdelegation nahm an der Auswahlveranstaltung des DOSB teil. Der DOSB wählte München mit Kiel als Segelstandort.",
+    open: "Ob die neue Landesregierung die ostdeutsche Standortforderung im weiteren Verfahren gegenüber dem DOSB oder dem Bund erneut vertritt.",
+    relatedSources: [
+      ["Land · Teilnahme und Reaktion auf die Auswahl", "https://www.regierung-mv.de/Aktuell/?id=223850&processor=processor.sa.pressemitteilung"],
+      ["DOSB · Weiteres Verfahren mit München", "https://www.dosb.de/aktuelles/news/detail/deutschland-und-die-spiele"],
+      ["Rostock · Auswirkungen auf Warnemünde", "https://rathaus.rostock.de/de/rathaus/aktuelles_medien/olympia_bewerbung_rostock_respektiert_entscheidung_des_dosb/415311"]
+    ]
+  }],
+  "MV26-06-142": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Stadt und Land unterstützten die internationalen deutschen Meisterschaften im Rollstuhlfechten im Juli in Warnemünde. Der Behinderten- und Rehabilitationssportverband dokumentiert mehr als 80 teilnehmende Kinder und Jugendliche beim Talenttag in Neubrandenburg 2026. Sein Projekt „Nicht ohne uns!“ eröffnet Menschen mit geistiger Behinderung einen Weg in ehrenamtliche Trainerteams. Die Sportstättenförderung benennt Anforderungen an barrierefreies Bauen.",
+    sourceTitle: "Deutscher Rollstuhl-Sportverband · Unterstützung durch Stadt und Land",
+    url: "https://drs.org/2026/07/10/deutsche-meisterschaften-im-rollstuhlfechten-2026-vorbericht/",
+    evidence: "Stadt und Land unterstützten die internationalen deutschen Meisterschaften im Rollstuhlfechten im Juli in Warnemünde. Der Behinderten- und Rehabilitationssportverband dokumentiert mehr als 80 teilnehmende Kinder und Jugendliche beim Talenttag in Neubrandenburg 2026. Sein Projekt „Nicht ohne uns!“ eröffnet Menschen mit geistiger Behinderung einen Weg in ehrenamtliche Trainerteams. Die Sportstättenförderung benennt Anforderungen an barrierefreies Bauen. Offen sind eine Übersicht tatsächlich beseitigter Barrieren in Sportstätten und Vereinen, die regionale Reichweite der Angebote und Nachweise darüber, wie Menschen mit Behinderungen und ihre Interessenvertretungen an Entscheidungen zur Weiterentwicklung beteiligt werden.",
+    status: "partial",
+    reason: "Stadt und Land unterstützten die internationalen deutschen Meisterschaften im Rollstuhlfechten im Juli in Warnemünde. Der Behinderten- und Rehabilitationssportverband dokumentiert mehr als 80 teilnehmende Kinder und Jugendliche beim Talenttag in Neubrandenburg 2026. Sein Projekt „Nicht ohne uns!“ eröffnet Menschen mit geistiger Behinderung einen Weg in ehrenamtliche Trainerteams. Die Sportstättenförderung benennt Anforderungen an barrierefreies Bauen.",
+    open: "Eine Übersicht tatsächlich beseitigter Barrieren in Sportstätten und Vereinen, die regionale Reichweite der Angebote und Nachweise darüber, wie Menschen mit Behinderungen und ihre Interessenvertretungen an Entscheidungen zur Weiterentwicklung beteiligt werden.",
+    relatedSources: [
+      ["Deutscher Fechter-Bund · Bericht vom Wettkampf", "https://fechten.org/n/internationale-deutsche-meisterschaften-im-rollstuhlfechten-in-warnemuende-harte-gefechte-starke-gemeinschaft"],
+      ["VBRS · Talenttage", "https://www.vbrs-mv.de/talenttage"],
+      ["VBRS · Projekt „Nicht ohne uns!“", "https://www.vbrs-mv.de/projekt-nicht-ohne-uns"],
+      ["Landesförderinstitut · Anforderungen an Sportstätten, PDF-S. 1", "https://www.lfi-mv.de/export/sites/lfi/.galleries/sportstaettenfoerderung/merkblatt-zur-sportinfrrl.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Ein konkretes Parasportangebot mit Unterstützung des Landes ist dokumentiert", detail: "Der Deutsche Rollstuhl-Sportverband dokumentiert die Unterstützung von Stadt und Land für die Meisterschaften in Warnemünde.", source: 0 },
+      { title: "Ein Ausbildungsangebot schafft eine Rolle für Menschen mit geistiger Behinderung in Trainerteams", detail: "Das Projekt des VBRS qualifiziert Menschen mit geistiger Behinderung für die Mitarbeit in Trainerteams.", source: 3 },
+      { title: "Tatsächlich beseitigte Barrieren, die regionale Reichweite und die Mitsprache bei der Weiterentwicklung sind dokumentiert", detail: "Benötigt werden Daten zu beseitigten Barrieren und zur Reichweite sowie Berichte über die Beteiligung an Entscheidungen." }
+    ]
+  }],
+  "MV26-06-143": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie sieht vor, das gemeinsame Fortbildungsprojekt für Sportvereine auszuweiten. Für eine frühere Fortbildung ist die Förderung durch den Landespräventionsrat dokumentiert. Kinderschutzbund und Landessportbund bieten Vereinen über die Sportjugend kostenlose Beratung für eigene Schutzkonzepte an. Der Landessportbund berichtet über das erste Ausbildungswochenende zu Kinderrechten im September in Prora.",
+    sourceTitle: "Land · Landesstrategie, Maßnahmen 18 und 19, PDF-S. 23",
+    url: "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=23",
+    evidence: "Die Landesstrategie sieht vor, das gemeinsame Fortbildungsprojekt für Sportvereine auszuweiten. Für eine frühere Fortbildung ist die Förderung durch den Landespräventionsrat dokumentiert. Kinderschutzbund und Landessportbund bieten Vereinen über die Sportjugend kostenlose Beratung für eigene Schutzkonzepte an. Der Landessportbund berichtet über das erste Ausbildungswochenende zu Kinderrechten im September in Prora. Offen sind die aktuelle Landesunterstützung für die Ausweitung, die Zahl beratener Vereine nach Region und die Zahl der Vereine, die ein Schutzkonzept beschlossen haben und anwenden.",
+    status: "partial",
+    reason: "Die Landesstrategie sieht vor, das gemeinsame Fortbildungsprojekt für Sportvereine auszuweiten. Für eine frühere Fortbildung ist die Förderung durch den Landespräventionsrat dokumentiert. Kinderschutzbund und Landessportbund bieten Vereinen über die Sportjugend kostenlose Beratung für eigene Schutzkonzepte an. Der Landessportbund berichtet über das erste Ausbildungswochenende zu Kinderrechten im September in Prora.",
+    open: "Die aktuelle Landesunterstützung für die Ausweitung, die Zahl beratener Vereine nach Region und die Zahl der Vereine, die ein Schutzkonzept beschlossen haben und anwenden.",
+    relatedSources: [
+      ["Landessportbund · Frühere Fortbildung mit Landesförderung, PDF-S. 5", "https://www.lsb-mv.de/export/sites/lsbmv/medien/magazin/Download-Magazin/2025/LSBMagazin_01_2025_end.pdf#page=5"],
+      ["Kinderschutzbund · Beratung für Sportvereine", "https://kontiki.dksb-mv.de/fachkraefteangebot/fort-und-weiterbildung/fortbildung-ansprechperson-kinderschutz-im-verein/beratung-bei-der-entwicklung-von-schutzkonzepten"],
+      ["Landessportbund · Ausbildungswochenende in Prora", "https://www.lsb-mv.de/medien/news/kinderrechte-im-sport-neue-formate-fr-eltern-und-kinder-entwickeln/"]
+    ],
+    checklist: [
+      { title: "Sportvereine können sich kostenlos bei der Entwicklung von Schutzkonzepten beraten lassen", detail: "Der Kinderschutzbund beschreibt das kostenlose Beratungsangebot und verweist zur Buchung an die Sportjugend.", source: 2 },
+      { title: "Die beteiligten Verbände dokumentieren ein durchgeführtes Ausbildungsmodul", detail: "Der Landessportbund berichtet über das erste Ausbildungswochenende im September 2026 in Prora.", source: 3 },
+      { title: "Die weitere Unterstützung des Landes, die Reichweite der Beratung und angewandte Schutzkonzepte sind nachgewiesen", detail: "Offen bleiben der Umfang der weiteren Landesunterstützung, die Zahl beratener Vereine und Nachweise über angewandte Schutzkonzepte." }
+    ]
   }]
 };
