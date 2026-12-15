@@ -391,10 +391,11 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
 .progress-legend button[aria-pressed="true"] { box-shadow: inset 0 0 0 1px currentColor; }
 .progress-grid {
   display: grid;
-  grid-template-columns: repeat(24, minmax(0, 1fr));
-  max-width: 49rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 1.65rem), 1fr));
   max-block-size: min(29rem, 62vh);
   overflow: auto;
+  scrollbar-gutter: stable both-edges;
+  scrollbar-width: thin;
   gap: clamp(.18rem, .45vw, .36rem);
 }
 .progress-cell {
@@ -475,10 +476,6 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
   .progress-desktop { display: none; }
   .progress-touch { display: grid; gap: .5rem; margin-top: .8rem; }
 }
-@media (max-width: 620px) {
-  .progress-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-}
-
 .timeline-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; }
 .timeline-modes { display: flex; flex-wrap: wrap; gap: .35rem; }
 .timeline-modes button[aria-pressed="false"] { background: var(--sheet); color: var(--accent); border-color: var(--rule); }
