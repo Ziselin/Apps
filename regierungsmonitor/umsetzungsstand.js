@@ -6785,5 +6785,131 @@ const publishedReviews = {
       { title: "Die beteiligten Verbände dokumentieren ein durchgeführtes Ausbildungsmodul", detail: "Der Landessportbund berichtet über das erste Ausbildungswochenende im September 2026 in Prora.", source: 3 },
       { title: "Die weitere Unterstützung des Landes, die Reichweite der Beratung und angewandte Schutzkonzepte sind nachgewiesen", detail: "Offen bleiben der Umfang der weiteren Landesunterstützung, die Zahl beratener Vereine und Nachweise über angewandte Schutzkonzepte." }
     ]
+  }],
+  "MV26-07-006": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Landeszentrum für Gleichstellung und Vereinbarkeit begleitet die Förderinstrumente des Landes im ESF-Plus-Programm. Das Aktionsbündnis Equal Pay Day MV dokumentiert die Zusammenarbeit von Gewerkschaft, Beratungsträgern und Gleichstellungsbeauftragten. Das Land meldet im November den Abschluss der neunten Runde des Wirtschaftsmentorings. Der statistische Ausgangswert für die Lohnlücke lag 2025 bei vier Prozent pro Arbeitsstunde.",
+    sourceTitle: "Landeszentrum · Auftrag und Förderung",
+    url: "https://landeszentrum-mv.de/landeszentrum/",
+    evidence: "Das Landeszentrum für Gleichstellung und Vereinbarkeit begleitet die Förderinstrumente des Landes im ESF-Plus-Programm. Das Aktionsbündnis Equal Pay Day MV dokumentiert die Zusammenarbeit von Gewerkschaft, Beratungsträgern und Gleichstellungsbeauftragten. Das Land meldet im November den Abschluss der neunten Runde des Wirtschaftsmentorings. Der statistische Ausgangswert für die Lohnlücke lag 2025 bei vier Prozent pro Arbeitsstunde. Offen sind die Reichweite der Maßnahmen, Fortschritte bei der Verteilung der Sorgearbeit und konkrete Maßnahmen gegen Altersarmut von Frauen.",
+    status: "partial",
+    reason: "Das Landeszentrum für Gleichstellung und Vereinbarkeit begleitet die Förderinstrumente des Landes im ESF-Plus-Programm. Das Aktionsbündnis Equal Pay Day MV dokumentiert die Zusammenarbeit von Gewerkschaft, Beratungsträgern und Gleichstellungsbeauftragten. Das Land meldet im November den Abschluss der neunten Runde des Wirtschaftsmentorings. Der statistische Ausgangswert für die Lohnlücke lag 2025 bei vier Prozent pro Arbeitsstunde.",
+    open: "Die Reichweite der Maßnahmen, Fortschritte bei der Verteilung der Sorgearbeit und konkrete Maßnahmen gegen Altersarmut von Frauen.",
+    relatedSources: [
+      ["DGB Nord · Aktionsbündnis 2026", "https://nord.dgb.de/presse/pressemitteilungen/pressemitteilung/lohnluecke-endlich-schliessen-3/"],
+      ["Land · Wirtschaftsmentoring", "https://land-mv.de/aktuelles/presse/pressemitteilung/ueber-660-frauen-profitieren-seit-2018-von-wirtschaftsmentoring"],
+      ["Statistisches Amt · Lohnlücke", "https://www.laiv-mv.de/Statistik/Presse-und-Service/Pressemitteilungen/?id=217934&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-07-016-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Eine wissenschaftliche Befragung der Landesverwaltung aus dem Jahr 2021 liegt im Landtagsbericht von 2022 vor. Der aktuelle Gleichstellungsplan der Landesforschungsanstalt beschreibt die Anwendung des Gesetzes und die regelmäßige Berichterstattung. In den geprüften Unterlagen ist kein neuer Auftrag zur zugesagten qualitativen Prüfung dokumentiert.",
+    sourceTitle: "Landtag · Frühere Befragung und Methode, PDF-S. 25",
+    url: "https://www.landtag-mv.de/fileadmin/media/Dokumente/Parlamentsdokumente/Drucksachen/8_Wahlperiode/D08-1000/Drs08-1106.pdf#page=25",
+    evidence: "Eine wissenschaftliche Befragung der Landesverwaltung aus dem Jahr 2021 liegt im Landtagsbericht von 2022 vor. Der aktuelle Gleichstellungsplan der Landesforschungsanstalt beschreibt die Anwendung des Gesetzes und die regelmäßige Berichterstattung. In den geprüften Unterlagen ist kein neuer Auftrag zur zugesagten qualitativen Prüfung dokumentiert. Offen sind Auftrag, Beteiligung von Dienststellen und Gleichstellungsbeauftragten sowie der neue Ergebnisbericht.",
+    status: "noEvidence",
+    reason: "Eine wissenschaftliche Befragung der Landesverwaltung aus dem Jahr 2021 liegt im Landtagsbericht von 2022 vor. Der aktuelle Gleichstellungsplan der Landesforschungsanstalt beschreibt die Anwendung des Gesetzes und die regelmäßige Berichterstattung. In den geprüften Unterlagen ist kein neuer Auftrag zur zugesagten qualitativen Prüfung dokumentiert.",
+    open: "Auftrag, Beteiligung von Dienststellen und Gleichstellungsbeauftragten sowie der neue Ergebnisbericht.",
+    relatedSources: [
+      ["Landesforschungsanstalt · Anwendung des Gesetzes", "https://www.landwirtschaft-mv.de/Service/GEP/"]
+    ]
+  }],
+  "MV26-07-017": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Landesforschungsanstalt für Landwirtschaft und Fischerei dokumentiert Zielvereinbarungen mit dem zuständigen Ministerium, die Erhebung nach Geschlecht und jährliche Fortschrittskontrollen. Der Landtagsbericht bietet frühere Vergleichsdaten für die Landesverwaltung.",
+    sourceTitle: "Landesforschungsanstalt · Zielvereinbarungen und Kontrolle",
+    url: "https://www.landwirtschaft-mv.de/Service/GEP/",
+    evidence: "Die Landesforschungsanstalt für Landwirtschaft und Fischerei dokumentiert Zielvereinbarungen mit dem zuständigen Ministerium, die Erhebung nach Geschlecht und jährliche Fortschrittskontrollen. Der Landtagsbericht bietet frühere Vergleichsdaten für die Landesverwaltung. Offen sind vergleichbare Zielvereinbarungen und aktuelle Zeitreihen nach Führungsebene für die weiteren Ressorts, Landesbetriebe und Unternehmen mit Landesbeteiligung.",
+    status: "partial",
+    reason: "Die Landesforschungsanstalt für Landwirtschaft und Fischerei dokumentiert Zielvereinbarungen mit dem zuständigen Ministerium, die Erhebung nach Geschlecht und jährliche Fortschrittskontrollen. Der Landtagsbericht bietet frühere Vergleichsdaten für die Landesverwaltung.",
+    open: "Vergleichbare Zielvereinbarungen und aktuelle Zeitreihen nach Führungsebene für die weiteren Ressorts, Landesbetriebe und Unternehmen mit Landesbeteiligung.",
+    relatedSources: [
+      ["Landtag · Früherer Gleichstellungsbericht", "https://www.landtag-mv.de/fileadmin/media/Dokumente/Parlamentsdokumente/Drucksachen/8_Wahlperiode/D08-1000/Drs08-1106.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Eine Landesstelle dokumentiert Zielvereinbarungen und jährliche Fortschrittskontrollen", detail: "Die Landesforschungsanstalt beschreibt mit dem zuständigen Ministerium vereinbarte Zielquoten und eine jährliche Fortschrittskontrolle.", source: 0 },
+      { title: "Zielvereinbarungen liegen auch für die weiteren Ressorts, Landesbetriebe und Unternehmen mit Landesbeteiligung vor", detail: "Offen bleibt, wie breit solche Vereinbarungen über die dokumentierte Landesstelle hinaus angewendet werden." },
+      { title: "Vergleichbare Zeitreihen zeigen, wie sich der Frauenanteil je Führungsebene entwickelt", detail: "Benötigt werden vergleichbare Daten zum Frauenanteil über mehrere Jahre und Führungsebenen." }
+    ]
+  }],
+  "MV26-07-018": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land machte Kommunalpolitikerinnen im März 2026 öffentlich sichtbar. Der Land-Frauenverband dokumentiert im Durchgang 2025/2026 die Qualifizierung einer Multiplikatorin aus MV für Kommunalpolitik. Der Landtag weist für Oktober 2026 einen Ausgangsstand von 25 Frauen unter 71 Abgeordneten aus.",
+    sourceTitle: "Land · Frauentag mit Schwerpunkt Kommunalpolitik",
+    url: "https://www.regierung-mv.de/Landesregierung/stk/Frauentag-2026",
+    evidence: "Das Land machte Kommunalpolitikerinnen im März 2026 öffentlich sichtbar. Der Land-Frauenverband dokumentiert im Durchgang 2025/2026 die Qualifizierung einer Multiplikatorin aus MV für Kommunalpolitik. Der Landtag weist für Oktober 2026 einen Ausgangsstand von 25 Frauen unter 71 Abgeordneten aus. Offen sind weitere Maßnahmen des Landes zur Unterstützung von Kandidaturen sowie vergleichbare Daten zu Kandidaturen, Mandaten und politischen Leitungsämtern auf Landes- und Kommunalebene.",
+    status: "partial",
+    reason: "Das Land machte Kommunalpolitikerinnen im März 2026 öffentlich sichtbar. Der Land-Frauenverband dokumentiert im Durchgang 2025/2026 die Qualifizierung einer Multiplikatorin aus MV für Kommunalpolitik. Der Landtag weist für Oktober 2026 einen Ausgangsstand von 25 Frauen unter 71 Abgeordneten aus.",
+    open: "Weitere Maßnahmen des Landes zur Unterstützung von Kandidaturen sowie vergleichbare Daten zu Kandidaturen, Mandaten und politischen Leitungsämtern auf Landes- und Kommunalebene.",
+    relatedSources: [
+      ["Land-Frauenverband · Frauen.Vielfalt.Politik", "https://landfrauen-mv.de/projekte/frauenvielfaltpolitik"],
+      ["Landtag · Sitzordnung mit Statistik, PDF-S. 1", "https://www.landtag-mv.de/fileadmin/Publikationen/Publikationen_Aktuell/Final_Sitzplan_Okt26pdf.pdf#page=1"]
+    ]
+  }],
+  "MV26-07-020": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Landeskonzept ermöglicht die Teilnahme bereits ab Klasse 7. Die Landeskoordination sammelte 2026 Rückmeldungen zur Durchführung der Aktionstage, und der Landkreis Vorpommern-Rügen dokumentiert eine regionale Befragung zu Teilnahmehürden. Diese Befunde können in die Prüfung eingehen. In den geprüften Quellen ist kein Auftrag zur Prüfung einer Pflichtteilnahme in Klasse 9 belegt.",
+    sourceTitle: "Land · Konzept zur beruflichen Orientierung, PDF-S. 13",
+    url: "https://land-mv.de/sites/default/files/documents/250707_NEU_BO-Konzept011225.pdf#page=13",
+    evidence: "Das Landeskonzept ermöglicht die Teilnahme bereits ab Klasse 7. Die Landeskoordination sammelte 2026 Rückmeldungen zur Durchführung der Aktionstage, und der Landkreis Vorpommern-Rügen dokumentiert eine regionale Befragung zu Teilnahmehürden. Diese Befunde können in die Prüfung eingehen. In den geprüften Quellen ist kein Auftrag zur Prüfung einer Pflichtteilnahme in Klasse 9 belegt. Offen sind der konkrete Prüfauftrag und ein Ergebnis zu Rechtsgrundlage, Organisation und verfügbaren Plätzen.",
+    status: "noEvidence",
+    reason: "Das Landeskonzept ermöglicht die Teilnahme bereits ab Klasse 7. Die Landeskoordination sammelte 2026 Rückmeldungen zur Durchführung der Aktionstage, und der Landkreis Vorpommern-Rügen dokumentiert eine regionale Befragung zu Teilnahmehürden. Diese Befunde können in die Prüfung eingehen. In den geprüften Quellen ist kein Auftrag zur Prüfung einer Pflichtteilnahme in Klasse 9 belegt.",
+    open: "Der konkrete Prüfauftrag und ein Ergebnis zu Rechtsgrundlage, Organisation und verfügbaren Plätzen.",
+    relatedSources: [
+      ["Bildungsserver · Befragung zur Durchführung", "https://www.lehrer-mv.de/aktuelles/girls-und-boys-day-umfrage/"],
+      ["Landkreis · Befunde zu Teilnahmehürden", "https://www.lk-vr.de/Willkommen/Aktuelles/Girls-Day-und-Boys-Day-2026-Gemeinsam-f%C3%BCr-eine-faire-Berufsorientierung-im-Landkreis-Vorpommern-R%C3%BCgen.php?FID=3034.45532.1&ModID=255"]
+    ]
+  }],
+  "MV26-07-022": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die über das ESF-Plus-Programm des Landes geförderte Landeskoordination unterstützt die berufliche Orientierung. Die Fakultät für Informatik und Elektrotechnik der Universität Rostock dokumentiert konkrete Angebote zum Girls’Day 2026. Das Landeszentrum ergänzte dies beim Digitalkongress NØRD durch ein Format über berufliche Chancen von Frauen im digitalen Wandel.",
+    sourceTitle: "Landeskoordination · Durchführung und Förderung",
+    url: "https://www.bementee-mv.de/de/veranstaltungstermine",
+    evidence: "Die über das ESF-Plus-Programm des Landes geförderte Landeskoordination unterstützt die berufliche Orientierung. Die Fakultät für Informatik und Elektrotechnik der Universität Rostock dokumentiert konkrete Angebote zum Girls’Day 2026. Das Landeszentrum ergänzte dies beim Digitalkongress NØRD durch ein Format über berufliche Chancen von Frauen im digitalen Wandel. Offen sind die Reichweite dieser Angebote und weitere Nachweise zu Übergängen in IT-Ausbildung, IT-Studium und Beschäftigung in der Informations- und Kommunikationstechnik.",
+    status: "partial",
+    reason: "Die über das ESF-Plus-Programm des Landes geförderte Landeskoordination unterstützt die berufliche Orientierung. Die Fakultät für Informatik und Elektrotechnik der Universität Rostock dokumentiert konkrete Angebote zum Girls’Day 2026. Das Landeszentrum ergänzte dies beim Digitalkongress NØRD durch ein Format über berufliche Chancen von Frauen im digitalen Wandel.",
+    open: "Die Reichweite dieser Angebote und weitere Nachweise zu Übergängen in IT-Ausbildung, IT-Studium und Beschäftigung in der Informations- und Kommunikationstechnik.",
+    relatedSources: [
+      ["Universität Rostock · Girls’Day an der Fakultät", "https://www.ief.uni-rostock.de/en/studieninteressierte/oeffentliche-veranstaltungen/girlsday-/-boysday/"],
+      ["Digitales MV · Kongressprogramm", "https://www.digitalesmv.de/noerd/programm"]
+    ],
+    checklist: [
+      { title: "Ein konkretes Angebot für Mädchen zur Berufsorientierung in Informatik und Technik ist dokumentiert", detail: "Die Fakultät für Informatik und Elektrotechnik der Universität Rostock dokumentiert ihren Girls’Day 2026.", source: 1 },
+      { title: "Ein Format für Frauen zu beruflichen Chancen im digitalen Wandel ist im Kongressprogramm dokumentiert", detail: "Das Programm führt den Beitrag des Landeszentrums zu den Chancen von Frauen in der digitalen Arbeitswelt auf.", source: 2 },
+      { title: "Reichweite und Übergänge in IT-Ausbildung, IT-Studium oder Beschäftigung sind dokumentiert", detail: "Benötigt werden Zahlen zu erreichten Teilnehmerinnen und zu anschließenden Ausbildungs-, Studien- und Berufswegen." }
+    ]
+  }],
+  "MV26-07-025": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert eine weitere Runde des branchenübergreifenden Wirtschaftsmentorings. Das landesweite Mentoring-Netzwerk verbindet Angebote in Wirtschaft, Wissenschaft, Verwaltung und Kunst. Die Landesstrategie zum Ehrenamt beschreibt das bestehende Netz der Landfrauen im ländlichen Raum.",
+    sourceTitle: "Land · Abschluss der Mentoringrunde",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/ueber-660-frauen-profitieren-seit-2018-von-wirtschaftsmentoring",
+    evidence: "Das Land dokumentiert eine weitere Runde des branchenübergreifenden Wirtschaftsmentorings. Das landesweite Mentoring-Netzwerk verbindet Angebote in Wirtschaft, Wissenschaft, Verwaltung und Kunst. Die Landesstrategie zum Ehrenamt beschreibt das bestehende Netz der Landfrauen im ländlichen Raum. Offen sind neu geschaffene Vernetzungsangebote oder zusätzliche Förderungen insbesondere für Frauen in landwirtschaftlichen Betrieben sowie vergleichbare Angaben zur Reichweite und zu dauerhaften Kooperationen.",
+    status: "partial",
+    reason: "Das Land dokumentiert eine weitere Runde des branchenübergreifenden Wirtschaftsmentorings. Das landesweite Mentoring-Netzwerk verbindet Angebote in Wirtschaft, Wissenschaft, Verwaltung und Kunst. Die Landesstrategie zum Ehrenamt beschreibt das bestehende Netz der Landfrauen im ländlichen Raum.",
+    open: "Neu geschaffene Vernetzungsangebote oder zusätzliche Förderungen insbesondere für Frauen in landwirtschaftlichen Betrieben sowie vergleichbare Angaben zur Reichweite und zu dauerhaften Kooperationen.",
+    relatedSources: [
+      ["Mentoring in MV · Beteiligte Programme", "https://mentoring-mv.de/ueber-uns"],
+      ["Land · Engagementstrategie, PDF-S. 63", "https://land-mv.de/sites/default/files/2026-10/Engagementstrategie%2BMV%2B_Gemeinsam%2Bden%2BWandel%2Bgestalten_finale%2BVersion.pdf#page=63"]
+    ],
+    checklist: [
+      { title: "Die Durchführung einer weiteren Wirtschaftsmentoring-Runde ist belegt", detail: "Das Land meldet den Abschluss der neunten Runde des Programms „Aufstieg in Unternehmen“.", source: 0 },
+      { title: "Ein gemeinsames Netzwerk führt Programme aus Wirtschaft, Wissenschaft, Verwaltung und Kunst zusammen", detail: "Das landesweite Mentoring-Netzwerk beschreibt seine branchenübergreifende Zusammenarbeit.", source: 1 },
+      { title: "Neue Vernetzungsangebote für Frauen in der Landwirtschaft und Daten zur Reichweite der Zusammenarbeit liegen vor", detail: "Offen bleiben zusätzliche Angebote speziell für Frauen in landwirtschaftlichen Betrieben und vergleichbare Angaben zur Nutzung." }
+    ]
   }]
 };
