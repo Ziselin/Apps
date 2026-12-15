@@ -4725,5 +4725,269 @@ const publishedReviews = {
       { title: "Zulassungen und Übergänge belegt", detail: "Vergleichbare Angaben zeigen, wer zugelassen wurde und wer ins reguläre Studium übergeht." },
       { title: "Nutzung an weiteren Hochschulen dokumentiert", detail: "Weitere Hochschulen veröffentlichen Erleichterungen und deren Nutzung." }
     ]
+  }],
+  "MV26-04-023": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Zielvereinbarung nennt die Abstimmung beider juristischer Fakultäten. Greifswald hat seine Satzung zum integrierten Bachelor veröffentlicht.",
+    sourceTitle: "Rostock · Zielvereinbarung, PDF-S. 4",
+    url: "https://www.dienstleistungsportal.uni-rostock.de/storages/uni-rostock/UniHome/Verwaltung/Intranet/Informationen/Hochschulorganisation/ZV_2026_-_2030_UR__unterzeichnet_am_16_12_2025_.pdf#page=4",
+    evidence: "Die Zielvereinbarung des Landes mit der Universität Rostock benennt die Zusammenarbeit beider Fakultäten und ausdrücklich die Anerkennung von Leistungen aus dem Rostocker Studiengang Good Governance. Greifswald hat im September 2026 eine Satzung zum integrierten Bachelor veröffentlicht. Offen sind konkret abgestimmte Übergangs- oder Anerkennungsregeln für beide Standorte und dokumentierte Wechsel.",
+    status: "active",
+    reason: "Die Zielvereinbarung nennt die Abstimmung beider juristischer Fakultäten. Greifswald hat seine Satzung zum integrierten Bachelor veröffentlicht.",
+    open: "Abgestimmte Übergangs- oder Anerkennungsregeln für beide Standorte und dokumentierte Wechsel zwischen Rostock und Greifswald.",
+    relatedSources: [
+      ["Greifswald · integrierter Bachelor", "https://rsf.uni-greifswald.de/studium/rechtswissenschaften-studieren/rechtswissenschaften-staatsexamen/integrierter-bachelor-llb/"]
+    ]
+  }],
+  "MV26-04-024": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Landeszuschüsse für das Studierendenwerk Greifswald und laufende Leistungen von Rostock-Wismar sind dokumentiert.",
+    sourceTitle: "Greifswald · Finanzierung",
+    url: "https://www.stw-greifswald.de/ueber-uns/finanzen",
+    evidence: "Greifswald weist Landeszuschüsse für Verpflegung, BAföG-Verwaltung und Bauunterhalt aus und beschreibt die laufende Finanzierung. Rostock-Wismar dokumentiert im Dezember den Betrieb von Mensen und Wohnheimen sowie die Studienfinanzierungsberatung. Für den Prüfzeitraum fehlen vergleichbare Abrechnungen beider Werke, die laufende Landeszuschüsse den Leistungen zuordnen.",
+    status: "partial",
+    reason: "Landeszuschüsse für das Studierendenwerk Greifswald und laufende Leistungen von Rostock-Wismar sind dokumentiert.",
+    open: "Vergleichbare Abrechnungen beider Werke, die die Landeszuschüsse den Leistungen im Prüfzeitraum zuordnen.",
+    relatedSources: [
+      ["Greifswald · Geschäftsbericht, PDF-S. 21", "https://www.stw-greifswald.de/fileadmin/Downloads/Ueber_uns/Studierendenwerk_Greifswald_Geschaeftsbericht_2024.pdf#page=21"],
+      ["Rostock-Wismar · Betriebsinformation vom 14. Dezember", "https://www.stw-rw.de/de/studierendenwerk/aktuelles/winterpause-im-studierendenwerk-rostock-wismar.html"]
+    ]
+  }],
+  "MV26-04-N001": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Stabile studentische Essenspreise im Bereich Greifswald und der dortige Studierendenwerksbeitrag sind dokumentiert.",
+    sourceTitle: "NDR · Mensapreise",
+    url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/essen-fuer-studierende-mensa-preise-in-mv-bleiben-stabil,mensa-104.html",
+    evidence: "Der NDR berichtet im November über stabile studentische Essenspreise im Bereich Greifswald. Die Beitragsordnung setzt den Beitrag allein für das Studierendenwerk Greifswald ab Wintersemester 2026/27 auf 110 Euro fest. Der „RegioTeller“ in Neubrandenburg dokumentiert ein regional ausgerichtetes Angebot. Offen sind vergleichbare Menüpreise und gesamte Semesterbeiträge im Bereich beider Studierendenwerke, Kriterien zur Bezahlbarkeit sowie aktuelle Nachweise über Erhalt und Instandsetzung der Mensen.",
+    status: "partial",
+    reason: "Stabile studentische Essenspreise im Bereich Greifswald und der dortige Studierendenwerksbeitrag sind dokumentiert.",
+    open: "Vergleichbare Mensapreise und gesamte Semesterbeiträge für beide Studierendenwerke, ein Maßstab für Bezahlbarkeit und aktuelle Nachweise zu Erhalt und Instandsetzung der Mensen.",
+    relatedSources: [
+      ["Amtsblatt · Beitragsordnung, PDF-S. 15", "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/AmtsBl.M-V/Amtsblatt%20M-V_52_2025-1.pdf#page=15"],
+      ["Studierendenwerk Greifswald · „RegioTeller“", "https://www.stw-greifswald.de/ueber-uns/presse"]
+    ]
+  }],
+  "MV26-04-027": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Bestehende Azubi-Unterkünfte und der Bewerberkreis für studentisches Wohnen sind dokumentiert. Ein Prüfauftrag zur Trägerschaft durch Studierendenwerke ist noch nicht öffentlich belegt.",
+    sourceTitle: "Arbeitsagentur · Unterkunftsangebote, PDF-S. 51",
+    url: "https://www.arbeitsagentur.de/vor-ort/datei/wegweiser_2026_2027_ba285139.pdf#page=51",
+    evidence: "Die Arbeitsagentur dokumentiert bestehende Azubi-Unterkünfte anderer Träger. Das Studierendenwerk Rostock-Wismar beschreibt sein eigenes Angebot und den Bewerberkreis für studentisches Wohnen. Ein Prüfauftrag oder Arbeitsstand für eine Trägerschaft durch die Studierendenwerke war nicht auffindbar. Das Prüfergebnis soll Zuständigkeit, Organisation und Finanzierung klären.",
+    status: "noEvidence",
+    reason: "Bestehende Azubi-Unterkünfte und der Bewerberkreis für studentisches Wohnen sind dokumentiert. Ein Prüfauftrag zur Trägerschaft durch Studierendenwerke ist noch nicht öffentlich belegt.",
+    open: "Ein Prüfauftrag oder Arbeitsstand und später ein Prüfergebnis zu Zuständigkeit, Organisation und Finanzierung.",
+    relatedSources: [
+      ["Studierendenwerk Rostock-Wismar · Bewerberkreis", "https://www.stw-rw.de/de/studentisches-wohnen/wohnheimplatz/antrag-auf-einen-wohnheimplatz.html"]
+    ]
+  }],
+  "MV26-04-029": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Eine Bundesratsinitiative von MV und Niedersachsen ist aus der vorigen Wahlperiode belegt.",
+    sourceTitle: "Bundesrat · ursprünglicher Antrag",
+    url: "https://dserver.bundestag.de/brd/2026/0025-26.pdf",
+    evidence: "Die Drucksache 25/26 dokumentiert eine entsprechende Initiative von MV und Niedersachsen aus der vorigen Wahlperiode. Der Bundesrat beschloss die Entschließung im März 2026. Für die neu vereinbarte Initiative fehlt eine eigene aktuelle Einbringung mit Bundesratsdrucksache. Der Verlauf der Bundesreform ist gesondert zu erfassen.",
+    status: "noEvidence",
+    reason: "Eine Bundesratsinitiative von MV und Niedersachsen ist aus der vorigen Wahlperiode belegt.",
+    open: "Eine Bundesratsdrucksache belegt die Einbringung der in dieser Wahlperiode zugesagten Landesinitiative.",
+    relatedSources: [
+      ["Bundesratsprotokoll · Beschluss vom 6. März", "https://plenarprotokolle.digital/br_protokoll.php?id=BR-1062&top=13"],
+      ["Koalitionsvertrag · PDF-S. 51", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=51"]
+    ]
+  }],
+  "MV26-04-034": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Rostock dokumentiert gemeinsame Kurse der Allianz EU-CONEXUS. Drei KreativEU-Partner haben ein gemeinsames Lehrformat angesetzt.",
+    sourceTitle: "Rostock · gemeinsame EU-CONEXUS-Kurse",
+    url: "https://www.uni-rostock.de/internationales/internationales-profil/eu-conexus-europaeische-hochschule/fuer-studierende/minor-programme/",
+    evidence: "Rostock dokumentiert gemeinsam angebotene Kurse der Allianz EU-CONEXUS mit Anerkennungsmöglichkeit. Drei KreativEU-Partnerhochschulen setzten für November und Dezember ein gemeinsames Lehrformat zur Inklusion an. Offen sind Durchführung des angekündigten Formats, neue oder vertiefte Kooperationsvereinbarungen und dafür bereitgestellte Landesunterstützung.",
+    status: "partial",
+    reason: "Rostock dokumentiert gemeinsame Kurse der Allianz EU-CONEXUS. Drei KreativEU-Partner haben ein gemeinsames Lehrformat angesetzt.",
+    open: "Durchführung des angekündigten Formats, neue oder vertiefte Kooperationsvereinbarungen und dafür bereitgestellte Landesunterstützung.",
+    relatedSources: [
+      ["Greifswald · gemeinsames KreativEU-Programm", "https://www.uni-greifswald.de/international/internationales-profil/kreativeu/kalender-detailansicht/n/blended-intensive-programme-european-dialogue-in-inclusion-and-university-didactics-285146/"]
+    ]
+  }],
+  "MV26-04-035": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Ein gefördertes internationales Graduiertenkolleg und ein bestehender Ostseeraum-Master sind dokumentiert.",
+    sourceTitle: "DFG · Förderzeitraum und Verbund",
+    url: "https://gepris.dfg.de/project/413881800",
+    evidence: "Die DFG fördert das internationale Graduiertenkolleg Baltic Peripeties mit Greifswald, Tartu und Trondheim bis 2030. Greifswald führt einen interdisziplinären Ostseeraum-Master. Offen sind zusätzliche bewilligte Kooperationen und neu gemeinsam angebotene Studiengänge mit Partnern im Ostseeraum.",
+    status: "partial",
+    reason: "Ein gefördertes internationales Graduiertenkolleg und ein bestehender Ostseeraum-Master sind dokumentiert.",
+    open: "Weitere bewilligte Verbundprojekte und neu gemeinsam angebotene Studiengänge mit Partnern im Ostseeraum.",
+    relatedSources: [
+      ["Greifswald · Ostseeraum-Master", "https://www.uni-greifswald.de/studium/vor-dem-studium/studienangebot/studienfaecher/h/history-and-culture-of-the-baltic-sea-region/"]
+    ]
+  }],
+  "MV26-04-036": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Rostock bietet Beratung an und veröffentlichte für das Wintersemester 397 internationale Neuimmatrikulationen.",
+    sourceTitle: "Rostock · International Welcome Center",
+    url: "https://www.welcome-center.uni-rostock.de/",
+    evidence: "Rostock dokumentiert ein Beratungsangebot für internationale Hochschulangehörige und meldete für das Wintersemester im Oktober 397 internationale Neuimmatrikulationen. Offen sind Daten aus weiteren Hochschulen, zur Gewinnung internationaler Forschender und zur Reichweite der konkreten Angebote.",
+    status: "partial",
+    reason: "Rostock bietet Beratung an und veröffentlichte für das Wintersemester 397 internationale Neuimmatrikulationen.",
+    open: "Daten aus weiteren Hochschulen, zur Gewinnung internationaler Forschender und zur Nutzung der Angebote.",
+    relatedSources: [
+      ["Rostock · Einschreibezahlen vom 9. Oktober", "https://www.uni-rostock.de/universitaet/kommunikation-und-aktuelles/presse-und-kommunikationsstelle/medieninformationen/detailansicht/n/universitaet-rostock-bleibt-attraktiver-studienort-mehr-neue-studierende-begruesst-289802/"]
+    ],
+    checklist: [
+      { title: "Beratung für internationale Hochschulangehörige verfügbar", detail: "Das Welcome Center in Rostock weist sein Beratungsangebot aus.", source: 0 },
+      { title: "Einschreibezahlen für Rostock veröffentlicht", detail: "Die Universität meldet 397 internationale Neuimmatrikulationen zum Wintersemester.", source: 1 },
+      { title: "Nutzung an weiteren Hochschulen und Gewinnung Forschender belegt", detail: "Vergleichbare Zahlen weisen die Reichweite und die Gewinnung internationaler Forschender aus." }
+    ]
+  }],
+  "MV26-04-039": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Rechtslage zur Mitbestimmung ist dokumentiert. Eine gesonderte Evaluation war öffentlich nicht auffindbar.",
+    sourceTitle: "Gesetz- und Verordnungsblatt · Personalvertretungsrecht, PDF-S. 54",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72070#page=54",
+    evidence: "Das verkündete Personalvertretungsgesetz und die Erläuterungen des Landes dokumentieren die Rechtslage für wissenschaftliche Beschäftigte und Hilfskräfte. Eine öffentlich dokumentierte Beauftragung oder Durchführung der zugesagten Evaluation war nicht auffindbar. Offen ist ein Bericht zu den betroffenen Gruppen und zum praktischen Verbesserungsbedarf.",
+    status: "noEvidence",
+    reason: "Die Rechtslage zur Mitbestimmung ist dokumentiert. Eine gesonderte Evaluation war öffentlich nicht auffindbar.",
+    open: "Ein dokumentierter Evaluationsauftrag oder Arbeitsstand und ein Bericht zur Praxis und zu Verbesserungsbedarf für die beteiligten Gruppen.",
+    relatedSources: [
+      ["Land · Erläuterungen zur Novelle", "https://land-mv.de/aktuelles/presse/pressemitteilung/neues-personalvertretungsgesetz-staerkt-beteiligung-und"]
+    ]
+  }],
+  "MV26-04-041": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Landeshaushalt und Einzelplanentwurf weisen Ausgaben und Finanzierungsschlüssel für außeruniversitäre Forschung aus.",
+    sourceTitle: "Land · beschlossener Haushalt, PDF-S. 123",
+    url: "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=123",
+    evidence: "Der Landeshaushalt weist Ausgaben für Forschung außerhalb der Hochschulen und einen gesonderten Ansatz für gemeinsame Forschungsförderung aus. Der Einzelplanentwurf dokumentiert unterschiedliche Finanzierungsschlüssel, etwa für das IPP Greifswald. Offen sind tatsächliche Investitionsausgaben im Prüfzeitraum und ein Vorhabenabgleich, der beantragte von bewilligten Bundesmitteln trennt.",
+    status: "partial",
+    reason: "Landeshaushalt und Einzelplanentwurf weisen Ausgaben und Finanzierungsschlüssel für außeruniversitäre Forschung aus.",
+    open: "Tatsächliche Investitionsausgaben im Prüfzeitraum und je Vorhaben der Abgleich zwischen beantragten und bewilligten Bundesmitteln.",
+    relatedSources: [
+      ["Landtag · Einzelplanentwurf, PDF-S. 195", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP13-Wissenschaft.pdf#page=195"]
+    ]
+  }],
+  "MV26-04-045": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Förderbescheide für die Moorforschung und PaludiTrace sowie die Unterstützung des Landes für die institutionelle Entwicklung sind dokumentiert.",
+    sourceTitle: "Bundesumweltministerium · Förderbescheid",
+    url: "https://www.bundesumweltministerium.de/pressemitteilung/bundesumweltminister-carsten-schneider-gibt-startschuss-fuer-ausbau-der-moorforschung-in-greifswald",
+    evidence: "Der Bund fördert ab Juli 2026 den Ausbau der Greifswalder Moorforschung mit rund 14 Mio. Euro. Im November dokumentierte das Centrum außerdem die zweite Phase der PaludiAllianz und einen weiteren Bundesförderbescheid für PaludiTrace. Das Land unterstützt laut Zielvereinbarung die angestrebte institutionelle Entwicklung. Offen sind der dauerhafte Ausbau von Beratung und Forschung sowie ein Nachweis über Antrag, Auswahlverfahren und Entscheidung bei Leibniz oder Helmholtz.",
+    status: "partial",
+    reason: "Förderbescheide für die Moorforschung und PaludiTrace sowie die Unterstützung des Landes für die institutionelle Entwicklung sind dokumentiert.",
+    open: "Nachweise über dauerhaft ausgebaute Beratungs- und Forschungsstrukturen und über Antrag, Auswahlverfahren und Entscheidung zur Aufnahme bei Leibniz oder Helmholtz.",
+    relatedSources: [
+      ["Greifswald Moor Centrum · Meldung vom 25. November", "https://www.greifswaldmoor.de/aktuelles.html"],
+      ["Universität Greifswald · Zielvereinbarung, PDF-S. 8", "https://www.uni-greifswald.de/storages/uni-greifswald/1_Universitaet/1.1_Information/1.1.6_Zahlen_und_Fakten/Zielvereinbarung/Zielvereinbarung-LMV-UG-2026-2030-ohneU.pdf#page=8"]
+    ],
+    checklist: [
+      { title: "Förderbescheid zum Ausbau der Moorforschung dokumentiert", detail: "Das Bundesumweltministerium dokumentiert rund 14 Millionen Euro Förderung.", source: 0 },
+      { title: "Weiteres gefördertes Verbundprojekt dokumentiert", detail: "Das Greifswald Moor Centrum berichtet über den Förderbescheid für PaludiTrace.", source: 1 },
+      { title: "Ausgebaute Forschungs- und Beratungsstrukturen dauerhaft im Betrieb belegt", detail: "Tätigkeitsberichte zeigen Umfang und Nutzung der ausgebauten Angebote." },
+      { title: "Antrag und Verfahrensstand zur Aufnahme dokumentiert", detail: "Unterlagen belegen für Leibniz oder Helmholtz den Antrag und den Stand des Verfahrens." }
+    ]
+  }],
+  "MV26-04-046": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV gehört zu den Gründungsländern der Allianz. Das IPP dokumentiert den Beitrag der Greifswalder Forschung zur geplanten Weiterentwicklung.",
+    sourceTitle: "Sachsen · gemeinsame Gründungsmitteilung, PDF",
+    url: "https://www.medienservice.sachsen.de/medien/medienobjekte/606499/download#page=1",
+    evidence: "MV gehört zu den Gründungsländern der Allianz. Das IPP dokumentiert, dass Erkenntnisse aus Wendelstein 7-X in die geplante Weiterentwicklung der Technik einfließen. Das Land kündigte für September eine eigene Absichtserklärung zur Kooperation in Greifswald an. Offen sind neue bewilligte Allianzprojekte und dokumentierte Beiträge von MV und den beteiligten Einrichtungen über den Ausgangsstand hinaus.",
+    status: "partial",
+    reason: "MV gehört zu den Gründungsländern der Allianz. Das IPP dokumentiert den Beitrag der Greifswalder Forschung zur geplanten Weiterentwicklung.",
+    open: "Neue bewilligte Vorhaben der Allianz sowie dokumentierte Beiträge von Land und Einrichtungen über den Ausgangsstand hinaus.",
+    relatedSources: [
+      ["IPP · Beitrag der Greifswalder Forschung", "https://www.ipp.mpg.de/mou26en?c=5594164"],
+      ["Land · angekündigter Termin", "https://www.regierung-mv.de/Termine/?id=55399&processor=processor.sa.termin"]
+    ]
+  }],
+  "MV26-04-050": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "BioCon Valley dokumentiert die Gründung eines regionalen Netzwerks und seine ersten Partner.",
+    sourceTitle: "BioCon Valley · Gründungsbericht",
+    url: "https://www.bioconvalley.org/aktuelles/details/news/gemeinsam-ki-in-die-praxis-bringen/?cHash=d26417befc42aedd4adfd91d04c2a2a0&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News",
+    evidence: "BioCon Valley dokumentiert die Gründung eines Netzwerks für digitale Anwendungen in der Gesundheitswirtschaft am 6. November einschließlich erster Unterzeichnender. Das Land bietet parallel eine Förderung für Forschungs- und Entwicklungsverbünde an. Offen sind bewilligte Vorhaben des konkreten Netzwerks, die tatsächliche Beteiligung weiterer Partner und veröffentlichte Arbeitsergebnisse.",
+    status: "active",
+    reason: "BioCon Valley dokumentiert die Gründung eines regionalen Netzwerks und seine ersten Partner.",
+    open: "Bewilligte Verbundprojekte des konkreten Netzwerks, die tatsächliche Mitwirkung weiterer Partner und veröffentlichte Ergebnisse.",
+    relatedSources: [
+      ["Projektträger TBI · Verbundförderung", "https://www.tbi-mv.de/technologiefoerderung/foerderprogramme/fue-vorhaben.html"]
+    ]
+  }],
+  "MV26-04-053": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert frühere Förderrunden und ausgewählte Verbünde. Die Abrechnungsinformationen umfassen 2026.",
+    sourceTitle: "Land · Exzellenzforschung",
+    url: "https://www.land-mv.de/seite/exzellenzforschung",
+    evidence: "Das Land dokumentiert die Förderbescheide aus der ersten Runde im März 2025 und später drei zusätzliche Verbünde mit rund 10,44 Mio. Euro. Die Abrechnungsinformationen des Förderinstituts gelten auch für 2026. Offen sind eine neue Förderrunde oder Umfangsänderungen in der laufenden Wahlperiode und ein Vergleich der Mittel und der Zahl geförderter Projekte.",
+    status: "partial",
+    reason: "Das Land dokumentiert frühere Förderrunden und ausgewählte Verbünde. Die Abrechnungsinformationen umfassen 2026.",
+    open: "Eine neue Förderrunde oder ein belegter Ausbau und ein Vergleich der Mittel und der Zahl geförderter Projekte.",
+    relatedSources: [
+      ["Wissenschaftsministerium · drei weitere Verbünde", "https://www.europa-mv.de/serviceassistent/_php/download.php?datei_id=1684838#page=1"],
+      ["Landesförderinstitut · Programminformationen", "https://www.lfi-mv.de/foerderfinder/anwendungsorientierte-exzellenzforschungsprojekte/"]
+    ],
+    checklist: [
+      { title: "Bisherige Förderrunden, Mittel und Projekte dokumentiert", detail: "Das Land veröffentlicht Förderbescheide und ausgewählte Forschungsverbünde.", source: 0 },
+      { title: "Neue Förderrunde oder Ausweitung belegt", detail: "Eine Ausschreibung oder ein offizieller Zuwendungsbescheid dokumentiert die weitere Entwicklung." },
+      { title: "Zusätzliche Mittel und Vorhaben mit früheren Runden verglichen", detail: "Förderentscheidungen zeigen, wie sich Mittel und Zahl der Projekte entwickeln." }
+    ]
+  }],
+  "MV26-04-054": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Greifswald dokumentiert Beratung, Anschubfinanzierung und Unterstützung bei Anträgen.",
+    sourceTitle: "Universität Greifswald · Drittmittelberatung",
+    url: "https://www.uni-greifswald.de/universitaet/organisation/verwaltung/dezernat-finanzen/referat-drittmittel/antragstellung/",
+    evidence: "Greifswald veröffentlicht Antragsberatung und eine eigene Anschubfinanzierung für Forschungsverbünde und -kollegs. Die Universitätsmedizin dokumentiert weitere Beratung und Antragsunterstützung. Offen sind aktuelle Angaben zu unterstützten und eingereichten Anträgen an mehreren Hochschulen sowie dazu, welche Angebote das Land zusätzlich ermöglicht hat. Externe Bewilligungen werden getrennt erfasst.",
+    status: "partial",
+    reason: "Greifswald dokumentiert Beratung, Anschubfinanzierung und Unterstützung bei Anträgen.",
+    open: "Zahlen zu unterstützten und eingereichten Anträgen an mehreren Hochschulen und Nachweise über zusätzlich vom Land ermöglichte Angebote.",
+    relatedSources: [
+      ["Universität Greifswald · Anschubfinanzierung", "https://www.uni-greifswald.de/universitaet/organisation/verwaltung/dezernat-finanzen/referat-drittmittel/interne-foerderungen-/-anschubfinanzierungen/forschungsverbuende/-kollegs/"],
+      ["Universitätsmedizin Greifswald · Forschungsservice", "https://www.unimedizin-greifswald.de/de/forschung/forschungsservice/"]
+    ]
+  }],
+  "MV26-04-055": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Hochschulen dokumentieren Ausschreibungen und landesgeförderte Promotionsmöglichkeiten.",
+    sourceTitle: "Greifswald · Ausschreibung 2026",
+    url: "https://www.uni-greifswald.de/universitaet/information/aktuelles/detail/n/promotionsstipendien-2026-jetzt-bewerben-278773/",
+    evidence: "Greifswald schrieb für das Wintersemester Promotionsstipendien aus. Rostock nimmt Bewerbungen für die nächste Runde bis 18. Dezember entgegen. Die Hochschule Wismar beschreibt die landesgeförderte Promotionsmöglichkeit für solitäre Fächer. Offen sind tatsächlich bewilligte Stipendien und Teilnahmedaten nach Standort für den Berichtszeitraum.",
+    status: "partial",
+    reason: "Hochschulen dokumentieren Ausschreibungen und landesgeförderte Promotionsmöglichkeiten.",
+    open: "Angaben zu tatsächlich bewilligten Stipendien und Teilnahme nach Standort im Berichtszeitraum.",
+    relatedSources: [
+      ["Rostock · Landesgraduiertenförderung", "https://www.uni-rostock.de/forschung/nachwuchsfoerderung/landesgraduiertenfoerderung/"],
+      ["Wismar · Promotionsstipendien", "https://www.hs-wismar.de/forschung/wissenschaftlicher-nachwuchs/promotionsstipendien/"]
+    ]
   }]
 };
