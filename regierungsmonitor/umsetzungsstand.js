@@ -3832,5 +3832,197 @@ const publishedReviews = {
     status: "partial",
     reason: "Das LAGuS dokumentiert die für 2026 ausgewählten Niederdeutsch-Kitas.",
     open: "Vergleichbare Nachweise zu Schwimmstarter-Kitas sowie Trägerberichte zur tatsächlichen Fortführung der Profile."
+  }],
+  "MV26-03-002": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Rechtslage und die aktuellen Landesinformationen stützen die Gebührenfreiheit an öffentlichen Schulen.",
+    sourceTitle: "§ 54 SchulG",
+    url: "https://par.onl/MV/SchulG/54",
+    evidence: "§ 54 SchulG sichert unentgeltlichen Unterricht und Prüfungen an öffentlichen Schulen. Die aktuelle Landesinformation erläutert die kostenlose Schulbuchausleihe. Für die tatsächliche Gebührenpraxis im Prüfzeitraum fehlt eine Stichprobe aus Schulen.",
+    status: "partial",
+    reason: "Die Rechtslage und die aktuellen Landesinformationen stützen die Gebührenfreiheit an öffentlichen Schulen.",
+    open: "Stichproben an öffentlichen Schulen zeigen, ob Unterricht und Prüfungen im Berichtszeitraum gebührenfrei waren.",
+    relatedSources: [
+      ["Land · Einschulung und Lernmittel", "https://www.land-mv.de/seite/mein-kind-kommt-die-schule"]
+    ]
+  }],
+  "MV26-03-004": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Ein dokumentierter Schulentwicklungsprozess und örtliche Unterstützungsmaßnahmen zeigen Arbeiten an Unterrichtsqualität und -versorgung.",
+    sourceTitle: "Land · Evaluation Hagenow",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/ergebnisse-der-evaluation-am-robert-stock-gymnasium-hagenow",
+    evidence: "Das Land dokumentiert einen Schulentwicklungsprozess am Hagenower Gymnasium auf Grundlage einer Evaluation im September. Der NDR berichtet im Dezember über kurzfristige Maßnahmen zur Unterrichtsversorgung in Warnemünde und nennt ältere Landeszahlen als Vergleich. Für die zugesagte Verbesserung fehlen vergleichbare Landesdaten zu Unterrichtsausfall, Unterrichtsqualität und Lern- oder Abschlussergebnissen.",
+    status: "active",
+    reason: "Ein dokumentierter Schulentwicklungsprozess und örtliche Unterstützungsmaßnahmen zeigen Arbeiten an Unterrichtsqualität und -versorgung.",
+    open: "Vergleichbare Landesdaten zu Unterrichtsausfall, Unterrichtsqualität und Lern- oder Abschlussergebnissen.",
+    relatedSources: [
+      ["NDR · Unterrichtsausfall im Dezember", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/aktuelle-krankheitswelle-fegt-die-lehrerzimmer-leer%2Cschulen-154.html"]
+    ]
+  }],
+  "MV26-03-013": [{
+    date: "2026-11-28",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Teilnahme der Ministerin an der Herbsttagung des Landeselternrats belegt aktuellen Austausch.",
+    sourceTitle: "Land · Herbstplenartagung",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/drese-elternmitwirkung-ist-gelebte-demokratie",
+    evidence: "Die Bildungsministerin nahm am 28. November an der Tagung des Schul-Landeselternrats teil und bekräftigte die Mitsprache der Eltern. Das belegt einen aktuellen Austausch. Offen sind neue oder ausgeweitete Unterstützung an Schulen sowie Rückmeldungen der Eltern zu ihrer Wirkung.",
+    status: "active",
+    reason: "Die Teilnahme der Ministerin an der Herbsttagung des Landeselternrats belegt aktuellen Austausch.",
+    open: "Schulberichte zu neuer oder ausgeweiteter Unterstützung und Rückmeldungen von Eltern zur praktischen Wirkung."
+  }],
+  "MV26-03-015": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Amtliche Verzeichnisse für 2026/27 und die Darstellung des Landes belegen den Fortbestand eines Förderschulnetzes.",
+    sourceTitle: "Land · Inklusion und Förderschulen",
+    url: "https://land-mv.de/seite/inklusion-der-schule",
+    evidence: "Das Land beschreibt die geltende Übergangsregel für den Förderschwerpunkt Lernen und ein fortbestehendes Förderschulnetz. Das amtliche Schulverzeichnis 2026/27 und das Verzeichnis des Landkreises Vorpommern-Greifswald ermöglichen die Standortkontrolle. Für die vollständige Prüfung fehlen ein landesweiter Abgleich der zugesagten Struktur und die Folgeverzeichnisse samt Entscheidungen bis 2035.",
+    status: "partial",
+    reason: "Amtliche Verzeichnisse für 2026/27 und die Darstellung des Landes belegen den Fortbestand eines Förderschulnetzes.",
+    open: "Landesweiter Abgleich der zugesagten Struktur und Folgeverzeichnisse samt amtlichen Entscheidungen bis 2035.",
+    relatedSources: [
+      ["Statistisches Amt · V034", "https://www.laiv-mv.de/Statistik/Ver%C3%B6ffentlichungen/Verzeichnisse/"],
+      ["Landkreis · Schulverzeichnis", "https://www.kreis-vg.de/leben/bildung-kultur/schulverzeichnis"]
+    ],
+    checklist: [
+      { title: "Fortbestehendes Förderschulnetz für 2026/27 dokumentiert", detail: "Das Land beschreibt das weiter bestehende Netz und die Übergangsregel für den Förderschwerpunkt Lernen.", source: 0 },
+      { title: "Zugesagte Struktur landesweit abgeglichen", detail: "Die amtlichen Standortlisten zeigen, welche Teile der zugesagten Struktur fortbestehen." },
+      { title: "Fortbestand bis 2035 geprüft", detail: "Folgeverzeichnisse und amtliche Entscheidungen decken den Zeitraum bis 2035 ab." }
+    ]
+  }],
+  "MV26-03-017": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Baltic-Schule Rostock dokumentiert eine Schulwerkstatt für die Klassen 6 und 7.",
+    sourceTitle: "Baltic-Schule · Schulwerkstatt",
+    url: "https://www.balticschule-rostock.de/schulwerkstatt",
+    evidence: "Die Baltic-Schule Rostock führt eine Schulwerkstatt für die Klassen 6 und 7 und beschreibt deren Nutzung im Schulalltag. Der Bildungsserver nennt weitere Angebotsformen. Offen sind aktuelle Schul- und Trägerberichte zu Bestand, Zugang und Nutzung in weiteren Regionen.",
+    status: "partial",
+    reason: "Die Baltic-Schule Rostock dokumentiert eine Schulwerkstatt für die Klassen 6 und 7.",
+    open: "Aktuelle Schul- und Trägerberichte zu Bestand, Zugang und Nutzung in weiteren Regionen und zu den anderen zugesagten Lernangeboten.",
+    relatedSources: [
+      ["Bildungsserver · Förderschule und Lerngruppen", "https://www.bildung-mv.de/schule/schularten/foerderschule/index.html"]
+    ]
+  }],
+  "MV26-03-020": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Bestehende Anerkennungswege beantworten die Frage nach einer gemeinsamen Länderregelung für die betreffenden Förderabschlüsse nicht.",
+    sourceTitle: "Koalitionsvertrag · PDF-S. 40",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=40",
+    evidence: "Das Land beschreibt bestehende Anerkennungswege. Öffentlich auffindbar war im Prüfzeitraum keine Stellungnahme, Initiative oder dokumentierte Länderberatung von MV zur gemeinsamen Anerkennung der hier gemeinten Förderabschlüsse. Eine spätere gemeinsame Regelung wäre gesondert zu erfassen.",
+    status: "noEvidence",
+    reason: "Bestehende Anerkennungswege beantworten die Frage nach einer gemeinsamen Länderregelung für die betreffenden Förderabschlüsse nicht.",
+    open: "Eine Stellungnahme, Initiative oder dokumentierte Länderberatung unter Beteiligung von MV zu diesen Förderabschlüssen.",
+    relatedSources: [
+      ["Bildungsserver · bestehende Anerkennungswege", "https://www6.d11004.bildung-mv.de/erwachsenenbildung/anerkennung-von-abschluessen/"]
+    ]
+  }],
+  "MV26-03-026": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Öffnung gegenüber dem Umfeld ist bereits schulgesetzlich angelegt. Eine gesonderte Prüfung der Raumnutzung ist öffentlich nicht dokumentiert.",
+    sourceTitle: "Land · Schulrecht",
+    url: "https://land-mv.de/seite/schulrecht",
+    evidence: "§ 40 SchulG dokumentiert den bestehenden Auftrag zur Öffnung der Schulen gegenüber dem Umfeld. In den gesichteten Unterlagen fehlt ein dokumentierter Prüfauftrag oder Arbeitsstand für die kulturelle und sozialräumliche Nutzung von Kita- und Schulräumen. Das Prüfergebnis muss geeignete Nutzungen, Voraussetzungen und Grenzen benennen.",
+    status: "noEvidence",
+    reason: "Die Öffnung gegenüber dem Umfeld ist bereits schulgesetzlich angelegt. Eine gesonderte Prüfung der Raumnutzung ist öffentlich nicht dokumentiert.",
+    open: "Ein dokumentierter Arbeitsstand und ein Prüfergebnis, das geeignete Nutzungen, Voraussetzungen und Grenzen für Kitas und Schulen nennt.",
+    relatedSources: [
+      ["Koalitionsvertrag · PDF-S. 40", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=40"]
+    ]
+  }],
+  "MV26-03-028": [{
+    date: "2026-11-13",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Fortbildungsangebote in Inklusion und Medienarbeit sind im laufenden Programm belegt.",
+    sourceTitle: "IQ M-V · Fortbildung",
+    url: "https://www.bildung-mv.de/iq-m-v/fortbildung-weiterbildung-beratung/",
+    evidence: "Der Katalog des IQ M-V belegt ein laufendes Fortbildungsangebot. Inklusion und Medienarbeit sind als Angebotsbereiche greifbar. Für nachhaltige Entwicklung und Berufsorientierung sowie für die Durchführung in allen vier Bereichen sind noch datierte Kurs- oder Teilnahmebelege nötig.",
+    status: "partial",
+    reason: "Fortbildungsangebote in Inklusion und Medienarbeit sind im laufenden Programm belegt.",
+    open: "Datierte Kursangebote für nachhaltige Entwicklung und Berufsorientierung sowie Durchführungsnachweise für alle vier Themenfelder.",
+    relatedSources: [
+      ["Begabungslotse · Themenfelder des IQ M-V", "https://www.begabungslotse.de/veranstaltungen/fort-weiterbildung-institut-fuer-qualitaetsentwicklung-mecklenburg-vorpommern-iq-m"]
+    ]
+  }],
+  "MV26-03-030": [{
+    date: "2026-11-20",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Lesereise und Leseband belegen Angebote zur Sprach- und Leseförderung in Kita und Grundschule.",
+    sourceTitle: "Land · Lesereise und Leseband",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/drese-lesefoerderung-beginnt-lange-vor-der-einschulung",
+    evidence: "Das Ministerium dokumentiert im November die Lesereise MV für Vier- bis Fünfjährige und das Leseband in öffentlichen Grundschulen. Das Buchprojekt ist ausdrücklich auf den Übergang ausgerichtet. Offen sind Praxisberichte dazu, wie Einrichtungen Lesereise und Leseband verbinden, sowie neue oder erweiterte Angebote für Mathematik und Medien einschließlich Reichweite.",
+    status: "partial",
+    reason: "Lesereise und Leseband belegen Angebote zur Sprach- und Leseförderung in Kita und Grundschule.",
+    open: "Praxisberichte zum Anschluss beim Übergang sowie Nachweise über neue oder erweiterte Angebote für Mathematik und Medien und deren Reichweite.",
+    checklist: [
+      { title: "Angebote für Lese- und Sprachförderung in Kita und Grundschule dokumentiert", detail: "Das Land nennt die Lesereise MV für Vier- bis Fünfjährige und das Leseband an öffentlichen Grundschulen.", source: 0 },
+      { title: "Übergang und Ausbau der Sprachförderung belegt", detail: "Praxisberichte zeigen, wie Einrichtungen Lesereise und Leseband beim Übergang verbinden und weiterentwickeln." },
+      { title: "Verknüpfte Mathematikangebote samt Reichweite belegt", detail: "Angebotsübersichten zeigen die Verbindung von Kita und Schule und die erreichten Einrichtungen oder Kinder." },
+      { title: "Verknüpfte Medienangebote samt Reichweite belegt", detail: "Angebotsübersichten zeigen die Verbindung von Kita und Schule und die erreichten Einrichtungen oder Kinder." }
+    ]
+  }],
+  "MV26-03-040": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Ein KI-Leitfaden und Fortbildungsangebote für Lehrkräfte sind verfügbar.",
+    sourceTitle: "Land · Digitalisierung der Schule",
+    url: "https://www.land-mv.de/seite/digitalisierung-der-schule",
+    evidence: "Der weiterhin bereitgestellte Leitfaden bietet Orientierung für Bildungseinrichtungen. Die Landeslizenz umfasst Fortbildungen und Werkzeuge für Lehrkräfte. Es fehlen verbindlich veröffentlichte Regeln und freigegebene Verfahren für die Bildungsverwaltung sowie ein Nachweis zum jeweiligen Geltungsbereich für allgemeinbildende und berufliche Schulen.",
+    status: "partial",
+    reason: "Ein KI-Leitfaden und Fortbildungsangebote für Lehrkräfte sind verfügbar.",
+    open: "Verbindliche Regeln und freigegebene Verfahren samt Geltungsbereichen für allgemeinbildende und berufliche Schulen sowie die Bildungsverwaltung.",
+    relatedSources: [
+      ["Bildungsserver · KI-Leitfaden", "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/schule/Handreichung_KI.pdf#page=3"],
+      ["fobizz · Landeslizenz", "https://fobizz.com/de/lehrerfortbildung-mecklenburg-vorpommern/"]
+    ],
+    checklist: [
+      { title: "Orientierungshilfe für Bildungseinrichtungen veröffentlicht", detail: "Der KI-Leitfaden des Landes erläutert den verantwortungsvollen Einsatz.", source: 1 },
+      { title: "Fortbildungen für Lehrkräfte angeboten", detail: "Die Landeslizenz umfasst Fortbildungen und Werkzeuge für Lehrkräfte.", source: 2 },
+      { title: "Verbindliche Verfahren und Geltungsbereiche dokumentiert", detail: "Veröffentlichte Regeln zeigen für allgemeinbildende und berufliche Schulen sowie die Bildungsverwaltung, welche Verfahren datenschutz- und urheberrechtskonform freigegeben sind." }
+    ]
+  }],
+  "MV26-03-041": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Koalitionsvertrag kündigt die Befassung der Regierungskommission an. Eine öffentliche Unterlage zur Behandlung einer Bildungsfrage fehlt.",
+    sourceTitle: "Koalitionsvertrag · PDF-S. 41",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=41",
+    evidence: "Der Vertrag kündigt die Befassung an. Für den Prüfzeitraum war öffentlich keine Tagesordnung, kein Protokoll und keine Empfehlung der Kommission zu einer Bildungsfrage auffindbar. Angebote zur KI-Nutzung an Schulen dokumentieren die Arbeit einzelner Einrichtungen.",
+    status: "noEvidence",
+    reason: "Der Koalitionsvertrag kündigt die Befassung der Regierungskommission an. Eine öffentliche Unterlage zur Behandlung einer Bildungsfrage fehlt.",
+    open: "Eine Tagesordnung, ein Protokoll oder eine Empfehlung der Regierungskommission zu einer konkreten Bildungsfrage rund um KI.",
+    relatedSources: [
+      ["Land · Digitalisierung der Schule", "https://www.land-mv.de/seite/digitalisierung-der-schule"]
+    ]
+  }],
+  "MV26-03-042": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Schulische Rahmenpläne und KI-Materialien liegen vor. Der VHS-Verband hat einen Kursleitertag angesetzt.",
+    sourceTitle: "Bildungsserver · Informatik und Medienbildung",
+    url: "https://www.bildung-mv.de/unterricht/rahmenplaene/rahmenplaene-fuer-die-allgemein-bildenden-faecher/informatik-und-medienbildung/",
+    evidence: "Der Bildungsserver stellt schulische Rahmenpläne und KI-Materialien bereit. Der VHS-Verband setzte für den 3. Dezember einen KI-Kursleitertag in Greifswald an. Offen sind dessen Durchführung sowie konkrete, auf Dauer angelegte Angebote für Lernende in Ausbildung, Studium und Weiterbildung und ein Vergleich zum bisherigen Angebot in Schulen.",
+    status: "active",
+    reason: "Schulische Rahmenpläne und KI-Materialien liegen vor. Der VHS-Verband hat einen Kursleitertag angesetzt.",
+    open: "Ein Nachweis zum Kursleitertag und dauerhaft angelegte Angebote für Lernende in Ausbildung, Studium und Weiterbildung sowie ein Schulvergleich zum bisherigen Angebot.",
+    relatedSources: [
+      ["VHS-Verband · Kursleitertag", "https://www.vhs-verband-mv.de/kurssuche/kurs/KI-Kursleiter-Tag-Greifswald/26-2-818"]
+    ]
   }]
 };
