@@ -4989,5 +4989,392 @@ const publishedReviews = {
       ["Rostock · Landesgraduiertenförderung", "https://www.uni-rostock.de/forschung/nachwuchsfoerderung/landesgraduiertenfoerderung/"],
       ["Wismar · Promotionsstipendien", "https://www.hs-wismar.de/forschung/wissenschaftlicher-nachwuchs/promotionsstipendien/"]
     ]
+  }],
+  "MV26-04-056": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Gemeinsame Wissenschaftskonferenz (GWK) weist für den Zukunftsvertrag 2026 rund 30,59 Mio. Euro als Landesanteil für MV aus. Der Landeshaushalt führt einen Ansatz für gemeinsame Forschungsförderung.",
+    sourceTitle: "GWK · Mittelverteilung 2026",
+    url: "https://www.gwk-bonn.de/fileadmin/Redaktion/Dokumente/Papers/Zukunftsvertrag_Mittelverteilung_2026.pdf#page=1",
+    evidence: "Die Gemeinsame Wissenschaftskonferenz (GWK) weist für den Zukunftsvertrag 2026 rund 30,59 Mio. Euro als Landesanteil für MV aus. Der Landeshaushalt führt einen Ansatz für gemeinsame Forschungsförderung. Offen sind der tatsächliche Mittelabfluss und die notwendigen und bereitgestellten Landesanteile je Bundes-, Länder- und EU-Programm.",
+    status: "partial",
+    reason: "Die Gemeinsame Wissenschaftskonferenz (GWK) weist für den Zukunftsvertrag 2026 rund 30,59 Mio. Euro als Landesanteil für MV aus. Der Landeshaushalt führt einen Ansatz für gemeinsame Forschungsförderung.",
+    open: "Der tatsächliche Mittelabfluss und die notwendigen und bereitgestellten Landesanteile je Bundes-, Länder- und EU-Programm.",
+    relatedSources: [
+      ["Land · Haushaltsplan, PDF-S. 123", "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=123"]
+    ]
+  }],
+  "MV26-04-057": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Wissenschaftsminister Wolfgang Blank begrüßte am 4. Dezember im Namen des Landes die Fortführung und den Mittelaufwuchs beim Zukunftsvertrag Studium und Lehre und beim Pakt für Forschung und Innovation. Damit ist die geforderte öffentliche Position des Landes zu beiden Programmen dokumentiert. Die am selben Tag veröffentlichte GWK-Einigung belegt gesondert die Verständigung.",
+    sourceTitle: "Land · Stellungnahme vom 4. Dezember",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/wissenschaft-bund-und-laender-einigen-sich-auf-langfristige",
+    evidence: "Wissenschaftsminister Wolfgang Blank begrüßte am 4. Dezember im Namen des Landes die Fortführung und den Mittelaufwuchs beim Zukunftsvertrag Studium und Lehre und beim Pakt für Forschung und Innovation. Damit ist die geforderte öffentliche Position des Landes zu beiden Programmen dokumentiert. Die am selben Tag veröffentlichte GWK-Einigung belegt gesondert die Verständigung. Offen bleibt die spätere Bereitstellung der vereinbarten Mittel.",
+    status: "done",
+    reason: "Wissenschaftsminister Wolfgang Blank begrüßte am 4. Dezember im Namen des Landes die Fortführung und den Mittelaufwuchs beim Zukunftsvertrag Studium und Lehre und beim Pakt für Forschung und Innovation. Damit ist die geforderte öffentliche Position des Landes zu beiden Programmen dokumentiert. Die am selben Tag veröffentlichte GWK-Einigung belegt gesondert die Verständigung.",
+    open: "Für das Eintreten des Landes ist kein weiterer Nachweis offen. Die spätere Bereitstellung der vereinbarten Mittel ist gesondert zu prüfen.",
+    relatedSources: [
+      ["GWK · Rahmenvereinbarung", "https://www.gwk-bonn.de/fileadmin/Redaktion/Dokumente/Pressemitteilungen/PM_17_26.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Positive öffentliche Landesposition zur Fortführung und Dynamisierung beider Programme dokumentiert", detail: "Der Wissenschaftsminister sprach sich am 4. Dezember für Fortführung und höhere Mittel in beiden Programmen aus.", source: 0 },
+      { title: "Bund-Länder-Verständigung vom 4. Dezember dokumentiert", detail: "Die Gemeinsame Wissenschaftskonferenz veröffentlichte die Einigung am 4. Dezember.", source: 1 }
+    ]
+  }],
+  "MV26-04-059": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Begründung zur Hochschulgesetznovelle behandelt die Umsatzsteuer und die Zusammenarbeit öffentlich-rechtlicher Einrichtungen im Landesrecht.",
+    sourceTitle: "Landtag · Entwurf zur Hochschulgesetznovelle",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70116/8_6163_siebtes_gesetz_zur_aenderung_des_landeshochschulgesetzes",
+    evidence: "Die Begründung zur Hochschulgesetznovelle behandelt die Umsatzsteuer und die Zusammenarbeit öffentlich-rechtlicher Einrichtungen im Landesrecht. Für den Prüfzeitraum fehlt eine an den Bund oder die EU gerichtete Landesposition oder ein dokumentierter Verhandlungsschritt zur zugesagten Befreiung. Eine Änderung der Steuerregeln wäre ein eigener Nachweis.",
+    status: "noEvidence",
+    reason: "Die Begründung zur Hochschulgesetznovelle behandelt die Umsatzsteuer und die Zusammenarbeit öffentlich-rechtlicher Einrichtungen im Landesrecht.",
+    open: "Für den Prüfzeitraum fehlt eine an den Bund oder die EU gerichtete Landesposition oder ein dokumentierter Verhandlungsschritt zur zugesagten Befreiung. Eine Änderung der Steuerregeln wäre ein eigener Nachweis.",
+    relatedSources: [
+      ["Land · Entwurfsbegründung, PDF-S. 36", "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Wissenschaft%2C%20Kultur%2C%20Bundes-%20und%20Europaangelegenheiten/Neuer%20Entwurf%20eines%20Siebten%20Gesetzes%20zur%20%C3%84nderung%20des%20Landeshochschulgesetzes.pdf#page=36"]
+    ]
+  }],
+  "MV26-04-060": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Universitätsbibliotheken Rostock und Greifswald betreiben mit Landesunterstützung die Digitale Bibliothek MV. Das Landesarchiv betreibt seit 2026 mit Schleswig-Holstein das gemeinsame Archivinformationssystem Arcinsys.",
+    sourceTitle: "Universitätsbibliothek Rostock · Digitale Bibliothek",
+    url: "https://www.ub.uni-rostock.de/wissenschaftliche-services/digitalisierung/unterstuetzung-bei-projekten/",
+    evidence: "Die Universitätsbibliotheken Rostock und Greifswald betreiben mit Landesunterstützung die Digitale Bibliothek MV. Das Landesarchiv betreibt seit 2026 mit Schleswig-Holstein das gemeinsame Archivinformationssystem Arcinsys. Offen sind Angaben zu Landesmitteln, Betrieb und Nutzung der Einrichtungen im aktuellen Berichtszeitraum.",
+    status: "partial",
+    reason: "Die Universitätsbibliotheken Rostock und Greifswald betreiben mit Landesunterstützung die Digitale Bibliothek MV. Das Landesarchiv betreibt seit 2026 mit Schleswig-Holstein das gemeinsame Archivinformationssystem Arcinsys.",
+    open: "Angaben zu Landesmitteln, Betrieb und Nutzung der Einrichtungen im aktuellen Berichtszeitraum.",
+    relatedSources: [
+      ["Land · Gemeinsames Archivinformationssystem", "https://www.regierung-mv.de/Aktuell/?id=218727&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-04-063": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert den Aufbau der gemeinsamen Servicestelle Digitale Wissenschaft MV an den Universitätsbibliotheken Rostock und Greifswald. Die Bibliothek Greifswald beschreibt konkrete Beratungsangebote zum Datenmanagement.",
+    sourceTitle: "Land · Servicestelle und Datenkompass",
+    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/land-und-universitaeten-treiben-digitalisierung-der-wissenschaft",
+    evidence: "Das Land dokumentiert den Aufbau der gemeinsamen Servicestelle Digitale Wissenschaft MV an den Universitätsbibliotheken Rostock und Greifswald. Die Bibliothek Greifswald beschreibt konkrete Beratungsangebote zum Datenmanagement. Offen sind Berichte über hochschulübergreifend genutzte Dienste, Schulungen und die erreichten Einrichtungen.",
+    status: "partial",
+    reason: "Das Land dokumentiert den Aufbau der gemeinsamen Servicestelle Digitale Wissenschaft MV an den Universitätsbibliotheken Rostock und Greifswald. Die Bibliothek Greifswald beschreibt konkrete Beratungsangebote zum Datenmanagement.",
+    open: "Berichte über hochschulübergreifend genutzte Dienste, Schulungen und die erreichten Einrichtungen.",
+    relatedSources: [
+      ["Universitätsbibliothek Greifswald · Forschungsdatenberatung", "https://ub.uni-greifswald.de/serviceangebote/fuer-wissenschaftlerinnen/forschungsdatenmanagement"]
+    ]
+  }],
+  "MV26-04-064": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Greifswald eröffnete im Juli das Forschungszentrum CEDAR. Das Land führt die Förderung des Rostocker KI-Zentrums auf. Das hochschulübergreifende Netzwerk bietet seit November ein KI-Qualifizierungsprogramm für die Hochschullehre an.",
+    sourceTitle: "Greifswald · Eröffnung CEDAR",
+    url: "https://www.uni-greifswald.de/universitaet/information/aktuelles/detail/n/universitaet-greifswald-buendelt-ki-kompetenz-im-neuen-center-for-data-and-ai-research-cedar-281825/",
+    evidence: "Greifswald eröffnete im Juli das Forschungszentrum CEDAR. Das Land führt die Förderung des Rostocker KI-Zentrums auf. Das hochschulübergreifende Netzwerk bietet seit November ein KI-Qualifizierungsprogramm für die Hochschullehre an. Offen sind Finanzierungs- und Nutzungsdaten je Vorhaben sowie Belege über bereitgestellte Infrastruktur und durchgeführte Qualifizierungen.",
+    status: "partial",
+    reason: "Greifswald eröffnete im Juli das Forschungszentrum CEDAR. Das Land führt die Förderung des Rostocker KI-Zentrums auf. Das hochschulübergreifende Netzwerk bietet seit November ein KI-Qualifizierungsprogramm für die Hochschullehre an.",
+    open: "Finanzierungs- und Nutzungsdaten je Vorhaben sowie Belege über bereitgestellte Infrastruktur und durchgeführte Qualifizierungen.",
+    relatedSources: [
+      ["Land · Digitalisierung und KI", "https://mecklenburg-vorpommern.de/thema/digitalisierung-und-ki"],
+      ["Hochschulnetzwerk · KI in der Lehre", "https://www.uni-greifswald.de/ki-in-der-hochschullehre-mv"]
+    ]
+  }],
+  "MV26-04-065": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Es gibt eine gemeinsame Servicestelle für digitale Wissenschaft und ein hochschulübergreifendes Mediendidaktik-Netzwerk. Ein Prüfauftrag oder Arbeitsstand für die im Vertrag genannte Zusammenführung wurde in den öffentlichen Unterlagen nicht gefunden.",
+    sourceTitle: "Land · bestehende Servicestelle",
+    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/land-und-universitaeten-treiben-digitalisierung-der-wissenschaft",
+    evidence: "Es gibt eine gemeinsame Servicestelle für digitale Wissenschaft und ein hochschulübergreifendes Mediendidaktik-Netzwerk. Ein Prüfauftrag oder Arbeitsstand für die im Vertrag genannte Zusammenführung wurde in den öffentlichen Unterlagen nicht gefunden. Offen ist ein Ergebnis zu Aufgaben, Organisation, Aufwand und den einbezogenen Strukturen.",
+    status: "noEvidence",
+    reason: "Es gibt eine gemeinsame Servicestelle für digitale Wissenschaft und ein hochschulübergreifendes Mediendidaktik-Netzwerk. Ein Prüfauftrag oder Arbeitsstand für die im Vertrag genannte Zusammenführung wurde in den öffentlichen Unterlagen nicht gefunden.",
+    open: "Ein Ergebnis zu Aufgaben, Organisation, Aufwand und den einbezogenen Strukturen.",
+    relatedSources: [
+      ["Hochschulnetzwerk · bestehende Kooperation", "https://www.uni-greifswald.de/ki-in-der-hochschullehre-mv"],
+      ["Koalitionsvertrag · PDF-S. 53", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=53"]
+    ]
+  }],
+  "MV26-04-067": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Landtagseckwerte beschreiben den bestehenden Hochschulbaukorridor bis 2030. Im September erteilte das Land den Planungsauftrag für das Sustainable Engineering Center in Rostock.",
+    sourceTitle: "Landtag · Hochschulbaukorridor, PDF-S. 9",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/63534/8_4471_eckwerte_der_hochschulentwicklung_2026_bis_2030#page=9",
+    evidence: "Die Landtagseckwerte beschreiben den bestehenden Hochschulbaukorridor bis 2030. Im September erteilte das Land den Planungsauftrag für das Sustainable Engineering Center in Rostock. Offen sind ein ausgewiesener Korridor bis 2035, seine jährlichen Haushaltsansätze und ein mit Mittelabfluss und Baufortschritt abgeglichener Projektplan.",
+    status: "partial",
+    reason: "Die Landtagseckwerte beschreiben den bestehenden Hochschulbaukorridor bis 2030. Im September erteilte das Land den Planungsauftrag für das Sustainable Engineering Center in Rostock.",
+    open: "Ein ausgewiesener Korridor bis 2035, seine jährlichen Haushaltsansätze und ein mit Mittelabfluss und Baufortschritt abgeglichener Projektplan.",
+    relatedSources: [
+      ["Finanzministerium · Planungsauftrag vom 14. September", "https://www.regierung-mv.de/Landesregierung/fm/Aktuell/?id=223483&processor=processor.sa.pressemitteilung"]
+    ],
+    checklist: [
+      { title: "Bestehende mehrjährige Hochschulbauplanung bis 2030 dokumentiert", detail: "Die Landtagseckwerte beschreiben den bisherigen Baukorridor bis 2030.", source: 0 },
+      { title: "Finanzierungskorridor mit Jahren, Vorhaben und Ansätzen bis 2035 veröffentlicht", detail: "Ein veröffentlichter Plan müsste die Jahre, Vorhaben und Haushaltsansätze bis 2035 ausweisen." },
+      { title: "Mittelabfluss und Baufortschritt je Vorhaben dokumentiert", detail: "Projektbezogene Berichte müssten Ausgaben und Baufortschritt ausweisen." }
+    ]
+  }],
+  "MV26-04-069": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Landtagseckwerte dokumentieren die Ziele der Hochschulen. Greifswald legt Emissionsdaten bis 2024 und umgesetzte Energiemaßnahmen vor, darunter Photovoltaik und Gebäudeoptimierung.",
+    sourceTitle: "Landtag · Klimaziele, PDF-S. 11",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/63534/8_4471_eckwerte_der_hochschulentwicklung_2026_bis_2030#page=11",
+    evidence: "Die Landtagseckwerte dokumentieren die Ziele der Hochschulen. Greifswald legt Emissionsdaten bis 2024 und umgesetzte Energiemaßnahmen vor, darunter Photovoltaik und Gebäudeoptimierung. Offen sind aktuelle Förderbescheide, Fortschrittsberichte nach Standort und fortgeschriebene vergleichbare Energie- und Emissionsbilanzen.",
+    status: "partial",
+    reason: "Die Landtagseckwerte dokumentieren die Ziele der Hochschulen. Greifswald legt Emissionsdaten bis 2024 und umgesetzte Energiemaßnahmen vor, darunter Photovoltaik und Gebäudeoptimierung.",
+    open: "Aktuelle Förderbescheide, Fortschrittsberichte nach Standort und fortgeschriebene vergleichbare Energie- und Emissionsbilanzen.",
+    relatedSources: [
+      ["Universität Greifswald · Klimabericht 2022–2024", "https://www.uni-greifswald.de/storages/uni-greifswald/1_Universitaet/1.1_Information/1.1.7_Projekte/Umweltfreundliche-Universitaet/Dokumente/Klimabericht_2022-24_FINAL_Dez25_red.pdf"]
+    ]
+  }],
+  "MV26-04-070": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Hochschulgesetznovelle vom Juni 2026 erweitert nach Landesangaben die akademische Selbstverwaltung und eröffnet Hochschulen für angewandte Wissenschaften die Möglichkeit eines Antrags auf eigenes Promotionsrecht.",
+    sourceTitle: "Land · Hochschulgesetznovelle",
+    url: "https://www.land-mv.de/seite/neues-landeshochschulgesetz",
+    evidence: "Die Hochschulgesetznovelle vom Juni 2026 erweitert nach Landesangaben die akademische Selbstverwaltung und eröffnet Hochschulen für angewandte Wissenschaften die Möglichkeit eines Antrags auf eigenes Promotionsrecht. Offen sind nachweisbar vereinfachte Verfahren bei Berufungen und Berichtspflichten, größere Spielräume bei der Mittelverwendung und die praktische Nutzung.",
+    status: "partial",
+    reason: "Die Hochschulgesetznovelle vom Juni 2026 erweitert nach Landesangaben die akademische Selbstverwaltung und eröffnet Hochschulen für angewandte Wissenschaften die Möglichkeit eines Antrags auf eigenes Promotionsrecht.",
+    open: "Nachweisbar vereinfachte Verfahren bei Berufungen und Berichtspflichten, größere Spielräume bei der Mittelverwendung und die praktische Nutzung.",
+    relatedSources: [
+      ["Landeshochschulgesetz · Zuständigkeiten und Aufsicht", "https://www.landesrecht.online/MV/LHG/13"]
+    ]
+  }],
+  "MV26-04-072-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Universität Greifswald führt die Station als Tagungsstätte und bot dort im Herbst 2026 eine Schreibwerkstatt an. Das belegt die Verfügbarkeit für ein aktuelles Angebot.",
+    sourceTitle: "Universität Greifswald · Tagungsstätte",
+    url: "https://www.uni-greifswald.de/universitaet/einrichtungen/tagungsstaette-hiddensee/",
+    evidence: "Die Universität Greifswald führt die Station als Tagungsstätte und bot dort im Herbst 2026 eine Schreibwerkstatt an. Das belegt die Verfügbarkeit für ein aktuelles Angebot. Für die dauerhafte Sicherung fehlen eine Liegenschaftsentscheidung oder eine belastbare langfristige Nutzungsvereinbarung.",
+    status: "partial",
+    reason: "Die Universität Greifswald führt die Station als Tagungsstätte und bot dort im Herbst 2026 eine Schreibwerkstatt an. Das belegt die Verfügbarkeit für ein aktuelles Angebot.",
+    open: "Für die dauerhafte Sicherung fehlen eine Liegenschaftsentscheidung oder eine belastbare langfristige Nutzungsvereinbarung.",
+    relatedSources: [
+      ["Universität Greifswald · Schreibwerkstatt", "https://www.uni-greifswald.de/universitaet/organisation/gleichstellung/mentoring/kalender-unterseiten/n/mentees-alumnae-schreibwerkstatt-auf-hiddensee-new65bcbf36cbe62198499448-1/"]
+    ]
+  }],
+  "MV26-04-074": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "In Greifswald ist das Krankenhausinformationssystem M-KIS bereits im Einsatz. Im November wurde eine Vereinbarung über seinen weiteren Ausbau gemeldet. Rostock betreibt ein medizinisches Datenintegrationszentrum und hat zuletzt die Einführung digitaler OP-Planung dokumentiert.",
+    sourceTitle: "Krankenhaus-IT Journal · Ausbau in Greifswald",
+    url: "https://www.krankenhaus-it.de/item.6209/universitaetsmedizin-greifswald-staerkt-partnerschaft-mit-meierhofer.html",
+    evidence: "In Greifswald ist das Krankenhausinformationssystem M-KIS bereits im Einsatz. Im November wurde eine Vereinbarung über seinen weiteren Ausbau gemeldet. Rostock betreibt ein medizinisches Datenintegrationszentrum und hat zuletzt die Einführung digitaler OP-Planung dokumentiert. Offen sind Finanzierung und Inbetriebnahme der zusätzlichen klinischen Systeme getrennt nach Standort.",
+    status: "partial",
+    reason: "In Greifswald ist das Krankenhausinformationssystem M-KIS bereits im Einsatz. Im November wurde eine Vereinbarung über seinen weiteren Ausbau gemeldet. Rostock betreibt ein medizinisches Datenintegrationszentrum und hat zuletzt die Einführung digitaler OP-Planung dokumentiert.",
+    open: "Finanzierung und Inbetriebnahme der zusätzlichen klinischen Systeme getrennt nach Standort.",
+    relatedSources: [
+      ["Universitätsmedizin Rostock · Datenintegrationszentrum", "https://diz.med.uni-rostock.de/"],
+      ["Universitätsmedizin Rostock · digitale OP-Planung", "https://www.med.uni-rostock.de/medien/pressemitteilungen/aktuelles/news/universitaetsmedizin-rostock-eroeffnet-hochmodernen-hybrid-op-fuer-komplexe-eingriffe"]
+    ]
+  }],
+  "MV26-04-075": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert die Bauvorbereitung für einen Greifswalder Ersatzneubau. Rostock meldete die Eröffnung des neuen Hybrid-OP im November 2025.",
+    sourceTitle: "Finanzministerium · Ersatzneubau Greifswald",
+    url: "https://www.regierung-mv.de/Aktuell/?id=222371&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land dokumentiert die Bauvorbereitung für einen Greifswalder Ersatzneubau. Rostock meldete die Eröffnung des neuen Hybrid-OP im November 2025. Offen sind aktuelle Bau- und Geräteinvestitionen sowie Inbetriebnahmen an beiden Standorten in der laufenden Wahlperiode.",
+    status: "partial",
+    reason: "Das Land dokumentiert die Bauvorbereitung für einen Greifswalder Ersatzneubau. Rostock meldete die Eröffnung des neuen Hybrid-OP im November 2025.",
+    open: "Aktuelle Bau- und Geräteinvestitionen sowie Inbetriebnahmen an beiden Standorten in der laufenden Wahlperiode.",
+    relatedSources: [
+      ["Universitätsmedizin Rostock · Hybrid-OP", "https://www.med.uni-rostock.de/medien/pressemitteilungen/aktuelles/news/universitaetsmedizin-rostock-eroeffnet-hochmodernen-hybrid-op-fuer-komplexe-eingriffe"]
+    ]
+  }],
+  "MV26-04-077-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Rostock hat die Absichtserklärung für das Telemedizin-Netz Nord-Ost mitunterzeichnet. Für Greifswald dokumentieren die Klinik und die Deutsche Hirnstiftung die Beteiligung an teleneurologischen Angeboten.",
+    sourceTitle: "Schleswig-Holstein · unterzeichnete Absichtserklärung",
+    url: "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/II/Presse/PI/2026/Gesundheit/260915_Telemedizin?nn=b86b3c25-ebd5-4bef-8d38-a1683afc9c00",
+    evidence: "Rostock hat die Absichtserklärung für das Telemedizin-Netz Nord-Ost mitunterzeichnet. Für Greifswald dokumentieren die Klinik und die Deutsche Hirnstiftung die Beteiligung an teleneurologischen Angeboten. Offen sind Bewilligung und Betrieb des neuen Netzes sowie vergleichbare Angaben zu zusätzlich angeschlossenen Partnern, Leistungen und Nutzung an beiden Standorten.",
+    status: "partial",
+    reason: "Rostock hat die Absichtserklärung für das Telemedizin-Netz Nord-Ost mitunterzeichnet. Für Greifswald dokumentieren die Klinik und die Deutsche Hirnstiftung die Beteiligung an teleneurologischen Angeboten.",
+    open: "Bewilligung und Betrieb des neuen Netzes sowie vergleichbare Angaben zu zusätzlich angeschlossenen Partnern, Leistungen und Nutzung an beiden Standorten.",
+    relatedSources: [
+      ["Universitätsmedizin Greifswald · Telemedizin", "https://www2.unimedizin-greifswald.de/neurolog/klinik/schwerpunkte/telemedizin/"],
+      ["Deutsche Hirnstiftung · TENEAM", "https://hirnstiftung.org/teneam-telemedizin/"]
+    ]
+  }],
+  "MV26-04-078": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Für Forschungszugänge bestehen gesetzliche Grundlagen und geregelte Verfahren an beiden Universitätsmedizinen. Rostock dokumentiert den gestarteten Anwendungsfall Open Medical Inference. Greifswald veröffentlicht sein Prüfverfahren und verweist auf unterstützte Projekte.",
+    sourceTitle: "Gesetz- und Verordnungsblatt · Gesundheitsforschung",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/61285/gesetz_und_verordnungsblatt_16_2024.pdf#page=11",
+    evidence: "Für Forschungszugänge bestehen gesetzliche Grundlagen und geregelte Verfahren an beiden Universitätsmedizinen. Rostock dokumentiert den gestarteten Anwendungsfall Open Medical Inference. Greifswald veröffentlicht sein Prüfverfahren und verweist auf unterstützte Projekte. Offen sind die Ausweitung über die beiden Standorte hinaus und dokumentierte landesweite Zugangs- und Nutzungszahlen.",
+    status: "partial",
+    reason: "Für Forschungszugänge bestehen gesetzliche Grundlagen und geregelte Verfahren an beiden Universitätsmedizinen. Rostock dokumentiert den gestarteten Anwendungsfall Open Medical Inference. Greifswald veröffentlicht sein Prüfverfahren und verweist auf unterstützte Projekte.",
+    open: "Die Ausweitung über die beiden Standorte hinaus und dokumentierte landesweite Zugangs- und Nutzungszahlen.",
+    relatedSources: [
+      ["Rostock · Zugang und Anwendungsfall", "https://diz.med.uni-rostock.de/"],
+      ["Greifswald · Prüfgremium", "https://www.unimedizin-greifswald.de/diz/informationen-fuer-forschende/uac/"],
+      ["Greifswald · Projekte", "https://www.unimedizin-greifswald.de/diz/"]
+    ]
+  }],
+  "MV26-04-079": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "BioCon Valley dokumentiert die Gründung eines Netzwerks für digitale Gesundheitsanwendungen am 6. November. Die Universitätsmedizin Greifswald gehörte zu den Unterzeichnenden. Das ist ein belegter gemeinsamer Schritt von Gesundheitswirtschaft und Forschung.",
+    sourceTitle: "BioCon Valley · Gründungsbericht und Beteiligte",
+    url: "https://www.bioconvalley.org/aktuelles/details/news/gemeinsam-ki-in-die-praxis-bringen/?cHash=d26417befc42aedd4adfd91d04c2a2a0&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News",
+    evidence: "BioCon Valley dokumentiert die Gründung eines Netzwerks für digitale Gesundheitsanwendungen am 6. November. Die Universitätsmedizin Greifswald gehörte zu den Unterzeichnenden. Das ist ein belegter gemeinsamer Schritt von Gesundheitswirtschaft und Forschung. Offen sind verbindliche Beiträge weiterer Partner und tatsächlich gestartete gemeinsame Projekte mit Ergebnissen.",
+    status: "active",
+    reason: "BioCon Valley dokumentiert die Gründung eines Netzwerks für digitale Gesundheitsanwendungen am 6. November. Die Universitätsmedizin Greifswald gehörte zu den Unterzeichnenden. Das ist ein belegter gemeinsamer Schritt von Gesundheitswirtschaft und Forschung.",
+    open: "Verbindliche Beiträge weiterer Partner und tatsächlich gestartete gemeinsame Projekte mit Ergebnissen."
+  }],
+  "MV26-04-082": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land fördert das gemeinsame CCC-MV. Rostocks Forschungsstrategie führt das Förderziel der Deutschen Krebshilfe. Die Krebshilfe nennt MV in der aktuellen Liste ihrer geförderten Spitzenzentren nicht.",
+    sourceTitle: "CCC-MV · Landesförderung und Standorte",
+    url: "https://ccc-mv.de/",
+    evidence: "Das Land fördert das gemeinsame CCC-MV. Rostocks Forschungsstrategie führt das Förderziel der Deutschen Krebshilfe. Die Krebshilfe nennt MV in der aktuellen Liste ihrer geförderten Spitzenzentren nicht. Offen sind aktuelle Fördervoraussetzungen, ihre belegte Erfüllung oder ein eingereichter Antrag sowie gegebenenfalls die Förderentscheidung.",
+    status: "partial",
+    reason: "Das Land fördert das gemeinsame CCC-MV. Rostocks Forschungsstrategie führt das Förderziel der Deutschen Krebshilfe. Die Krebshilfe nennt MV in der aktuellen Liste ihrer geförderten Spitzenzentren nicht.",
+    open: "Aktuelle Fördervoraussetzungen, ihre belegte Erfüllung oder ein eingereichter Antrag sowie gegebenenfalls die Förderentscheidung.",
+    relatedSources: [
+      ["Rostock · Forschungsstrategie, PDF-S. 25", "https://www.med.uni-rostock.de/fileadmin/Ueber_uns/UMR_Strategie_2030/Strategie_in_Forschung_und_Lehre_2030/UMR_Strategiebericht_FuL_2024_final_Signatur_barrierefrei.pdf#page=25"],
+      ["Deutsche Krebshilfe · geförderte Zentren", "https://www.krebshilfe.de/helfen/rat-hilfe/onkologische-spitzenzentren/"]
+    ]
+  }],
+  "MV26-04-083": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Fünf norddeutsche Länder verständigten sich im September in Rostock auf engere Zusammenarbeit in der Krebsforschung und -versorgung.",
+    sourceTitle: "Land · Norddeutsche Wissenschaftskonferenz vom 3. September",
+    url: "https://www.regierung-mv.de/Landesregierung/wkm/Presse/Pressemitteilungen/?id=223159&processor=processor.sa.pressemitteilung",
+    evidence: "Fünf norddeutsche Länder verständigten sich im September in Rostock auf engere Zusammenarbeit in der Krebsforschung und -versorgung. Offen sind eine Vereinbarung, die Aufgaben und Organisation des angestrebten gemeinsamen Zentrums festlegt, und finanziell unterlegte Projekte. Die bereits bestehenden Zentren sind einzeln dokumentiert.",
+    status: "active",
+    reason: "Fünf norddeutsche Länder verständigten sich im September in Rostock auf engere Zusammenarbeit in der Krebsforschung und -versorgung.",
+    open: "Eine Vereinbarung, die Aufgaben und Organisation des angestrebten gemeinsamen Zentrums festlegt, und finanziell unterlegte Projekte. Die bereits bestehenden Zentren sind einzeln dokumentiert.",
+    relatedSources: [
+      ["Niedersachsen · Ergebnisse der Konferenz", "https://www.mwk.niedersachsen.de/startseite/service/social_media/social_media_spiegel/2026/social_media_spiegel_september_2026/social-media-spiegel-september-2026-254175.html"]
+    ]
+  }],
+  "MV26-04-084": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das geförderte Forschungsprojekt InkE dokumentiert Formate zur geschlechtersensiblen Forschung und Lehre. Der Arbeitskreis Gender und Gesundheit berichtet über einen durchgeführten Workshop vom 27. November.",
+    sourceTitle: "InkE · Forschungs- und Lehrformate",
+    url: "https://www.inke-projekt.de/veranstaltungen.html",
+    evidence: "Das geförderte Forschungsprojekt InkE dokumentiert Formate zur geschlechtersensiblen Forschung und Lehre. Der Arbeitskreis Gender und Gesundheit berichtet über einen durchgeführten Workshop vom 27. November. Offen sind die dauerhafte Verankerung in Lehrplänen und Belege für ausgebaute spezialisierte Versorgungsangebote, insbesondere deren Nutzung.",
+    status: "partial",
+    reason: "Das geförderte Forschungsprojekt InkE dokumentiert Formate zur geschlechtersensiblen Forschung und Lehre. Der Arbeitskreis Gender und Gesundheit berichtet über einen durchgeführten Workshop vom 27. November.",
+    open: "Die dauerhafte Verankerung in Lehrplänen und Belege für ausgebaute spezialisierte Versorgungsangebote, insbesondere deren Nutzung.",
+    relatedSources: [
+      ["Arbeitskreis Gender und Gesundheit · Workshop", "https://akgg-mv.de/aktuelles"]
+    ]
+  }],
+  "MV26-04-085": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Greifswald führt den Studiengang im Angebot und dokumentiert einen Studienbeginn mit Rostocker Beteiligung im Wintersemester 2025/26. Die Zielvereinbarung sieht Unterstützung nach Anlage 4.1 vor und strebt die Verstetigung ab 2028 an.",
+    sourceTitle: "Universität Greifswald · Studienangebot",
+    url: "https://www.uni-greifswald.de/studium/vor-dem-studium/studienangebot/studienfaecher/k/klinische-pflegewissenschaft-bachelor-of-science/",
+    evidence: "Greifswald führt den Studiengang im Angebot und dokumentiert einen Studienbeginn mit Rostocker Beteiligung im Wintersemester 2025/26. Die Zielvereinbarung sieht Unterstützung nach Anlage 4.1 vor und strebt die Verstetigung ab 2028 an. Offen sind der verbindliche Beschluss zur dauerhaften Finanzierung und die Zahl der angebotenen und besetzten Plätze im aktuellen Jahrgang.",
+    status: "partial",
+    reason: "Greifswald führt den Studiengang im Angebot und dokumentiert einen Studienbeginn mit Rostocker Beteiligung im Wintersemester 2025/26. Die Zielvereinbarung sieht Unterstützung nach Anlage 4.1 vor und strebt die Verstetigung ab 2028 an.",
+    open: "Der verbindliche Beschluss zur dauerhaften Finanzierung und die Zahl der angebotenen und besetzten Plätze im aktuellen Jahrgang.",
+    relatedSources: [
+      ["Universitätsmedizin · Jahrgang und Finanzierung 2025", "https://www.medizin.uni-greifswald.de/fileadmin/user_upload/Marketing/Pressemitteilungen/PM_Klinische_Pflegewissenschaft_mit_Rostock.pdf#page=1"],
+      ["Land und Universität · Zielvereinbarung, PDF-S. 13", "https://www.uni-greifswald.de/storages/uni-greifswald/1_Universitaet/1.1_Information/1.1.6_Zahlen_und_Fakten/Zielvereinbarung/Zielvereinbarung-LMV-UG-2026-2030-ohneU.pdf#page=13"]
+    ],
+    checklist: [
+      { title: "Studienangebot und belegter Jahrgang dokumentiert", detail: "Die Universitätsmedizin dokumentiert den Studienbeginn im Wintersemester 2025/26.", source: 1 },
+      { title: "Unterstützung und Ziel der Verstetigung in der Zielvereinbarung festgehalten", detail: "Die Zielvereinbarung nennt die Unterstützung und strebt die Verstetigung ab 2028 an.", source: 2 },
+      { title: "Dauerhafte Finanzierung oder institutionelle Verankerung beschlossen und laufende Plätze belegt", detail: "Benötigt werden eine verbindliche Regelung zur Verstetigung und Angaben zum aktuellen Jahrgang." }
+    ]
+  }],
+  "MV26-04-087-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Gesundheitsversorgungsunterstützungsgesetz regelt die erweiterte Quote, das Ministerium dokumentiert die erste Bewerbungsrunde. Der NDR nennt auf Grundlage von Ministeriumszahlen 13 vergebene Humanmedizinplätze bei 42 verfügbaren in der Runde 2026.",
+    sourceTitle: "Gesetz- und Verordnungsblatt · Vorabquote",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70364#page=2",
+    evidence: "Das Gesundheitsversorgungsunterstützungsgesetz regelt die erweiterte Quote, das Ministerium dokumentiert die erste Bewerbungsrunde. Der NDR nennt auf Grundlage von Ministeriumszahlen 13 vergebene Humanmedizinplätze bei 42 verfügbaren in der Runde 2026. Offen sind die amtliche Gesamtabrechnung der Runde und veröffentlichte Vergabezahlen der nächsten Runde.",
+    status: "partial",
+    reason: "Das Gesundheitsversorgungsunterstützungsgesetz regelt die erweiterte Quote, das Ministerium dokumentiert die erste Bewerbungsrunde. Der NDR nennt auf Grundlage von Ministeriumszahlen 13 vergebene Humanmedizinplätze bei 42 verfügbaren in der Runde 2026.",
+    open: "Die amtliche Gesamtabrechnung der Runde und veröffentlichte Vergabezahlen der nächsten Runde.",
+    relatedSources: [
+      ["Land · Bewerbungsrunde", "https://www.regierung-mv.de/Landesregierung/sm/Aktuell/?id=218834&processor=processor.sa.pressemitteilung"],
+      ["NDR · vergebene Plätze", "https://www.ndr.de/nachrichten/info/jetzt-live-blog-mit-faktencheck-zur-wahl-debatte-in-mv,liveblogdienstag-100.html"]
+    ]
+  }],
+  "MV26-04-087-B": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "§ 8 GVUG schreibt eine Evaluation mindestens alle fünf Jahre vor. Die Kassenärztliche Vereinigung hat Bewerbungen und Auswahl für 2021 bis 2025 bilanziert.",
+    sourceTitle: "Gesetz- und Verordnungsblatt · § 8, PDF-S. 3–4",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70364#page=3",
+    evidence: "§ 8 GVUG schreibt eine Evaluation mindestens alle fünf Jahre vor. Die Kassenärztliche Vereinigung hat Bewerbungen und Auswahl für 2021 bis 2025 bilanziert. Offen sind die Auswertung des erweiterten Verfahrens und die Entwicklung der Kohorten in Studium, Weiterbildung und späterer Versorgung, sobald das beobachtbar ist.",
+    status: "active",
+    reason: "§ 8 GVUG schreibt eine Evaluation mindestens alle fünf Jahre vor. Die Kassenärztliche Vereinigung hat Bewerbungen und Auswahl für 2021 bis 2025 bilanziert.",
+    open: "Die Auswertung des erweiterten Verfahrens und die Entwicklung der Kohorten in Studium, Weiterbildung und späterer Versorgung, sobald das beobachtbar ist.",
+    relatedSources: [
+      ["Kassenärztliche Vereinigung · Fünfjahresbilanz", "https://www.kvmv.de/export/sites/default/.galleries/downloadgalerie_kvmv/presse/pressemitteilungen_pdfs/2026/PM_KVMV_LAQ-Bilanz_25022026.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Gesetzlicher Auftrag und regelmäßiger Prüfturnus dokumentiert", detail: "§ 8 GVUG schreibt eine Evaluation mindestens alle fünf Jahre vor.", source: 0 },
+      { title: "Frühe Bilanz der bisherigen Auswahlrunden veröffentlicht", detail: "Die Kassenärztliche Vereinigung bilanziert die Bewerbungen und Auswahlrunden 2021 bis 2025.", source: 1 },
+      { title: "Vergabe und Entwicklung der Teilnehmenden im erweiterten Verfahren ausgewertet", detail: "Benötigt werden Ergebnisse zur Platzvergabe und zum Studienverlauf nach der Erweiterung der Quote." },
+      { title: "Beitrag zur späteren Versorgung anhand tatsächlicher Tätigkeiten ausgewertet, sobald Kohorten dafür weit genug sind", detail: "Spätere Tätigkeitsdaten zeigen, wie viele Absolventinnen und Absolventen in den vorgesehenen Regionen arbeiten." }
+    ]
+  }],
+  "MV26-04-091": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "ArbeiterKind.de dokumentiert lokale Gruppen und eine seit 2026 privat geförderte Koordinierungsstelle für MV und Brandenburg. Die Hochschule Neubrandenburg kündigte ein lokales Auftakttreffen an.",
+    sourceTitle: "ArbeiterKind.de · lokale Gruppen",
+    url: "https://arbeiterkind.de/mitmachen/lokale-gruppen?land=MV",
+    evidence: "ArbeiterKind.de dokumentiert lokale Gruppen und eine seit 2026 privat geförderte Koordinierungsstelle für MV und Brandenburg. Die Hochschule Neubrandenburg kündigte ein lokales Auftakttreffen an. Offen sind Teilnahme- und Förderzahlen für die Zielgruppe und Nachweise darüber, welche Schulen, Hochschulen und Ausbildungsstellen dauerhaft mitarbeiten.",
+    status: "partial",
+    reason: "ArbeiterKind.de dokumentiert lokale Gruppen und eine seit 2026 privat geförderte Koordinierungsstelle für MV und Brandenburg. Die Hochschule Neubrandenburg kündigte ein lokales Auftakttreffen an.",
+    open: "Teilnahme- und Förderzahlen für die Zielgruppe und Nachweise darüber, welche Schulen, Hochschulen und Ausbildungsstellen dauerhaft mitarbeiten.",
+    relatedSources: [
+      ["ArbeiterKind.de · Regionalförderung", "https://arbeiterkind.de/partner/foerderer"],
+      ["Hochschule Neubrandenburg · Auftakt", "https://www.hs-nb.de/hochschule/aktuelles/termine-und-veranstaltungen/detail/n/kick-off-treffen-von-arbeiterkindde-286642/"]
+    ]
+  }],
+  "MV26-04-092": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Kommissionsbericht und der Lobbyregistereintrag der Initiative Studienstiftung des Ostens dokumentieren den Vorschlag. Ein von mehreren Ländern gemeinsam beauftragter oder dokumentierter Prüfprozess war nicht öffentlich auffindbar.",
+    sourceTitle: "Bundestag · Abschlussbericht der Einheitskommission",
+    url: "https://dserver.bundestag.de/btd/19/262/1926215.pdf#page=17",
+    evidence: "Der Kommissionsbericht und der Lobbyregistereintrag der Initiative Studienstiftung des Ostens dokumentieren den Vorschlag. Ein von mehreren Ländern gemeinsam beauftragter oder dokumentierter Prüfprozess war nicht öffentlich auffindbar. Offen ist ein länderübergreifendes Ergebnis zu Aufgabe, Trägerschaft und Finanzierung.",
+    status: "noEvidence",
+    reason: "Der Kommissionsbericht und der Lobbyregistereintrag der Initiative Studienstiftung des Ostens dokumentieren den Vorschlag. Ein von mehreren Ländern gemeinsam beauftragter oder dokumentierter Prüfprozess war nicht öffentlich auffindbar.",
+    open: "Ein länderübergreifendes Ergebnis zu Aufgabe, Trägerschaft und Finanzierung.",
+    relatedSources: [
+      ["Bundestag · Eintrag der Initiative im Lobbyregister", "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0025156"]
+    ]
   }]
 };
