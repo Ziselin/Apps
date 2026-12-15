@@ -6172,5 +6172,260 @@ const publishedReviews = {
     relatedSources: [
       ["Land · Verzeichnis der Bundesratsinitiativen", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
     ]
+  }],
+  "MV26-06-015": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Haushaltsbegleitgesetz sieht gemeinsame, zeitlich gestraffte Verhandlungen von Leistungsträgern und zentraler Stelle sowie regelmäßigen fachlichen Austausch vor. Das verändert konkrete Abläufe in der Sozial- und Eingliederungshilfe.",
+    sourceTitle: "Land · Haushaltsplan mit Haushaltsbegleitgesetz, PDF-S. 60",
+    url: "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=60",
+    evidence: "Das Haushaltsbegleitgesetz sieht gemeinsame, zeitlich gestraffte Verhandlungen von Leistungsträgern und zentraler Stelle sowie regelmäßigen fachlichen Austausch vor. Das verändert konkrete Abläufe in der Sozial- und Eingliederungshilfe. Offen sind Vergleichsdaten zu Verfahrensdauer, Aufwand und Kosten sowie die Wirkung für Leistungsberechtigte.",
+    status: "partial",
+    reason: "Das Haushaltsbegleitgesetz sieht gemeinsame, zeitlich gestraffte Verhandlungen von Leistungsträgern und zentraler Stelle sowie regelmäßigen fachlichen Austausch vor. Das verändert konkrete Abläufe in der Sozial- und Eingliederungshilfe.",
+    open: "Vergleichsdaten zu Verfahrensdauer, Aufwand und Kosten sowie die Wirkung für Leistungsberechtigte.",
+    relatedSources: [
+      ["Landtag · Gesetzgebung, PDF-S. 10", "https://www.dokumentation.landtag-mv.de/parldok/dokument/66115/haushaltsbegleitgesetz_2026_2027.pdf#page=10"]
+    ]
+  }],
+  "MV26-06-016": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Für Unterhaltsvorschuss dokumentiert das Land den Onlineantrag und weiterhin örtliche Anlaufstellen. Seit Juni bietet MV mit DigiSucht auch Beratung per Video, Chat oder E-Mail an.",
+    sourceTitle: "Land · Unterhaltsvorschuss und Anlaufstellen",
+    url: "https://land-mv.de/seite/hilfen-leistungen-und-zuschuesse-fuer-familien-und-alleinerziehende-unterhaltsvorschuss",
+    evidence: "Für Unterhaltsvorschuss dokumentiert das Land den Onlineantrag und weiterhin örtliche Anlaufstellen. Seit Juni bietet MV mit DigiSucht auch Beratung per Video, Chat oder E-Mail an. Offen sind vergleichbare Angaben darüber, ob Wege und Wartezeiten für Ratsuchende kürzer wurden und sich der Arbeitsaufwand für Beschäftigte verringert hat.",
+    status: "partial",
+    reason: "Für Unterhaltsvorschuss dokumentiert das Land den Onlineantrag und weiterhin örtliche Anlaufstellen. Seit Juni bietet MV mit DigiSucht auch Beratung per Video, Chat oder E-Mail an.",
+    open: "Vergleichbare Angaben darüber, ob Wege und Wartezeiten für Ratsuchende kürzer wurden und sich der Arbeitsaufwand für Beschäftigte verringert hat.",
+    relatedSources: [
+      ["Land · Online-Suchtberatung", "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/fast-10000-menschen-suchen-hilfe-alkohol-bleibt-suchtproblem"]
+    ],
+    checklist: [
+      { title: "Örtliche Anlaufstellen und Onlineantrag zum Unterhaltsvorschuss verfügbar", detail: "Das Land dokumentiert einen Onlineantrag und die örtlich zuständigen Stellen.", source: 0 },
+      { title: "Digitale Suchtberatung im Land verfügbar", detail: "Das Ministerium dokumentiert das seit Juni verfügbare Beratungsangebot.", source: 1 },
+      { title: "Verbesserungen bei Erreichbarkeit, Wartezeit und Arbeitsaufwand dokumentiert", detail: "Benötigt werden vergleichbare Daten zu Wegen, Wartezeiten und Aufwand." }
+    ]
+  }],
+  "MV26-06-024": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das LAGuS weist Landesmittel für soziale Beratung und Gesundheitsberatung in den Kreisen und kreisfreien Städten aus. Das Amt Goldberg-Mildenitz dokumentiert konkrete Beratungstermine im ländlichen Raum.",
+    sourceTitle: "LAGuS · Landesförderung",
+    url: "https://www.lagus.mv-regierung.de/Foerderungen/MV",
+    evidence: "Das LAGuS weist Landesmittel für soziale Beratung und Gesundheitsberatung in den Kreisen und kreisfreien Städten aus. Das Amt Goldberg-Mildenitz dokumentiert konkrete Beratungstermine im ländlichen Raum. Offen sind eine landesweite Übersicht über dauerhaft finanzierte Standorte sowie Fahrzeiten, Wartezeiten und tatsächliche Nutzung je Region.",
+    status: "partial",
+    reason: "Das LAGuS weist Landesmittel für soziale Beratung und Gesundheitsberatung in den Kreisen und kreisfreien Städten aus. Das Amt Goldberg-Mildenitz dokumentiert konkrete Beratungstermine im ländlichen Raum.",
+    open: "Eine landesweite Übersicht über dauerhaft finanzierte Standorte sowie Fahrzeiten, Wartezeiten und tatsächliche Nutzung je Region.",
+    relatedSources: [
+      ["Amt Goldberg-Mildenitz · Beratungsangebote", "https://amt-goldberg-mildenitz.de/leben-vor-ort/familie-bildung-soziales/beratungsangebote/"],
+      ["LAG Schuldnerberatung · Standorte", "https://www.lag-sb-mv.de/beratungsstellen/"]
+    ]
+  }],
+  "MV26-06-029": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Arbeits- und Sozialministerkonferenz forderte im Juni einstimmig die Umsetzung der Reformempfehlungen. Ihr Beschluss trägt einen gemeinsam vertretenen Reformschritt. Das BMAS dokumentiert weitere Arbeiten mit Ländern und Kommunen.",
+    sourceTitle: "ASMK · Umlaufbeschluss vom 8. Juni",
+    url: "https://www.asmkonline.de/documents/asmk_ub_3-2026-umsetzung-empfehlung-ksr_extern.pdf",
+    evidence: "Die Arbeits- und Sozialministerkonferenz forderte im Juni einstimmig die Umsetzung der Reformempfehlungen. Ihr Beschluss trägt einen gemeinsam vertretenen Reformschritt. Das BMAS dokumentiert weitere Arbeiten mit Ländern und Kommunen. Offen ist die konkrete Position der neuen Landesregierung gegenüber dem Bund zur Finanzierung von Aufgaben, die der Bund Ländern oder Kommunen überträgt.",
+    status: "partial",
+    reason: "Die Arbeits- und Sozialministerkonferenz forderte im Juni einstimmig die Umsetzung der Reformempfehlungen. Ihr Beschluss trägt einen gemeinsam vertretenen Reformschritt. Das BMAS dokumentiert weitere Arbeiten mit Ländern und Kommunen.",
+    open: "Die konkrete Position der neuen Landesregierung gegenüber dem Bund zur Finanzierung von Aufgaben, die der Bund Ländern oder Kommunen überträgt.",
+    relatedSources: [
+      ["BMAS · Stand der Reform", "https://www.bmas.de/DE/Soziales/Modernisierung-des-Sozialstaats/Umsetzung-der-Sozialstaatsreform/umsetzung-der-sozialstaatsreform.html"]
+    ]
+  }],
+  "MV26-06-032": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV gehörte 2025 zu den Antragstellern des Länderbeschlusses zur Weiterentwicklung des SGB IX und legte gemeinsam mit den Ländern dem Bund ein Positionspapier vor. Der Bund veröffentlichte im Juni 2026 Empfehlungen aus dem anschließenden Dialog.",
+    sourceTitle: "ASMK · Antrag mit MV",
+    url: "https://www.asmkonline.de/documents/asmk_ub_4-2025_eingliederungshilfe_extern.pdf",
+    evidence: "MV gehörte 2025 zu den Antragstellern des Länderbeschlusses zur Weiterentwicklung des SGB IX und legte gemeinsam mit den Ländern dem Bund ein Positionspapier vor. Der Bund veröffentlichte im Juni 2026 Empfehlungen aus dem anschließenden Dialog. Offen sind konkrete Beiträge des Landes im weiteren Verfahren und ihre Folgen für Verfahren, Zuständigkeiten und Teilhabe.",
+    status: "partial",
+    reason: "MV gehörte 2025 zu den Antragstellern des Länderbeschlusses zur Weiterentwicklung des SGB IX und legte gemeinsam mit den Ländern dem Bund ein Positionspapier vor. Der Bund veröffentlichte im Juni 2026 Empfehlungen aus dem anschließenden Dialog.",
+    open: "Konkrete Beiträge des Landes im weiteren Verfahren und ihre Folgen für Verfahren, Zuständigkeiten und Teilhabe.",
+    relatedSources: [
+      ["BMAS · Abschluss des Dialogs", "https://www.bmas.de/DE/Service/Presse/Meldungen/2026/abschluss-des-dialogprozesses-eingliederungshilfe.html"]
+    ]
+  }],
+  "MV26-06-041": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Inklusionsamt finanziert bereits Arbeits- und Ausbildungsförderung aus der Ausgleichsabgabe. Die Landesregierung hat im Herbst über deren Verwendung berichtet.",
+    sourceTitle: "Bund · § 160 SGB IX",
+    url: "https://www.gesetze-im-internet.de/sgb_9_2018/__160.html",
+    evidence: "Das Inklusionsamt finanziert bereits Arbeits- und Ausbildungsförderung aus der Ausgleichsabgabe. Die Landesregierung hat im Herbst über deren Verwendung berichtet. In den geprüften Unterlagen war kein konkret an den Bund gerichteter Vorschlag zur Flexibilisierung auffindbar. Offen ist eine Landesposition mit dem benannten Änderungsbedarf im Bundesrecht.",
+    status: "noEvidence",
+    reason: "Das Inklusionsamt finanziert bereits Arbeits- und Ausbildungsförderung aus der Ausgleichsabgabe. Die Landesregierung hat im Herbst über deren Verwendung berichtet.",
+    open: "In den geprüften Unterlagen war kein konkret an den Bund gerichteter Vorschlag zur Flexibilisierung auffindbar. Offen ist eine Landesposition mit dem benannten Änderungsbedarf im Bundesrecht.",
+    relatedSources: [
+      ["Landtag · Ausgleichsabgabe, Drucksache 9/40", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72357#page=2"],
+      ["LAGuS · Landesprogramm", "https://www.lagus.mv-regierung.de/Soziales/Inklusionsamt/landesprogramm-inklusive-ausbildung-arbeit/"]
+    ]
+  }],
+  "MV26-06-042": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Einheitlichen Ansprechstellen des Inklusionsamts beraten Arbeitgeber. Werkstätten und Wohlfahrtsverbände dokumentieren ein gemeinsames Netzwerktreffen zu Übergängen und zum Budget für Arbeit. Für Schwerin ist ein begleiteter Übergang in eine Festanstellung belegt.",
+    sourceTitle: "LAGuS · Arbeitgeberberatung",
+    url: "https://www.lagus.mv-regierung.de/Soziales/Inklusionsamt/Einheitliche-Ansprechstellen-fuer-Arbeitgeber/",
+    evidence: "Die Einheitlichen Ansprechstellen des Inklusionsamts beraten Arbeitgeber. Werkstätten und Wohlfahrtsverbände dokumentieren ein gemeinsames Netzwerktreffen zu Übergängen und zum Budget für Arbeit. Für Schwerin ist ein begleiteter Übergang in eine Festanstellung belegt. Offen sind dauerhaft vereinbarte gemeinsame Abläufe und landesweit vergleichbare Zahlen zu Übergängen und ihrer Dauerhaftigkeit.",
+    status: "partial",
+    reason: "Die Einheitlichen Ansprechstellen des Inklusionsamts beraten Arbeitgeber. Werkstätten und Wohlfahrtsverbände dokumentieren ein gemeinsames Netzwerktreffen zu Übergängen und zum Budget für Arbeit. Für Schwerin ist ein begleiteter Übergang in eine Festanstellung belegt.",
+    open: "Dauerhaft vereinbarte gemeinsame Abläufe und landesweit vergleichbare Zahlen zu Übergängen und ihrer Dauerhaftigkeit.",
+    relatedSources: [
+      ["LAG Werkstätten · Netzwerktreffen", "https://lag-wfbm-mv.de/zweites-inklusives-netzwerktreffen-staerkt-austausch-zum-inklusiven-arbeitsmarkt/"],
+      ["Schwerin.news · Dokumentierter Übergang", "https://schwerin.news/2026/07/07/vom-ausenarbeitsplatz-zur-festanstellung-rene-freuck-arbeitet-jetzt-fest-im-kinderzentrum-mecklenburg/"]
+    ],
+    checklist: [
+      { title: "Regionale Arbeitgeberberatung vorhanden", detail: "Das LAGuS dokumentiert eine kostenfreie Beratung für Arbeitgeber.", source: 0 },
+      { title: "Gemeinsamer Fachaustausch zu Übergängen und zum Budget für Arbeit dokumentiert", detail: "Der Werkstättenverband dokumentiert das Treffen im Juni 2026.", source: 1 },
+      { title: "Verbindliche Abläufe und Ergebnisse für alle Regionen dokumentiert", detail: "Benötigt werden vereinbarte Abläufe und Daten zu Übergängen und ihrer Dauerhaftigkeit." }
+    ]
+  }],
+  "MV26-06-044": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Zur Landtagswahl 2026 stellte die Landeswahlleitung Stimmzettelschablonen bereit. Die Landeszentrale ließ zugängliche Informationen in Leichter und Einfacher Sprache erstellen.",
+    sourceTitle: "Landeswahlleitung · Stimmzettelschablonen",
+    url: "https://www.laiv-mv.de/Wahlen/Pressemitteilungen/?id=222802&processor=processor.sa.pressemitteilung",
+    evidence: "Zur Landtagswahl 2026 stellte die Landeswahlleitung Stimmzettelschablonen bereit. Die Landeszentrale ließ zugängliche Informationen in Leichter und Einfacher Sprache erstellen. Offen sind Daten zur Barrierefreiheit der Wahlräume sowie konkrete neue Maßnahmen und Nutzungsnachweise für Menschen mit Behinderung, die selbst kandidieren wollen.",
+    status: "partial",
+    reason: "Zur Landtagswahl 2026 stellte die Landeswahlleitung Stimmzettelschablonen bereit. Die Landeszentrale ließ zugängliche Informationen in Leichter und Einfacher Sprache erstellen.",
+    open: "Daten zur Barrierefreiheit der Wahlräume sowie konkrete neue Maßnahmen und Nutzungsnachweise für Menschen mit Behinderung, die selbst kandidieren wollen.",
+    relatedSources: [
+      ["Landeszentrale · Zugängliche Wahlmaterialien", "https://www.lpb-mv.de/themen/ltw2026/"]
+    ],
+    checklist: [
+      { title: "Stimmzettelschablonen für die Landtagswahl 2026 bereitgestellt", detail: "Die Landeswahlleitung dokumentiert das Angebot zur Landtagswahl 2026.", source: 0 },
+      { title: "Informationen in Leichter und Einfacher Sprache bereitgestellt", detail: "Die Landeszentrale stellt beide Sprachfassungen zur Verfügung.", source: 1 },
+      { title: "Verbesserungen beim Zugang zu Wahllokalen und bei den Möglichkeiten zur Kandidatur belegt", detail: "Benötigt werden Angaben zum Zugang zu Wahllokalen und konkrete Hilfen für Kandidierende." }
+    ]
+  }],
+  "MV26-06-045": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Ehrenamtsstiftung weist regionale Mitmachzentralen aus. Die Zentrale der Mecklenburgischen Seenplatte dokumentiert Veranstaltungen im Herbst und Winter. Die Stiftung hat 2026 die gesonderte Einreichung des Verwendungsnachweises in zwei Mikroförderprogrammen abgeschafft.",
+    sourceTitle: "Ehrenamtsstiftung · Regionale Anlaufstellen",
+    url: "https://www.ehrenamtsstiftung-mv.de/gutes-tun-in-mv/mitmachen/",
+    evidence: "Die Ehrenamtsstiftung weist regionale Mitmachzentralen aus. Die Zentrale der Mecklenburgischen Seenplatte dokumentiert Veranstaltungen im Herbst und Winter. Die Stiftung hat 2026 die gesonderte Einreichung des Verwendungsnachweises in zwei Mikroförderprogrammen abgeschafft. Offen sind die langfristige regionale Abdeckung und gemessene Entlastungen bei Anträgen und Nachweisen.",
+    status: "partial",
+    reason: "Die Ehrenamtsstiftung weist regionale Mitmachzentralen aus. Die Zentrale der Mecklenburgischen Seenplatte dokumentiert Veranstaltungen im Herbst und Winter. Die Stiftung hat 2026 die gesonderte Einreichung des Verwendungsnachweises in zwei Mikroförderprogrammen abgeschafft.",
+    open: "Die langfristige regionale Abdeckung und gemessene Entlastungen bei Anträgen und Nachweisen.",
+    relatedSources: [
+      ["MitMachZentrale · Termine", "https://www.isbw.de/ehrenamt/mitmachzentrale/"],
+      ["Ehrenamtsstiftung · Änderung des Verwendungsnachweises", "https://www.ehrenamtsstiftung-mv.de/export/sites/ehrenamtsstiftung/downloads/260113_EAS-MV_PM-EAK-MV_Neuerung-Verwendungsnachweis.pdf#page=1"]
+    ]
+  }],
+  "MV26-06-052": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Bundesratsprotokoll dokumentiert den Einsatz Mecklenburg-Vorpommerns für Kinderrechte im Grundgesetz in einem früheren Verfahren. Auch ein späterer Bundesgesetzentwurf von 2021 ist dokumentiert.",
+    sourceTitle: "Bundesrat · Rede aus MV, PDF-S. 41",
+    url: "https://dserver.bundestag.de/brp/885.pdf#page=41",
+    evidence: "Das Bundesratsprotokoll dokumentiert den Einsatz Mecklenburg-Vorpommerns für Kinderrechte im Grundgesetz in einem früheren Verfahren. Auch ein späterer Bundesgesetzentwurf von 2021 ist dokumentiert. Offen ist eine aktuelle Initiative oder Stellungnahme der Koalitionspartner an den Bund, die Schutz, Förderung und Beteiligung konkret abdeckt.",
+    status: "partial",
+    reason: "Das Bundesratsprotokoll dokumentiert den Einsatz Mecklenburg-Vorpommerns für Kinderrechte im Grundgesetz in einem früheren Verfahren. Auch ein späterer Bundesgesetzentwurf von 2021 ist dokumentiert.",
+    open: "Eine aktuelle Initiative oder Stellungnahme der Koalitionspartner an den Bund, die Schutz, Förderung und Beteiligung konkret abdeckt.",
+    relatedSources: [
+      ["Bundestag · Verfahren zur Grundgesetzänderung", "https://dip.bundestag.de/vorgang/gesetz-zur-%C3%A4nderung-des-grundgesetzes-zur-ausdr%C3%BCcklichen-verankerung-der-kinderrechte/272968"]
+    ]
+  }],
+  "MV26-06-053": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung hat in einer Landtagsantwort die Einführung auf Bundesebene unterstützt. 2025 sprach sich die Ministerin im Landtag erneut für die Kindergrundsicherung aus.",
+    sourceTitle: "Landtag · Antwort der Landesregierung, PDF-S. 17",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/55441/armut_von_kindern_und_jugendlichen_in_mecklenburg_vorpommern.pdf#page=17",
+    evidence: "Die Landesregierung hat in einer Landtagsantwort die Einführung auf Bundesebene unterstützt. 2025 sprach sich die Ministerin im Landtag erneut für die Kindergrundsicherung aus. Offen ist eine aktuelle, gegenüber dem Bund dokumentierte Initiative oder Position der Koalitionspartner in der laufenden Wahlperiode.",
+    status: "partial",
+    reason: "Die Landesregierung hat in einer Landtagsantwort die Einführung auf Bundesebene unterstützt. 2025 sprach sich die Ministerin im Landtag erneut für die Kindergrundsicherung aus.",
+    open: "Eine aktuelle, gegenüber dem Bund dokumentierte Initiative oder Position der Koalitionspartner in der laufenden Wahlperiode.",
+    relatedSources: [
+      ["LandtagsNachrichten · Debatte 2025", "https://www.landtag-mv.de/fileadmin/Publikationen/LandtagsNachrichten_Archiv/LN_2025/LN7_2025.pdf#page=20"],
+      ["Bundestag · Früheres Gesetzgebungsverfahren", "https://www.bundestag.de/presse/hib/kurzmeldungen-982740"]
+    ]
+  }],
+  "MV26-06-057": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land fördert Schul- und Jugendsozialarbeit bis 2028. Ein landesgefördertes digitales Streetwork-Pilotprojekt ist im Bereich der Fachkräftegewinnung dokumentiert.",
+    sourceTitle: "Land · Jugend- und Schulsozialarbeit",
+    url: "https://www.land-mv.de/seite/jugend-und-schulsozialarbeit",
+    evidence: "Das Land fördert Schul- und Jugendsozialarbeit bis 2028. Ein landesgefördertes digitales Streetwork-Pilotprojekt ist im Bereich der Fachkräftegewinnung dokumentiert. In den geprüften Unterlagen ließ sich kein Auftrag zur zugesagten Prüfung in der Jugend- und Schulsozialarbeit finden. Offen sind eine Prüfung beider Ansätze, ihre Verzahnung mit vorhandenen Trägern und ein dokumentiertes Ergebnis.",
+    status: "noEvidence",
+    reason: "Das Land fördert Schul- und Jugendsozialarbeit bis 2028. Ein landesgefördertes digitales Streetwork-Pilotprojekt ist im Bereich der Fachkräftegewinnung dokumentiert.",
+    open: "In den geprüften Unterlagen ließ sich kein Auftrag zur zugesagten Prüfung in der Jugend- und Schulsozialarbeit finden. Offen sind eine Prüfung beider Ansätze, ihre Verzahnung mit vorhandenen Trägern und ein dokumentiertes Ergebnis.",
+    relatedSources: [
+      ["Land · Digital Streetwork in der Fachkräftestrategie, PDF-S. 42", "https://land-mv.de/sites/default/files/2026-10/FKZS_Endversion.pdf#page=42"]
+    ]
+  }],
+  "MV26-06-059": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Kinderschutzgesetz und die Eingliederung des Landesjugendamts ins LAGuS sind dokumentiert. Das Landesamt weist die Zentrale Stelle Kinderschutz mit eigenen Aufgaben aus. Die Kinderschutz-Hotline war im Berichtsjahr 2025 in Betrieb. Im Oktober beschloss der Bundesrat auf Initiative von MV eine Entschließung zu multiprofessionellem Kinderschutz.",
+    sourceTitle: "Land · Kinderschutzgesetz",
+    url: "https://www.land-mv.de/seite/kinderschutz",
+    evidence: "Das Kinderschutzgesetz und die Eingliederung des Landesjugendamts ins LAGuS sind dokumentiert. Das Landesamt weist die Zentrale Stelle Kinderschutz mit eigenen Aufgaben aus. Die Kinderschutz-Hotline war im Berichtsjahr 2025 in Betrieb. Im Oktober beschloss der Bundesrat auf Initiative von MV eine Entschließung zu multiprofessionellem Kinderschutz. Offen sind die tatsächlichen zusätzlichen Anlaufstellen und Kooperationsstrukturen in MV sowie ihre regionale Abdeckung und Nutzung.",
+    status: "partial",
+    reason: "Das Kinderschutzgesetz und die Eingliederung des Landesjugendamts ins LAGuS sind dokumentiert. Das Landesamt weist die Zentrale Stelle Kinderschutz mit eigenen Aufgaben aus. Die Kinderschutz-Hotline war im Berichtsjahr 2025 in Betrieb. Im Oktober beschloss der Bundesrat auf Initiative von MV eine Entschließung zu multiprofessionellem Kinderschutz.",
+    open: "Die tatsächlichen zusätzlichen Anlaufstellen und Kooperationsstrukturen in MV sowie ihre regionale Abdeckung und Nutzung.",
+    relatedSources: [
+      ["LAGuS · Landesjugendamt", "https://www.lagus.mv-regierung.de/LJA"],
+      ["LAGuS · Zentrale Stelle Kinderschutz", "https://www.lagus.mv-regierung.de/LJA/Kinderschutz/"],
+      ["NDR · Nutzung der Kinderschutz-Hotline", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/zahl-der-anrufe-bei-kinderschutz-hotline-in-mv-gestiegen%2Ckinderschutz-104.html"],
+      ["Land · Bundesratsinitiative vom Oktober", "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/drese-kinder-duerfen-im-hilfesystem-nicht-durchs-raster-fallen"]
+    ],
+    checklist: [
+      { title: "Landesjugendamt im LAGuS angesiedelt und Zentrale Stelle Kinderschutz eingerichtet", detail: "Das LAGuS beschreibt Einrichtung und Aufgaben der Zentralen Stelle.", source: 2 },
+      { title: "Nutzung der landesweiten Hotline dokumentiert", detail: "Die veröffentlichten Zahlen dokumentieren die Nutzung im Berichtsjahr 2025.", source: 3 },
+      { title: "Neue regionale Strukturen, ihre Nutzung und tatsächliche Zusammenarbeit belegt", detail: "Benötigt werden Nachweise zum regionalen Ausbau, zur Nutzung und zur Zusammenarbeit." }
+    ]
+  }],
+  "MV26-06-064": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Landesjugendamt bietet Beratung und Fortbildung an. Das vom Land beauftragte Fortbildungszentrum Schabernack veröffentlichte für November einen Kurs zum Fallverstehen und zur kollegialen Beratung im Kinderschutz sowie ein Programm für 2027.",
+    sourceTitle: "Land · Auftrag zur Fortbildung",
+    url: "https://www.regierung-mv.de/Landesregierung/sm/Familie/Kinder-%26-Jugend/Fortbildung-in-der-Kinder%E2%80%93-und-Jugendhilfe/",
+    evidence: "Das Landesjugendamt bietet Beratung und Fortbildung an. Das vom Land beauftragte Fortbildungszentrum Schabernack veröffentlichte für November einen Kurs zum Fallverstehen und zur kollegialen Beratung im Kinderschutz sowie ein Programm für 2027. Offen sind Teilnahme, regionale Reichweite und der dokumentierte Ausbau von Fachberatung und Steuerungskompetenz in den Einrichtungen.",
+    status: "partial",
+    reason: "Das Landesjugendamt bietet Beratung und Fortbildung an. Das vom Land beauftragte Fortbildungszentrum Schabernack veröffentlichte für November einen Kurs zum Fallverstehen und zur kollegialen Beratung im Kinderschutz sowie ein Programm für 2027.",
+    open: "Teilnahme, regionale Reichweite und der dokumentierte Ausbau von Fachberatung und Steuerungskompetenz in den Einrichtungen.",
+    relatedSources: [
+      ["Schabernack · Novembertermin", "https://veranstaltungen.schabernack-guestrow.de/schabernack-zentrum-fur-praxis-und-theorie-der-jugendhilfe-ev/buchungsportal/instrumente-zum-fallverstehen-im-kinderschutz-wirkungsvoll-praktizieren-937594a27dba4031afea093130efbc24"],
+      ["Schabernack · Fortbildungsprogramm", "https://www.schabernack-guestrow.de/fileadmin/Schabernack/PDFs/aktuelles_Programm.pdf#page=12"]
+    ]
+  }],
+  "MV26-06-076": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land weist Unterhaltsvorschuss und seit 2026 einen Onlinezugang aus. Persönliche Anlaufstellen sind weiter verfügbar. Frei zugängliche regionale Beratungshinweise nennen zusätzliche Hilfen.",
+    sourceTitle: "Land · Hilfen und Unterhaltsvorschuss",
+    url: "https://land-mv.de/seite/hilfen-leistungen-und-zuschuesse-fuer-familien-und-alleinerziehende-unterhaltsvorschuss",
+    evidence: "Das Land weist Unterhaltsvorschuss und seit 2026 einen Onlinezugang aus. Persönliche Anlaufstellen sind weiter verfügbar. Frei zugängliche regionale Beratungshinweise nennen zusätzliche Hilfen. Offen sind Nutzungs- und Bearbeitungszahlen und dokumentierte Beispiele dafür, wie die besondere Lage Alleinerziehender bei weiteren familienpolitischen Maßnahmen geprüft und berücksichtigt wurde.",
+    status: "partial",
+    reason: "Das Land weist Unterhaltsvorschuss und seit 2026 einen Onlinezugang aus. Persönliche Anlaufstellen sind weiter verfügbar. Frei zugängliche regionale Beratungshinweise nennen zusätzliche Hilfen.",
+    open: "Nutzungs- und Bearbeitungszahlen und dokumentierte Beispiele dafür, wie die besondere Lage Alleinerziehender bei weiteren familienpolitischen Maßnahmen geprüft und berücksichtigt wurde.",
+    relatedSources: [
+      ["Familieninfo MV · Onlinezugang und Landkreise", "https://www.familieninfo-mv.de/familienleistungenmv/unterhaltsvorschuss/"],
+      ["Landkreis Rostock · Elternbegleiter, PDF-S. 16", "https://www.landkreis-rostock.de/datei/anzeigen/id/29954%2C1295/pinax_elternbegleiter_2026_final.pdf#page=16"]
+    ]
   }]
 };
