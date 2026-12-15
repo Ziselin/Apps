@@ -5914,5 +5914,263 @@ const publishedReviews = {
       ["Landesfachstelle · Qualifizierung vom Oktober", "https://blickauf-kipsfam.de/mit-eltern-qualifizierung-mv"],
       ["Landkreis · Regionale Fortbildung", "https://www.kreis-vg.de/B%C3%BCrgerservice/Dienstleistungen/Suchtpr%C3%A4vention.php?FID=3079.1783.1&ModID=10"]
     ]
+  }],
+  "MV26-05-091-B": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Fachstelle beschreibt Aufgaben und die frühere Modellphase, in der auch Hilfesysteme evaluiert wurden. Die neue Förderperiode begann 2026.",
+    sourceTitle: "KipsFam · Fachstelle und Vorgängerprojekt",
+    url: "https://blickauf-kipsfam.de/faq-kipsfam",
+    evidence: "Die Fachstelle beschreibt Aufgaben und die frühere Modellphase, in der auch Hilfesysteme evaluiert wurden. Die neue Förderperiode begann 2026. Eine Beauftragung oder Durchführung der zugesagten Evaluation der seit 2023 bestehenden Landesfachstelle war öffentlich nicht auffindbar. Offen sind Auftrag, Fragestellung, Durchführung und veröffentlichte Ergebnisse zur Arbeit der Fachstelle.",
+    status: "noEvidence",
+    reason: "Die Fachstelle beschreibt Aufgaben und die frühere Modellphase, in der auch Hilfesysteme evaluiert wurden. Die neue Förderperiode begann 2026.",
+    open: "Eine Beauftragung oder Durchführung der zugesagten Evaluation der seit 2023 bestehenden Landesfachstelle war öffentlich nicht auffindbar. Offen sind Auftrag, Fragestellung, Durchführung und veröffentlichte Ergebnisse zur Arbeit der Fachstelle.",
+    relatedSources: [
+      ["KipsFam · Beginn der neuen Förderperiode", "https://blickauf-kipsfam.de/media/407/download?inline=#page=1"]
+    ]
+  }],
+  "MV26-05-093": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land unterstützt mit der Landeskoordinierungsstelle und neu ausgebildeten Präventionskräften Angebote an Schulen. In Schwerin arbeiten Gesundheitsamt, Schulen, Polizei und ein Jugendhilfeträger nachweislich zusammen.",
+    sourceTitle: "Land · Landesstrategie und Präventionskräfte",
+    url: "https://www.land-mv.de/thema/gesundheitsfoerderung-und-sucht-praevention",
+    evidence: "Das Land unterstützt mit der Landeskoordinierungsstelle und neu ausgebildeten Präventionskräften Angebote an Schulen. In Schwerin arbeiten Gesundheitsamt, Schulen, Polizei und ein Jugendhilfeträger nachweislich zusammen. Offen sind die regelmäßige Beteiligung der Beratungsstellen und vergleichbare Nachweise zur Reichweite solcher Kooperationen in weiteren Regionen.",
+    status: "partial",
+    reason: "Das Land unterstützt mit der Landeskoordinierungsstelle und neu ausgebildeten Präventionskräften Angebote an Schulen. In Schwerin arbeiten Gesundheitsamt, Schulen, Polizei und ein Jugendhilfeträger nachweislich zusammen.",
+    open: "Die regelmäßige Beteiligung der Beratungsstellen und vergleichbare Nachweise zur Reichweite solcher Kooperationen in weiteren Regionen.",
+    relatedSources: [
+      ["NDR · Kooperation in Schwerin", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/drogen-medien-spiele-schwerin-verstaerkt-suchtpraevention-an-schulen%2Cmvregioschwerin-5990.html"]
+    ]
+  }],
+  "MV26-05-094": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die SPD-Landtagsfraktion wandte sich am 13. Oktober öffentlich an den Sucht- und Drogenbeauftragten des Bundes und verlangte eine Aktualisierung der nationalen Strategie mit Schwerpunkt Jugendschutz. MV hatte zuvor mit Bayern einen Bundesratsantrag zum Schutz Jugendlicher vor Alkohol unterstützt.",
+    sourceTitle: "SPD-Landtagsfraktion · Forderung vom 13. Oktober",
+    url: "https://www.spd-fraktion-mv.de/aktuelles/pressemitteilungen/neue-nikotinprodukte-im-trend-spd-fraktion-mv-fordert-von-bundesregierung-neue-strategie-zur-drogen-und-suchtpolitik",
+    evidence: "Die SPD-Landtagsfraktion wandte sich am 13. Oktober öffentlich an den Sucht- und Drogenbeauftragten des Bundes und verlangte eine Aktualisierung der nationalen Strategie mit Schwerpunkt Jugendschutz. MV hatte zuvor mit Bayern einen Bundesratsantrag zum Schutz Jugendlicher vor Alkohol unterstützt. Offen ist ein aktueller, gemeinsam getragener Vorstoß der neuen Koalition oder der Landesregierung, der auch Behandlung, Schadensminderung und Ausstiegshilfen abdeckt.",
+    status: "partial",
+    reason: "Die SPD-Landtagsfraktion wandte sich am 13. Oktober öffentlich an den Sucht- und Drogenbeauftragten des Bundes und verlangte eine Aktualisierung der nationalen Strategie mit Schwerpunkt Jugendschutz. MV hatte zuvor mit Bayern einen Bundesratsantrag zum Schutz Jugendlicher vor Alkohol unterstützt.",
+    open: "Ein aktueller, gemeinsam getragener Vorstoß der neuen Koalition oder der Landesregierung, der auch Behandlung, Schadensminderung und Ausstiegshilfen abdeckt.",
+    relatedSources: [
+      ["Bundesrat · Länderantrag 325/1/25", "https://dserver.bundestag.de/brd/2025/0325-1-25.pdf#page=1"]
+    ]
+  }],
+  "MV26-05-102-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Land und Kommunen haben im November die Finanzierung wichtiger Personalmaßnahmen für 2027 abgesichert. Das LAGuS veröffentlicht regelmäßig Meldeberichte, und das Gesundheitsamt Vorpommern-Greifswald leitete im November eine Infektionsschutzübung.",
+    sourceTitle: "Land · Finanzierung bis Ende 2027",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/land-und-kommunen-sichern-zukunft-der-gesundheitsaemter",
+    evidence: "Land und Kommunen haben im November die Finanzierung wichtiger Personalmaßnahmen für 2027 abgesichert. Das LAGuS veröffentlicht regelmäßig Meldeberichte, und das Gesundheitsamt Vorpommern-Greifswald leitete im November eine Infektionsschutzübung. Offen sind die Entwicklung der besetzten Stellen und Kapazitäten in Prävention und Berichterstattung je Region sowie Abschluss und Auswertung weiterer Übungen.",
+    status: "partial",
+    reason: "Land und Kommunen haben im November die Finanzierung wichtiger Personalmaßnahmen für 2027 abgesichert. Das LAGuS veröffentlicht regelmäßig Meldeberichte, und das Gesundheitsamt Vorpommern-Greifswald leitete im November eine Infektionsschutzübung.",
+    open: "Die Entwicklung der besetzten Stellen und Kapazitäten in Prävention und Berichterstattung je Region sowie Abschluss und Auswertung weiterer Übungen.",
+    relatedSources: [
+      ["LAGuS · Meldeberichte", "https://www.lagus.mv-regierung.de/Gesundheit/InfektionsschutzPraevention/Meldedaten"],
+      ["Kreis · Infektionsschutzübung", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Verdacht-auf-hochgef%C3%A4hrliche-Infektion-Notfall%C3%BCbung-in-Greifswald.php?FID=3079.47552.1&ModID=255"]
+    ],
+    checklist: [
+      { title: "Finanzierung wichtiger Personalmaßnahmen bis Ende 2027 abgesichert", detail: "Land und Kommunen haben im November die Finanzierung wichtiger Personalmaßnahmen für 2027 abgesichert.", source: 0 },
+      { title: "Laufende Meldeberichte dokumentiert", detail: "Das LAGuS veröffentlicht regelmäßig Berichte zu meldepflichtigen Infektionskrankheiten.", source: 1 },
+      { title: "Krisentest unter Leitung eines Gesundheitsamts dokumentiert", detail: "Das Gesundheitsamt Vorpommern-Greifswald leitete im November eine Infektionsschutzübung.", source: 2 },
+      { title: "Besetzte Stellen, Angebotsreichweite und Übungsergebnisse im regionalen Vergleich belegt", detail: "Benötigt werden vergleichbare Daten der Regionen zu Personal, Präventionsangeboten und Übungsergebnissen." }
+    ]
+  }],
+  "MV26-05-102-B": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land änderte im April 2026 einzelne Vorschriften des ÖGD-Gesetzes, unter anderem zu Untersuchungen und Datenverarbeitung.",
+    sourceTitle: "Landtag · Frühere öffentliche Anhörung",
+    url: "https://www.landtag-mv.de/plenum-und-ausschuesse/staendige-ausschuesse/sozialausschuss/anhoerungen",
+    evidence: "Das Land änderte im April 2026 einzelne Vorschriften des ÖGD-Gesetzes, unter anderem zu Untersuchungen und Datenverarbeitung. Seit der neuen Zusage wurde in den geprüften Unterlagen kein eigenständiger Prüfauftrag zur weiteren Novelle gefunden. Offen sind der Gegenstand einer solchen Prüfung, die Beteiligung von Gesundheitsämtern und Kommunen sowie das dokumentierte Ergebnis.",
+    status: "noEvidence",
+    reason: "Das Land änderte im April 2026 einzelne Vorschriften des ÖGD-Gesetzes, unter anderem zu Untersuchungen und Datenverarbeitung.",
+    open: "Seit der neuen Zusage wurde in den geprüften Unterlagen kein eigenständiger Prüfauftrag zur weiteren Novelle gefunden. Offen sind der Gegenstand einer solchen Prüfung, die Beteiligung von Gesundheitsämtern und Kommunen sowie das dokumentierte Ergebnis.",
+    relatedSources: [
+      ["Änderungsgesetz vom 7. April · Art. 3", "https://www.umwelt-online.de/regelwerk/gefstoff/gen_tech/mv/z26_0305.htm"]
+    ]
+  }],
+  "MV26-05-104": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Gesundheitsministerkonferenz forderte im Juni einstimmig ein langfristiges Bundesprogramm zur Digitalisierung des Öffentlichen Gesundheitsdienstes. Der November-Beschluss zur Finanzierung wichtiger Personalmaßnahmen in MV stützt sich auf Land und Kommunen.",
+    sourceTitle: "Gesundheitsministerkonferenz · TOP 13.1",
+    url: "https://www.gmkonline.de/beschluesse.html?id=1875&jahr=2026",
+    evidence: "Die Gesundheitsministerkonferenz forderte im Juni einstimmig ein langfristiges Bundesprogramm zur Digitalisierung des Öffentlichen Gesundheitsdienstes. Der November-Beschluss zur Finanzierung wichtiger Personalmaßnahmen in MV stützt sich auf Land und Kommunen. Offen ist ein dokumentierter Vorstoß von MV für eine auskömmliche Bundesfinanzierung konkret vom Bund übertragener Aufgaben, etwa für den Aufwand aus dem Masernschutzgesetz.",
+    status: "partial",
+    reason: "Die Gesundheitsministerkonferenz forderte im Juni einstimmig ein langfristiges Bundesprogramm zur Digitalisierung des Öffentlichen Gesundheitsdienstes. Der November-Beschluss zur Finanzierung wichtiger Personalmaßnahmen in MV stützt sich auf Land und Kommunen.",
+    open: "Ein dokumentierter Vorstoß von MV für eine auskömmliche Bundesfinanzierung konkret vom Bund übertragener Aufgaben, etwa für den Aufwand aus dem Masernschutzgesetz.",
+    relatedSources: [
+      ["Land · Finanzierung für 2027", "https://land-mv.de/aktuelles/presse/pressemitteilung/land-und-kommunen-sichern-zukunft-der-gesundheitsaemter"],
+      ["Bund · Aufgaben aus dem Masernschutzgesetz", "https://www.bundesgesundheitsministerium.de/impfpflicht/faq-masernschutzgesetz"]
+    ]
+  }],
+  "MV26-05-106": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV hat die einstimmige Forderung der Arbeits- und Sozialministerkonferenz nach einer einheitlichen Hitzeaktionsplanung und verstetigter Bund-Länder-Zusammenarbeit 2020 mitgetragen. Das Land hat einen eigenen gesundheitsbezogenen Hitzeschutzplan. Der Bund kündigte 2026 eine Bestandsaufnahme mit den Ländern an.",
+    sourceTitle: "Arbeits- und Sozialministerkonferenz · TOP 5.2, PDF-S. 27",
+    url: "https://www.hamburg.de/resource/blob/30584/edf7b6747997ee137c57c82b57cd3cae/ergebnisprotokoll-asmk-97-2020-data.pdf#page=27",
+    evidence: "MV hat die einstimmige Forderung der Arbeits- und Sozialministerkonferenz nach einer einheitlichen Hitzeaktionsplanung und verstetigter Bund-Länder-Zusammenarbeit 2020 mitgetragen. Das Land hat einen eigenen gesundheitsbezogenen Hitzeschutzplan. Der Bund kündigte 2026 eine Bestandsaufnahme mit den Ländern an. Offen ist ein aktueller, öffentlich dokumentierter Beitrag von MV zur gemeinsamen Umsetzung, etwa mit Vorschlägen für konkrete Zuständigkeiten und Maßnahmen.",
+    status: "partial",
+    reason: "MV hat die einstimmige Forderung der Arbeits- und Sozialministerkonferenz nach einer einheitlichen Hitzeaktionsplanung und verstetigter Bund-Länder-Zusammenarbeit 2020 mitgetragen. Das Land hat einen eigenen gesundheitsbezogenen Hitzeschutzplan. Der Bund kündigte 2026 eine Bestandsaufnahme mit den Ländern an.",
+    open: "Ein aktueller, öffentlich dokumentierter Beitrag von MV zur gemeinsamen Umsetzung, etwa mit Vorschlägen für konkrete Zuständigkeiten und Maßnahmen.",
+    relatedSources: [
+      ["Land · Hitzeschutzplan", "https://land-mv.de/seite/hitzeschutz"],
+      ["Bundestag · Antwort zur Bund-Länder-Koordination", "https://dserver.bundestag.de/btd/21/086/2108645.pdf#page=12"]
+    ]
+  }],
+  "MV26-05-108": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Landeskrankenhausgesetz verlangt abgestimmte und erprobte Alarmpläne. In Rostock übten Klinik und Rettungsorganisationen im Oktober den Umgang mit einem Massenanfall von Verletzten. In Greifswald leitete das Gesundheitsamt im November eine Infektionsschutzübung. Das Land zeichnete zudem ein Stralsunder Pflegeprojekt zur Krisenvorsorge aus.",
+    sourceTitle: "Landeskrankenhausgesetz · Alarmplanung und Übungen",
+    url: "https://www.unimedizin-greifswald.de/ethik/fileadmin/user_upload/gesetze/LKHG_MV_2025_aktuell.pdf#page=38",
+    evidence: "Das Landeskrankenhausgesetz verlangt abgestimmte und erprobte Alarmpläne. In Rostock übten Klinik und Rettungsorganisationen im Oktober den Umgang mit einem Massenanfall von Verletzten. In Greifswald leitete das Gesundheitsamt im November eine Infektionsschutzübung. Das Land zeichnete zudem ein Stralsunder Pflegeprojekt zur Krisenvorsorge aus. Offen sind gemeinsame Übungs- und Auswertungsberichte unter Beteiligung von Pflegeeinrichtungen und Gesundheitsbehörden sowie Nachweise über Vorbereitungen in weiteren Regionen.",
+    status: "partial",
+    reason: "Das Landeskrankenhausgesetz verlangt abgestimmte und erprobte Alarmpläne. In Rostock übten Klinik und Rettungsorganisationen im Oktober den Umgang mit einem Massenanfall von Verletzten. In Greifswald leitete das Gesundheitsamt im November eine Infektionsschutzübung. Das Land zeichnete zudem ein Stralsunder Pflegeprojekt zur Krisenvorsorge aus.",
+    open: "Gemeinsame Übungs- und Auswertungsberichte unter Beteiligung von Pflegeeinrichtungen und Gesundheitsbehörden sowie Nachweise über Vorbereitungen in weiteren Regionen.",
+    relatedSources: [
+      ["Universitätsmedizin Rostock · Übung im Oktober", "https://www.med.uni-rostock.de/medien/pressemitteilungen/aktuelles/news/zur-uebung-drohnenabsturz-fordert-versorgung-von-70-verletzten-in-rostock"],
+      ["Kreis · Gesundheitsamt bei Übung im November", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Verdacht-auf-hochgef%C3%A4hrliche-Infektion-Notfall%C3%BCbung-in-Greifswald.php?FID=3079.47552.1&ModID=255"],
+      ["Land · Altenpflegepreis und Krisenvorsorge", "https://land-mv.de/thema/pflege-und-unterstuetzung"]
+    ],
+    checklist: [
+      { title: "Abgestimmte Krankenhaus-Alarmpläne und regelmäßige Übungen gesetzlich vorgesehen", detail: "Das Landeskrankenhausgesetz verlangt erprobte Alarm- und Einsatzpläne.", source: 0 },
+      { title: "Durchgeführte Übungen unter Beteiligung von Klinik oder Gesundheitsamt dokumentiert", detail: "Die Universitätsmedizin Rostock dokumentiert die Übung im Oktober 2026.", source: 1 },
+      { title: "Gemeinsame Vorsorge und erprobte Abläufe einschließlich Pflegeeinrichtungen dokumentiert", detail: "Benötigt werden Nachweise über Übungen, in die auch Pflegeeinrichtungen eingebunden sind." },
+      { title: "Auswertungen und daraus umgesetzte Verbesserungen veröffentlicht", detail: "Benötigt werden Ergebnisse und Nachweise über die Umsetzung der daraus abgeleiteten Maßnahmen." }
+    ]
+  }],
+  "MV26-05-114": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Landtag setzte die Kommission am 20. Oktober ein. Ihr Auftrag nennt das Krisenmanagement seit 2020 und die daraus abgeleiteten Vorsorgemaßnahmen ausdrücklich. Die Wahl des Vorsitzes stand zum Prüfdatum für den 17. Dezember auf der Tagesordnung.",
+    sourceTitle: "Landtag · Einsetzungsbeschluss, PDF-S. 33",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72331#page=33",
+    evidence: "Der Landtag setzte die Kommission am 20. Oktober ein. Ihr Auftrag nennt das Krisenmanagement seit 2020 und die daraus abgeleiteten Vorsorgemaßnahmen ausdrücklich. Die Wahl des Vorsitzes stand zum Prüfdatum für den 17. Dezember auf der Tagesordnung. Offen sind Arbeitsprogramm, ausgewählte Pandemiephasen, Anhörungen und veröffentlichte Ergebnisse zu den untersuchten Vorsorgemaßnahmen.",
+    status: "active",
+    reason: "Der Landtag setzte die Kommission am 20. Oktober ein. Ihr Auftrag nennt das Krisenmanagement seit 2020 und die daraus abgeleiteten Vorsorgemaßnahmen ausdrücklich. Die Wahl des Vorsitzes stand zum Prüfdatum für den 17. Dezember auf der Tagesordnung.",
+    open: "Arbeitsprogramm, ausgewählte Pandemiephasen, Anhörungen und veröffentlichte Ergebnisse zu den untersuchten Vorsorgemaßnahmen.",
+    relatedSources: [
+      ["Landtag · Prüfauftrag, PDF-S. 5–6", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72320#page=5"],
+      ["Landtag · Tagesordnung vom 17. Dezember", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PD1_Parlamentssekretariat_Aeltestenrat/Tagesordnungen_9._WP/TO-3-4-Sitzung.pdf#page=4"]
+    ],
+    checklist: [
+      { title: "Landtag hat die Kommission eingesetzt", detail: "Der Landtag beschloss am 20. Oktober die Einsetzung der Kommission.", source: 0 },
+      { title: "Krisenmanagement seit 2020 ausdrücklich in den Auftrag aufgenommen", detail: "Der Einsetzungsauftrag nennt als Fallbeispiel das Corona-Krisenmanagement und die daraus folgenden Vorsorgemaßnahmen.", source: 1 },
+      { title: "Arbeitsprogramm mit Fallauswahl, Versorgungsbereichen und Anhörungen beschlossen", detail: "Benötigt wird ein beschlossenes Arbeitsprogramm, das die Untersuchung konkretisiert." },
+      { title: "Untersuchung und Befunde zu inzwischen umgesetzten Vorsorgemaßnahmen veröffentlicht", detail: "Offen sind die veröffentlichten Befunde zu Krisenmanagement und Vorsorge." }
+    ]
+  }],
+  "MV26-05-115": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Beide Universitätsmedizinen dokumentieren spezialisierte Anlaufstellen. Rostock hat seine Sprechstunde schrittweise ausgebaut. Greifswald beschreibt im CLOCC fachübergreifende Versorgung. Diese Angebote und die Bundesförderung für COVICare bilden den bisherigen Stand.",
+    sourceTitle: "Rostock · Spezialsprechstunde",
+    url: "https://tropen.med.uni-rostock.de/patienten-besucher/sprechstunden/spezialsprechstunde-long-covid-fuer-erwachsene",
+    evidence: "Beide Universitätsmedizinen dokumentieren spezialisierte Anlaufstellen. Rostock hat seine Sprechstunde schrittweise ausgebaut. Greifswald beschreibt im CLOCC fachübergreifende Versorgung. Diese Angebote und die Bundesförderung für COVICare bilden den bisherigen Stand. Offen sind vergleichbare Kapazitäts-, Wartezeit- und Nutzungsdaten nach Region und Patientengruppe, insbesondere für schwer Erkrankte und Personen, die ihre Wohnung kaum oder gar nicht verlassen können.",
+    status: "partial",
+    reason: "Beide Universitätsmedizinen dokumentieren spezialisierte Anlaufstellen. Rostock hat seine Sprechstunde schrittweise ausgebaut. Greifswald beschreibt im CLOCC fachübergreifende Versorgung. Diese Angebote und die Bundesförderung für COVICare bilden den bisherigen Stand.",
+    open: "Vergleichbare Kapazitäts-, Wartezeit- und Nutzungsdaten nach Region und Patientengruppe, insbesondere für schwer Erkrankte und Personen, die ihre Wohnung kaum oder gar nicht verlassen können.",
+    relatedSources: [
+      ["Greifswald · CLOCC", "https://www2.unimedizin-greifswald.de/physmed/struktur/comprehensive-long-covid-center-clocc/"],
+      ["Bund · COVICare M-V", "https://www.bundesgesundheitsministerium.de/ministerium/ressortforschung/suche-projektsteckbriefe/handlungsfelder/forschungsschwerpunkte/strukturelle-staerkung-oegd/covicare-m-v"]
+    ]
+  }],
+  "MV26-05-117": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Greifswald nennt beide Universitätsmedizinen als Standorte der Long-COVID-Versorgung. COVICare beschreibt den strukturierten Austausch zwischen Rostock und Hausarztpraxen. Beim Fachtag im März wirkten Vertreterinnen und Vertreter der Versorgung und die Betroffeneninitiative NichtGenesen mit.",
+    sourceTitle: "Greifswald · Versorgungsstruktur",
+    url: "https://www2.unimedizin-greifswald.de/physmed/struktur/comprehensive-long-covid-center-clocc/",
+    evidence: "Greifswald nennt beide Universitätsmedizinen als Standorte der Long-COVID-Versorgung. COVICare beschreibt den strukturierten Austausch zwischen Rostock und Hausarztpraxen. Beim Fachtag im März wirkten Vertreterinnen und Vertreter der Versorgung und die Betroffeneninitiative NichtGenesen mit. Offen sind eine verbindliche standort- und sektorenübergreifende Vereinbarung mit geregelter Beteiligung der Betroffenen und Nachweise über regelmäßig genutzte gemeinsame Abläufe.",
+    status: "partial",
+    reason: "Greifswald nennt beide Universitätsmedizinen als Standorte der Long-COVID-Versorgung. COVICare beschreibt den strukturierten Austausch zwischen Rostock und Hausarztpraxen. Beim Fachtag im März wirkten Vertreterinnen und Vertreter der Versorgung und die Betroffeneninitiative NichtGenesen mit.",
+    open: "Eine verbindliche standort- und sektorenübergreifende Vereinbarung mit geregelter Beteiligung der Betroffenen und Nachweise über regelmäßig genutzte gemeinsame Abläufe.",
+    relatedSources: [
+      ["Rostock · Projekt COVICare", "https://allgemeinmedizin.med.uni-rostock.de/forschung/forschungsprojekte/aktuelle-projekte"],
+      ["KVMV · Fachtagsprogramm", "https://www.kvmv.de/export/sites/default/.galleries/downloadgalerie_kvmv/mitglieder/termine_pdfs/Fachtag_Long-Covid_25-03-2026_Einladung_06032026.pdf#page=2"]
+    ]
+  }],
+  "MV26-05-118-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Rostocker Patientenbeirat COVICare bringt seit 2025 die Perspektiven von Betroffenen in Forschung und Versorgung ein. Greifswald stellt Hinweise zu den beiden Standorten bereit. Der Gemeinsame Bundesausschuss beschreibt den bundesweiten Versorgungsweg.",
+    sourceTitle: "Rostock · Patientenbeirat",
+    url: "https://allgemeinmedizin.med.uni-rostock.de/forschung/part-beirat-covicare",
+    evidence: "Der Rostocker Patientenbeirat COVICare bringt seit 2025 die Perspektiven von Betroffenen in Forschung und Versorgung ein. Greifswald stellt Hinweise zu den beiden Standorten bereit. Der Gemeinsame Bundesausschuss beschreibt den bundesweiten Versorgungsweg. Offen sind in MV gemeinsam mit Patientenorganisationen abgestimmte regionale Informations- und Überweisungswege sowie Angaben dazu, wie viele Menschen sie nutzen.",
+    status: "partial",
+    reason: "Der Rostocker Patientenbeirat COVICare bringt seit 2025 die Perspektiven von Betroffenen in Forschung und Versorgung ein. Greifswald stellt Hinweise zu den beiden Standorten bereit. Der Gemeinsame Bundesausschuss beschreibt den bundesweiten Versorgungsweg.",
+    open: "In MV gemeinsam mit Patientenorganisationen abgestimmte regionale Informations- und Überweisungswege sowie Angaben dazu, wie viele Menschen sie nutzen.",
+    relatedSources: [
+      ["Greifswald · Versorgungsinformationen", "https://www2.unimedizin-greifswald.de/physmed/struktur/comprehensive-long-covid-center-clocc/"],
+      ["G-BA · Richtlinie und Versorgungsweg", "https://www.g-ba.de/themen/long-covid/"]
+    ]
+  }],
+  "MV26-05-118-B": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Rostocker Modellprojekt COVICare prüft fachübergreifende Betreuung und erprobt Telekonsultationen mit Beteiligung von Hausarztpraxen. Damit sind zwei Teile als laufendes Modell belegt.",
+    sourceTitle: "Bund · Projektauftrag COVICare",
+    url: "https://www.bundesgesundheitsministerium.de/ministerium/ressortforschung/suche-projektsteckbriefe/handlungsfelder/forschungsschwerpunkte/strukturelle-staerkung-oegd/covicare-m-v",
+    evidence: "Das Rostocker Modellprojekt COVICare prüft fachübergreifende Betreuung und erprobt Telekonsultationen mit Beteiligung von Hausarztpraxen. Damit sind zwei Teile als laufendes Modell belegt. Offen sind eine dokumentierte Prüfung aufsuchender Versorgung in MV für Menschen, die ihre Wohnung kaum oder gar nicht verlassen können, sowie Ergebnisse zu Zugang, Umsetzbarkeit und Finanzierung der verschiedenen Angebotsformen.",
+    status: "active",
+    reason: "Das Rostocker Modellprojekt COVICare prüft fachübergreifende Betreuung und erprobt Telekonsultationen mit Beteiligung von Hausarztpraxen. Damit sind zwei Teile als laufendes Modell belegt.",
+    open: "Eine dokumentierte Prüfung aufsuchender Versorgung in MV für Menschen, die ihre Wohnung kaum oder gar nicht verlassen können, sowie Ergebnisse zu Zugang, Umsetzbarkeit und Finanzierung der verschiedenen Angebotsformen.",
+    relatedSources: [
+      ["Rostock · Ablauf der Telekonsultation", "https://allgemeinmedizin.med.uni-rostock.de/forschung/forschungsprojekte/aktuelle-projekte"]
+    ],
+    checklist: [
+      { title: "Fachübergreifende Versorgung und Telekonsultation werden im Rostocker Modellprojekt untersucht", detail: "COVICare untersucht die Zusammenarbeit von Fachrichtungen und den Einsatz von Telekonsultationen mit Hausarztpraxen.", source: 1 },
+      { title: "Prüfung aufsuchender Angebote in MV für besonders schwer und zu Hause erkrankte Menschen dokumentiert", detail: "Benötigt wird eine dokumentierte Prüfung von Hilfen, die besonders schwer Erkrankte zu Hause erreichen." },
+      { title: "Ergebnisse zu Zugang, Finanzierung und gesundheitlicher Versorgung veröffentlicht", detail: "Offen ist die Auswertung der untersuchten Angebotsformen." }
+    ]
+  }],
+  "MV26-05-120": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Gesundheitsministerkonferenz forderte bereits 2023 einstimmig, den Aufbau eines bundesweiten Versorgungsnetzes voranzutreiben. 2026 bat eine Mehrheit der Länder den Bund um weitere Schritte für Schwersterkrankte. Wie MV 2026 einzeln votierte, geht aus diesem Beschluss nicht hervor. Die Bundesforschungsallianz und Förderprogramme sind dokumentiert.",
+    sourceTitle: "Gesundheitsministerkonferenz · Beschluss 2023, PDF-S. 26",
+    url: "https://www.gmkonline.de/documents/96-gmk_ergebnisprotokoll_oeffentlich.pdf#page=26",
+    evidence: "Die Gesundheitsministerkonferenz forderte bereits 2023 einstimmig, den Aufbau eines bundesweiten Versorgungsnetzes voranzutreiben. 2026 bat eine Mehrheit der Länder den Bund um weitere Schritte für Schwersterkrankte. Wie MV 2026 einzeln votierte, geht aus diesem Beschluss nicht hervor. Die Bundesforschungsallianz und Förderprogramme sind dokumentiert. Offen ist ein eigener, aktueller Landesbeitrag, der Forschung, Versorgung und sozialrechtliche Anerkennung gegenüber den zuständigen Bundesstellen abdeckt.",
+    status: "partial",
+    reason: "Die Gesundheitsministerkonferenz forderte bereits 2023 einstimmig, den Aufbau eines bundesweiten Versorgungsnetzes voranzutreiben. 2026 bat eine Mehrheit der Länder den Bund um weitere Schritte für Schwersterkrankte. Wie MV 2026 einzeln votierte, geht aus diesem Beschluss nicht hervor. Die Bundesforschungsallianz und Förderprogramme sind dokumentiert.",
+    open: "Ein eigener, aktueller Landesbeitrag, der Forschung, Versorgung und sozialrechtliche Anerkennung gegenüber den zuständigen Bundesstellen abdeckt.",
+    relatedSources: [
+      ["Gesundheitsministerkonferenz · TOP 16.2 im Juni 2026", "https://www.gmkonline.de/beschluesse.html?id=1892&jahr=2026"],
+      ["Bund · Forschungsallianz", "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/allianz-postinfektioese-erkrankungen-long-covid-und-mecfs"]
+    ]
+  }],
+  "MV26-05-121": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das geltende Bundesrecht nennt CFS in Teil B Nr. 18.4 und sieht eine Bewertung der funktionellen Auswirkungen im Einzelfall vor. In den geprüften Unterlagen war kein Auftrag des Landes zur zugesagten Prüfung einer eigenen Bundesratsinitiative auffindbar.",
+    sourceTitle: "Bund · Anlage zur Versorgungsmedizin-Verordnung, Nr. 18.4",
+    url: "https://www.gesetze-im-internet.de/versmedv/VersMedV.pdf#page=75",
+    evidence: "Das geltende Bundesrecht nennt CFS in Teil B Nr. 18.4 und sieht eine Bewertung der funktionellen Auswirkungen im Einzelfall vor. In den geprüften Unterlagen war kein Auftrag des Landes zur zugesagten Prüfung einer eigenen Bundesratsinitiative auffindbar. Offen sind der Prüfauftrag, die Beteiligung medizinischer Fachleute und Patientenorganisationen, Vorschläge zur Berücksichtigung von Belastungsverschlechterung und Schweregraden sowie das dokumentierte Ergebnis.",
+    status: "noEvidence",
+    reason: "Das geltende Bundesrecht nennt CFS in Teil B Nr. 18.4 und sieht eine Bewertung der funktionellen Auswirkungen im Einzelfall vor. In den geprüften Unterlagen war kein Auftrag des Landes zur zugesagten Prüfung einer eigenen Bundesratsinitiative auffindbar.",
+    open: "Der Prüfauftrag, die Beteiligung medizinischer Fachleute und Patientenorganisationen, Vorschläge zur Berücksichtigung von Belastungsverschlechterung und Schweregraden sowie das dokumentierte Ergebnis.",
+    relatedSources: [
+      ["Land · Verzeichnis der Bundesratsinitiativen", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
+    ]
   }]
 };
