@@ -7015,5 +7015,150 @@ const publishedReviews = {
       ["NDR · Ergebnis des Vorstoßes auf der Justizministerkonferenz 2025", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/justizministerin-bernhardt-mit-reform-vorschlag-zu-218-gescheitert%2Cparagraf218-104.html"],
       ["Land · Verzeichnis der Bundesratsanträge", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
     ]
+  }],
+  "MV26-08-012": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung berichtete im September 2025 dem Landtag, sie habe sich beim Bund wiederholt für eine Lösung eingesetzt. Eine Einigung sei ausgeblieben. Die Förderung aus dem kommunalen Entschuldungsfonds trägt Altschulden von Gemeinden und kommunalen Wohnungsunternehmen ab. Im Bundestag beantragte die Linksfraktion 2026 auch eine Entlastung der Genossenschaften.",
+    sourceTitle: "Landtag · Antwort der Landesregierung, PDF-S. 6",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/65481/8_5176_kosten_der_dekarbonisierung_des_wohnungsbestandes_in_mecklenburg_vorpommern#page=6",
+    evidence: "Die Landesregierung berichtete im September 2025 dem Landtag, sie habe sich beim Bund wiederholt für eine Lösung eingesetzt. Eine Einigung sei ausgeblieben. Die Förderung aus dem kommunalen Entschuldungsfonds trägt Altschulden von Gemeinden und kommunalen Wohnungsunternehmen ab. Im Bundestag beantragte die Linksfraktion 2026 auch eine Entlastung der Genossenschaften. Offen sind ein konkret dokumentierter neuer Vorstoß Mecklenburg-Vorpommerns beim Bund, die Ausgestaltung der Entlastung für Genossenschaften und die Entscheidung des Bundes.",
+    status: "partial",
+    reason: "Die Landesregierung berichtete im September 2025 dem Landtag, sie habe sich beim Bund wiederholt für eine Lösung eingesetzt. Eine Einigung sei ausgeblieben. Die Förderung aus dem kommunalen Entschuldungsfonds trägt Altschulden von Gemeinden und kommunalen Wohnungsunternehmen ab. Im Bundestag beantragte die Linksfraktion 2026 auch eine Entlastung der Genossenschaften.",
+    open: "Ein konkret dokumentierter neuer Vorstoß Mecklenburg-Vorpommerns beim Bund, die Ausgestaltung der Entlastung für Genossenschaften und die Entscheidung des Bundes.",
+    relatedSources: [
+      ["Land · Kommunaler Entschuldungsfonds", "https://www.regierung-mv.de/Landesregierung/im/Kommunales/Wohnungsbau-Altschulden/"],
+      ["Bundestag · Antrag der Linksfraktion", "https://www.bundestag.de/dokumente/textarchiv/2026/kw26-de-laender-kommunalentlastungsgesetz-1184350"]
+    ]
+  }],
+  "MV26-08-016": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV hat die Bundesratsdrucksache 606/24 mitbeantragt. Sie sollte die Mietpreisbremse verlängern und die Begründungen für die Ausweisung angespannter Wohnungsmärkte präzisieren. Die Bundesregierung brachte 2026 einen eigenen Entwurf unter anderem zur Kurzzeitvermietung und zu Möblierungszuschlägen ein.",
+    sourceTitle: "Bundesrat · Gemeinsamer Gesetzesantrag 606/24, PDF-S. 3",
+    url: "https://dserver.bundestag.de/brd/2024/0606-24.pdf#page=3",
+    evidence: "MV hat die Bundesratsdrucksache 606/24 mitbeantragt. Sie sollte die Mietpreisbremse verlängern und die Begründungen für die Ausweisung angespannter Wohnungsmärkte präzisieren. Die Bundesregierung brachte 2026 einen eigenen Entwurf unter anderem zur Kurzzeitvermietung und zu Möblierungszuschlägen ein. Offen ist die im Vertrag zugesagte weitergehende Initiative Mecklenburg-Vorpommerns zur Ausgestaltung, Durchsetzung und Rechtssicherheit der Mietpreisbremse.",
+    status: "partial",
+    reason: "MV hat die Bundesratsdrucksache 606/24 mitbeantragt. Sie sollte die Mietpreisbremse verlängern und die Begründungen für die Ausweisung angespannter Wohnungsmärkte präzisieren. Die Bundesregierung brachte 2026 einen eigenen Entwurf unter anderem zur Kurzzeitvermietung und zu Möblierungszuschlägen ein.",
+    open: "Die im Vertrag zugesagte weitergehende Initiative Mecklenburg-Vorpommerns zur Ausgestaltung, Durchsetzung und Rechtssicherheit der Mietpreisbremse.",
+    relatedSources: [
+      ["Bundestag · Verfahren zum Regierungsentwurf 21/6807", "https://dip.bundestag.de/vorgang/334559"]
+    ]
+  }],
+  "MV26-08-021": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die seit September 2026 geltende Richtlinie sieht Spielraum bei Grundrissen vor. Innerhalb der Flächengrenzen kann beispielsweise für Alleinerziehende ein zusätzlicher Schlafraum eingeplant werden. Mit Zustimmung der Bewilligungsbehörde kann eine Wohnung für eine Person bei geeignetem Grundriss auch kleiner als 35 Quadratmeter sein.",
+    sourceTitle: "Land · Neue Richtlinie und Inkrafttreten",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/wohnungsbau-sozial-neue-regelungen-fuer-mecklenburg-vorpommern",
+    evidence: "Die seit September 2026 geltende Richtlinie sieht Spielraum bei Grundrissen vor. Innerhalb der Flächengrenzen kann beispielsweise für Alleinerziehende ein zusätzlicher Schlafraum eingeplant werden. Mit Zustimmung der Bewilligungsbehörde kann eine Wohnung für eine Person bei geeignetem Grundriss auch kleiner als 35 Quadratmeter sein. Offen ist, wie häufig diese Regeln bei Förderbewilligungen genutzt werden und welche Wohnungstypen dadurch tatsächlich entstehen.",
+    status: "partial",
+    reason: "Die seit September 2026 geltende Richtlinie sieht Spielraum bei Grundrissen vor. Innerhalb der Flächengrenzen kann beispielsweise für Alleinerziehende ein zusätzlicher Schlafraum eingeplant werden. Mit Zustimmung der Bewilligungsbehörde kann eine Wohnung für eine Person bei geeignetem Grundriss auch kleiner als 35 Quadratmeter sein.",
+    open: "Wie häufig diese Regeln bei Förderbewilligungen genutzt werden und welche Wohnungstypen dadurch tatsächlich entstehen.",
+    relatedSources: [
+      ["Amtsblatt · Planungsempfehlungen, PDF-S. 7", "https://www.land-mv.de/sites/default/files/2026-12/Richtlinie_Wohnungsbau%20Sozial.pdf#page=7"],
+      ["Landesförderinstitut · Antragsbedingungen", "https://www.lfi-mv.de/foerderfinder/wohnungsbau-sozial/"]
+    ],
+    checklist: [
+      { title: "Die Förderrichtlinie erlaubt in geeigneten Fällen eine kleinere Einpersonenwohnung oder einen zusätzlichen Schlafraum innerhalb der Flächengrenzen", detail: "Die Planungsempfehlungen der Förderrichtlinie beschreiben beide Ausnahmen und ihre Voraussetzungen.", source: 1 },
+      { title: "Förderbewilligungen weisen aus, welche Vorhaben von den Spielräumen Gebrauch machen", detail: "Offen ist, bei welchen Förderentscheidungen die zusätzlichen Spielräume angewandt wurden." },
+      { title: "Fertigstellungen zeigen, welche bedarfsgerechten Wohnungstypen dadurch tatsächlich entstehen", detail: "Benötigt werden Angaben zu fertiggestellten Wohnungen, ihrer Größe und den tatsächlich umgesetzten Grundrissen." }
+    ]
+  }],
+  "MV26-08-023": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "In Schwerin dokumentiert der Träger im inklusiven Quartier Polentzstraße 40 barrierefreie Sozialwohnungen, betreute Wohnangebote und einen Begegnungsort. Die Landgesellschaft berichtet über die Zusammenarbeit mit Stadt und Land. Das LAGuS bietet zudem gemeinsam mit den Pflegekassen eine Modellförderung bis 2028 für Unterstützung vor Ort und im Quartier an.",
+    sourceTitle: "Vielfalter · Wohnquartier Polentzstraße",
+    url: "https://www.vielfalter-schwerin.de/leuchttuerme",
+    evidence: "In Schwerin dokumentiert der Träger im inklusiven Quartier Polentzstraße 40 barrierefreie Sozialwohnungen, betreute Wohnangebote und einen Begegnungsort. Die Landgesellschaft berichtet über die Zusammenarbeit mit Stadt und Land. Das LAGuS bietet zudem gemeinsam mit den Pflegekassen eine Modellförderung bis 2028 für Unterstützung vor Ort und im Quartier an. Offen sind weitere bewilligte Vorhaben, die regionale Abdeckung und Daten dazu, wie viele Menschen dank dieser Angebote selbstbestimmt im vertrauten Umfeld wohnen können.",
+    status: "partial",
+    reason: "In Schwerin dokumentiert der Träger im inklusiven Quartier Polentzstraße 40 barrierefreie Sozialwohnungen, betreute Wohnangebote und einen Begegnungsort. Die Landgesellschaft berichtet über die Zusammenarbeit mit Stadt und Land. Das LAGuS bietet zudem gemeinsam mit den Pflegekassen eine Modellförderung bis 2028 für Unterstützung vor Ort und im Quartier an.",
+    open: "Weitere bewilligte Vorhaben, die regionale Abdeckung und Daten dazu, wie viele Menschen dank dieser Angebote selbstbestimmt im vertrauten Umfeld wohnen können.",
+    relatedSources: [
+      ["Landgesellschaft · Beteiligung von Stadt und Land, PDF-S. 1", "https://www.lgmv.de/export/sites/lgmv/dokumente/newsletter/Kommunaler-Newsletter-Nr-2-2024.pdf#page=1"],
+      ["LAGuS · Modellförderung im Quartier", "https://www.lagus.mv-regierung.de/Foerderungen/MV/"]
+    ],
+    checklist: [
+      { title: "Ein inklusives Quartier mit barrierefreien Wohnungen und betreuten Wohnangeboten ist dokumentiert", detail: "Der Träger dokumentiert im Quartier Polentzstraße 40 barrierefreie Sozialwohnungen, betreute Angebote und einen Begegnungsort.", source: 0 },
+      { title: "Das Land bietet mit den Pflegekassen eine Modellförderung für Unterstützung vor Ort an", detail: "Das Landesamt beschreibt die gemeinsam mit den Pflegekassen angebotene Modellförderung bis 2028.", source: 2 },
+      { title: "Bewilligte weitere Projekte, regionale Reichweite und Ergebnisse für das selbstbestimmte Wohnen sind dokumentiert", detail: "Offen sind weitere bewilligte Vorhaben und ihre Wirkung für Menschen, die im vertrauten Umfeld wohnen möchten." }
+    ]
+  }],
+  "MV26-08-024": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "In Rostock setzt das städtische Projekt MOINS auf eine eigene Wohnung mit begleitender Hilfe. Seine Förderung durch Bund und EU läuft bis Ende 2028. Das Sozialministerium begrüßte den Ansatz beim Projektstart. Greifswald dokumentiert Wohnungsvermittlungen über „Zuhause in Greifswald“, und der NDR berichtete 2026 aus dem fortgeführten Angebot.",
+    sourceTitle: "MOINS · Ansatz und Fördergeber",
+    url: "https://moins-rostock.de/",
+    evidence: "In Rostock setzt das städtische Projekt MOINS auf eine eigene Wohnung mit begleitender Hilfe. Seine Förderung durch Bund und EU läuft bis Ende 2028. Das Sozialministerium begrüßte den Ansatz beim Projektstart. Greifswald dokumentiert Wohnungsvermittlungen über „Zuhause in Greifswald“, und der NDR berichtete 2026 aus dem fortgeführten Angebot. Offen sind ein konkreter Beitrag des Landes zur Verstetigung oder Übertragung der Ansätze und vergleichbare Ergebnisse zu Vermittlungen und dauerhaft gesicherten Mietverhältnissen.",
+    status: "partial",
+    reason: "In Rostock setzt das städtische Projekt MOINS auf eine eigene Wohnung mit begleitender Hilfe. Seine Förderung durch Bund und EU läuft bis Ende 2028. Das Sozialministerium begrüßte den Ansatz beim Projektstart. Greifswald dokumentiert Wohnungsvermittlungen über „Zuhause in Greifswald“, und der NDR berichtete 2026 aus dem fortgeführten Angebot.",
+    open: "Ein konkreter Beitrag des Landes zur Verstetigung oder Übertragung der Ansätze und vergleichbare Ergebnisse zu Vermittlungen und dauerhaft gesicherten Mietverhältnissen.",
+    relatedSources: [
+      ["ESF Plus · Förderzeitraum, PDF-S. 5", "https://www.esfplus.de/portal/SharedDocs/PDFs/DE/Programme-2021-2027/BMAS/ehap_projektliste.pdf?__blob=publicationFile&v=2#page=5"],
+      ["Land · Begleitung des Rostocker Projektstarts", "https://www.regierung-mv.de/Aktuell/?id=206980&processor=processor.sa.pressemitteilung"],
+      ["Greifswald · Wohnungsvermittlung", "https://www.greifswald.de/de/verwaltung-politik/rathaus/pressemitteilungen/Hilfsangebote-fuer-wohnungs-und-obdachlose-Menschen-in-Greifswald-68-Wohnungen-ueber-ZiG-Zuhause-in-Greifswald-vermittelt/"],
+      ["NDR · Greifswalder Praxis 2026", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/waerme-fuer-alle-das-obdachlosenhaus-in-greifswald%2Cobdachlosenhilfegreifswald-100.html"]
+    ],
+    checklist: [
+      { title: "Ein laufendes Rostocker Projekt bietet zuerst eine Wohnung und begleitende Hilfe", detail: "MOINS beschreibt Housing First als eine Säule des Rostocker Modellprojekts.", source: 0 },
+      { title: "Greifswald dokumentiert Vermittlungen in eigene Wohnungen über ein vergleichbares Angebot", detail: "Die Stadt Greifswald weist über das Projekt ZiG vermittelte Wohnungen aus.", source: 3 },
+      { title: "Der Beitrag des Landes zur Fortführung oder Ausweitung und die dauerhafte Sicherung der Mietverhältnisse sind belegt", detail: "Offen bleiben ein konkreter Beitrag des Landes zur Verstetigung oder Übertragung und Daten zur Dauer der Mietverhältnisse." }
+    ]
+  }],
+  "MV26-08-025": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land hat 2023 Empfehlungen für das Obdach- und Wohnungslosenwesen veröffentlicht. Vorpommern-Greifswald dokumentiert regionale Zuständigkeiten und Hilfewege. Der Bundesbericht beschreibt Unterschiede zwischen Stadt und Land. In den geprüften Unterlagen ist kein neuer gemeinsamer Prüfauftrag des Landes und ländlicher Kommunen belegt.",
+    sourceTitle: "Land · Empfehlungen zum Wohnungslosenwesen",
+    url: "https://recht.nulegal.eu/verwaltungsvorschriften/empfehlungen-fuer-das-obdach-und-wohnungslosenwesen-2023",
+    evidence: "Das Land hat 2023 Empfehlungen für das Obdach- und Wohnungslosenwesen veröffentlicht. Vorpommern-Greifswald dokumentiert regionale Zuständigkeiten und Hilfewege. Der Bundesbericht beschreibt Unterschiede zwischen Stadt und Land. In den geprüften Unterlagen ist kein neuer gemeinsamer Prüfauftrag des Landes und ländlicher Kommunen belegt. Offen sind die beteiligten Kommunen, eine Bestandsaufnahme zu Bedarf und Erreichbarkeit sowie das Ergebnis zu geeigneten Verbesserungen.",
+    status: "noEvidence",
+    reason: "Das Land hat 2023 Empfehlungen für das Obdach- und Wohnungslosenwesen veröffentlicht. Vorpommern-Greifswald dokumentiert regionale Zuständigkeiten und Hilfewege. Der Bundesbericht beschreibt Unterschiede zwischen Stadt und Land. In den geprüften Unterlagen ist kein neuer gemeinsamer Prüfauftrag des Landes und ländlicher Kommunen belegt.",
+    open: "Die beteiligten Kommunen, eine Bestandsaufnahme zu Bedarf und Erreichbarkeit sowie das Ergebnis zu geeigneten Verbesserungen.",
+    relatedSources: [
+      ["Landkreis · Bestehende Hilfewege", "https://www.kreis-vg.de/B%C3%BCrgerservice/Dienstleistungen/Hilfsangebote-f%C3%BCr-wohnungslose-Personen-finden.php?FID=3079.1498.1&ModID=10"],
+      ["Bund · Wohnungslosenbericht, PDF-S. 90", "https://www.bmwsb.bund.de/SharedDocs/downloads/DE/veroeffentlichungen/wohnen/wohnungslosenbericht-2024.pdf?__blob=publicationFile&v=7#page=90"]
+    ]
+  }],
+  "MV26-08-027": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Beratungshilfe und Prozesskostenhilfe sind nach den geltenden Bundesregeln grundsätzlich an die wirtschaftlichen Verhältnisse geknüpft. Der aktuelle Bundesentwurf zum Mietrecht behandelt unter anderem Schonfristzahlungen bei Kündigungen wegen Mietschulden. In den geprüften Bundesratsunterlagen ist kein Vorstoß aus MV zur Hilfe auf einfachen Antrag ohne Bedürftigkeitsprüfung belegt.",
+    sourceTitle: "Bundesrecht · § 1 Beratungshilfegesetz",
+    url: "https://www.gesetze-im-internet.de/berathig/BerHG.pdf#page=1",
+    evidence: "Beratungshilfe und Prozesskostenhilfe sind nach den geltenden Bundesregeln grundsätzlich an die wirtschaftlichen Verhältnisse geknüpft. Der aktuelle Bundesentwurf zum Mietrecht behandelt unter anderem Schonfristzahlungen bei Kündigungen wegen Mietschulden. In den geprüften Bundesratsunterlagen ist kein Vorstoß aus MV zur Hilfe auf einfachen Antrag ohne Bedürftigkeitsprüfung belegt. Offen ist eine dokumentierte Forderung des Landes an den Bund, die sowohl die außergerichtliche Beratung als auch die Prozesskosten im Räumungsverfahren abdeckt.",
+    status: "noEvidence",
+    reason: "Beratungshilfe und Prozesskostenhilfe sind nach den geltenden Bundesregeln grundsätzlich an die wirtschaftlichen Verhältnisse geknüpft. Der aktuelle Bundesentwurf zum Mietrecht behandelt unter anderem Schonfristzahlungen bei Kündigungen wegen Mietschulden. In den geprüften Bundesratsunterlagen ist kein Vorstoß aus MV zur Hilfe auf einfachen Antrag ohne Bedürftigkeitsprüfung belegt.",
+    open: "Eine dokumentierte Forderung des Landes an den Bund, die sowohl die außergerichtliche Beratung als auch die Prozesskosten im Räumungsverfahren abdeckt.",
+    relatedSources: [
+      ["Bundesrecht · § 114 ZPO", "https://www.gesetze-im-internet.de/zpo/__114.html"],
+      ["Bundestag · Aktuelle Mietrechtsnovelle", "https://dip.bundestag.de/vorgang/334559"],
+      ["Land · Verzeichnis der Bundesratsanträge", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
+    ]
+  }],
+  "MV26-08-028": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "§ 121 ZPO regelt bereits, wann das Gericht bei bewilligter Prozesskostenhilfe eine anwaltliche Vertretung beiordnet. Im Verfahren zur aktuellen Mietrechtsnovelle und im Landesverzeichnis ist kein eigener Beitrag von MV zur besonderen Beiordnung bei drohender Räumung in Härtefällen belegt.",
+    sourceTitle: "Bundesrecht · § 121 ZPO",
+    url: "https://www.gesetze-im-internet.de/zpo/__121.html",
+    evidence: "§ 121 ZPO regelt bereits, wann das Gericht bei bewilligter Prozesskostenhilfe eine anwaltliche Vertretung beiordnet. Im Verfahren zur aktuellen Mietrechtsnovelle und im Landesverzeichnis ist kein eigener Beitrag von MV zur besonderen Beiordnung bei drohender Räumung in Härtefällen belegt. Offen bleibt eine dokumentierte Initiative oder Bitte des Landes an die zuständige Bundesstelle, diese Fälle gesondert zu prüfen.",
+    status: "noEvidence",
+    reason: "§ 121 ZPO regelt bereits, wann das Gericht bei bewilligter Prozesskostenhilfe eine anwaltliche Vertretung beiordnet. Im Verfahren zur aktuellen Mietrechtsnovelle und im Landesverzeichnis ist kein eigener Beitrag von MV zur besonderen Beiordnung bei drohender Räumung in Härtefällen belegt.",
+    open: "Eine dokumentierte Initiative oder Bitte des Landes an die zuständige Bundesstelle, diese Fälle gesondert zu prüfen.",
+    relatedSources: [
+      ["Bundestag · Aktuelle Mietrechtsnovelle", "https://dip.bundestag.de/vorgang/334559"],
+      ["Land · Verzeichnis der Bundesratsanträge", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
+    ]
   }]
 };
