@@ -5656,5 +5656,263 @@ const publishedReviews = {
       ["Land · Stellungnahme vom 10. Juli", "https://www.regierung-mv.de/Landesregierung/sm/Service/Presse/?id=221781&processor=processor.sa.pressemitteilung"],
       ["BMG · Bundesentscheidung", "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-gkv-beitragssatzstabilisierunggesetz-pm-10-07-2026"]
     ]
+  }],
+  "MV26-05-039": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV hat 2024 eine Bundesratsinitiative für eine tragfähige Pflegereform eingebracht. Im September 2026 verlangte die Landesministerin die Begrenzung der Eigenanteile, Unterstützung für Angehörige und eine faire Finanzierung. Der Bundesrat hat am 20. November eine begrenzte Eigenbeteiligung mit Schutz in allen Pflegeformen gefordert.",
+    sourceTitle: "Bundesrat · Antrag des Landes 446/24",
+    url: "https://dserver.bundestag.de/brd/2024/0446-24.pdf#page=1",
+    evidence: "MV hat 2024 eine Bundesratsinitiative für eine tragfähige Pflegereform eingebracht. Im September 2026 verlangte die Landesministerin die Begrenzung der Eigenanteile, Unterstützung für Angehörige und eine faire Finanzierung. Der Bundesrat hat am 20. November eine begrenzte Eigenbeteiligung mit Schutz in allen Pflegeformen gefordert. Offen ist, welche konkreten Vorschläge die jetzige Landesregierung im weiteren Bundesverfahren selbst einbringt. Der Bundestagsbeschluss vom 11. Dezember ist ein eigener Verfahrensschritt.",
+    status: "partial",
+    reason: "MV hat 2024 eine Bundesratsinitiative für eine tragfähige Pflegereform eingebracht. Im September 2026 verlangte die Landesministerin die Begrenzung der Eigenanteile, Unterstützung für Angehörige und eine faire Finanzierung. Der Bundesrat hat am 20. November eine begrenzte Eigenbeteiligung mit Schutz in allen Pflegeformen gefordert.",
+    open: "Offen ist, welche konkreten Vorschläge die jetzige Landesregierung im weiteren Bundesverfahren selbst einbringt. Der Bundestagsbeschluss vom 11. Dezember ist ein eigener Verfahrensschritt.",
+    relatedSources: [
+      ["Land · Forderungen vom 9. September", "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=223320&processor=processor.sa.pressemitteilung"],
+      ["Bundesrat · Stellungnahme, PDF-S. 47", "https://dserver.bundestag.de/brd/2026/0587-26B.pdf#page=47"],
+      ["Bundestag · Beschluss vom 11. Dezember", "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-pflegeneuordnung-1243524"]
+    ],
+    checklist: [
+      { title: "Eigener Bundesratsvorstoß für eine strukturelle Reform dokumentiert", detail: "Mecklenburg-Vorpommern brachte die Entschließung im September 2024 ein.", source: 0 },
+      { title: "Forderungen zu Eigenanteilen, Unterstützung der Angehörigen und Finanzierung öffentlich vertreten", detail: "Die Ministerin nannte im September 2026 die drei Anliegen aus Sicht des Landes.", source: 1 },
+      { title: "Konkreter Verhandlungsbeitrag der jetzigen Landesregierung für alle Pflegeformen dokumentiert", detail: "Benötigt wird ein eigener dokumentierter Beitrag des Landes im laufenden Bundesverfahren." }
+    ]
+  }],
+  "MV26-05-046": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land bewilligte im Mai Mittel für eine digitale Plattform zur Pflegekoordination. Die Diakonie erprobt in einem anderen Projekt KI-Unterstützung für Pflegepersonal.",
+    sourceTitle: "Land · Förderbescheid für eine Pflegeplattform",
+    url: "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1689181#page=1",
+    evidence: "Das Land bewilligte im Mai Mittel für eine digitale Plattform zur Pflegekoordination. Die Diakonie erprobt in einem anderen Projekt KI-Unterstützung für Pflegepersonal. Für eine KI-Erstberatung, die sich direkt an Pflegebedürftige und Angehörige richtet, wurde kein Projektauftrag und kein Angebot gefunden. Offen sind ein entsprechender Pilot, Zugang für die Zielgruppe und dokumentierte Nutzung.",
+    status: "noEvidence",
+    reason: "Das Land bewilligte im Mai Mittel für eine digitale Plattform zur Pflegekoordination. Die Diakonie erprobt in einem anderen Projekt KI-Unterstützung für Pflegepersonal.",
+    open: "Für eine KI-Erstberatung, die sich direkt an Pflegebedürftige und Angehörige richtet, wurde kein Projektauftrag und kein Angebot gefunden. Offen sind ein entsprechender Pilot, Zugang für die Zielgruppe und dokumentierte Nutzung.",
+    relatedSources: [
+      ["Diakonie · KI für die Qualitätssicherung in der Pflege", "https://www.diakonie-mse.de/qm-on-tour-ki-basierte-unterstuetzung-zur-qualitaetssicherung-in-der-pflege-in-arbeit/"],
+      ["Pflegestützpunkte · Aktuelle Beratung", "https://www.pflegestuetzpunktemv.de/"]
+    ]
+  }],
+  "MV26-05-049-A": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Nachbarschaftshilfe wird über Pflegestützpunkte vermittelt und geschult. Für November ist ein konkreter Grundkurstermin dokumentiert. Das Land nennt lokale Netzwerke unter anderem im erstmals im August aufgelegten Demenzplan.",
+    sourceTitle: "Land · Nachbarschaftshilfe",
+    url: "https://www.land-mv.de/seite/nachbarschaftshilfe",
+    evidence: "Nachbarschaftshilfe wird über Pflegestützpunkte vermittelt und geschult. Für November ist ein konkreter Grundkurstermin dokumentiert. Das Land nennt lokale Netzwerke unter anderem im erstmals im August aufgelegten Demenzplan. Offen sind belegte Zuwächse bei Tagespflegeplätzen, registrierten Helfenden und tatsächlich erreichten Haushalten nach Region.",
+    status: "partial",
+    reason: "Nachbarschaftshilfe wird über Pflegestützpunkte vermittelt und geschult. Für November ist ein konkreter Grundkurstermin dokumentiert. Das Land nennt lokale Netzwerke unter anderem im erstmals im August aufgelegten Demenzplan.",
+    open: "Belegte Zuwächse bei Tagespflegeplätzen, registrierten Helfenden und tatsächlich erreichten Haushalten nach Region.",
+    relatedSources: [
+      ["VHS-Verband · Kurs im November", "https://www.vhs-verband-mv.de/kurssuche/kurs/Ausbildung_ehrenamtlicher_Nachbarschaftshelfer_-_Grundkurs/26-2-909"],
+      ["Land · Pflege und Demenzplan", "https://www.land-mv.de/thema/pflege-und-unterstuetzung"]
+    ]
+  }],
+  "MV26-05-059": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land betreibt eine Koordinierungsstelle für die Zusammenarbeit in der Pflegeausbildung. Das LAGuS nimmt Meldungen zum Ausbildungsfonds über das Pflegeportal entgegen und hat Pauschalen für 2026 und 2027 veröffentlicht.",
+    sourceTitle: "Land · Koordinierungsstelle",
+    url: "https://land-mv.de/seite/generalistische-pflegeausbildung",
+    evidence: "Das Land betreibt eine Koordinierungsstelle für die Zusammenarbeit in der Pflegeausbildung. Das LAGuS nimmt Meldungen zum Ausbildungsfonds über das Pflegeportal entgegen und hat Pauschalen für 2026 und 2027 veröffentlicht. Offen sind neue Vereinfachungen der Umlage, etwa entfallene Doppelmeldungen, sowie Vergleichsdaten zu Bearbeitungsaufwand und Reichweite der Ausbildungsverbünde.",
+    status: "partial",
+    reason: "Das Land betreibt eine Koordinierungsstelle für die Zusammenarbeit in der Pflegeausbildung. Das LAGuS nimmt Meldungen zum Ausbildungsfonds über das Pflegeportal entgegen und hat Pauschalen für 2026 und 2027 veröffentlicht.",
+    open: "Neue Vereinfachungen der Umlage, etwa entfallene Doppelmeldungen, sowie Vergleichsdaten zu Bearbeitungsaufwand und Reichweite der Ausbildungsverbünde.",
+    relatedSources: [
+      ["LAGuS · Pflegeausbildungsfonds und Meldungen", "https://www.lagus.mv-regierung.de/Foerderungen/Pflegeausbildungsfonds-M%E2%80%93V/"]
+    ],
+    checklist: [
+      { title: "Koordinierungsstelle für die Zusammenarbeit in der Pflegeausbildung eingerichtet", detail: "Die Koordinierungsstelle unterstützt die Zusammenarbeit von Pflegeschulen und Praxiseinrichtungen.", source: 0 },
+      { title: "Meldungen an den Pflegeausbildungsfonds laufen über das Pflegeportal", detail: "Das Landesamt nimmt die Datenmeldungen über das Pflegeportal entgegen.", source: 1 },
+      { title: "Entfallene oder vereinfachte Melde- und Abrechnungsschritte mit ihrem Zeitaufwand im Vergleich dokumentiert", detail: "Benötigt werden Angaben, welche Schritte vereinfacht wurden und wie sich der Aufwand verändert hat." }
+    ]
+  }],
+  "MV26-05-061": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Landesrecht sieht Gewaltschutzkonzepte für betroffene Wohnformen vor. Der Landespräventionstag 2025 brachte Pflege, Selbsthilfe, Wissenschaft und staatliche Stellen zusammen.",
+    sourceTitle: "Land · Landesstrategie zur Istanbul-Konvention, Maßnahme 88",
+    url: "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=36",
+    evidence: "Das Landesrecht sieht Gewaltschutzkonzepte für betroffene Wohnformen vor. Der Landespräventionstag 2025 brachte Pflege, Selbsthilfe, Wissenschaft und staatliche Stellen zusammen. Offen sind Auftrag, Trägerkreis und regelmäßige Aktivitäten eines eigenen unterstützten Netzwerks sowie Nachweise zur Teilnahme von Einrichtungen und zur Anwendung der Schutzkonzepte.",
+    status: "partial",
+    reason: "Das Landesrecht sieht Gewaltschutzkonzepte für betroffene Wohnformen vor. Der Landespräventionstag 2025 brachte Pflege, Selbsthilfe, Wissenschaft und staatliche Stellen zusammen.",
+    open: "Auftrag, Trägerkreis und regelmäßige Aktivitäten eines eigenen unterstützten Netzwerks sowie Nachweise zur Teilnahme von Einrichtungen und zur Anwendung der Schutzkonzepte.",
+    relatedSources: [
+      ["Landesrat für Kriminalitätsvorbeugung · Landespräventionstag", "https://www.kriminalpraevention-mv.de/Veranstaltungen/"]
+    ]
+  }],
+  "MV26-05-066": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die bestehenden integrierten Leitstellen und die zentrale Koordination für Intensivverlegungen sind dokumentiert.",
+    sourceTitle: "Rettungsdienstgesetz MV · §§ 8 und 9",
+    url: "https://www.umwelt-online.de/regelwerk/anlasi/sicher/mv/rettg.htm",
+    evidence: "Die bestehenden integrierten Leitstellen und die zentrale Koordination für Intensivverlegungen sind dokumentiert. In den geprüften Unterlagen fehlt ein Auftrag zur zugesagten Prüfung für außergewöhnliche Gefahrenlagen. Offen sind ein Vergleich geeigneter bestehender Leitstellen, Zuständigkeiten und ein dokumentiertes Ergebnis.",
+    status: "noEvidence",
+    reason: "Die bestehenden integrierten Leitstellen und die zentrale Koordination für Intensivverlegungen sind dokumentiert.",
+    open: "In den geprüften Unterlagen fehlt ein Auftrag zur zugesagten Prüfung für außergewöhnliche Gefahrenlagen. Offen sind ein Vergleich geeigneter bestehender Leitstellen, Zuständigkeiten und ein dokumentiertes Ergebnis.",
+    relatedSources: [
+      ["vdek · Öffentlicher Rettungsdienst in MV", "https://www.vdek.com/LVen/MVP/Vertragspartner/Rettungsdienst_und_Krankentransport_in_Mecklenburg-Vorpommern/Oeffentlicher_Rettungsdienst_Mecklenburg-Vorpommern.html"]
+    ]
+  }],
+  "MV26-05-067-B": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land finanziert Schulgeldfreiheit für Gesundheitsfachberufe und hat das Angebot 2026 auf die PTA-Ausbildung ausgedehnt.",
+    sourceTitle: "Land · Schulgeldfreiheit",
+    url: "https://land-mv.de/thema/gesundheitsversorgung-2030",
+    evidence: "Das Land finanziert Schulgeldfreiheit für Gesundheitsfachberufe und hat das Angebot 2026 auf die PTA-Ausbildung ausgedehnt. Im veröffentlichten Verzeichnis der Länderinitiativen wurde keine entsprechende Initiative von MV für eine dauerhafte Bundesfinanzierung gefunden. Offen ist eine offiziell eingebrachte Bundesratsdrucksache oder ein gleichwertiger Beleg zur Einbringung.",
+    status: "noEvidence",
+    reason: "Das Land finanziert Schulgeldfreiheit für Gesundheitsfachberufe und hat das Angebot 2026 auf die PTA-Ausbildung ausgedehnt.",
+    open: "Im veröffentlichten Verzeichnis der Länderinitiativen wurde keine entsprechende Initiative von MV für eine dauerhafte Bundesfinanzierung gefunden. Offen ist eine offiziell eingebrachte Bundesratsdrucksache oder ein gleichwertiger Beleg zur Einbringung.",
+    relatedSources: [
+      ["Land · Bundesratsinitiativen", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
+    ]
+  }],
+  "MV26-05-068": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Weiterbildungsverbünde bestehen, und das Land dokumentiert Zuständigkeiten und Abläufe für die Anerkennung ausländischer Berufsabschlüsse. Das Landesprüfungsamt bietet eine Online-Terminbuchung.",
+    sourceTitle: "vdek · Bestehende Weiterbildungsverbünde in MV",
+    url: "https://www.vdek.com/LVen/MVP/fokus/vdek-Positionen_zur_Landtagswahl_MV_2026.html",
+    evidence: "Weiterbildungsverbünde bestehen, und das Land dokumentiert Zuständigkeiten und Abläufe für die Anerkennung ausländischer Berufsabschlüsse. Das Landesprüfungsamt bietet eine Online-Terminbuchung. Offen sind vollständig digitale Anerkennungsverfahren, kürzere Bearbeitungszeiten im Vergleich, die Reichweite der Weiterbildungsverbünde und dokumentierte Maßnahmen zur qualifikationsgerechten Aufgabenübertragung.",
+    status: "partial",
+    reason: "Weiterbildungsverbünde bestehen, und das Land dokumentiert Zuständigkeiten und Abläufe für die Anerkennung ausländischer Berufsabschlüsse. Das Landesprüfungsamt bietet eine Online-Terminbuchung.",
+    open: "Vollständig digitale Anerkennungsverfahren, kürzere Bearbeitungszeiten im Vergleich, die Reichweite der Weiterbildungsverbünde und dokumentierte Maßnahmen zur qualifikationsgerechten Aufgabenübertragung.",
+    relatedSources: [
+      ["Land · Fachkräftezuwanderungsstrategie, PDF-S. 35", "https://land-mv.de/sites/default/files/2026-10/FKZS_Endversion.pdf#page=35"],
+      ["LAGuS · Anerkennung und Terminbuchung", "https://www.lagus.mv-regierung.de/LPH"]
+    ]
+  }],
+  "MV26-05-069": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie dokumentiert eine 2025 unterzeichnete Vereinbarung mit Kirgisistan zur Gewinnung von Auszubildenden. Dazu kommt eine 2026 eingeführte Anwerbeförderung, die qualifizierte Ausbildung einschließt.",
+    sourceTitle: "Land · Zusammenarbeit mit Drittstaaten, PDF-S. 24",
+    url: "https://land-mv.de/sites/default/files/2026-10/FKZS_Endversion.pdf#page=24",
+    evidence: "Die Landesstrategie dokumentiert eine 2025 unterzeichnete Vereinbarung mit Kirgisistan zur Gewinnung von Auszubildenden. Dazu kommt eine 2026 eingeführte Anwerbeförderung, die qualifizierte Ausbildung einschließt. Offen ist, welchen konkreten Vorschlag das Land gegenüber den zuständigen externen Stellen für einfachere Zugangsregeln oder Verfahren vertreten hat.",
+    status: "partial",
+    reason: "Die Landesstrategie dokumentiert eine 2025 unterzeichnete Vereinbarung mit Kirgisistan zur Gewinnung von Auszubildenden. Dazu kommt eine 2026 eingeführte Anwerbeförderung, die qualifizierte Ausbildung einschließt.",
+    open: "Offen ist, welchen konkreten Vorschlag das Land gegenüber den zuständigen externen Stellen für einfachere Zugangsregeln oder Verfahren vertreten hat.",
+    relatedSources: [
+      ["LAGuS · Richtlinie zur Anwerbeförderung", "https://www.lagus.mv-regierung.de/Foerderungen/MV"],
+      ["IHK Rostock · Anwendung der Richtlinie im Dezember", "https://www.ihk.de/rostock/servicemarken/ihk-zeitschrift-wir/fachkraeftesicherung-mit-ofim-7252180"]
+    ]
+  }],
+  "MV26-05-073": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land hat mit dem Zielbild Geburtshilfe und Pädiatrie einen Planungsrahmen. Anklam weist ein konkretes geburtshilfliches Angebot mit Hebammen aus. Die neuen Krankenhausbescheide wurden am 15. Dezember versandt.",
+    sourceTitle: "Land · Zielbild und Maßnahmen",
+    url: "https://land-mv.de/sites/default/files/2026-10/Zielbild%20Geburtshilfe%20und%20P%C3%A4diatrie%202030.pdf#page=15",
+    evidence: "Das Land hat mit dem Zielbild Geburtshilfe und Pädiatrie einen Planungsrahmen. Anklam weist ein konkretes geburtshilfliches Angebot mit Hebammen aus. Die neuen Krankenhausbescheide wurden am 15. Dezember versandt. Offen sind die dauerhaft gesicherten Geburtsstandorte nach der Neuplanung, regionale Fahrzeiten sowie verfügbare Hebammenkapazitäten vor und nach der Geburt.",
+    status: "partial",
+    reason: "Das Land hat mit dem Zielbild Geburtshilfe und Pädiatrie einen Planungsrahmen. Anklam weist ein konkretes geburtshilfliches Angebot mit Hebammen aus. Die neuen Krankenhausbescheide wurden am 15. Dezember versandt.",
+    open: "Die dauerhaft gesicherten Geburtsstandorte nach der Neuplanung, regionale Fahrzeiten sowie verfügbare Hebammenkapazitäten vor und nach der Geburt.",
+    relatedSources: [
+      ["Klinikum Anklam · Geburtshilfe", "https://www.ameos.de/ameos-hanse-klinikum-anklam/leistungen/medizinische-fachbereiche/geburtshilfe/"],
+      ["NDR · Krankenhausbescheide vom Dezember", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/krankenhausreform-kliniken-in-mv-bekommen-post%2Ckrankenhausreform-170.html"]
+    ]
+  }],
+  "MV26-05-074": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land führt die Familienhebammen als Kernangebot der Frühen Hilfen. Das LAGuS berichtet für 2025 über 30 eingesetzte Familienhebammen und zwölf Familien-Gesundheits- und Kinderkrankenpflegerinnen. Die Fachstelle kündigt eine neue Qualifizierungsrunde ab Oktober 2027 an.",
+    sourceTitle: "Land · Frühe Hilfen",
+    url: "https://www.land-mv.de/seite/fruehe-hilfen",
+    evidence: "Das Land führt die Familienhebammen als Kernangebot der Frühen Hilfen. Das LAGuS berichtet für 2025 über 30 eingesetzte Familienhebammen und zwölf Familien-Gesundheits- und Kinderkrankenpflegerinnen. Die Fachstelle kündigt eine neue Qualifizierungsrunde ab Oktober 2027 an. Offen ist, welche Arbeits-, Vergütungs- oder Qualifizierungsbedingungen verbessert werden und wie sich Einsatz und Reichweite regional verändern.",
+    status: "partial",
+    reason: "Das Land führt die Familienhebammen als Kernangebot der Frühen Hilfen. Das LAGuS berichtet für 2025 über 30 eingesetzte Familienhebammen und zwölf Familien-Gesundheits- und Kinderkrankenpflegerinnen. Die Fachstelle kündigt eine neue Qualifizierungsrunde ab Oktober 2027 an.",
+    open: "Offen ist, welche Arbeits-, Vergütungs- oder Qualifizierungsbedingungen verbessert werden und wie sich Einsatz und Reichweite regional verändern.",
+    relatedSources: [
+      ["LAGuS · Jahresbericht 2025, PDF-S. 9", "https://karriere-in-mv.de/files/stelle/17641/lagus-jahresbericht-2025.pdf#page=9"],
+      ["Landesfachstelle · Neue Qualifizierungsrunde", "https://www.familienhebammen-in-mv.de/"]
+    ],
+    checklist: [
+      { title: "Einsatz von Familienhebammen als Teil der Frühen Hilfen und Zahlen für 2025 belegt", detail: "Das LAGuS weist für 2025 die Zahl der eingesetzten Fachkräfte aus.", source: 1 },
+      { title: "Neuer Qualifizierungsdurchgang öffentlich angekündigt", detail: "Die Landesfachstelle kündigt den nächsten Durchgang ab Oktober 2027 an.", source: 2 },
+      { title: "Verbesserte Bedingungen, absolvierte Qualifizierungen und Veränderungen der regionalen Versorgung dokumentiert", detail: "Benötigt werden Nachweise zu den Bedingungen, zur tatsächlichen Teilnahme und zur regionalen Reichweite." }
+    ]
+  }],
+  "MV26-05-079": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land übergab im Januar einen ersten Förderbescheid über 30 Millionen Euro. Beide Kliniken planen gemeinsam, und die Ostsee-Zeitung berichtete im Dezember über die laufende Prüfung der Baupläne durch das Land und den auf 2028 verschobenen Baubeginn.",
+    sourceTitle: "Universitätsmedizin Rostock · Förderbescheid",
+    url: "https://www.med.uni-rostock.de/medien/pressemitteilungen/aktuelles/news/30-millionen-euro-als-startschuss-fuer-das-gemeinsame-eltern-kind-zentrum-rostock",
+    evidence: "Das Land übergab im Januar einen ersten Förderbescheid über 30 Millionen Euro. Beide Kliniken planen gemeinsam, und die Ostsee-Zeitung berichtete im Dezember über die laufende Prüfung der Baupläne durch das Land und den auf 2028 verschobenen Baubeginn. Offen sind die Entscheidungen zu beiden Bauplänen, die weitere Finanzierung und nachweisbar gemeinsam betriebene Angebote.",
+    status: "partial",
+    reason: "Das Land übergab im Januar einen ersten Förderbescheid über 30 Millionen Euro. Beide Kliniken planen gemeinsam, und die Ostsee-Zeitung berichtete im Dezember über die laufende Prüfung der Baupläne durch das Land und den auf 2028 verschobenen Baubeginn.",
+    open: "Die Entscheidungen zu beiden Bauplänen, die weitere Finanzierung und nachweisbar gemeinsam betriebene Angebote.",
+    relatedSources: [
+      ["Universitätsmedizin Rostock · Gemeinsame Projektplanung", "https://www.med.uni-rostock.de/medien/pressemitteilungen/aktuelles/news/informationsabend-zum-eltern-kind-zentrum-rostock-foerdert-austausch-mit-anwohnerinnen-und-anwohnern"],
+      ["Ostsee-Zeitung · Planungsstand vom 7. Dezember", "https://www.ostsee-zeitung.de/lokales/rostock/baubeginn-fuer-eltern-kind-zentrum-verschoben-gluehwein-verkaeufer-schaltet-anwalt-ein-grosser-7EUC4BDYIVFCBCMYQO3FI2UXBA.html"]
+    ],
+    checklist: [
+      { title: "Erster Förderbescheid des Landes zugunsten des gemeinsamen Vorhabens dokumentiert", detail: "Im Januar 2026 übergab das Land den ersten Förderbescheid über 30 Millionen Euro.", source: 0 },
+      { title: "Laufende Prüfung der Baupläne durch das Land im Dezember berichtet", detail: "Die Ostsee-Zeitung meldete am 7. Dezember, dass das Land die Pläne für beide Standorte prüft.", source: 2 },
+      { title: "Entscheidungen und Finanzierung beider Teilprojekte belegt", detail: "Benötigt werden die Entscheidungen zu den Bauplänen sowie gesicherte Mittel für beide Standorte." },
+      { title: "Gemeinsame Angebote im Betrieb dokumentiert", detail: "Benötigt werden Nachweise zu gemeinsam betriebenen Versorgungsangeboten." }
+    ]
+  }],
+  "MV26-05-080": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Landesfamilienportal weist Beratungsstellen in mehreren Regionen aus. Die Bundesärztekammer veröffentlicht eine freiwillige Anbieterliste. Destatis nennt für MV gerundet 50 Meldestellen in beiden ersten Quartalen 2026. Das zeigt, dass Angebote erfasst werden.",
+    sourceTitle: "Familieninfo MV · Beratungsstellen",
+    url: "https://www.familieninfo-mv.de/familienleistungenmv/hilfen-fuer-frauen-und-familien/",
+    evidence: "Das Landesfamilienportal weist Beratungsstellen in mehreren Regionen aus. Die Bundesärztekammer veröffentlicht eine freiwillige Anbieterliste. Destatis nennt für MV gerundet 50 Meldestellen in beiden ersten Quartalen 2026. Das zeigt, dass Angebote erfasst werden. Offen sind eine vollständige regionale Übersicht über ambulante und stationäre Versorgung, Wege und Terminverfügbarkeit sowie dokumentierte Verbesserungen bei regionalen Lücken.",
+    status: "partial",
+    reason: "Das Landesfamilienportal weist Beratungsstellen in mehreren Regionen aus. Die Bundesärztekammer veröffentlicht eine freiwillige Anbieterliste. Destatis nennt für MV gerundet 50 Meldestellen in beiden ersten Quartalen 2026. Das zeigt, dass Angebote erfasst werden.",
+    open: "Eine vollständige regionale Übersicht über ambulante und stationäre Versorgung, Wege und Terminverfügbarkeit sowie dokumentierte Verbesserungen bei regionalen Lücken.",
+    relatedSources: [
+      ["Bundesärztekammer · Freiwilliges Verzeichnis", "https://www.bundesaerztekammer.de/themen/aerzte/schwangerschaftsabbruch"],
+      ["Destatis · Meldestellen 2026", "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Schwangerschaftsabbrueche/Tabellen/meldestellen-2026.html"]
+    ]
+  }],
+  "MV26-05-085": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land verknüpft das EU-Schulprogramm mit Ernährungsbildung. Für 2026/27 meldet es Bewerbungen von 155 Schulen mit 22.953 Kindern. Für die Kita-Verpflegung nennt das Land Qualitätsstandards und eine Vernetzungsstelle.",
+    sourceTitle: "Land · EU-Schulprogramm und Bewerbungen",
+    url: "https://land-mv.de/seite/eu-schulprogramm",
+    evidence: "Das Land verknüpft das EU-Schulprogramm mit Ernährungsbildung. Für 2026/27 meldet es Bewerbungen von 155 Schulen mit 22.953 Kindern. Für die Kita-Verpflegung nennt das Land Qualitätsstandards und eine Vernetzungsstelle. Offen sind tatsächliche Teilnahme, durchgeführte Ernährungsangebote und ihre Reichweite in Kitas und Schulen, einschließlich ausgewiesener Präventionsangebote.",
+    status: "partial",
+    reason: "Das Land verknüpft das EU-Schulprogramm mit Ernährungsbildung. Für 2026/27 meldet es Bewerbungen von 155 Schulen mit 22.953 Kindern. Für die Kita-Verpflegung nennt das Land Qualitätsstandards und eine Vernetzungsstelle.",
+    open: "Tatsächliche Teilnahme, durchgeführte Ernährungsangebote und ihre Reichweite in Kitas und Schulen, einschließlich ausgewiesener Präventionsangebote.",
+    relatedSources: [
+      ["Land · Kita-Verpflegung", "https://land-mv.de/seite/verpflegung"],
+      ["Land · Ganztagshandreichung, PDF-S. 25", "https://land-mv.de/sites/default/files/2026-09/1%29%20NEU%21%20Handreichung%20Umsetzung%20Rechtsanspruch%20Ganztagsf%C3%B6rderung_b.pdf#page=25"]
+    ]
+  }],
+  "MV26-05-090": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Landesfachstelle KipsFam dokumentiert das seit Juli laufende Präventionsprojekt Familie Löwenmut MV und eine erstmals angebotene Qualifizierung zum Mit-Eltern-Ansatz. Der Landkreis Vorpommern-Greifswald weist ein regionales Fortbildungsangebot aus.",
+    sourceTitle: "Landesfachstelle · Projekt und Vernetzung",
+    url: "https://blickauf-kipsfam.de/newsletter/blickpost-oktober-2026",
+    evidence: "Die Landesfachstelle KipsFam dokumentiert das seit Juli laufende Präventionsprojekt Familie Löwenmut MV und eine erstmals angebotene Qualifizierung zum Mit-Eltern-Ansatz. Der Landkreis Vorpommern-Greifswald weist ein regionales Fortbildungsangebot aus. Offen sind Zahlen zu erreichten Familien, Abdeckung im ländlichen Raum und Nachweise über dauerhaft finanzierte direkte Hilfen.",
+    status: "partial",
+    reason: "Die Landesfachstelle KipsFam dokumentiert das seit Juli laufende Präventionsprojekt Familie Löwenmut MV und eine erstmals angebotene Qualifizierung zum Mit-Eltern-Ansatz. Der Landkreis Vorpommern-Greifswald weist ein regionales Fortbildungsangebot aus.",
+    open: "Zahlen zu erreichten Familien, Abdeckung im ländlichen Raum und Nachweise über dauerhaft finanzierte direkte Hilfen.",
+    relatedSources: [
+      ["Landesfachstelle · Qualifizierung vom Oktober", "https://blickauf-kipsfam.de/mit-eltern-qualifizierung-mv"],
+      ["Landkreis · Regionale Fortbildung", "https://www.kreis-vg.de/B%C3%BCrgerservice/Dienstleistungen/Suchtpr%C3%A4vention.php?FID=3079.1783.1&ModID=10"]
+    ]
   }]
 };
