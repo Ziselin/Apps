@@ -6427,5 +6427,301 @@ const publishedReviews = {
       ["Familieninfo MV · Onlinezugang und Landkreise", "https://www.familieninfo-mv.de/familienleistungenmv/unterhaltsvorschuss/"],
       ["Landkreis Rostock · Elternbegleiter, PDF-S. 16", "https://www.landkreis-rostock.de/datei/anzeigen/id/29954%2C1295/pinax_elternbegleiter_2026_final.pdf#page=16"]
     ]
+  }],
+  "MV26-06-077": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Ministerpräsidentin hat nach Angaben der Staatskanzlei die Ablehnung einer niedrigeren Altersgrenze bereits im Juni auf Bundesebene vertreten. Im Oktober bekräftigte sie gegenüber dem Bundesfamilienministerium öffentlich den Bedarf der 16- und 17-Jährigen. Das dokumentiert das zugesagte Eintreten des Landes.",
+    sourceTitle: "Staatskanzlei · Landesposition im Juli",
+    url: "https://www.regierung-mv.de/Landesregierung/stk/Presse/?id=221945&processor=processor.sa.pressemitteilung",
+    evidence: "Die Ministerpräsidentin hat nach Angaben der Staatskanzlei die Ablehnung einer niedrigeren Altersgrenze bereits im Juni auf Bundesebene vertreten. Im Oktober bekräftigte sie gegenüber dem Bundesfamilienministerium öffentlich den Bedarf der 16- und 17-Jährigen. Das dokumentiert das zugesagte Eintreten des Landes. Offen ist der Ausgang des Bundesverfahrens zur Altersgrenze.",
+    status: "done",
+    reason: "Die Ministerpräsidentin hat nach Angaben der Staatskanzlei die Ablehnung einer niedrigeren Altersgrenze bereits im Juni auf Bundesebene vertreten. Im Oktober bekräftigte sie gegenüber dem Bundesfamilienministerium öffentlich den Bedarf der 16- und 17-Jährigen. Das dokumentiert das zugesagte Eintreten des Landes.",
+    open: "Der Ausgang des Bundesverfahrens zur Altersgrenze.",
+    relatedSources: [
+      ["Staatskanzlei · Stellungnahme vom Oktober", "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/schwesig-wir-brauchen-eine-loesung-im-interesse-der-kinder"]
+    ]
+  }],
+  "MV26-06-078": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Im November beantragte die Linksfraktion im Bundestag, nur die Hälfte des Kindergeldes anzurechnen. Die Bundesregierung verteidigte die volle Anrechnung. Die geprüfte Stellungnahme der Ministerpräsidentin bezieht sich auf die Altersgrenze.",
+    sourceTitle: "Bundestag · Antrag 21/9070",
+    url: "https://dserver.bundestag.de/btd/21/090/2109070.pdf#page=1",
+    evidence: "Im November beantragte die Linksfraktion im Bundestag, nur die Hälfte des Kindergeldes anzurechnen. Die Bundesregierung verteidigte die volle Anrechnung. Die geprüfte Stellungnahme der Ministerpräsidentin bezieht sich auf die Altersgrenze. Offen bleibt eine dokumentierte Stellungnahme oder Initiative der Landesregierung oder der MV-Koalitionspartner an den Bund zur Höhe der Anrechnung.",
+    status: "noEvidence",
+    reason: "Im November beantragte die Linksfraktion im Bundestag, nur die Hälfte des Kindergeldes anzurechnen. Die Bundesregierung verteidigte die volle Anrechnung. Die geprüfte Stellungnahme der Ministerpräsidentin bezieht sich auf die Altersgrenze.",
+    open: "Eine dokumentierte Stellungnahme oder Initiative der Landesregierung oder der MV-Koalitionspartner an den Bund zur Höhe der Anrechnung.",
+    relatedSources: [
+      ["Bundestag · Antwort der Bundesregierung", "https://www.bundestag.de/presse/hib/kurzmeldungen-1232748"],
+      ["Staatskanzlei · Stellungnahme zur Altersgrenze", "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/schwesig-wir-brauchen-eine-loesung-im-interesse-der-kinder"]
+    ]
+  }],
+  "MV26-06-082": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Landesamt veröffentlicht Antragsunterlagen und beschreibt eine gleichteilige Finanzierung durch Bund und Land. Im Bundesportal ist MV als Kooperationsland gelistet. Damit ist die gemeinsame Förderung als bestehender Rahmen belegt.",
+    sourceTitle: "LAGuS · Förderung und Antragsunterlagen",
+    url: "https://www.lagus.mv-regierung.de/Foerderungen/MV",
+    evidence: "Das Landesamt veröffentlicht Antragsunterlagen und beschreibt eine gleichteilige Finanzierung durch Bund und Land. Im Bundesportal ist MV als Kooperationsland gelistet. Damit ist die gemeinsame Förderung als bestehender Rahmen belegt. Offen sind eine aktuelle Bestätigung der Bundesmittel für MV und ein dokumentierter Einsatz des Landes beim Bund für die Fortsetzung über den laufenden Förderzeitraum hinaus.",
+    status: "partial",
+    reason: "Das Landesamt veröffentlicht Antragsunterlagen und beschreibt eine gleichteilige Finanzierung durch Bund und Land. Im Bundesportal ist MV als Kooperationsland gelistet. Damit ist die gemeinsame Förderung als bestehender Rahmen belegt.",
+    open: "Eine aktuelle Bestätigung der Bundesmittel für MV und ein dokumentierter Einsatz des Landes beim Bund für die Fortsetzung über den laufenden Förderzeitraum hinaus.",
+    relatedSources: [
+      ["Familienportal des Bundes · Kooperationsländer", "https://familienportal.de/familienportal/lebenslagen/kinderwunsch-adoption/kinderwunsch/gibt-es-finanzielle-zuschuesse-bei-einer-kinderwunsch-behandlung--125980"]
+    ]
+  }],
+  "MV26-06-089": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Träger dokumentiert den Start der unabhängigen Beratung im März 2026 und die gemeinsame Förderung durch Land und Bund bis Januar 2028. Der Beratungsverbund veröffentlicht Kontaktmöglichkeiten.",
+    sourceTitle: "Beratungsverbund · Aufbau und Finanzierung",
+    url: "https://antidiskriminierung-mv.de/pressemitteilung-2/",
+    evidence: "Der Träger dokumentiert den Start der unabhängigen Beratung im März 2026 und die gemeinsame Förderung durch Land und Bund bis Januar 2028. Der Beratungsverbund veröffentlicht Kontaktmöglichkeiten. Offen sind die Finanzierung danach, die regelmäßige Zusammenarbeit mit weiteren Anlaufstellen und Daten dazu, aus welchen Regionen die Beratung genutzt wird.",
+    status: "partial",
+    reason: "Der Träger dokumentiert den Start der unabhängigen Beratung im März 2026 und die gemeinsame Förderung durch Land und Bund bis Januar 2028. Der Beratungsverbund veröffentlicht Kontaktmöglichkeiten.",
+    open: "Die Finanzierung danach, die regelmäßige Zusammenarbeit mit weiteren Anlaufstellen und Daten dazu, aus welchen Regionen die Beratung genutzt wird.",
+    relatedSources: [
+      ["Beratungsverbund · Beratungszugang", "https://antidiskriminierung-mv.de/"]
+    ],
+    checklist: [
+      { title: "Unabhängige Beratung ist erreichbar", detail: "Der Beratungsverbund veröffentlicht Kontaktmöglichkeiten für Betroffene.", source: 1 },
+      { title: "Land und Bund sichern die Finanzierung bis Januar 2028", detail: "Der Träger nennt Januar 2028 als Ende der gesicherten Förderung.", source: 0 },
+      { title: "Anschlussfinanzierung, regelmäßige Kooperationen und landesweite Nutzung sind dokumentiert", detail: "Offen sind die Finanzierung danach, regelmäßige Kooperationen und die Nutzung nach Regionen." }
+    ]
+  }],
+  "MV26-06-100": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "MV ist dem Länderantrag beigetreten. Der Bundesrat hat im September 2025 beschlossen, den Entwurf zur Ergänzung von Artikel 3 in den Bundestag einzubringen. Damit ist der bisherige Einsatz des Landes formal belegt.",
+    sourceTitle: "Land · Länderinitiativen und Beitritt",
+    url: "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat",
+    evidence: "MV ist dem Länderantrag beigetreten. Der Bundesrat hat im September 2025 beschlossen, den Entwurf zur Ergänzung von Artikel 3 in den Bundestag einzubringen. Damit ist der bisherige Einsatz des Landes formal belegt. Offen ist, wie MV die Forderung in der neuen Wahlperiode im Bundesverfahren weiter vertritt.",
+    status: "partial",
+    reason: "MV ist dem Länderantrag beigetreten. Der Bundesrat hat im September 2025 beschlossen, den Entwurf zur Ergänzung von Artikel 3 in den Bundestag einzubringen. Damit ist der bisherige Einsatz des Landes formal belegt.",
+    open: "Wie MV die Forderung in der neuen Wahlperiode im Bundesverfahren weiter vertritt.",
+    relatedSources: [
+      ["Bundesrat · Beschluss 313/25", "https://dserver.bundestag.de/brd/2025/0313-25B.pdf"],
+      ["Bundestag · Verfahren", "https://dip.bundestag.de/vorgang/323224"]
+    ]
+  }],
+  "MV26-06-103": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Abschlussbericht empfiehlt niedrigschwellige Begegnungsmöglichkeiten. Das Land greift diesen Ansatz mit dem Förderprogramm „Dritte Orte“ auf und hat einen ersten Zuschuss für den Seniorentreff in Kühlungsborn dokumentiert.",
+    sourceTitle: "Landtag · Empfehlungen des Runden Tischs",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/64855/8_5039_abschlussbericht_runder_tisch_gegen_einsamkeit_im_alter#page=42",
+    evidence: "Der Abschlussbericht empfiehlt niedrigschwellige Begegnungsmöglichkeiten. Das Land greift diesen Ansatz mit dem Förderprogramm „Dritte Orte“ auf und hat einen ersten Zuschuss für den Seniorentreff in Kühlungsborn dokumentiert. Offen ist, welche weiteren Empfehlungen etwa zu Mobilität und Zugang zu Hilfen aufgegriffen wurden und welche Ergebnisse vorliegen.",
+    status: "partial",
+    reason: "Der Abschlussbericht empfiehlt niedrigschwellige Begegnungsmöglichkeiten. Das Land greift diesen Ansatz mit dem Förderprogramm „Dritte Orte“ auf und hat einen ersten Zuschuss für den Seniorentreff in Kühlungsborn dokumentiert.",
+    open: "Welche weiteren Empfehlungen etwa zu Mobilität und Zugang zu Hilfen aufgegriffen wurden und welche Ergebnisse vorliegen.",
+    relatedSources: [
+      ["Land · Jahresstand und „Dritte Orte“", "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/einsamkeit-bekaempfen-zusammenhalt-staerken-drese-setzt-auf"],
+      ["Land · Erster Förderbescheid", "https://www.regierung-mv.de/Landesregierung/sm/Aktuell/?id=222435&processor=processor.sa.pressemitteilung"]
+    ],
+    checklist: [
+      { title: "Empfehlungen des Runden Tischs liegen öffentlich vor", detail: "Der Bericht bündelt Empfehlungen unter anderem zu Begegnung und Mobilität.", source: 0 },
+      { title: "Das Land fördert einen konkreten Begegnungsort im Programm „Dritte Orte“", detail: "Das Land dokumentiert einen Zuschuss für den Seniorentreff in Kühlungsborn.", source: 2 },
+      { title: "Das Land weist die aufgegriffenen Empfehlungen und den Stand ihrer Umsetzung aus", detail: "Offen bleibt, welche weiteren Empfehlungen aufgegriffen wurden und welche Ergebnisse vorliegen." }
+    ]
+  }],
+  "MV26-06-104": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das LAGuS führt die Förderung für öffentliche Begegnungsorte. Für einen bestehenden Treff in Kühlungsborn ist ein Bescheid zum Ausbau des Angebots dokumentiert.",
+    sourceTitle: "LAGuS · Förderprogramm „Dritte Orte“",
+    url: "https://www.lagus.mv-regierung.de/Foerderungen/MV",
+    evidence: "Das LAGuS führt die Förderung für öffentliche Begegnungsorte. Für einen bestehenden Treff in Kühlungsborn ist ein Bescheid zum Ausbau des Angebots dokumentiert. Offen sind weitere bewilligte Vorhaben im ländlichen Raum, die Zusammenarbeit der Standorte und die Nutzung durch verschiedene Generationen.",
+    status: "partial",
+    reason: "Das LAGuS führt die Förderung für öffentliche Begegnungsorte. Für einen bestehenden Treff in Kühlungsborn ist ein Bescheid zum Ausbau des Angebots dokumentiert.",
+    open: "Weitere bewilligte Vorhaben im ländlichen Raum, die Zusammenarbeit der Standorte und die Nutzung durch verschiedene Generationen.",
+    relatedSources: [
+      ["Land · Zuschuss für Kühlungsborn", "https://www.regierung-mv.de/Landesregierung/sm/Aktuell/?id=222435&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-06-105": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Eine frühere Evaluation liegt vor. Die Gesetzesmaterialien von 2026 behandeln die Streichung der Pflicht zur regelmäßigen Evaluation. In den geprüften Unterlagen ist kein neuer Prüfauftrag zur Zusage dokumentiert.",
+    sourceTitle: "Landtag · Frühere Evaluation, PDF-S. 4",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/56609/bericht_der_landesregierung_zur_evaluation_des_seniorenmitwirkungsgesetzes_mecklenburg_vorpommern.pdf#page=4",
+    evidence: "Eine frühere Evaluation liegt vor. Die Gesetzesmaterialien von 2026 behandeln die Streichung der Pflicht zur regelmäßigen Evaluation. In den geprüften Unterlagen ist kein neuer Prüfauftrag zur Zusage dokumentiert. Offen sind Auftrag, Beteiligung der Interessenvertretungen und ein veröffentlichtes Ergebnis.",
+    status: "noEvidence",
+    reason: "Eine frühere Evaluation liegt vor. Die Gesetzesmaterialien von 2026 behandeln die Streichung der Pflicht zur regelmäßigen Evaluation. In den geprüften Unterlagen ist kein neuer Prüfauftrag zur Zusage dokumentiert.",
+    open: "Auftrag, Beteiligung der Interessenvertretungen und ein veröffentlichtes Ergebnis.",
+    relatedSources: [
+      ["Landtag · Gesetzesbegründung, PDF-S. 175", "https://www.dokumentation.landtag-mv.de/parldok/dokument/71156#page=175"]
+    ]
+  }],
+  "MV26-06-111": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Ministerpräsidentin hat angesichts der Bundesreform öffentlich gefordert, auch Beamte in die Rentenkasse einzubeziehen, und angekündigt, dass sich MV in das Gesetzgebungsverfahren einbringt.",
+    sourceTitle: "NDR · Interview zur Bundesreform",
+    url: "https://www.ndr.de/nachrichten/info/schwesig-reformen-muessen-kleine-und-mittlere-einkommen-entlasten,schwesig-340.html",
+    evidence: "Die Ministerpräsidentin hat angesichts der Bundesreform öffentlich gefordert, auch Beamte in die Rentenkasse einzubeziehen, und angekündigt, dass sich MV in das Gesetzgebungsverfahren einbringt. Offen ist ein dokumentierter Beitrag des Landes an den Bund, der die schrittweise Einbeziehung der im Vertrag genannten Gruppen einschließlich Selbstständiger und hauptamtlicher Politikerinnen und Politiker abdeckt.",
+    status: "partial",
+    reason: "Die Ministerpräsidentin hat angesichts der Bundesreform öffentlich gefordert, auch Beamte in die Rentenkasse einzubeziehen, und angekündigt, dass sich MV in das Gesetzgebungsverfahren einbringt.",
+    open: "Ein dokumentierter Beitrag des Landes an den Bund, der die schrittweise Einbeziehung der im Vertrag genannten Gruppen einschließlich Selbstständiger und hauptamtlicher Politikerinnen und Politiker abdeckt.",
+    relatedSources: [
+      ["Koalitionsvertrag · Zusage zu den Erwerbsgruppen", "https://spd-mv.de/koalitionsvertrag-mv-2026-rot-rot-gruen"]
+    ]
+  }],
+  "MV26-06-112": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Ministerpräsidentin verteidigt gegenüber der Bundespolitik die abschlagsfreie Rente nach 45 Versicherungsjahren und begründet dies mit der Bedeutung der gesetzlichen Rente in Ostdeutschland.",
+    sourceTitle: "NDR · Einschätzung zur Rente im Osten",
+    url: "https://www.ndr.de/nachrichten/info/mv-ministerpraesidentin-schwesig-rente-mit-63-wichtig-fuer-osten,schwesig-344.html",
+    evidence: "Die Ministerpräsidentin verteidigt gegenüber der Bundespolitik die abschlagsfreie Rente nach 45 Versicherungsjahren und begründet dies mit der Bedeutung der gesetzlichen Rente in Ostdeutschland. Offen sind ein Beitrag im Bundesverfahren und konkrete Vorschläge zur Vermeidung von Altersarmut und zum fairen Ausgleich zwischen den Generationen.",
+    status: "partial",
+    reason: "Die Ministerpräsidentin verteidigt gegenüber der Bundespolitik die abschlagsfreie Rente nach 45 Versicherungsjahren und begründet dies mit der Bedeutung der gesetzlichen Rente in Ostdeutschland.",
+    open: "Ein Beitrag im Bundesverfahren und konkrete Vorschläge zur Vermeidung von Altersarmut und zum fairen Ausgleich zwischen den Generationen.",
+    relatedSources: [
+      ["NDR · Interview zu Reform und Bundesrat", "https://www.ndr.de/nachrichten/info/schwesig-reformen-muessen-kleine-und-mittlere-einkommen-entlasten,schwesig-340.html"]
+    ]
+  }],
+  "MV26-06-120": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie sieht Zusammenarbeit mit der Deutschen Stiftung für Engagement und Ehrenamt und dem Bundesnetzwerk Bürgerschaftliches Engagement vor. Die Bundesstiftung verweist auf die Ehrenamtsstiftung MV als regionale Partnerin und dokumentiert einen Austausch mit den Landesstiftungen im November.",
+    sourceTitle: "Land · Engagementstrategie, PDF-S. 28",
+    url: "https://land-mv.de/sites/default/files/2026-10/Engagementstrategie%2BMV%2B_Gemeinsam%2Bden%2BWandel%2Bgestalten_finale%2BVersion.pdf#page=28",
+    evidence: "Die Landesstrategie sieht Zusammenarbeit mit der Deutschen Stiftung für Engagement und Ehrenamt und dem Bundesnetzwerk Bürgerschaftliches Engagement vor. Die Bundesstiftung verweist auf die Ehrenamtsstiftung MV als regionale Partnerin und dokumentiert einen Austausch mit den Landesstiftungen im November. Offen sind längerfristige gemeinsame Vorhaben, konkrete Ergebnisse der Zusammenarbeit mit dem Bundesnetzwerk sowie europäische Partnerschaften.",
+    status: "partial",
+    reason: "Die Landesstrategie sieht Zusammenarbeit mit der Deutschen Stiftung für Engagement und Ehrenamt und dem Bundesnetzwerk Bürgerschaftliches Engagement vor. Die Bundesstiftung verweist auf die Ehrenamtsstiftung MV als regionale Partnerin und dokumentiert einen Austausch mit den Landesstiftungen im November.",
+    open: "Längerfristige gemeinsame Vorhaben, konkrete Ergebnisse der Zusammenarbeit mit dem Bundesnetzwerk sowie europäische Partnerschaften.",
+    relatedSources: [
+      ["Bundesstiftung · Regionale Anlaufstellen", "https://www.deutsche-stiftung-engagement-und-ehrenamt.de/machmit/"],
+      ["Bundesstiftung · Austausch mit Landesstiftungen", "https://de.linkedin.com/posts/dsee_dsee-meets-netzwerk-der-landesstiftungen-activity-7527038116264726529-k31X"]
+    ]
+  }],
+  "MV26-06-121": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Ehrenamtsstiftung bietet Unternehmen Informationen und Formate zur Zusammenarbeit an. Der Landesstiftungstag im November nahm das Unternehmensengagement als Teil der Landesstrategie auf.",
+    sourceTitle: "Ehrenamtsstiftung · Angebote für Unternehmen",
+    url: "https://www.ehrenamtsstiftung-mv.de/unternehmensengagement/",
+    evidence: "Die Ehrenamtsstiftung bietet Unternehmen Informationen und Formate zur Zusammenarbeit an. Der Landesstiftungstag im November nahm das Unternehmensengagement als Teil der Landesstrategie auf. Offen sind die daraus entstandenen dauerhaften Kooperationen und ihre konkreten Beiträge für Vereine und Initiativen.",
+    status: "partial",
+    reason: "Die Ehrenamtsstiftung bietet Unternehmen Informationen und Formate zur Zusammenarbeit an. Der Landesstiftungstag im November nahm das Unternehmensengagement als Teil der Landesstrategie auf.",
+    open: "Die daraus entstandenen dauerhaften Kooperationen und ihre konkreten Beiträge für Vereine und Initiativen.",
+    relatedSources: [
+      ["Landesnetz der Stiftungen · Programm, PDF-S. 2", "https://www.mv-stiftungen.de/application/files/5417/8757/2122/Einladung_2026-8Landesstiftungstag.pdf#page=2"],
+      ["Land · Bericht vom Landesstiftungstag", "https://land-mv.de/aktuelles/presse/pressemitteilung/die-foerderung-von-gesellschaft-und-demokratie-nimmt-zu"]
+    ]
+  }],
+  "MV26-06-122": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die Landesstiftung verweist auf die Plattform der Aktion Mensch, auf der Initiativen Angebote einstellen und Interessierte nach Engagement suchen können. Das Land dokumentiert die Anbindung und nennt regionale Freiwilligenagenturen für die persönliche Beratung. Das Landesportal ist laut Land im Aufbau.",
+    sourceTitle: "Land · Freiwilligenagenturen und digitale Anbindung",
+    url: "https://www.land-mv.de/seite/mitmachzentralen",
+    evidence: "Die Landesstiftung verweist auf die Plattform der Aktion Mensch, auf der Initiativen Angebote einstellen und Interessierte nach Engagement suchen können. Das Land dokumentiert die Anbindung und nennt regionale Freiwilligenagenturen für die persönliche Beratung. Das Landesportal ist laut Land im Aufbau. Offen sind öffentliche Nachweise zu Barrierefreiheit, Bedienbarkeit und Nutzung sowie die dauerhafte regionale Erreichbarkeit.",
+    status: "partial",
+    reason: "Die Landesstiftung verweist auf die Plattform der Aktion Mensch, auf der Initiativen Angebote einstellen und Interessierte nach Engagement suchen können. Das Land dokumentiert die Anbindung und nennt regionale Freiwilligenagenturen für die persönliche Beratung. Das Landesportal ist laut Land im Aufbau.",
+    open: "Öffentliche Nachweise zu Barrierefreiheit, Bedienbarkeit und Nutzung sowie die dauerhafte regionale Erreichbarkeit.",
+    relatedSources: [
+      ["Ehrenamtsstiftung · Portal und regionale Kontakte", "https://www.ehrenamtsstiftung-mv.de/gutes-tun-in-mv/mitmachen/"]
+    ],
+    checklist: [
+      { title: "Digitale Suche nach Engagementangeboten ist verfügbar", detail: "Die Plattform der Aktion Mensch ermöglicht die Suche und das Einstellen von Angeboten.", source: 1 },
+      { title: "Regionale Freiwilligenagenturen bieten persönlichen Zugang", detail: "Das Land nennt regionale Anlaufstellen für die persönliche Beratung.", source: 0 },
+      { title: "Verbesserungen der Bedienbarkeit und Barrierefreiheit sowie die Nutzung sind dokumentiert", detail: "Offen sind Ergebnisse zur Bedienbarkeit, zur Barrierefreiheit und zur tatsächlichen Nutzung." }
+    ]
+  }],
+  "MV26-06-127": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert die Zusammenarbeit mit dem Landesnetz der Stiftungen beim Landesstiftungstag, bei Treffen für neue Stifterinnen und Stifter und bei Stiftungstouren. Das Landesnetz veröffentlicht das Programm des Landesstiftungstags.",
+    sourceTitle: "Land · Zusammenarbeit mit dem Landesnetz",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/die-foerderung-von-gesellschaft-und-demokratie-nimmt-zu",
+    evidence: "Das Land dokumentiert die Zusammenarbeit mit dem Landesnetz der Stiftungen beim Landesstiftungstag, bei Treffen für neue Stifterinnen und Stifter und bei Stiftungstouren. Das Landesnetz veröffentlicht das Programm des Landesstiftungstags. Offen sind die nächsten gemeinsamen Förder- oder Beratungsangebote, ihre Finanzierung und die regionale Reichweite.",
+    status: "partial",
+    reason: "Das Land dokumentiert die Zusammenarbeit mit dem Landesnetz der Stiftungen beim Landesstiftungstag, bei Treffen für neue Stifterinnen und Stifter und bei Stiftungstouren. Das Landesnetz veröffentlicht das Programm des Landesstiftungstags.",
+    open: "Die nächsten gemeinsamen Förder- oder Beratungsangebote, ihre Finanzierung und die regionale Reichweite.",
+    relatedSources: [
+      ["Landesnetz · Veranstaltungen und Ergebnisse", "https://www.mv-stiftungen.de/startseite/aktuelles"]
+    ]
+  }],
+  "MV26-06-131": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Der Landessportbund dokumentiert die Zusammenarbeit mit dem Behinderten- und Rehabilitations-Sportverband und Special Olympics MV bei den Landesspielen. Die Wismarer Werkstätten belegen die Teilnahme ihrer Sportlerinnen und Sportler an den Nationalen Spielen 2026.",
+    sourceTitle: "Landessportbund · Landesspiele und beteiligte Verbände",
+    url: "https://www.lsb-mv.de/export/sites/lsbmv/MAKO/downloads/News-Downloads_2025/20250521_Volunteersuche.pdf#page=2",
+    evidence: "Der Landessportbund dokumentiert die Zusammenarbeit mit dem Behinderten- und Rehabilitations-Sportverband und Special Olympics MV bei den Landesspielen. Die Wismarer Werkstätten belegen die Teilnahme ihrer Sportlerinnen und Sportler an den Nationalen Spielen 2026. Offen sind weitere gemeinsame Angebote für Breiten-, Leistungs- und Gesundheitssport sowie Daten zu Zugang und Kapazitäten.",
+    status: "partial",
+    reason: "Der Landessportbund dokumentiert die Zusammenarbeit mit dem Behinderten- und Rehabilitations-Sportverband und Special Olympics MV bei den Landesspielen. Die Wismarer Werkstätten belegen die Teilnahme ihrer Sportlerinnen und Sportler an den Nationalen Spielen 2026.",
+    open: "Weitere gemeinsame Angebote für Breiten-, Leistungs- und Gesundheitssport sowie Daten zu Zugang und Kapazitäten.",
+    relatedSources: [
+      ["Wismarer Werkstätten · Teilnahme an den Nationalen Spielen", "https://www.wismarer-werkstaetten.de/aktuelles/305"],
+      ["Land · Sportförderung und Stützpunkte", "https://land-mv.de/seite/sportfoerderung-und-bundesstuetzpunkte"]
+    ]
+  }],
+  "MV26-06-132": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Landesförderinstitut führt ein Antragsverfahren für Sanierung, Umbau und Erweiterung kommunaler und vereinseigener Sportstätten. Das Merkblatt nennt die Anforderungen an barrierefreies Bauen.",
+    sourceTitle: "Landesförderinstitut · Sportstättenförderung",
+    url: "https://www.lfi-mv.de/foerderfinder/sportstaettenfoerderung/",
+    evidence: "Das Landesförderinstitut führt ein Antragsverfahren für Sanierung, Umbau und Erweiterung kommunaler und vereinseigener Sportstätten. Das Merkblatt nennt die Anforderungen an barrierefreies Bauen. Offen sind eine Übersicht bewilligter und abgeschlossener Vorhaben sowie Belege dazu, welche Barrieren abgebaut und welche Kapazitäten erweitert wurden.",
+    status: "partial",
+    reason: "Das Landesförderinstitut führt ein Antragsverfahren für Sanierung, Umbau und Erweiterung kommunaler und vereinseigener Sportstätten. Das Merkblatt nennt die Anforderungen an barrierefreies Bauen.",
+    open: "Eine Übersicht bewilligter und abgeschlossener Vorhaben sowie Belege dazu, welche Barrieren abgebaut und welche Kapazitäten erweitert wurden.",
+    relatedSources: [
+      ["Landesförderinstitut · Anforderungen an Barrierefreiheit", "https://www.lfi-mv.de/export/sites/lfi/.galleries/sportstaettenfoerderung/merkblatt-zur-sportinfrrl.pdf#page=1"]
+    ]
+  }],
+  "MV26-06-134": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die DLRG dokumentiert das landesfinanzierte Kursangebot „MV kann schwimmen!“ 2026. Die Bildungsbroschüre des Landessportbunds führt eine Fachausbildung im Schwimmen und Rettungsschwimmen auf.",
+    sourceTitle: "DLRG · Kursangebot 2026",
+    url: "https://mv.dlrg.de/lehrgaenge/schwimmausbildung/mv-kann-schwimmen/",
+    evidence: "Die DLRG dokumentiert das landesfinanzierte Kursangebot „MV kann schwimmen!“ 2026. Die Bildungsbroschüre des Landessportbunds führt eine Fachausbildung im Schwimmen und Rettungsschwimmen auf. Offen sind die Zahl erreichter Kinder, regionale Versorgungslücken und die Zahl neu qualifizierter Personen, die tatsächlich Schwimmkurse leiten.",
+    status: "partial",
+    reason: "Die DLRG dokumentiert das landesfinanzierte Kursangebot „MV kann schwimmen!“ 2026. Die Bildungsbroschüre des Landessportbunds führt eine Fachausbildung im Schwimmen und Rettungsschwimmen auf.",
+    open: "Die Zahl erreichter Kinder, regionale Versorgungslücken und die Zahl neu qualifizierter Personen, die tatsächlich Schwimmkurse leiten.",
+    relatedSources: [
+      ["Landessportbund · Qualifizierungsangebote, PDF-S. 21", "https://www.lsb-mv.de/export/sites/lsbmv/bildung-im-sport/Downloads-bildung/Bildungsbroschuere/LSB_Bildungsbroschuere_2026_end.pdf#page=21"]
+    ],
+    checklist: [
+      { title: "Landesfinanzierte Schwimmkurse sind für 2026 dokumentiert", detail: "Die DLRG weist das landesfinanzierte Kursangebot für 2026 aus.", source: 0 },
+      { title: "Ein Qualifizierungsangebot für die Schwimmausbildung ist veröffentlicht", detail: "Das Bildungsprogramm führt eine Fachausbildung im Schwimmen und Rettungsschwimmen auf.", source: 1 },
+      { title: "Teilnahmen, abgeschlossene Qualifizierungen und die Zahl tatsächlich neu eingesetzter Schwimmausbildender liegen vor", detail: "Es fehlen Zahlen zu Teilnahmen, abgeschlossenen Qualifizierungen und anschließend geleiteten Kursen." }
+    ]
+  }],
+  "MV26-06-140": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert individuelle Kaderförderung über Olympia- und Juniorteams sowie die Sicherung der Bundesstützpunkte bis Ende 2028. Der Olympiastützpunkt weist Betreuungsangebote für Kader aus.",
+    sourceTitle: "Land · Individualförderung und Bundesstützpunkte",
+    url: "https://land-mv.de/seite/sportfoerderung-und-bundesstuetzpunkte",
+    evidence: "Das Land dokumentiert individuelle Kaderförderung über Olympia- und Juniorteams sowie die Sicherung der Bundesstützpunkte bis Ende 2028. Der Olympiastützpunkt weist Betreuungsangebote für Kader aus. Offen sind konkret auf Los Angeles ausgerichtete Förderentscheidungen für olympische und paralympische Kader und die tatsächlich erbrachten Leistungen.",
+    status: "partial",
+    reason: "Das Land dokumentiert individuelle Kaderförderung über Olympia- und Juniorteams sowie die Sicherung der Bundesstützpunkte bis Ende 2028. Der Olympiastützpunkt weist Betreuungsangebote für Kader aus.",
+    open: "Konkret auf Los Angeles ausgerichtete Förderentscheidungen für olympische und paralympische Kader und die tatsächlich erbrachten Leistungen.",
+    relatedSources: [
+      ["IAT · Profil Olympiastützpunkt MV", "https://sport-iat.de/factsheets/detail/fs-mecklenburg-vorpommern/"]
+    ]
   }]
 };
