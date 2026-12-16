@@ -11628,5 +11628,550 @@ const publishedReviews = {
       { title: "Psychosoziale Beratungsstellen in vier Städten dokumentiert", detail: "Die Landesstrategie nennt psychosoziale Beratungsstellen in vier Städten.", source: 2 },
       { title: "Bedarfsgerechte Unterbringung für alle im Vertrag genannten Schutzgruppen standortbezogen belegt", detail: "Offen bleibt eine standortbezogene Übersicht der Angebote und ihrer Eignung für alle im Vertrag genannten Schutzgruppen." }
     ]
+  }],
+  "MV26-15-006": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land führt Förderangebote für unterschiedliche Sparten. Der Landesverband der freien darstellenden Künste veröffentlicht geförderte Projekte 2026. Der Teilhabefonds fördert weitere Formate wie Ausstellungen und niedrigschwellige Ateliers.",
+    sourceTitle: "Vielfalt bewahren und Zukunft gestalten · Förderung & Entwicklung in Mecklenburg-Vorpommern",
+    url: "https://mecklenburg-vorpommern.de/thema/kulturfoerderung",
+    evidence: "Das Land führt Förderangebote für unterschiedliche Sparten. Der Landesverband der freien darstellenden Künste veröffentlicht geförderte Projekte 2026. Der Teilhabefonds fördert weitere Formate wie Ausstellungen und niedrigschwellige Ateliers.",
+    status: "partial",
+    reason: "Das Land führt Förderangebote für unterschiedliche Sparten. Der Landesverband der freien darstellenden Künste veröffentlicht geförderte Projekte 2026. Der Teilhabefonds fördert weitere Formate wie Ausstellungen und niedrigschwellige Ateliers.",
+    open: "Vergleichbare Förder- und Angebotsdaten zu erreichten Sparten, Regionen und Trägern sowie dazu, welche Angebote neu hinzukommen oder erhalten bleiben.",
+    relatedSources: [
+      ["Geförderte Projekte 2026 – fredak-mv", "https://fredak-mv.de/gefoerderte-projekte-2026/"],
+      ["Aktuelle Pressemitteilungen - Regierungsportal M-V", "https://www.regierung-mv.de/Aktuell/?id=223645&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-15-008": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land stellt im Sonderfonds 100.000 Euro für Investitionen zum Abbau von Barrieren 2026 und 2027 bereit. Es nennt außerdem Beispiele für bereits geförderte Teilhabeprojekte. Das Pommersche Landesmuseum veröffentlicht Zugangs- und Besuchsinformationen.",
+    sourceTitle: "Landesregierung · Sonderfonds für Barrierefreiheit 2026/27",
+    url: "https://www.regierung-mv.de/Aktuell/?id=223645&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land stellt im Sonderfonds 100.000 Euro für Investitionen zum Abbau von Barrieren 2026 und 2027 bereit. Es nennt außerdem Beispiele für bereits geförderte Teilhabeprojekte. Das Pommersche Landesmuseum veröffentlicht Zugangs- und Besuchsinformationen.",
+    status: "partial",
+    reason: "Das Land stellt im Sonderfonds 100.000 Euro für Investitionen zum Abbau von Barrieren 2026 und 2027 bereit. Es nennt außerdem Beispiele für bereits geförderte Teilhabeprojekte. Das Pommersche Landesmuseum veröffentlicht Zugangs- und Besuchsinformationen.",
+    open: "Angebotsübergreifende Nachweise zu Barrierefreiheit, Erschwinglichkeit, Erreichbarkeit und zur Nutzung durch unterschiedliche Gruppen.",
+    relatedSources: [
+      ["Servicecenter Kultur · Teilhabefonds", "https://foerderfinder.servicecenter-kultur.de/foerderprogramme-details/114"],
+      ["Pommersches Landesmuseum · Besuch und Zugänglichkeit", "https://www.pommersches-landesmuseum.de/ihr-besuch/planen-sie-ihren-besuch"]
+    ],
+    checklist: [
+      { title: "Finanzierung für den Abbau von Barrieren 2026/27 dokumentiert", detail: "Der Sonderfonds stellt 2026 und 2027 insgesamt 100.000 Euro für Investitionen zum Abbau von Barrieren bereit.", source: 0 },
+      { title: "Zugangsangaben einer Einrichtung öffentlich verfügbar", detail: "Das Pommersche Landesmuseum veröffentlicht Informationen zur Zugänglichkeit und zum Besuch.", source: 2 },
+      { title: "Reichweite, Erschwinglichkeit und Erreichbarkeit über mehrere Einrichtungen hinweg belegt", detail: "Vergleichbare Angaben fehlen für weitere Einrichtungen und unterschiedliche Gruppen." }
+    ]
+  }],
+  "MV26-15-009": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung veröffentlicht die zehn Leitlinien. Ihre Übersicht zur kulturellen Bildung stellt einen konkreten Bezug zu den Leitlinien und den genutzten Förderschienen her.",
+    sourceTitle: "Kulturpolitische Leitlinien · Regierung MV",
+    url: "https://www.mecklenburg-vorpommern.de/seite/kulturpolitische-leitlinien",
+    evidence: "Die Landesregierung veröffentlicht die zehn Leitlinien. Ihre Übersicht zur kulturellen Bildung stellt einen konkreten Bezug zu den Leitlinien und den genutzten Förderschienen her.",
+    status: "partial",
+    reason: "Die Landesregierung veröffentlicht die zehn Leitlinien. Ihre Übersicht zur kulturellen Bildung stellt einen konkreten Bezug zu den Leitlinien und den genutzten Förderschienen her.",
+    open: "Weitere nach Sparten und Regionen nachvollziehbare Förderentscheidungen und Begründungen, die konkrete Handlungsempfehlungen der Leitlinien anwenden.",
+    relatedSources: [
+      ["Kulturelle Bildung und Teilhabe · Angebote und Teilhabe für Sie", "https://www.mecklenburg-vorpommern.de/thema/kulturelle-bildung"],
+      ["Kulturelle Projektförderung", "https://www.lfi-mv.de/foerderfinder/kulturelle-projektfoerderung/"]
+    ]
+  }],
+  "MV26-15-010": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Leitlinien verankern gemeinsame Verantwortung von Land und Kommunen. Für die Weiterführung des Theaterpakts dokumentieren ein Landkreis und die Stadt Wolgast ihre Beteiligung an der Vorbereitung.",
+    sourceTitle: "Kulturpolitische Leitlinien · Regierung MV",
+    url: "https://www.land-mv.de/seite/kulturpolitische-leitlinien",
+    evidence: "Die Leitlinien verankern gemeinsame Verantwortung von Land und Kommunen. Für die Weiterführung des Theaterpakts dokumentieren ein Landkreis und die Stadt Wolgast ihre Beteiligung an der Vorbereitung.",
+    status: "partial",
+    reason: "Die Leitlinien verankern gemeinsame Verantwortung von Land und Kommunen. Für die Weiterführung des Theaterpakts dokumentieren ein Landkreis und die Stadt Wolgast ihre Beteiligung an der Vorbereitung.",
+    open: "Aktuelle gemeinsame Vereinbarungen und Förderentscheidungen zwischen Land und Kommunen auch über die dokumentierten Theaterberatungen hinaus.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Greifswald · Grundsatzbeschluss zur Fortführung des Theaterpakts", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Kreistag-bekennt-sich-zur-Fortf%C3%BChrung-des-Theaterpaktes-und-zur-Unterst%C3%BCtzung-der-Vorpommerschen-Landesb%C3%BChne.php?FID=3079.47135.1&ModID=255"],
+      ["Stadt Wolgast · Beratung zur künftigen finanziellen Beteiligung", "https://sessionnet.wolgast.de/sessionnet/buergerinfo/vo0050.php?__kvonr=9380"]
+    ]
+  }],
+  "MV26-15-012": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesförderinstitut dokumentiert das laufende Förderverfahren. Eine Landtagsantwort erfasst Projekte des Bürgerfonds, und geförderte Projekte der freien Szene sind für 2026 veröffentlicht.",
+    sourceTitle: "Landesförderinstitut · Antragsunterlagen",
+    url: "https://www.lfi-mv.de/foerderfinder/kulturelle-projektfoerderung/",
+    evidence: "Das Landesförderinstitut dokumentiert das laufende Förderverfahren. Eine Landtagsantwort erfasst Projekte des Bürgerfonds, und geförderte Projekte der freien Szene sind für 2026 veröffentlicht.",
+    status: "partial",
+    reason: "Das Landesförderinstitut dokumentiert das laufende Förderverfahren. Eine Landtagsantwort erfasst Projekte des Bürgerfonds, und geförderte Projekte der freien Szene sind für 2026 veröffentlicht.",
+    open: "Eine vergleichbare Jahresübersicht über die tatsächlich bewilligten Förderbeträge, ihre Verteilung und konkret weiterentwickelte Förderbedingungen.",
+    relatedSources: [
+      ["Landtag · Haushaltsentwurf Einzelplan Kultur", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP13-Wissenschaft.pdf#page=103"],
+      ["Landesförderinstitut · Kulturelle Projektförderung", "https://www.lfi-mv.de/foerderfinder/kulturelle-projektfoerderung/"],
+      ["Geförderte Projekte 2026 – fredak-mv", "https://fredak-mv.de/gefoerderte-projekte-2026/"],
+      ["Landtag · Auskunft zu Projekten aus dem Bürgerfonds (8/6119)", "https://www.dokumentation.landtag-mv.de/parldok/dokument/69200/8_6119_projekte_aus_dem_buergerfonds_ii#page=2"]
+    ]
+  }],
+  "MV26-15-013-B": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land stellt einen Online-Einstieg zur Kulturförderung bereit. Für die Soziokultur sind digital nutzbare Anträge und eine Mikroförderung dokumentiert.",
+    sourceTitle: "Kulturförderanträge · Regierung MV",
+    url: "https://land-mv.de/seite/kulturfoerderantraege",
+    evidence: "Das Land stellt einen Online-Einstieg zur Kulturförderung bereit. Für die Soziokultur sind digital nutzbare Anträge und eine Mikroförderung dokumentiert.",
+    status: "partial",
+    reason: "Das Land stellt einen Online-Einstieg zur Kulturförderung bereit. Für die Soziokultur sind digital nutzbare Anträge und eine Mikroförderung dokumentiert.",
+    open: "Programmspezifische Nachweise über digital durchgängige Bearbeitung, tatsächlich entfallene Unterlagen und vergleichbare Bearbeitungszeiten.",
+    relatedSources: [
+      ["Kulturelle Projektförderung", "https://www.lfi-mv.de/foerderfinder/kulturelle-projektfoerderung/"],
+      ["Landesverband Soziokultur M-V · Digitale Anträge und Mikroförderung 2026/27", "https://lv-soziokultur-mv.de/service/projektfoerderung/"]
+    ],
+    checklist: [
+      { title: "Online-Einstieg in die Landesförderung vorhanden", detail: "Das Regierungsportal führt zum Einstieg für Kulturförderanträge.", source: 0 },
+      { title: "Digital nutzbare Anträge und Mikroförderung für die Soziokultur dokumentiert", detail: "Der Landesverband Soziokultur dokumentiert Onlineanträge und Mikroförderung für 2026/27.", source: 2 },
+      { title: "Durchgängig vereinfachte Verfahren und kürzere Bearbeitungszeiten nachgewiesen", detail: "Verfahrensdaten zu Unterlagen und Bearbeitungszeiten stehen aus." }
+    ]
+  }],
+  "MV26-15-016": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Kulturministerium beziffert die Landesförderung für die Festspiele im Jahr 2026 auf 475.000 Euro. Die Staatskanzlei nennt weitere projektbezogene Unterstützung. Die Durchführung des Festspielsommers ist dokumentiert.",
+    sourceTitle: "Kulturministerium · Landesförderung der Festspiele 2026",
+    url: "https://www.regierung-mv.de/Landesregierung/wkm/Presse/Pressemitteilungen/?id=220914&processor=processor.sa.pressemitteilung",
+    evidence: "Das Kulturministerium beziffert die Landesförderung für die Festspiele im Jahr 2026 auf 475.000 Euro. Die Staatskanzlei nennt weitere projektbezogene Unterstützung. Die Durchführung des Festspielsommers ist dokumentiert.",
+    status: "done",
+    reason: "Das Kulturministerium beziffert die Landesförderung für die Festspiele im Jahr 2026 auf 475.000 Euro. Die Staatskanzlei nennt weitere projektbezogene Unterstützung. Die Durchführung des Festspielsommers ist dokumentiert.",
+    open: "Förderbetrag, Bewilligungen und durchgeführte Veranstaltungen für den nächsten Prüfzeitraum gesondert nachhalten.",
+    relatedSources: [
+      ["Fast jedes zweite Konzert ausverkauft: Festspiele MV enden", "https://www.ndr.de/kultur/musik/klassik/festspiele_mv/bilanz-festspiele-mv-2026-sommer-voller-highlights-endet%2Cfestspielemv-124.html"],
+      ["Staatskanzlei · Projektbezogene Unterstützung der Festspiele", "https://www.regierung-mv.de/Landesregierung/stk/Presse/?id=222791&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-15-017": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Dachmarke führt unter anderem die Festspiele und das Usedomer Musikfestival. Für das Usedomer Musikfestival lassen sich Landesunterstützung und die Saison 2026 belegen.",
+    sourceTitle: "Musikland MV · Festivals im Überblick",
+    url: "https://www.auf-nach-mv.de/magazin/musikland-mv",
+    evidence: "Die Dachmarke führt unter anderem die Festspiele und das Usedomer Musikfestival. Für das Usedomer Musikfestival lassen sich Landesunterstützung und die Saison 2026 belegen.",
+    status: "partial",
+    reason: "Die Dachmarke führt unter anderem die Festspiele und das Usedomer Musikfestival. Für das Usedomer Musikfestival lassen sich Landesunterstützung und die Saison 2026 belegen.",
+    open: "Eine Übersicht über Förderbeträge und Veranstaltungsnachweise je weiterem Festival der Dachmarke.",
+    relatedSources: [
+      ["Festspiele Mecklenburg-Vorpommern: Festspielsommer", "https://festspiele-mv.de/festspiele-entdecken/festspielsaisons/festspielsommer/"],
+      ["Usedomer Musikfestival · Landesförderung 2026", "https://usedomer-musikfestival.de/de/sponsors/"]
+    ]
+  }],
+  "MV26-15-018": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der KuBi-Fonds fördert kulturelle Bildungsprojekte für Kinder und Erwachsene. Die Fachstelle nennt etwa Angebote in Kitas und Schulen sowie das Programm Theater in Sicht für Schulkooperationen.",
+    sourceTitle: "Förderung · Fachstelle Kulturelle Bildung MV",
+    url: "https://kubi-mv.de/foerderung/",
+    evidence: "Der KuBi-Fonds fördert kulturelle Bildungsprojekte für Kinder und Erwachsene. Die Fachstelle nennt etwa Angebote in Kitas und Schulen sowie das Programm Theater in Sicht für Schulkooperationen.",
+    status: "partial",
+    reason: "Der KuBi-Fonds fördert kulturelle Bildungsprojekte für Kinder und Erwachsene. Die Fachstelle nennt etwa Angebote in Kitas und Schulen sowie das Programm Theater in Sicht für Schulkooperationen.",
+    open: "Durchführungs- und Teilnahmedaten nach Altersgruppen und Einrichtungstyp sowie Beispiele für tatsächlich generationenübergreifende Formate an Hochschulen und außerschulischen Lernorten.",
+    relatedSources: [
+      ["Kulturelle Bildung und Teilhabe · Angebote und Teilhabe für Sie", "https://www.mecklenburg-vorpommern.de/thema/kulturelle-bildung"],
+      ["FAQ – KuBi-MV Fonds", "https://kubi-mv.de/wp-content/uploads/FAQ-KuBi-Fonds_2026.pdf#page=1"]
+    ]
+  }],
+  "MV26-15-019": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesprogramm Theater in Sicht unterstützt Kooperationen von Schulen und Bühnen. Für das Schuljahr 2026/27 kündigt die Ganztagsinitiative einen Fahrtkostenzuschuss für externe Partner im ländlichen Raum an.",
+    sourceTitle: "Förderung · Fachstelle Kulturelle Bildung MV",
+    url: "https://kubi-mv.de/foerderung/",
+    evidence: "Das Landesprogramm Theater in Sicht unterstützt Kooperationen von Schulen und Bühnen. Für das Schuljahr 2026/27 kündigt die Ganztagsinitiative einen Fahrtkostenzuschuss für externe Partner im ländlichen Raum an.",
+    status: "partial",
+    reason: "Das Landesprogramm Theater in Sicht unterstützt Kooperationen von Schulen und Bühnen. Für das Schuljahr 2026/27 kündigt die Ganztagsinitiative einen Fahrtkostenzuschuss für externe Partner im ländlichen Raum an.",
+    open: "Konkret durchgeführte Formate mit Ganztagsschulen und Einrichtungen der Jugendarbeit, einschließlich Kooperations- und Teilnahmenachweisen.",
+    relatedSources: [
+      ["Kooperationsinitiative für ganztägiges Lernen in Mecklenburg-Vorpommern · Ganztägig lernen in Mecklenburg-Vorpommern", "https://www.ganztag-mv.de/kooperationsinitiative"],
+      ["Kulturelle Bildung MV · Angebote und Teilhabe für Sie", "https://www.land-mv.de/thema/kulturelle-bildung"],
+      ["Kulturelle Bildung und Teilhabe · Angebote und Teilhabe für Sie", "https://www.mecklenburg-vorpommern.de/thema/kulturelle-bildung"]
+    ]
+  }],
+  "MV26-15-021": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert die Anerkennung von 15 Musikschulen und beziffert seine Förderung für Musikschulen. Das Kulturportal und das Landesportal führen Jugendkunstschulen und eine geplante Mittelaufstockung auf.",
+    sourceTitle: "Kulturministerium · Förderung und Anerkennung von Musikschulen",
+    url: "https://www.regierung-mv.de/Landesregierung/wkm/Presse/Pressemitteilungen/?id=223060&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land dokumentiert die Anerkennung von 15 Musikschulen und beziffert seine Förderung für Musikschulen. Das Kulturportal und das Landesportal führen Jugendkunstschulen und eine geplante Mittelaufstockung auf.",
+    status: "partial",
+    reason: "Das Land dokumentiert die Anerkennung von 15 Musikschulen und beziffert seine Förderung für Musikschulen. Das Kulturportal und das Landesportal führen Jugendkunstschulen und eine geplante Mittelaufstockung auf.",
+    open: "Ein endgültiger Mittel- und Bewilligungsnachweis für Jugendkunstschulen sowie aktuelle Kurs- und Tätigkeitsberichte für beide Einrichtungstypen.",
+    relatedSources: [
+      ["Jugendkunstschulen · Regierung MV", "https://www.mecklenburg-vorpommern.de/seite/jugendkunstschulen"],
+      ["Landespolitik: Kulturportal", "https://www.kultur-mv.de/kultur-politik/landespolitik.html"]
+    ],
+    checklist: [
+      { title: "Anerkannte Musikschulen und Landesförderung dokumentiert", detail: "Das Kulturministerium nennt 15 staatlich anerkannte Musikschulen und beziffert die Landesförderung.", source: 0 },
+      { title: "Aktuelle Bewilligungen für Jugendkunstschulen belegt", detail: "Benötigt werden Bewilligungen mit Einrichtung, Betrag und Förderzeitraum." },
+      { title: "Aktuelle Tätigkeitsberichte und Reichweite für beide Einrichtungstypen zusammengeführt", detail: "Teilnahme- und Tätigkeitsberichte sollen beide Einrichtungstypen abdecken." }
+    ]
+  }],
+  "MV26-15-022": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Engagementstrategie dokumentiert landesweite Beratung und Vernetzung für haupt- und ehrenamtliche Kulturarbeit. Neben einer Beratungstour im September belegt der Landesverband einen durchgeführten Soziokultur-Fachtag.",
+    sourceTitle: "Engagementstrategie",
+    url: "https://land-mv.de/sites/default/files/2026-10/SM_Engagementstrategie.pdf#page=57",
+    evidence: "Die Engagementstrategie dokumentiert landesweite Beratung und Vernetzung für haupt- und ehrenamtliche Kulturarbeit. Neben einer Beratungstour im September belegt der Landesverband einen durchgeführten Soziokultur-Fachtag.",
+    status: "partial",
+    reason: "Die Engagementstrategie dokumentiert landesweite Beratung und Vernetzung für haupt- und ehrenamtliche Kulturarbeit. Neben einer Beratungstour im September belegt der Landesverband einen durchgeführten Soziokultur-Fachtag.",
+    open: "Beratungszahlen und Förder- oder Projektberichte mit Angaben, welche ehrenamtlich getragenen Gruppen wo und mit welchem Nutzen erreicht wurden.",
+    relatedSources: [
+      ["Aktuell - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=223230&processor=processor.sa.pressemitteilung"],
+      ["Landesverband Soziokultur M-V · Bericht zum Fachtag Soziokultur 2026", "https://lv-soziokultur-mv.de/fachtag-2026/"]
+    ]
+  }],
+  "MV26-15-023": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land führt Kultur Land MV, Servicecenter Kultur und spartenbezogene Fachstellen auf. Die Fachstelle Kulturelle Teilhabe verfügt über einen neuen Förderrahmen für 2026/27; eine Beratungstour ist dokumentiert.",
+    sourceTitle: "Kunst und Kultur im ländlichen Raum · Beratung für Kunst und Kultur in MV",
+    url: "https://www.mecklenburg-vorpommern.de/thema/kulturelle-netzwerke",
+    evidence: "Das Land führt Kultur Land MV, Servicecenter Kultur und spartenbezogene Fachstellen auf. Die Fachstelle Kulturelle Teilhabe verfügt über einen neuen Förderrahmen für 2026/27; eine Beratungstour ist dokumentiert.",
+    status: "partial",
+    reason: "Das Land führt Kultur Land MV, Servicecenter Kultur und spartenbezogene Fachstellen auf. Die Fachstelle Kulturelle Teilhabe verfügt über einen neuen Förderrahmen für 2026/27; eine Beratungstour ist dokumentiert.",
+    open: "Aktuelle Finanzierungs- und Tätigkeitsberichte, aus denen über die genannten Beispiele hinaus konkret neu eingerichtete oder ausgeweitete Fachangebote hervorgehen.",
+    relatedSources: [
+      ["Aktuell - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=223230&processor=processor.sa.pressemitteilung"],
+      ["Aktuelle Pressemitteilungen - Regierungsportal M-V", "https://www.regierung-mv.de/Aktuell/?id=223645&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-15-024": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht die achtköpfige Besetzung des Kulturrats für die bisherige Amtszeit. Die Hochschule Rostock und das Kulturportal dokumentieren Mitwirkung und Aufgaben.",
+    sourceTitle: "Kulturrat · Regierung MV",
+    url: "https://www.land-mv.de/seite/kulturrat-mecklenburg-vorpommern",
+    evidence: "Das Land veröffentlicht die achtköpfige Besetzung des Kulturrats für die bisherige Amtszeit. Die Hochschule Rostock und das Kulturportal dokumentieren Mitwirkung und Aufgaben.",
+    status: "partial",
+    reason: "Das Land veröffentlicht die achtköpfige Besetzung des Kulturrats für die bisherige Amtszeit. Die Hochschule Rostock und das Kulturportal dokumentieren Mitwirkung und Aufgaben.",
+    open: "Eine aktuelle Berufungs- oder Besetzungsliste für die Fortführung nach 2026 und datierte Nachweise der laufenden Beratungsarbeit.",
+    relatedSources: [
+      ["hmt-Professorin Friederike Wißmann in neuen Landeskulturrat berufen - hmt Hochschule für Musik und Theater Rostock", "https://www.hmt-rostock.de/en/news-service/press-release/detailansicht-hmt-pressemeldung/n/hmt-professorin-friederike-wissmann-in-neuen-landeskulturrat-berufen/"],
+      ["Netzwerke, Projekte & Termine: Kulturportal", "https://www.kultur-mv.de/kultur-politik/netzwerke-projekte-termine.html"]
+    ]
+  }],
+  "MV26-15-025": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Museen, eine Landeshochschule und Theater dokumentieren Ermäßigungen oder kostenfreien Zugang für bestimmte Ausbildungs- und Studiengruppen. Teilweise gelten Sonderregeln nur für Gruppen oder bestimmte Hochschulen.",
+    sourceTitle: "Informationen rund um den Museumsbesuch",
+    url: "https://www.pommersches-landesmuseum.de/ihr-besuch/planen-sie-ihren-besuch",
+    evidence: "Museen, eine Landeshochschule und Theater dokumentieren Ermäßigungen oder kostenfreien Zugang für bestimmte Ausbildungs- und Studiengruppen. Teilweise gelten Sonderregeln nur für Gruppen oder bestimmte Hochschulen.",
+    status: "partial",
+    reason: "Museen, eine Landeshochschule und Theater dokumentieren Ermäßigungen oder kostenfreien Zugang für bestimmte Ausbildungs- und Studiengruppen. Teilweise gelten Sonderregeln nur für Gruppen oder bestimmte Hochschulen.",
+    open: "Eine Übersicht für landeseigene Einrichtungen, die aktuelle Konditionen für Auszubildende und Studierende getrennt ausweist.",
+    relatedSources: [
+      ["Tickets & Vorverkauf - hmt Hochschule für Musik und Theater Rostock", "https://www.hmt-rostock.de/veranstaltungen/tickets-vorverkauf/"],
+      ["Karten + Abos · Volkstheater Rostock", "https://www.volkstheater-rostock.de/karten-und-abos/"]
+    ]
+  }],
+  "MV26-15-026": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für die Landesprojektförderung sind Mindesthonorare geregelt. Die im Dezember veröffentlichte Förderlinie Nachhaltigkeit 2027 setzt bei den freien darstellenden Künsten Honoraruntergrenzen voraus.",
+    sourceTitle: "Förderdatenbank des Bundes · Kulturförderrichtlinie des Landes M-V",
+    url: "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/kulturfoerderrichtlinie-mv.html",
+    evidence: "Für die Landesprojektförderung sind Mindesthonorare geregelt. Die im Dezember veröffentlichte Förderlinie Nachhaltigkeit 2027 setzt bei den freien darstellenden Künsten Honoraruntergrenzen voraus.",
+    status: "partial",
+    reason: "Für die Landesprojektförderung sind Mindesthonorare geregelt. Die im Dezember veröffentlichte Förderlinie Nachhaltigkeit 2027 setzt bei den freien darstellenden Künsten Honoraruntergrenzen voraus.",
+    open: "Nachweise über tatsächlich gezahlte Honorare, die Reichweite der Vorgaben und weitere Verbesserungen der Arbeitsbedingungen außerhalb der erfassten Förderlinien.",
+    relatedSources: [
+      ["Förderlinie Nachhaltigkeit 2027 – fredak-mv", "https://fredak-mv.de/foerderlinie-nachhaltigkeit-2027/"],
+      ["Kulturministerium M-V · Einführung verbindlicher Mindesthonorare, Pressemitteilung beim BBK M-V", "https://www.bbk-mv.de/?file=files%2Ffotos%2Faktuelles_1%2F172%2B-%2BK%C3%BCnstlerhonorare_korrigiert.pdf&id=2036#page=1"]
+    ]
+  }],
+  "MV26-15-029": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat den Hauptpreis und den Förderpreis 2026 ausgeschrieben. Das Kulturportal kündigte die Übergabe im Rahmen der Landeskulturkonferenz an.",
+    sourceTitle: "Kulturpreis des Landes Mecklenburg-Vorpommern · Regierung MV",
+    url: "https://www.land-mv.de/seite/landeskulturpreis",
+    evidence: "Das Land hat den Hauptpreis und den Förderpreis 2026 ausgeschrieben. Das Kulturportal kündigte die Übergabe im Rahmen der Landeskulturkonferenz an.",
+    status: "active",
+    reason: "Das Land hat den Hauptpreis und den Förderpreis 2026 ausgeschrieben. Das Kulturportal kündigte die Übergabe im Rahmen der Landeskulturkonferenz an.",
+    open: "Ein datierter Vergabenachweis mit Preisträgerinnen oder Preisträgern für 2026.",
+    relatedSources: [
+      ["Ausschreibung 2026 - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/wkm/Kultur/Kulturpreise/Kulturpreis-Ausschreibung-2026"],
+      ["Kulturportal · Landespolitik", "https://www.kultur-mv.de/kultur-politik/landespolitik.html"]
+    ]
+  }],
+  "MV26-15-030": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landeskulturkonferenz am 2. Dezember 2026 in Ludwigslust ist mit mehr als 200 Teilnehmenden, dem Schwerpunkt Digitalisierung und Fachformaten dokumentiert. Das Land kündigte dort ein konkretes Beratungsangebot zur digitalen Entwicklung an.",
+    sourceTitle: "Digitalisierung eröffnet neue Perspektiven für Kunst und Kultur · Regierung MV",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/digitalisierung-eroeffnet-neue-perspektiven-fuer-kunst-und-kultur",
+    evidence: "Die Landeskulturkonferenz am 2. Dezember 2026 in Ludwigslust ist mit mehr als 200 Teilnehmenden, dem Schwerpunkt Digitalisierung und Fachformaten dokumentiert. Das Land kündigte dort ein konkretes Beratungsangebot zur digitalen Entwicklung an.",
+    status: "partial",
+    reason: "Die Landeskulturkonferenz am 2. Dezember 2026 in Ludwigslust ist mit mehr als 200 Teilnehmenden, dem Schwerpunkt Digitalisierung und Fachformaten dokumentiert. Das Land kündigte dort ein konkretes Beratungsangebot zur digitalen Entwicklung an.",
+    open: "Eine veröffentlichte Auswertung des Austauschs mit übernommenen Vorschlägen und die weiteren Jahreskonferenzen im Verlauf der Wahlperiode.",
+    relatedSources: [
+      ["Kulturportal · Bericht zur Landeskulturkonferenz 2026", "https://www.kultur-mv.de/"],
+      ["Digitalisierung eröffnet neue Perspektiven für Kunst und Kultur - Aus dem VdM - Verband deutscher Musikschulen e.V.", "https://www.musikschulen.de/aktuelles/news/index.html?newsid=3269"]
+    ]
+  }],
+  "MV26-15-031": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Fortschreibung des Heimatprogramms dokumentiert die Lehrkräftebildung für Niederdeutsch, eine Professur für regionale Kulturgeschichte und das 2025 gegründete Rostocker Zentrum für regionale Geschichte und Kultur. Das Kabinett bestätigte im Sommer 2026 ein Konzept zum immateriellen Kulturerbe.",
+    sourceTitle: "Heimatprogramm/Fortschreibung 2026: Kulturportal",
+    url: "https://www.kultur-mv.de/kunst-kultur/geschichte-heimat/heimatprogramm/fortschreibung-2026.html",
+    evidence: "Die Fortschreibung des Heimatprogramms dokumentiert die Lehrkräftebildung für Niederdeutsch, eine Professur für regionale Kulturgeschichte und das 2025 gegründete Rostocker Zentrum für regionale Geschichte und Kultur. Das Kabinett bestätigte im Sommer 2026 ein Konzept zum immateriellen Kulturerbe.",
+    status: "partial",
+    reason: "Die Fortschreibung des Heimatprogramms dokumentiert die Lehrkräftebildung für Niederdeutsch, eine Professur für regionale Kulturgeschichte und das 2025 gegründete Rostocker Zentrum für regionale Geschichte und Kultur. Das Kabinett bestätigte im Sommer 2026 ein Konzept zum immateriellen Kulturerbe.",
+    open: "Aktuelle Projekt- und Förderberichte zur Regionalgeschichte und zum materiellen Kulturerbe sowie Angaben zur Nutzung der Sprach- und Vermittlungsangebote.",
+    relatedSources: [
+      ["Niederdeutsche Sprache · Regierung MV", "https://land-mv.de/seite/niederdeutsche-sprache"]
+    ]
+  }],
+  "MV26-15-038": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für das Pommersche Landesarchiv liegen die Landesantwort und eine kommunale Vorlage vor. In Rostock sind Architekturwettbewerb und kommunale Standortberatung für das Archäologische Landesmuseum dokumentiert. Im August berichtete der NDR über Verzögerungen beim Museumsbau.",
+    sourceTitle: "Landtag · Auskunft zum Pommerschen Landesarchiv (8/4873)",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/64410/pommersches_landesarchiv.pdf#page=2",
+    evidence: "Für das Pommersche Landesarchiv liegen die Landesantwort und eine kommunale Vorlage vor. In Rostock sind Architekturwettbewerb und kommunale Standortberatung für das Archäologische Landesmuseum dokumentiert. Im August berichtete der NDR über Verzögerungen beim Museumsbau.",
+    status: "active",
+    reason: "Für das Pommersche Landesarchiv liegen die Landesantwort und eine kommunale Vorlage vor. In Rostock sind Architekturwettbewerb und kommunale Standortberatung für das Archäologische Landesmuseum dokumentiert. Im August berichtete der NDR über Verzögerungen beim Museumsbau.",
+    open: "Für beide Vorhaben abgestimmte Konzepte und Beschlüsse mit Standort, Zuständigkeiten, Finanzierung und nächstem Termin.",
+    relatedSources: [
+      ["Stadt Greifswald · Vorlage zum Pommerschen Landesarchiv", "https://greifswald.sitzung-mv.de/public/vo020?TOLFDNR=1025811&VOLFDNR=1073620&refresh=false"],
+      ["Stadt Rostock · Vorlage zum Standort des Landesmuseums", "https://ksd.rostock.de/bi/vo020?TOLFDNR=7226604&VOLFDNR=1030072&refresh=false"],
+      ["NDR · Planungsstand des Archäologischen Landesmuseums", "https://www.ndr.de/kultur/kunst/mecklenburg-vorpommern/wir-freuen-uns-worauf-posse-um-museumsbau-in-rostock-dauert-an%2Carchaeologischeslandesmuseum-100.html"],
+      ["Landesregierung · Architekturwettbewerb", "https://www.regierung-mv.de/Landesregierung/fm/Blickpunkte/architekturwettbewerb/"]
+    ],
+    checklist: [
+      { title: "Landesauskunft zum Pommerschen Landesarchiv liegt vor", detail: "Die Landesregierung beantwortet Fragen zum fachlichen und organisatorischen Stand des Archivs.", source: 0 },
+      { title: "Architekturwettbewerb für das Archäologische Landesmuseum abgeschlossen", detail: "Die Landesregierung hat das Wettbewerbsergebnis für den Museumsneubau veröffentlicht.", source: 4 },
+      { title: "Abgestimmte Fach- und Finanzierungskonzepte für beide Projekte vorgelegt", detail: "Zuständigkeiten, Finanzierung und nächste Schritte sind für beide Vorhaben getrennt nachzuweisen." }
+    ]
+  }],
+  "MV26-15-040": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landesverband veröffentlicht die geförderten Projekte 2026, darunter freies Figurentheater und die Tanzproduktion Secret Shakes. Die Jona-Schule dokumentiert eine Aufführung der Tanzproduktion.",
+    sourceTitle: "Geförderte Projekte 2026 – fredak-mv",
+    url: "https://fredak-mv.de/gefoerderte-projekte-2026/",
+    evidence: "Der Landesverband veröffentlicht die geförderten Projekte 2026, darunter freies Figurentheater und die Tanzproduktion Secret Shakes. Die Jona-Schule dokumentiert eine Aufführung der Tanzproduktion.",
+    status: "done",
+    reason: "Der Landesverband veröffentlicht die geförderten Projekte 2026, darunter freies Figurentheater und die Tanzproduktion Secret Shakes. Die Jona-Schule dokumentiert eine Aufführung der Tanzproduktion.",
+    open: "Die tatsächlich geförderten Theater- und Tanzprojekte des nächsten Förderjahres separat nachhalten.",
+    relatedSources: [
+      ["PRESSEMELDUNG – Förderlinien 2026 – fredak-mv", "https://fredak-mv.de/pressemeldung-foerderlinien-2026/"],
+      ["Jona-Schule · Aufführung des Tanzstücks Secret Shakes", "https://www.jona-schule.de/performdance-e-v-besucht-zwei-klassen-mit-dem-tanzstueck-secret-shakes/"]
+    ]
+  }],
+  "MV26-15-042": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Erfasste Bestände sind unter anderem in der Digitalen Bibliothek zugänglich. Der Notfallverbund Westmecklenburg ist ein dokumentierter Baustein der Vorsorge.",
+    sourceTitle: "Landtag · Antwort zum Schutz von Kulturgut",
+    url: "https://www.fdpltmv.de/sites/default/files/resolutions/2026-03/69449.pdf#page=3",
+    evidence: "Erfasste Bestände sind unter anderem in der Digitalen Bibliothek zugänglich. Der Notfallverbund Westmecklenburg ist ein dokumentierter Baustein der Vorsorge.",
+    status: "partial",
+    reason: "Erfasste Bestände sind unter anderem in der Digitalen Bibliothek zugänglich. Der Notfallverbund Westmecklenburg ist ein dokumentierter Baustein der Vorsorge.",
+    open: "Für die beteiligten Einrichtungen aktuelle Sicherungs- und Notfallkonzepte, dokumentierte Wiederherstellungstests und eine Übersicht der erfassten Bestände.",
+    relatedSources: [
+      ["Landesarchivverband · Notfallverbund Westmecklenburg", "https://verband-archivwesen-mv.de/notfallverbund-westmecklenburg/"],
+      ["Digitale Bibliothek", "https://www.kulturwerte-mv.de/Landesbibliothek/Literatursuche/Digitale-Bibliothek/"],
+      ["Landesamt für Kultur und Denkmalpflege · Einführung von Arcinsys", "https://www.kulturwerte-mv.de/serviceassistent/_php/download.php?datei_id=1689422#page=31"]
+    ],
+    checklist: [
+      { title: "Digitalisierte Bestände öffentlich recherchierbar", detail: "Die Landesbibliothek macht unter anderem historische Drucke und Fotos digital zugänglich.", source: 2 },
+      { title: "Regionaler Notfallverbund dokumentiert", detail: "Der Landesarchivverband dokumentiert den Zusammenschluss zur gemeinsamen Notfallvorsorge.", source: 1 },
+      { title: "Digitale Sicherungs- und Wiederherstellungstests der Einrichtungen belegt", detail: "Benötigt werden Nachweise zu Sicherung, Wiederherstellung und erfassten Beständen." }
+    ]
+  }],
+  "MV26-15-044": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Förderung für sogenannte Dritte Orte sowie Bibliotheksmaßnahmen sind dokumentiert. Ein Bericht des Landesamts beschreibt zudem einen neuen digitalen Recherchezugang für Archivbestände.",
+    sourceTitle: "Förderrichtlinie · Dritte Orte",
+    url: "https://www.lagus.mv-regierung.de/static/LAGUS/Inhalte/Seiten/F%C3%B6rderungen/MV/Begegnungs-%20und%20Gemeinschaftsorte/Dritte%20Orte/Dokumente/Richtlinie%20Dritte%20Orte.pdf#page=1",
+    evidence: "Förderung für sogenannte Dritte Orte sowie Bibliotheksmaßnahmen sind dokumentiert. Ein Bericht des Landesamts beschreibt zudem einen neuen digitalen Recherchezugang für Archivbestände.",
+    status: "partial",
+    reason: "Förderung für sogenannte Dritte Orte sowie Bibliotheksmaßnahmen sind dokumentiert. Ein Bericht des Landesamts beschreibt zudem einen neuen digitalen Recherchezugang für Archivbestände.",
+    open: "Durchführungs- und Nutzungsberichte für Bibliotheken, Archive und Museen, die konkret zeigen, wo öffentliche Zugänge, Öffnungszeiten oder Veranstaltungen erweitert wurden.",
+    relatedSources: [
+      ["Bibliotheken · Regierung MV", "https://www.land-mv.de/seite/bibliotheken"],
+      ["Landesamt für Kultur und Denkmalpflege · Einführung von Arcinsys", "https://www.kulturwerte-mv.de/serviceassistent/_php/download.php?datei_id=1689422#page=31"]
+    ]
+  }],
+  "MV26-15-045": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesbibliothek bietet digitale Fotos und historische Drucke an. Das Landesamt berichtet über die Einführung des webbasierten Archivinformationssystems Arcinsys. Das Land stellt zusätzlich Beratung für digitale Vorhaben bereit.",
+    sourceTitle: "Digitale Bibliothek",
+    url: "https://www.kulturwerte-mv.de/Landesbibliothek/Literatursuche/Digitale-Bibliothek/",
+    evidence: "Die Landesbibliothek bietet digitale Fotos und historische Drucke an. Das Landesamt berichtet über die Einführung des webbasierten Archivinformationssystems Arcinsys. Das Land stellt zusätzlich Beratung für digitale Vorhaben bereit.",
+    status: "partial",
+    reason: "Die Landesbibliothek bietet digitale Fotos und historische Drucke an. Das Landesamt berichtet über die Einführung des webbasierten Archivinformationssystems Arcinsys. Das Land stellt zusätzlich Beratung für digitale Vorhaben bereit.",
+    open: "Eine Übersicht neu erschlossener Bestände, Führungen und Rechercheangebote weiterer landeseigener Sammlungen mit nachvollziehbarem Vergleich zum bisherigen Angebot.",
+    relatedSources: [
+      ["Digitalisierung in Kunst und Kultur · Regierung MV", "https://land-mv.de/seite/digitalisierung-kunst-und-kultur"],
+      ["Landesamt für Kultur und Denkmalpflege · Einführung von Arcinsys", "https://www.kulturwerte-mv.de/serviceassistent/_php/download.php?datei_id=1689422#page=31"]
+    ]
+  }],
+  "MV26-15-046": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Gründerportal und Kreative MV bieten Anlaufstellen. Das Kulturportal und der Landesverband dokumentieren Vernetzung und fachbezogene Beratung.",
+    sourceTitle: "Gründerportal · Regierung MV",
+    url: "https://www.land-mv.de/seite/gruenderportal",
+    evidence: "Das Gründerportal und Kreative MV bieten Anlaufstellen. Das Kulturportal und der Landesverband dokumentieren Vernetzung und fachbezogene Beratung.",
+    status: "partial",
+    reason: "Das Gründerportal und Kreative MV bieten Anlaufstellen. Das Kulturportal und der Landesverband dokumentieren Vernetzung und fachbezogene Beratung.",
+    open: "Projekt- oder Tätigkeitsberichte zu neu verbundenen Anlaufstellen und konkreten unterstützten Gründungen.",
+    relatedSources: [
+      ["BMWE · Mecklenburg-Vorpommern", "https://www.kultur-kreativ-wirtschaft.de/KUK/Redaktion/DE/Textsammlungen/Bundeslaender/mecklenburg-vorpommern.html"],
+      ["Landesverband: Kulturportal", "https://www.kultur-mv.de/kultur-wirtschaft/landesverband.html"],
+      ["Wir - Kreative MV", "https://www.kreative-mv.de/wir"]
+    ]
+  }],
+  "MV26-15-051": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Filmförderung veröffentlicht Produktionsentscheidungen. Am 9. Dezember wurden 23 Kinos ausgezeichnet. Laut Landesregierung sind im Doppelhaushalt 750.000 Euro für die Kinomodernisierung vorgesehen.",
+    sourceTitle: "Kinopreis MV: Das sind die 23 Gewinner-Kinos",
+    url: "https://www.ndr.de/kultur/kinopreis-mv-23-kinos-in-guestrow-ausgezeichnet%2Ckinopreise-100.html",
+    evidence: "Die Filmförderung veröffentlicht Produktionsentscheidungen. Am 9. Dezember wurden 23 Kinos ausgezeichnet. Laut Landesregierung sind im Doppelhaushalt 750.000 Euro für die Kinomodernisierung vorgesehen.",
+    status: "partial",
+    reason: "Die Filmförderung veröffentlicht Produktionsentscheidungen. Am 9. Dezember wurden 23 Kinos ausgezeichnet. Laut Landesregierung sind im Doppelhaushalt 750.000 Euro für die Kinomodernisierung vorgesehen.",
+    open: "Bewilligte und ausgeführte Investitionen mit Förderbetrag und Kinostandort sowie ein Überblick über die dadurch verbesserten Angebote.",
+    relatedSources: [
+      ["Förderrunde 02/2026 - MV Filmförderung", "https://www.mv-filmfoerderung.de/filmfoerderung/foerderrunde-02-2026/"],
+      ["Wechsel an der Spitze der MV Filmförderung · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/wechsel-der-spitze-der-mv-filmfoerderung"]
+    ],
+    checklist: [
+      { title: "Geförderte Filmproduktionen veröffentlicht", detail: "Die MV Filmförderung veröffentlicht Entscheidungen der zweiten Förderrunde 2026.", source: 1 },
+      { title: "Ausgezeichnete Kinos für 2026 benannt", detail: "Der Kinopreis 2026 zeichnet 23 Kinos aus.", source: 0 },
+      { title: "Bewilligte und ausgeführte Kinoinvestitionen nach Standort dokumentiert", detail: "Ein Haushaltsansatz belegt die vorgesehenen Mittel. Bewilligungen und ausgeführte Maßnahmen sind je Kinostandort zu belegen." }
+    ]
+  }],
+  "MV26-15-052": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landesförderwege für Filmfestivals sind dokumentiert. Für das FiSH-Festival in Rostock weist das Land 40.000 Euro Förderung für 2026 aus. Für das Filmkunstfest in Schwerin sind Wettbewerbe und ein vom Land gestifteter Hauptpreis dokumentiert.",
+    sourceTitle: "MV Filmförderung · Festivalförderung",
+    url: "https://www.mv-filmfoerderung.de/filmfoerderung/weitere-unterstuetzung/festivalfoerderung/",
+    evidence: "Landesförderwege für Filmfestivals sind dokumentiert. Für das FiSH-Festival in Rostock weist das Land 40.000 Euro Förderung für 2026 aus. Für das Filmkunstfest in Schwerin sind Wettbewerbe und ein vom Land gestifteter Hauptpreis dokumentiert.",
+    status: "partial",
+    reason: "Landesförderwege für Filmfestivals sind dokumentiert. Für das FiSH-Festival in Rostock weist das Land 40.000 Euro Förderung für 2026 aus. Für das Filmkunstfest in Schwerin sind Wettbewerbe und ein vom Land gestifteter Hauptpreis dokumentiert.",
+    open: "Förderentscheidungen und Veranstaltungsdaten für weitere Festivals, mit Angaben zu Regionen und dauerhaft fortgeführten oder neuen Formaten.",
+    relatedSources: [
+      ["Kulturministerium · FiSH-Förderung", "https://www.regierung-mv.de/Aktuell/?id=219589&processor=processor.sa.pressemitteilung"],
+      ["Filmkunstfest MV · Wettbewerbe und Landespreis", "https://www.filmland-mv.de/filmkunstfest-mv/programm/wettbewerbe"],
+      ["Kulturportal · Landespolitik", "https://www.kultur-mv.de/kultur-politik/landespolitik.html"]
+    ]
+  }],
+  "MV26-15-053": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Bildungsministerium meldete rund 26.000 Anmeldungen zur SchulKinoWoche. Das Programm dokumentiert mit Überleben in Diktaturen ein Angebot zur Demokratiebildung mit der Landeszentrale für politische Bildung.",
+    sourceTitle: "Bereits 26.000 Anmeldungen zur SchulKinoWoche · Regierung MV",
+    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/bereits-26000-anmeldungen-zur-schulkinowoche",
+    evidence: "Das Bildungsministerium meldete rund 26.000 Anmeldungen zur SchulKinoWoche. Das Programm dokumentiert mit Überleben in Diktaturen ein Angebot zur Demokratiebildung mit der Landeszentrale für politische Bildung.",
+    status: "partial",
+    reason: "Das Bildungsministerium meldete rund 26.000 Anmeldungen zur SchulKinoWoche. Das Programm dokumentiert mit Überleben in Diktaturen ein Angebot zur Demokratiebildung mit der Landeszentrale für politische Bildung.",
+    open: "Die tatsächliche Teilnahme am Demokratieprogramm, eine Durchführungsbilanz und die Finanzierung für den jeweiligen Zeitraum.",
+    relatedSources: [
+      ["FILMLAND MV - Überleben in Diktaturen", "https://www.filmland-mv.de/schulkinowoche-mv/schulkinowoche-mv/sonderprogramme/ueberleben-in-diktaturen"],
+      ["FILMLAND MV - Was ist die SchulKinoWoche MV", "https://www.filmland-mv.de/schulkinowoche-mv/schulkinowoche-mv/was-ist-die-schulkinowoche-mv"]
+    ],
+    checklist: [
+      { title: "SchulKinoWoche mit Anmeldezahlen dokumentiert", detail: "Das Bildungsministerium nennt rund 26.000 Anmeldungen zur SchulKinoWoche.", source: 0 },
+      { title: "Konkretes Angebot zur Demokratiebildung veröffentlicht", detail: "FILMLAND MV beschreibt das Programm Überleben in Diktaturen zur Demokratiebildung.", source: 1 },
+      { title: "Tatsächliche Teilnahme und Finanzierung des Demokratieprogramms belegt", detail: "Anmeldezahlen geben die Teilnahme am einzelnen Angebot nur eingeschränkt wieder." }
+    ]
+  }],
+  "MV26-15-054": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "FILMLAND MV organisiert nachweislich das Filmkunstfest. Das Land stellt dort einen mit 10.000 Euro dotierten Filmpreis bereit. Träger und Programm dokumentieren die Tätigkeit der Gesellschaft.",
+    sourceTitle: "FILMLAND MV · Aufgaben der gGmbH",
+    url: "https://www.filmland-mv.de/ueber-uns",
+    evidence: "FILMLAND MV organisiert nachweislich das Filmkunstfest. Das Land stellt dort einen mit 10.000 Euro dotierten Filmpreis bereit. Träger und Programm dokumentieren die Tätigkeit der Gesellschaft.",
+    status: "partial",
+    reason: "FILMLAND MV organisiert nachweislich das Filmkunstfest. Das Land stellt dort einen mit 10.000 Euro dotierten Filmpreis bereit. Träger und Programm dokumentieren die Tätigkeit der Gesellschaft.",
+    open: "Aktuelle Förder- oder Haushaltsunterlagen, die den Umfang der laufenden Landesunterstützung für die FILMLAND MV gGmbH und die dadurch finanzierten Angebote ausweisen.",
+    relatedSources: [
+      ["Filmkunstfest MV · Wettbewerbe und Landespreis", "https://www.filmland-mv.de/filmkunstfest-mv/programm/wettbewerbe"],
+      ["Filmkunstfest MV · Preise und Auszeichnungen", "https://www.filmland-mv.de/filmkunstfest-mv/filmfestival/preise-und-auszeichnungen"]
+    ]
+  }],
+  "MV26-15-055": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Künstlerhaus Lukas dokumentiert Residenz- und Austauschmöglichkeiten, unter anderem mit Island. Der Landesverband benennt 2026 geförderte Arbeitsresidenzen. Am 24. November hat das Land zudem Aufenthaltsstipendien in Island, Schweden und Wiepersdorf ausgeschrieben.",
+    sourceTitle: "Kulturministerium · Ausschreibung der Aufenthaltsstipendien",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/land-vergibt-stipendien-kuenstlerinnen-und-kuenstler",
+    evidence: "Das Künstlerhaus Lukas dokumentiert Residenz- und Austauschmöglichkeiten, unter anderem mit Island. Der Landesverband benennt 2026 geförderte Arbeitsresidenzen. Am 24. November hat das Land zudem Aufenthaltsstipendien in Island, Schweden und Wiepersdorf ausgeschrieben.",
+    status: "partial",
+    reason: "Das Künstlerhaus Lukas dokumentiert Residenz- und Austauschmöglichkeiten, unter anderem mit Island. Der Landesverband benennt 2026 geförderte Arbeitsresidenzen. Am 24. November hat das Land zudem Aufenthaltsstipendien in Island, Schweden und Wiepersdorf ausgeschrieben.",
+    open: "Durchführungsberichte der Austauschprojekte sowie konkrete bewilligte und realisierte Kooperationen mit Hochschulen im jeweiligen Zeitraum.",
+    relatedSources: [
+      ["Bewerbung · Künstlerhaus Lukas", "https://www.kuenstlerhaus-lukas.de/bewerbung"],
+      ["Home · Künstlerhaus Lukas", "https://www.kuenstlerhaus-lukas.de/"],
+      ["PRESSEMELDUNG – Förderlinien 2026 – fredak-mv", "https://fredak-mv.de/pressemeldung-foerderlinien-2026/"],
+      ["Geförderte Projekte 2026 – fredak-mv", "https://fredak-mv.de/gefoerderte-projekte-2026/"]
+    ],
+    checklist: [
+      { title: "Geförderte Arbeitsresidenzen benannt", detail: "Der Landesverband führt geförderte Arbeitsresidenzen für 2026 auf.", source: 4 },
+      { title: "Austauschmöglichkeiten des Künstlerhauses Lukas dokumentiert", detail: "Das Künstlerhaus veröffentlicht Arbeits- und Austauschmöglichkeiten, unter anderem mit Island.", source: 1 },
+      { title: "Tatsächlich durchgeführte Austausch- und Hochschulkooperationen belegt", detail: "Durchführungsberichte zu Austausch und Hochschulkooperationen werden noch benötigt." }
+    ]
+  }],
+  "MV26-15-057": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Theaterfestival in Vorpommern und der Bücherbus im Landkreis Rostock dokumentieren dezentrale Kulturangebote. Der Landkreis Vorpommern-Greifswald dokumentiert ein auf Jugendliche gerichtetes Theaterangebot.",
+    sourceTitle: "Theater Festival Vorpommern – fredak-mv",
+    url: "https://fredak-mv.de/theatertage-vorpommern/",
+    evidence: "Das Theaterfestival in Vorpommern und der Bücherbus im Landkreis Rostock dokumentieren dezentrale Kulturangebote. Der Landkreis Vorpommern-Greifswald dokumentiert ein auf Jugendliche gerichtetes Theaterangebot.",
+    status: "partial",
+    reason: "Das Theaterfestival in Vorpommern und der Bücherbus im Landkreis Rostock dokumentieren dezentrale Kulturangebote. Der Landkreis Vorpommern-Greifswald dokumentiert ein auf Jugendliche gerichtetes Theaterangebot.",
+    open: "Durchführungs- und Teilnehmerzahlen für junge Menschen nach Orten sowie ein Vergleich, der zusätzliche mobile Angebote im ländlichen Raum belegt.",
+    relatedSources: [
+      ["Rebus · Bücherbus, Touren und Haltestellen", "https://www.rebus.de/buecherbus-touren-haltestellen/"],
+      ["Noch Plätze frei: Zweite Aller.Land-Theaterresidenz startet in Anklam. Landkreis lädt Jugendliche vom 7. bis 10. September zum Mitmachen und Mitgestalten ein / LK Vorpommern-Greifswald", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Noch-Pl%C3%A4tze-frei-Zweite-Aller-Land-Theaterresidenz-startet-in-Anklam-Landkreis-l%C3%A4dt-Jugendliche-vom-7-bis-10-September-zum-Mitmachen-und-Mitgestalten-ein.php?FID=3079.46492.1&ModID=255"]
+    ]
   }]
 };
