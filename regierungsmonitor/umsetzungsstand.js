@@ -13246,5 +13246,752 @@ const publishedReviews = {
       ["Bundesrat · Plenarprotokoll der 1065. Sitzung, TOP 81", "https://dserver.bundestag.de/brp/1065.pdf#page=55"],
       ["Anträge und Länderinitiativen · Regierung MV", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
     ]
+  }],
+  "MV26-20-005": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung beschrieb 2025 im Landtag ihre ressortübergreifende Strategie als Bündel aus Prävention, Beobachtung und Bekämpfung. Das Demokratieprogramm, der Verfassungsschutzbericht und das Landes-Demokratiezentrum belegen fortgeführte Arbeitsstrukturen.",
+    sourceTitle: "Landtag MV · Plenarprotokoll vom 13. März 2025, S. 75",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/64089/8_100_plenarprotokoll_8_100.pdf#page=75",
+    evidence: "Die Landesregierung beschrieb 2025 im Landtag ihre ressortübergreifende Strategie als Bündel aus Prävention, Beobachtung und Bekämpfung. Das Demokratieprogramm, der Verfassungsschutzbericht und das Landes-Demokratiezentrum belegen fortgeführte Arbeitsstrukturen.",
+    status: "partial",
+    reason: "Die Landesregierung beschrieb 2025 im Landtag ihre ressortübergreifende Strategie als Bündel aus Prävention, Beobachtung und Bekämpfung. Das Demokratieprogramm, der Verfassungsschutzbericht und das Landes-Demokratiezentrum belegen fortgeführte Arbeitsstrukturen.",
+    open: "Ein aktueller Überblick, der die Maßnahmen der beteiligten Ministerien dem ressortübergreifenden Ansatz zuordnet und ihre Durchführung in der neuen Wahlperiode dokumentiert.",
+    relatedSources: [
+      ["Demokratie und Toleranz · Regierung MV", "https://www.land-mv.de/seite/landesprogramm-demokratie-und-toleranz-gemeinsam-staerken"],
+      ["Verfassungsschutzbericht 2025 · Verfassungsschutz Mecklenburg-Vorpommern", "https://land-mv.de/sites/default/files/2026-09/Verfassungsschutzbericht%202025%20MV.pdf#page=28"],
+      ["Landes-Demokratiezentrum Mecklenburg-Vorpommern - Bundesprogramm \"Demokratie leben!\"", "https://www.demokratie-leben.de/dl/projektpraxis/projekte-finden/landes-demokratiezentrum-mecklenburg-vorpommern-261068"],
+      ["Beratungsnetzwerk MV · Umsetzungsstrategie und Förderung bis 2027", "https://www.beratungsnetzwerk-mv.de/neuigkeiten/aktuelle-meldungen/detail/fuer-demokratie-und-toleranz-programm-bis-2027"]
+    ]
+  }],
+  "MV26-20-014": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für den 8. Mai 2026 sind die offizielle Kranzniederlegung des Landes am Mahnmal in Raben Steinfeld und die Teilnahme des Innenministers dokumentiert.",
+    sourceTitle: "Innenministerium MV · Kranzniederlegung am 8. Mai 2026",
+    url: "https://www.regierung-mv.de/Landesregierung/im/Aktuell/?id=219941&processor=processor.sa.pressemitteilung",
+    evidence: "Für den 8. Mai 2026 sind die offizielle Kranzniederlegung des Landes am Mahnmal in Raben Steinfeld und die Teilnahme des Innenministers dokumentiert.",
+    status: "done",
+    reason: "Für den 8. Mai 2026 sind die offizielle Kranzniederlegung des Landes am Mahnmal in Raben Steinfeld und die Teilnahme des Innenministers dokumentiert.",
+    open: "Den Gedenkakt des Landes für den 8. Mai 2027 und die Folgejahre jeweils gesondert nachweisen.",
+    relatedSources: [
+      ["Schwerin: In NVA-Uniform beim Kriegsopfergedenken der Landesregierung", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/schwerin-in-nva-uniform-beim-kriegsopfergedenken-der-landesregierung%2Cgedenken-236.html"]
+    ]
+  }],
+  "MV26-20-017": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landtag behandelte 2026 den Abschlussbericht des Untersuchungsausschusses NSU II und griff dessen Empfehlungen parlamentarisch auf. Der Bericht hält die Aufgaben für Polizei, Verfassungsschutz und Justiz fest.",
+    sourceTitle: "Landtag MV · Beschlussempfehlung und Abschlussbericht zur NSU-Aufarbeitung",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/lib/pdfjs/web/viewer.html?file=https%3A%2F%2Fwww.dokumentation.landtag-mv.de%2Fparldok%2Fdokument%2F71870&locale=de-DE",
+    evidence: "Der Landtag behandelte 2026 den Abschlussbericht des Untersuchungsausschusses NSU II und griff dessen Empfehlungen parlamentarisch auf. Der Bericht hält die Aufgaben für Polizei, Verfassungsschutz und Justiz fest.",
+    status: "active",
+    reason: "Der Landtag behandelte 2026 den Abschlussbericht des Untersuchungsausschusses NSU II und griff dessen Empfehlungen parlamentarisch auf. Der Bericht hält die Aufgaben für Polizei, Verfassungsschutz und Justiz fest.",
+    open: "Eine Umsetzungsübersicht oder ein erster Behördenbericht, der einzelnen Empfehlungen beschlossene und tatsächlich eingeführte Maßnahmen zuordnet.",
+    relatedSources: [
+      ["NSU II/Rechtsextremismus - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/plenum-und-ausschuesse/untersuchungsausschuesse/untersuchungsausschuesse-der-8-wahlperiode/nsu-aktivitaeten-in-mv"],
+      ["Die Ergebnisse des Parlamentarischen Untersuchungsausschusses NSU II / Rechtsextremismus - BÜNDNIS 90/DIE GRÜNEN", "https://gruene-fraktion-mv.de/pua-nsu-abschlussbericht/"]
+    ],
+    checklist: [
+      { title: "Abschlussbericht und Empfehlungen des Untersuchungsausschusses parlamentarisch dokumentiert", detail: "Die Beschlussempfehlung benennt den Abschlussbericht und die Empfehlungen für Polizei, Verfassungsschutz und Justiz.", source: 0 },
+      { title: "Zuständige Behörden haben einzelnen Empfehlungen konkrete Maßnahmen zugeordnet", detail: "Benötigt wird eine öffentlich nachvollziehbare Zuordnung von Empfehlung, zuständiger Stelle und vereinbarter Maßnahme." },
+      { title: "Ein Bericht dokumentiert die tatsächliche Durchführung der Maßnahmen", detail: "Ein Bericht soll an konkreten Beispielen belegen, wann und wie die Maßnahme eingeführt wurde." }
+    ]
+  }],
+  "MV26-20-018": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das amtliche Verzeichnis der Landesinitiativen und die Bundesratsrecherche ergeben bis zum Prüfdatum keine Initiative Mecklenburg-Vorpommerns zum vereinbarten Tatbestand. Die Wissenschaftlichen Dienste haben Fragen zum geltenden Recht untersucht.",
+    sourceTitle: "Anträge und Länderinitiativen · Regierung MV",
+    url: "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat",
+    evidence: "Das amtliche Verzeichnis der Landesinitiativen und die Bundesratsrecherche ergeben bis zum Prüfdatum keine Initiative Mecklenburg-Vorpommerns zum vereinbarten Tatbestand. Die Wissenschaftlichen Dienste haben Fragen zum geltenden Recht untersucht.",
+    status: "noEvidence",
+    reason: "Das amtliche Verzeichnis der Landesinitiativen und die Bundesratsrecherche ergeben bis zum Prüfdatum keine Initiative Mecklenburg-Vorpommerns zum vereinbarten Tatbestand. Die Wissenschaftlichen Dienste haben Fragen zum geltenden Recht untersucht.",
+    open: "Eine amtliche Bundesratsdrucksache, aus der Mecklenburg-Vorpommerns Einbringung und die Strafbarkeit auch bei politischem Motiv ohne Gewinnabsicht hervorgehen.",
+    relatedSources: [
+      ["Das Betrachten, Speichern und Weiterverbreiten von rechtswidrig erlangten Daten durch unbeteiligte Personen", "https://www.bundestag.de/resource/blob/1239502/WD-7-0013-0011_rechtswidrig-erlangten_Daten.pdf#page=11"],
+      ["Koalitionsvertrag · PDF-Seite 142", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=142"]
+    ]
+  }],
+  "MV26-20-019": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Verfassungsschutzbericht erfasst waffenrechtliche Erlaubnisse bei extremistischen Personen und beschreibt den Informationsfluss zu den Waffenbehörden. Für Vorpommern sind konkrete Fälle eingeleiteter Widerrufe dokumentiert.",
+    sourceTitle: "Verfassungsschutzbericht 2025 · Verfassungsschutz Mecklenburg-Vorpommern",
+    url: "https://land-mv.de/sites/default/files/2026-09/Verfassungsschutzbericht%202025%20MV.pdf#page=152",
+    evidence: "Der Verfassungsschutzbericht erfasst waffenrechtliche Erlaubnisse bei extremistischen Personen und beschreibt den Informationsfluss zu den Waffenbehörden. Für Vorpommern sind konkrete Fälle eingeleiteter Widerrufe dokumentiert.",
+    status: "partial",
+    reason: "Der Verfassungsschutzbericht erfasst waffenrechtliche Erlaubnisse bei extremistischen Personen und beschreibt den Informationsfluss zu den Waffenbehörden. Für Vorpommern sind konkrete Fälle eingeleiteter Widerrufe dokumentiert.",
+    open: "Vergleichbare landesweite Zahlen zu Kontrollen, erfolgten Entziehungen und sichergestellten Waffen, mit Zeitraum und dokumentierten Änderungen der Kontrollpraxis.",
+    relatedSources: [
+      ["Waffenrechtliche Erlaubnisse", "https://www.verfassungsschutz-mv.de/serviceassistent/download?id=1680779#page=30"],
+      ["Rund 6000 Waffenbesitzer in Vorpommern", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/rund-6000-waffenbesitzer-in-vorpommern%2Cmvregiogreifswald-5772.html"]
+    ],
+    checklist: [
+      { title: "Zahlen zu waffenrechtlichen Erlaubnissen und Zuständigkeit der Waffenbehörden dokumentiert", detail: "Der Bericht erläutert die Zuständigkeit der unteren Waffenbehörden und führt Zahlen zu bestehenden Erlaubnissen auf.", source: 0 },
+      { title: "In Vorpommern sind eingeleitete Widerrufsverfahren dokumentiert", detail: "Der NDR dokumentiert eingeleitete Widerrufe am Beispiel Vorpommerns.", source: 2 },
+      { title: "Landesweite Entwicklung von Kontrollen und abgeschlossenen Entziehungen im Vergleich belegt", detail: "Ein Vergleich nach Jahren und Waffenbehörden soll Kontrollen und tatsächlich abgeschlossene Entziehungen zeigen." }
+    ]
+  }],
+  "MV26-20-020": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land wirkt beim Vollzug verschärfter Zuverlässigkeitsprüfungen mit. Im Juli 2026 beschloss der Bundesrat einen Gesetzentwurf zu illegalen halbautomatischen Kurzwaffen. Der dokumentierte Bundesratsbeschluss zeigt zunächst die Position des Bundesrats.",
+    sourceTitle: "Abstimmungsverhalten von Mecklenburg-Vorpommern im Bundesrat · Regierung MV",
+    url: "https://www.land-mv.de/seite/abstimmungsverhalten-von-mv-im-bundesrat",
+    evidence: "Das Land wirkt beim Vollzug verschärfter Zuverlässigkeitsprüfungen mit. Im Juli 2026 beschloss der Bundesrat einen Gesetzentwurf zu illegalen halbautomatischen Kurzwaffen. Der dokumentierte Bundesratsbeschluss zeigt zunächst die Position des Bundesrats.",
+    status: "partial",
+    reason: "Das Land wirkt beim Vollzug verschärfter Zuverlässigkeitsprüfungen mit. Im Juli 2026 beschloss der Bundesrat einen Gesetzentwurf zu illegalen halbautomatischen Kurzwaffen. Der dokumentierte Bundesratsbeschluss zeigt zunächst die Position des Bundesrats.",
+    open: "Eine ausdrücklich Mecklenburg-Vorpommern zurechenbare Position zu weiteren Verschärfungen. Nach einer Änderung des Bundesrechts sollen Landesregelungen und Vollzugsberichte zeigen, wie sie tatsächlich angewandt wird.",
+    relatedSources: [
+      ["Bundesrat fordert Verschärfung des Waffengesetzes - Deutscher Bundestag", "https://www.bundestag.de/presse/hib/kurzmeldungen-1204974"],
+      ["Landtag MV · Anfrage zur Verwaltungspraxis, Drucksache 9/91", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72433#page=1"],
+      ["Verfassungsschutzbericht 2025 · Verfassungsschutz Mecklenburg-Vorpommern", "https://land-mv.de/sites/default/files/2026-09/Verfassungsschutzbericht%202025%20MV.pdf#page=152"],
+      ["Bundestag · Gesetzentwurf des Bundesrats, Drucksache 21/7557", "https://dserver.bundestag.de/btd/21/075/2107557.pdf"]
+    ]
+  }],
+  "MV26-20-022": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der im Jahr 2026 veröffentlichte Verfassungsschutzbericht für 2025 beschreibt neue digitale Radikalisierungsmilieus, Auswirkungen auf Schulen und die Zuständigkeit für hybride Bedrohungen. Er dokumentiert, welche Entwicklungen das Land in diesem Berichtszeitraum aufgegriffen hat.",
+    sourceTitle: "Verfassungsschutzbericht 2025 · Verfassungsschutz Mecklenburg-Vorpommern",
+    url: "https://land-mv.de/sites/default/files/2026-09/Verfassungsschutzbericht%202025%20MV.pdf#page=62",
+    evidence: "Der im Jahr 2026 veröffentlichte Verfassungsschutzbericht für 2025 beschreibt neue digitale Radikalisierungsmilieus, Auswirkungen auf Schulen und die Zuständigkeit für hybride Bedrohungen. Er dokumentiert, welche Entwicklungen das Land in diesem Berichtszeitraum aufgegriffen hat.",
+    status: "done",
+    reason: "Der im Jahr 2026 veröffentlichte Verfassungsschutzbericht für 2025 beschreibt neue digitale Radikalisierungsmilieus, Auswirkungen auf Schulen und die Zuständigkeit für hybride Bedrohungen. Er dokumentiert, welche Entwicklungen das Land in diesem Berichtszeitraum aufgegriffen hat.",
+    open: "Im nächsten Lagebericht prüfen, welche neuen Milieus und Entwicklungen die Behörden 2026 erkannt und konkret aufgegriffen haben.",
+    relatedSources: [
+      ["Verfassungsschutzbericht 2025 · Verfassungsschutz Mecklenburg-Vorpommern", "https://land-mv.de/sites/default/files/2026-09/Verfassungsschutzbericht%202025%20MV.pdf#page=9"],
+      ["Verfassungsschutzbericht 2025 · Verfassungsschutz Mecklenburg-Vorpommern", "https://land-mv.de/sites/default/files/2026-09/Verfassungsschutzbericht%202025%20MV.pdf#page=28"]
+    ]
+  }],
+  "MV26-20-023": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "JUMP und der Verfassungsschutz bieten Beratung zum Ausstieg und zur Distanzierung an. Das Bundesprogramm nennt das Landes-Demokratiezentrum, das solche Hilfen mit den regionalen Präventionsangeboten verbindet. Für die übergeordnete Strategie berichtet das Beratungsnetzwerk von ESF- und Bundesförderung bis 2027.",
+    sourceTitle: "JUMP · Ausstiegs- und Distanzierungsarbeit in MV",
+    url: "https://jump-mv.cjd.de/de",
+    evidence: "JUMP und der Verfassungsschutz bieten Beratung zum Ausstieg und zur Distanzierung an. Das Bundesprogramm nennt das Landes-Demokratiezentrum, das solche Hilfen mit den regionalen Präventionsangeboten verbindet. Für die übergeordnete Strategie berichtet das Beratungsnetzwerk von ESF- und Bundesförderung bis 2027.",
+    status: "partial",
+    reason: "JUMP und der Verfassungsschutz bieten Beratung zum Ausstieg und zur Distanzierung an. Das Bundesprogramm nennt das Landes-Demokratiezentrum, das solche Hilfen mit den regionalen Präventionsangeboten verbindet. Für die übergeordnete Strategie berichtet das Beratungsnetzwerk von ESF- und Bundesförderung bis 2027.",
+    open: "Ein projektbezogener Nachweis der mehrjährigen Förderung über die laufende Förderperiode hinaus, dazu aktuelle Beratungszahlen und regional verfügbare Angebote für junge Menschen.",
+    relatedSources: [
+      ["Landes-Demokratiezentrum Mecklenburg-Vorpommern - Bundesprogramm \"Demokratie leben!\"", "https://www.demokratie-leben.de/dl/projektpraxis/projekte-finden/landes-demokratiezentrum-mecklenburg-vorpommern-261068"],
+      ["BERATUNGSNETZWERK - JUMP", "https://www.beratungsnetzwerk-mv.de/mitglieder/jump/page"],
+      ["Aussteigerprogramm", "https://www.verfassungsschutz-mv.de/service/aussteigerprogramm/"],
+      ["Beratungsnetzwerk MV · Umsetzungsstrategie und Förderung bis 2027", "https://www.beratungsnetzwerk-mv.de/neuigkeiten/aktuelle-meldungen/detail/fuer-demokratie-und-toleranz-programm-bis-2027"]
+    ],
+    checklist: [
+      { title: "Ausstiegs- und Distanzierungsberatung ist erreichbar", detail: "JUMP veröffentlicht das landesweite Beratungsangebot und seine Kontaktmöglichkeiten.", source: 0 },
+      { title: "Finanzierung des übergreifenden Programms bis 2027 dokumentiert", detail: "Das Beratungsnetzwerk nennt für das übergeordnete Programm eine Finanzierung bis 2027.", source: 4 },
+      { title: "Weiterfinanzierung und aktuelle Reichweite der einzelnen Ausstiegsangebote belegt", detail: "Offen sind die Finanzierung der einzelnen Ausstiegsangebote darüber hinaus und aktuelle Angaben zur Beratung nach Regionen." }
+    ]
+  }],
+  "MV26-20-031": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Medienanstalt dokumentiert Aufklärung über Hass und Desinformation sowie eine erreichbare Beschwerdestelle für problematische Medieninhalte. Gemeinsame Maßnahmen zur Medienkompetenz sind veröffentlicht. Landeskriminalamt und Landeszentrale stellen gemeinsam Aufklärungsmaterial und Unterrichtshilfen bereit.",
+    sourceTitle: "Medienkompetenz in Mecklenburg-Vorpommern stärken • Medienanstalt Mecklenburg-Vorpommern",
+    url: "https://medienanstalt-mv.de/aktuelles/medieninformation/7570-medienkompetenz-in-mecklenburg-vorpommern-staerken.html",
+    evidence: "Die Medienanstalt dokumentiert Aufklärung über Hass und Desinformation sowie eine erreichbare Beschwerdestelle für problematische Medieninhalte. Gemeinsame Maßnahmen zur Medienkompetenz sind veröffentlicht. Landeskriminalamt und Landeszentrale stellen gemeinsam Aufklärungsmaterial und Unterrichtshilfen bereit.",
+    status: "partial",
+    reason: "Die Medienanstalt dokumentiert Aufklärung über Hass und Desinformation sowie eine erreichbare Beschwerdestelle für problematische Medieninhalte. Gemeinsame Maßnahmen zur Medienkompetenz sind veröffentlicht. Landeskriminalamt und Landeszentrale stellen gemeinsam Aufklärungsmaterial und Unterrichtshilfen bereit.",
+    open: "Nutzungs- oder Reichweitendaten zu den Angeboten und eine Übersicht, welche konkrete Hilfe Betroffene erhalten und welche Angebote seit dem Ausgangsstand hinzugekommen sind.",
+    relatedSources: [
+      ["Beschwerde • Medienanstalt Mecklenburg-Vorpommern", "https://medienanstalt-mv.de/medienaufsicht/beschwerde/?simple_language=true"],
+      ["Gegen Hass, Hetze und Desinformationen im Netz • Medienanstalt Mecklenburg-Vorpommern", "https://medienanstalt-mv.de/aktuelles/publikationen/7564-gegen-hass-hetze-und-desinformationen-im-netz.html"],
+      ["Landeskriminalamt und Landeszentrale für politische Bildung · Helden statt Trolle", "https://www.helden-statt-trolle.de/"]
+    ],
+    checklist: [
+      { title: "Aufklärungsmaterial zu Hass und Desinformation veröffentlicht", detail: "Landeskriminalamt und Landeszentrale stellen Informationen und Unterrichtsmaterial zu Hass und Falschinformationen bereit.", source: 3 },
+      { title: "Erreichbarer Beschwerdeweg der Medienanstalt veröffentlicht", detail: "Die Medienanstalt veröffentlicht ihre Beschwerdestelle und erläutert, wie Hinweise eingereicht werden können.", source: 1 },
+      { title: "Nutzung und Reichweite der Angebote sowie konkrete Hilfen für Betroffene dokumentiert", detail: "Berichte sollen die Reichweite der Aufklärung und tatsächlich geleistete Unterstützung für Betroffene zeigen." }
+    ]
+  }],
+  "MV26-20-034": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land stellt Fördermöglichkeiten für Demokratieprojekte und regionale Beratung bereit. Ein offener Treffpunkt ist der DemokratieLaden Anklam. Die Förderliste des Bundes benennt 2026 unterstützte kommunale Partnerschaften in MV.",
+    sourceTitle: "Politische Bildung MV · Informationen zu Demokratie & Teilhabe",
+    url: "https://www.land-mv.de/thema/politische-bildung-und-demokratie",
+    evidence: "Das Land stellt Fördermöglichkeiten für Demokratieprojekte und regionale Beratung bereit. Ein offener Treffpunkt ist der DemokratieLaden Anklam. Die Förderliste des Bundes benennt 2026 unterstützte kommunale Partnerschaften in MV.",
+    status: "partial",
+    reason: "Das Land stellt Fördermöglichkeiten für Demokratieprojekte und regionale Beratung bereit. Ein offener Treffpunkt ist der DemokratieLaden Anklam. Die Förderliste des Bundes benennt 2026 unterstützte kommunale Partnerschaften in MV.",
+    open: "Eine aktuelle Übersicht über unterstützte offene Orte, ihre Träger und Angebote. Landesmittel und Bundesmittel sollen darin jeweils erkennbar sein.",
+    relatedSources: [
+      ["Bundesprogramm \"Demokratie leben!\", Informationen zur Förderung für das Förderjahr 2026", "https://www.demokratie-leben.de/resource/blob/295206/7d671bfbff0753c7db27fb3053742dcb/261005-uebersicht-bewilligte-foerderung-fp3-2026-data.pdf#page=7"],
+      ["Bundesprogramm \"Demokratie leben!\", Informationen zur Förderung für das Förderjahr 2026", "https://www.demokratie-leben.de/resource/blob/295206/7d671bfbff0753c7db27fb3053742dcb/261005-uebersicht-bewilligte-foerderung-fp3-2026-data.pdf#page=8"],
+      ["Projekte zur Stärkung von Demokratie und Toleranz: lpb-mv", "https://www.lpb-mv.de/foerderung/projekte-zur-staerkung-von-demokratie-und-toleranz/"],
+      ["DemokratieLaden Anklam · Angebote und Trägerschaft", "https://www.demokratieladen.de/der-laden"]
+    ]
+  }],
+  "MV26-20-035": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Haushalt 2026 stärkt nach Angaben aus dem Landtag die politische Bildung. Die berichteten 900.000 Euro zusätzlich betreffen die Landeszentrale und weitere Träger gemeinsam. Die Landeszentrale veröffentlicht nutzbare Förderangebote.",
+    sourceTitle: "Land stärkt politische Bildungsarbeit – Politik MV",
+    url: "https://politik-mv.de/2025/12/30/land-staerkt-politische-bildungsarbeit/",
+    evidence: "Der Haushalt 2026 stärkt nach Angaben aus dem Landtag die politische Bildung. Die berichteten 900.000 Euro zusätzlich betreffen die Landeszentrale und weitere Träger gemeinsam. Die Landeszentrale veröffentlicht nutzbare Förderangebote.",
+    status: "partial",
+    reason: "Der Haushalt 2026 stärkt nach Angaben aus dem Landtag die politische Bildung. Die berichteten 900.000 Euro zusätzlich betreffen die Landeszentrale und weitere Träger gemeinsam. Die Landeszentrale veröffentlicht nutzbare Förderangebote.",
+    open: "Aufschlüsselung der zusätzlichen Mittel für die Landeszentrale sowie Vergleichsdaten zu Personal, zusätzlichen Angeboten und erreichten Zielgruppen.",
+    relatedSources: [
+      ["Haushaltsplan-Entwurf M-V 2026/2027", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP13-Wissenschaft.pdf#page=67"],
+      ["Projekte zur politischen Bildung an Schulen: lpb-mv", "https://www.lpb-mv.de/foerderung/projekte-zur-politischen-bildung-an-schulen"]
+    ]
+  }],
+  "MV26-20-037-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Es gibt einen Abschlussbericht aus einer früheren Wahlperiode und eine Landtagsanfrage vom Oktober 2026 zu Erfolgskontrollen. Die aktuellen Programmunterlagen dokumentieren Förderung und Zuständigkeiten.",
+    sourceTitle: "Landtag MV · Anfrage zur Erfolgskontrolle, Drucksache 9/52",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72372",
+    evidence: "Es gibt einen Abschlussbericht aus einer früheren Wahlperiode und eine Landtagsanfrage vom Oktober 2026 zu Erfolgskontrollen. Die aktuellen Programmunterlagen dokumentieren Förderung und Zuständigkeiten.",
+    status: "noEvidence",
+    reason: "Es gibt einen Abschlussbericht aus einer früheren Wahlperiode und eine Landtagsanfrage vom Oktober 2026 zu Erfolgskontrollen. Die aktuellen Programmunterlagen dokumentieren Förderung und Zuständigkeiten.",
+    open: "Ein dokumentierter Auftrag oder Arbeitsbeginn für die zugesagte neue Evaluation und anschließend eine abgeschlossene Auswertung mit Gegenstand, Methode und Ergebnissen.",
+    relatedSources: [
+      ["Demokratie und Toleranz · Regierung MV", "https://land-mv.de/seite/landesprogramm-demokratie-und-toleranz-gemeinsam-staerken"],
+      ["Drucksache 5/4384", "https://www.beratungsnetzwerk-mv.de/fileadmin/user_upload/Dateien/Download/Materialien/Berichte_der_Landesregierung/4384_abschlussbericht_der_landesregierung_zur_umsetzung_des_landesprogramms_demokratie_und_toleranz_gemeinsam_staerken.pdf#page=40"],
+      ["Landtag MV · Tagesordnung vom 16. und 17. Dezember 2026", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PD1_Parlamentssekretariat_Aeltestenrat/Tagesordnungen_9._WP/TO-3-4-Sitzung.pdf"]
+    ]
+  }],
+  "MV26-20-038": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesportal und das Beratungsnetzwerk benennen fünf Regionalzentren sowie spezialisierte Anlaufstellen. Die Landes- und Bundesangaben zur Förderung und die erreichbaren Angebote belegen den Fortbestand im Prüfzeitraum 2025/26.",
+    sourceTitle: "Demokratie und Toleranz · Regierung MV",
+    url: "https://land-mv.de/seite/landesprogramm-demokratie-und-toleranz-gemeinsam-staerken",
+    evidence: "Das Landesportal und das Beratungsnetzwerk benennen fünf Regionalzentren sowie spezialisierte Anlaufstellen. Die Landes- und Bundesangaben zur Förderung und die erreichbaren Angebote belegen den Fortbestand im Prüfzeitraum 2025/26.",
+    status: "done",
+    reason: "Das Landesportal und das Beratungsnetzwerk benennen fünf Regionalzentren sowie spezialisierte Anlaufstellen. Die Landes- und Bundesangaben zur Förderung und die erreichbaren Angebote belegen den Fortbestand im Prüfzeitraum 2025/26.",
+    open: "Für den nächsten Zeitraum die Finanzierungsnachweise, Erreichbarkeit und Tätigkeitsdaten der einzelnen Beratungsstellen nachhalten.",
+    relatedSources: [
+      ["Landes-Demokratiezentrum Mecklenburg-Vorpommern - Bundesprogramm \"Demokratie leben!\"", "https://www.demokratie-leben.de/dl/projektpraxis/projekte-finden/landes-demokratiezentrum-mecklenburg-vorpommern-261068"],
+      ["BERATUNGSNETZWERK - Mitglieder", "https://www.beratungsnetzwerk-mv.de/mitglieder"],
+      ["Beratungsnetzwerk MV · Umsetzungsstrategie und Förderung bis 2027", "https://www.beratungsnetzwerk-mv.de/neuigkeiten/aktuelle-meldungen/detail/fuer-demokratie-und-toleranz-programm-bis-2027"]
+    ]
+  }],
+  "MV26-20-039": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Auf Bundesebene gab es einen Gesetzentwurf zur Demokratieförderung und weitere Beratungen. In der amtlichen Liste der Landesinitiativen war die zugesagte neue Initiative Mecklenburg-Vorpommerns bis zum Prüfdatum nicht auffindbar.",
+    sourceTitle: "Anträge und Länderinitiativen · Regierung MV",
+    url: "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat",
+    evidence: "Auf Bundesebene gab es einen Gesetzentwurf zur Demokratieförderung und weitere Beratungen. In der amtlichen Liste der Landesinitiativen war die zugesagte neue Initiative Mecklenburg-Vorpommerns bis zum Prüfdatum nicht auffindbar.",
+    status: "noEvidence",
+    reason: "Auf Bundesebene gab es einen Gesetzentwurf zur Demokratieförderung und weitere Beratungen. In der amtlichen Liste der Landesinitiativen war die zugesagte neue Initiative Mecklenburg-Vorpommerns bis zum Prüfdatum nicht auffindbar.",
+    open: "Eine Bundesratsdrucksache mit Mecklenburg-Vorpommerns Antrag oder dokumentiertem Beitritt zur ausdrücklich vorgesehenen Initiative. Der spätere Gesetzesbeschluss wird getrennt verfolgt.",
+    relatedSources: [
+      ["DIP - Gesetz zur Stärkung von Maßnahmen zur Demokratieförderung, Vielfaltgestaltung, Extremismusprävention und politischen Bildung (Demokratiefördergesetz - DFördG)", "https://dip.bundestag.de/vorgang/gesetz-zur-st%C3%A4rkung-von-ma%C3%9Fnahmen-zur-demokratief%C3%B6rderung-vielfaltgestaltung-extremismuspr%C3%A4vention-und/295444?ctx=e&f.deskriptor=Demokratief%C3%B6rdergesetz&pos=11&rows=25"],
+      ["Bundestag debattiert über die Demokratieförderung - Deutscher Bundestag", "https://www.bundestag.de/dokumente/textarchiv/2026/kw10-de-demokratie-1150456"],
+      ["Koalitionsvertrag · PDF-Seite 143", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=143"]
+    ]
+  }],
+  "MV26-20-041": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Vertrag sichert Trägern der politischen Weiterbildung weitere Unterstützung zu. 2026 standen laut Landtagsberichterstattung zusätzliche Mittel für politische Bildung bereit. Die Landeszentrale stellt Förderungen für politische Bildung an Schulen sowie für Demokratieprojekte bereit.",
+    sourceTitle: "Koalitionsvertrag · PDF-Seite 143",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=143",
+    evidence: "Der Vertrag sichert Trägern der politischen Weiterbildung weitere Unterstützung zu. 2026 standen laut Landtagsberichterstattung zusätzliche Mittel für politische Bildung bereit. Die Landeszentrale stellt Förderungen für politische Bildung an Schulen sowie für Demokratieprojekte bereit.",
+    status: "partial",
+    reason: "Der Vertrag sichert Trägern der politischen Weiterbildung weitere Unterstützung zu. 2026 standen laut Landtagsberichterstattung zusätzliche Mittel für politische Bildung bereit. Die Landeszentrale stellt Förderungen für politische Bildung an Schulen sowie für Demokratieprojekte bereit.",
+    open: "Eine aktuelle Liste tatsächlich bewilligter Zuwendungen und Tätigkeitsnachweise der geförderten Träger, damit ihre Fortführung und regionale Reichweite verglichen werden können.",
+    relatedSources: [
+      ["Land stärkt politische Bildungsarbeit – Politik MV", "https://politik-mv.de/2025/12/30/land-staerkt-politische-bildungsarbeit/"],
+      ["Projekte zur politischen Bildung an Schulen: lpb-mv", "https://www.lpb-mv.de/foerderung/projekte-zur-politischen-bildung-an-schulen"],
+      ["Projekte zur Stärkung von Demokratie und Toleranz: lpb-mv", "https://www.lpb-mv.de/foerderung/projekte-zur-staerkung-von-demokratie-und-toleranz/"]
+    ]
+  }],
+  "MV26-20-046": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung dokumentiert frühere Gespräche mit Schülervertretungen. Das Bildungsministerium berichtete im November 2026 über die Neuwahl des Landesschülerrats und den fortlaufenden Austausch. Verbesserte Mitwirkungsrechte oder Arbeitsbedingungen sind bisher nicht öffentlich belegt.",
+    sourceTitle: "Landesregierung MV · Antwort zu Gesprächen mit Schülervertretungen, Drucksache 8/5185",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/65557#page=2",
+    evidence: "Die Landesregierung dokumentiert frühere Gespräche mit Schülervertretungen. Das Bildungsministerium berichtete im November 2026 über die Neuwahl des Landesschülerrats und den fortlaufenden Austausch. Verbesserte Mitwirkungsrechte oder Arbeitsbedingungen sind bisher nicht öffentlich belegt.",
+    status: "active",
+    reason: "Die Landesregierung dokumentiert frühere Gespräche mit Schülervertretungen. Das Bildungsministerium berichtete im November 2026 über die Neuwahl des Landesschülerrats und den fortlaufenden Austausch. Verbesserte Mitwirkungsrechte oder Arbeitsbedingungen sind bisher nicht öffentlich belegt.",
+    open: "Vereinbarte oder beschlossene Änderungen an Mitwirkungsrechten und Arbeitsbedingungen, die aus einem dokumentierten Dialog mit Schülervertretungen hervorgegangen sind.",
+    relatedSources: [
+      ["Landesschülerrat wählt neuen Vorsitz · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/landesschuelerrat-waehlt-neuen-vorsitz"],
+      ["Landesschülerrat – LSR MV", "https://landesschuelerrat-mv.de/landesschuelerrat/"],
+      ["§ 91 SchulG - Landesschülerrat", "https://www.landesrecht.online/MV/SchulG/91"]
+    ]
+  }],
+  "MV26-20-047": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Schulgesetz sieht eine Geschäftsstelle und die Übernahme notwendiger Kosten im Rahmen des Haushalts vor. Der Registereintrag vom November und die Wahlmeldung des Bildungsministeriums belegen laufende Arbeit des Landesschülerrats.",
+    sourceTitle: "§ 90 SchulG - Allgemeines zum Landesschüler- und Landeselternrat",
+    url: "https://www.landesgesetze.online/MV/SchulG/90",
+    evidence: "Das Schulgesetz sieht eine Geschäftsstelle und die Übernahme notwendiger Kosten im Rahmen des Haushalts vor. Der Registereintrag vom November und die Wahlmeldung des Bildungsministeriums belegen laufende Arbeit des Landesschülerrats.",
+    status: "noEvidence",
+    reason: "Das Schulgesetz sieht eine Geschäftsstelle und die Übernahme notwendiger Kosten im Rahmen des Haushalts vor. Der Registereintrag vom November und die Wahlmeldung des Bildungsministeriums belegen laufende Arbeit des Landesschülerrats.",
+    open: "Vergleichbare Haushaltszahlen und ein dokumentierter Ausbau der organisatorischen Unterstützung gegenüber dem bisherigen Stand.",
+    relatedSources: [
+      ["Lobbyregister - Registereinträge - Detailansicht für R008217 06.11.2026 09:27:16", "https://www.lobbyregister.bundestag.de/media/be/cd/869815/Lobbyregister-Registereintraege-Detailansicht-R008217-2026-11-06_09-27-16.pdf#page=1"],
+      ["Landesschülerrat wählt neuen Vorsitz · Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/landesschuelerrat-waehlt-neuen-vorsitz"]
+    ]
+  }],
+  "MV26-20-051": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die RAA und das Courage-Netzwerk veröffentlichen Handreichungen und Fortbildungen zu Rassismus und Extremismus in Schulen. Das Angebot für Lehrkräfte im Schulamtsbereich Schwerin nennt auch Beratungsstellen und Hilfen.",
+    sourceTitle: "Seite 60",
+    url: "https://www.raa-mv.de/wp-content/uploads/2026/09/RAA_RomDialog_Praxisimpulse_Antiziganismus_2026.pdf#page=32",
+    evidence: "Die RAA und das Courage-Netzwerk veröffentlichen Handreichungen und Fortbildungen zu Rassismus und Extremismus in Schulen. Das Angebot für Lehrkräfte im Schulamtsbereich Schwerin nennt auch Beratungsstellen und Hilfen.",
+    status: "partial",
+    reason: "Die RAA und das Courage-Netzwerk veröffentlichen Handreichungen und Fortbildungen zu Rassismus und Extremismus in Schulen. Das Angebot für Lehrkräfte im Schulamtsbereich Schwerin nennt auch Beratungsstellen und Hilfen.",
+    open: "Nachweise über durchgeführte Fortbildungen, ihre Nutzung nach Berufsgruppen und Fällen sowie die Erreichbarkeit der Beratung für Fachkräfte außerhalb von Schulen.",
+    relatedSources: [
+      ["Extremismusphänomene an Schule – Handlungsoptionen und Hilfsangebote für Lehrkräfte (Schulamtsbereich Schwerin) » RAA Mecklenburg-Vorpommern", "https://www.raa-mv.de/termine/extremismusphaenomene-an-schule-handlungsoptionen-und-hilfsangebote-fuer-lehrkraefte-schulamtsbereich-schwerin/"],
+      ["Aktuelles • Schule ohne Rassismus - Schule mit Courage Mecklenburg-Vorpommern", "https://schule-ohne-rassismus-in-mv.de/aktuelles/392-war-das-jetzt-rassistisch-rassismus-an-schulen-erkennen-aktiv-werden.html"],
+      ["Nach der Landtagswahl in Mecklenburg-Vorpommern: Impulse für Pädagoginnen an Courage-Schulen » RAA Mecklenburg-Vorpommern", "https://www.raa-mv.de/2026/10/21/nach-der-landtagswahl-in-mecklenburg-vorpommern-impulse-fuer-paedagoginnen-an-courage-schulen/"]
+    ]
+  }],
+  "MV26-20-053": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landtag dokumentiert sein Gedenkprogramm 2026 für die Opfer des Nationalsozialismus. Die Landeszentrale fördert historisch-politische Bildungsarbeit. Am 9. November erinnerte die Ministerpräsidentin öffentlich an die konkreten Verbrechen der Pogrome und wandte sich gegen Antisemitismus.",
+    sourceTitle: "Gedenktag für die Opfer des Nationalsozialismus - Landtag Mecklenburg-Vorpommern",
+    url: "https://www.landtag-mv.de/mitmachen/veranstaltungen/weitere-veranstaltungen/gedenktag-fuer-die-opfer-des-nationalsozialismus",
+    evidence: "Der Landtag dokumentiert sein Gedenkprogramm 2026 für die Opfer des Nationalsozialismus. Die Landeszentrale fördert historisch-politische Bildungsarbeit. Am 9. November erinnerte die Ministerpräsidentin öffentlich an die konkreten Verbrechen der Pogrome und wandte sich gegen Antisemitismus.",
+    status: "done",
+    reason: "Der Landtag dokumentiert sein Gedenkprogramm 2026 für die Opfer des Nationalsozialismus. Die Landeszentrale fördert historisch-politische Bildungsarbeit. Am 9. November erinnerte die Ministerpräsidentin öffentlich an die konkreten Verbrechen der Pogrome und wandte sich gegen Antisemitismus.",
+    open: "Im nächsten Berichtszeitraum weitere Bildungsangebote und dokumentierte Reaktionen auf Verleugnung oder Verharmlosung nachhalten.",
+    relatedSources: [
+      ["Gedenkkonzert für die Opfer des Nationalsozialismus im Landtag Mecklenburg-Vorpommern 2026 - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/aktuelles/artikel/gedenkkonzert-fuer-die-opfer-des-nationalsozialismus-im-landtag-mecklenburg-vorpommern-2026"],
+      ["Schwesig: Demokratie bewahren, Antisemitismus entgegentreten · Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/schwesig-demokratie-bewahren-antisemitismus-entgegentreten"],
+      ["Gedenkstätten: lpb-mv", "https://www.lpb-mv.de/foerderung/gedenkstaetten/"]
+    ]
+  }],
+  "MV26-20-054": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Fachstelle des Landes veröffentlicht Förderung und Beratung für Gedenkstätten. Für 2026 ist Landesförderung ausgewiesen. Die Landeszentrale dokumentiert am Beispiel des Dokumentationszentrums Prora die regelmäßig gewährte Unterstützung eines Trägers.",
+    sourceTitle: "Förderung – Gedenkstätten Mecklenburg-Vorpommern",
+    url: "https://www.gedenkstaetten-mv.de/foerderung",
+    evidence: "Die Fachstelle des Landes veröffentlicht Förderung und Beratung für Gedenkstätten. Für 2026 ist Landesförderung ausgewiesen. Die Landeszentrale dokumentiert am Beispiel des Dokumentationszentrums Prora die regelmäßig gewährte Unterstützung eines Trägers.",
+    status: "done",
+    reason: "Die Fachstelle des Landes veröffentlicht Förderung und Beratung für Gedenkstätten. Für 2026 ist Landesförderung ausgewiesen. Die Landeszentrale dokumentiert am Beispiel des Dokumentationszentrums Prora die regelmäßig gewährte Unterstützung eines Trägers.",
+    open: "Empfänger, Fördersummen und unterstützte Tätigkeiten für den folgenden Berichtszeitraum erneut erfassen.",
+    relatedSources: [
+      ["Gedenkstätten: lpb-mv", "https://www.lpb-mv.de/foerderung/gedenkstaetten/"],
+      ["Förderung für Gedenkstättenarbeit – Politik MV", "https://politik-mv.de/2026/02/13/forderung-fur-gedenkstattenarbeit/"],
+      ["BuD Prora: lpb-mv", "https://www.lpb-mv.de/projekte/bud-prora/"]
+    ]
+  }],
+  "MV26-20-056": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landeshaushalt 2026/27 weist für Schulfahrten zu Gedenkstätten im Inland je 300.000 Euro aus. Der Ansatz für 2025 lag bei 150.000 Euro. Seit Januar 2026 gelten außerdem höhere Zuschüsse und ein erweiterter Zugang für Schulklassen.",
+    sourceTitle: "Landesregierung MV · Mittelansatz für Gedenkstättenfahrten, Drucksache 8/5294",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/66315/8_5294_umsetzung_von_massnahmen_gegen_antisemitismus#page=3",
+    evidence: "Der Landeshaushalt 2026/27 weist für Schulfahrten zu Gedenkstätten im Inland je 300.000 Euro aus. Der Ansatz für 2025 lag bei 150.000 Euro. Seit Januar 2026 gelten außerdem höhere Zuschüsse und ein erweiterter Zugang für Schulklassen.",
+    status: "partial",
+    reason: "Der Landeshaushalt 2026/27 weist für Schulfahrten zu Gedenkstätten im Inland je 300.000 Euro aus. Der Ansatz für 2025 lag bei 150.000 Euro. Seit Januar 2026 gelten außerdem höhere Zuschüsse und ein erweiterter Zugang für Schulklassen.",
+    open: "Zahl und Verteilung der tatsächlich unterstützten Fahrten sowie die ausgezahlten Beträge im Vergleich zum bisherigen Zeitraum.",
+    relatedSources: [
+      ["Richtlinie zur Gewährung von Zuwendungen für Schulfahrten zu KZ-", "https://www.regierung-mv.de/serviceassistent/download?id=1685199#page=1"],
+      ["Kulturportal MV · Gedenkstättenförderung und digitale Stolpersteine", "https://www.kultur-mv.de/kultur-politik/landespolitik.html"],
+      ["Landeshaushalt 2026/27 · Einzelplan 07, Titel 0750 633.20", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP07-Bildung.pdf#page=82"],
+      ["Bildungsministerium MV · Neue Förderregeln ab Januar 2026", "https://www.bildung-mv.de/aktuelles/neue-regelungen-fuer-foerderung-von-gedenkstaettenfahrten/"]
+    ],
+    checklist: [
+      { title: "Haushaltsansatz für Inlandsfahrten gegenüber 2025 von 150.000 auf 300.000 Euro je Jahr erhöht", detail: "Der Landeshaushalt weist für 2026 und 2027 jeweils 300.000 Euro aus. Der Ansatz für 2025 lag bei 150.000 Euro.", source: 3 },
+      { title: "Fördervoraussetzungen für Schulen veröffentlicht", detail: "Die Richtlinie beschreibt, unter welchen Voraussetzungen Schulfahrten bezuschusst werden.", source: 1 },
+      { title: "Geförderte Fahrten, erreichte Schulen und ausgezahlte Beträge im Zeitvergleich erfasst", detail: "Benötigt werden vergleichbare Zahlen zu bewilligten Fahrten, erreichten Schulen und tatsächlichen Auszahlungen." }
+    ]
+  }],
+  "MV26-20-057": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "In Wöbbelin wurde 2026 eine sanierte und erweiterte Gedenkstätte mit zusätzlichen Möglichkeiten für Vermittlung und Bildungsarbeit eröffnet. Für Schulklassen gibt es dort Führungen und Projektarbeit.",
+    sourceTitle: "Aktuell - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Landesregierung/bm/Aktuell/?id=220491&processor=processor.sa.pressemitteilung",
+    evidence: "In Wöbbelin wurde 2026 eine sanierte und erweiterte Gedenkstätte mit zusätzlichen Möglichkeiten für Vermittlung und Bildungsarbeit eröffnet. Für Schulklassen gibt es dort Führungen und Projektarbeit.",
+    status: "partial",
+    reason: "In Wöbbelin wurde 2026 eine sanierte und erweiterte Gedenkstätte mit zusätzlichen Möglichkeiten für Vermittlung und Bildungsarbeit eröffnet. Für Schulklassen gibt es dort Führungen und Projektarbeit.",
+    open: "Ein Vergleich konkreter neu buchbarer Schulformate an mehreren Gedenkstätten sowie Angaben zu Nutzung, Altersgruppen und Zahl der teilnehmenden Klassen.",
+    relatedSources: [
+      ["Wiedereröffnung in Wöbbelin – Politik MV", "https://politik-mv.de/2026/03/01/wiedereroeffnung-in-woebbelin/"],
+      ["Tag der offenen Tür in Wöbbelin – Politik MV", "https://politik-mv.de/2026/02/25/tag-der-offenen-tuer-in-woebbelin/"],
+      ["Gedenkstätten: lpb-mv", "https://www.lpb-mv.de/foerderung/gedenkstaetten/"],
+      ["Landeszentrale für politische Bildung · Bildungsangebote in Wöbbelin", "https://www.lpb-mv.de/fileadmin/user_upload/Dateien/Downloads/Themen/LpB-MV_Gedenkstaettenfuehrer.pdf#page=79"]
+    ]
+  }],
+  "MV26-20-058": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht eine Förderung für Gedenkstättenprojekte. Das Kulturportal dokumentiert neue digitale Vermittlung über die Stolpersteine-App. Der landesgeförderte Erinnerungsort Neustrelitz zeigte 2026 eine multimediale Sonderausstellung.",
+    sourceTitle: "Kulturportal MV · Gedenkstättenförderung und digitale Stolpersteine",
+    url: "https://www.kultur-mv.de/kultur-politik/landespolitik.html",
+    evidence: "Das Land veröffentlicht eine Förderung für Gedenkstättenprojekte. Das Kulturportal dokumentiert neue digitale Vermittlung über die Stolpersteine-App. Der landesgeförderte Erinnerungsort Neustrelitz zeigte 2026 eine multimediale Sonderausstellung.",
+    status: "partial",
+    reason: "Das Land veröffentlicht eine Förderung für Gedenkstättenprojekte. Das Kulturportal dokumentiert neue digitale Vermittlung über die Stolpersteine-App. Der landesgeförderte Erinnerungsort Neustrelitz zeigte 2026 eine multimediale Sonderausstellung.",
+    open: "Für weitere regionale Orte Förderentscheidungen sowie die Entwicklung und Erprobung der konkret geförderten neuen Formate dokumentieren.",
+    relatedSources: [
+      ["Gedenkstätten: lpb-mv", "https://www.lpb-mv.de/foerderung/gedenkstaetten/"],
+      ["Förderung – Gedenkstätten Mecklenburg-Vorpommern", "https://www.gedenkstaetten-mv.de/foerderung"],
+      ["Öffnungszeiten und Führungen – Stasi-Haftanstalt Neustrelitz", "https://stasi-haftanstalt-neustrelitz.de/2026/09/05/oeffnungszeiten-und-fuehrungen/"]
+    ]
+  }],
+  "MV26-20-059": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Kulturportal nennt die laufende Landesförderung für das Historisch-Technische Museum Peenemünde. Der Haushaltsentwurf weist eigene Titel für Betrieb und Investitionen aus und dokumentiert die Mehrheitsbeteiligung des Landes.",
+    sourceTitle: "Haushaltsplan-Entwurf M-V 2026/2027",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP13-Wissenschaft.pdf#page=111",
+    evidence: "Das Kulturportal nennt die laufende Landesförderung für das Historisch-Technische Museum Peenemünde. Der Haushaltsentwurf weist eigene Titel für Betrieb und Investitionen aus und dokumentiert die Mehrheitsbeteiligung des Landes.",
+    status: "done",
+    reason: "Das Kulturportal nennt die laufende Landesförderung für das Historisch-Technische Museum Peenemünde. Der Haushaltsentwurf weist eigene Titel für Betrieb und Investitionen aus und dokumentiert die Mehrheitsbeteiligung des Landes.",
+    open: "Weitere Haushalts- und Zahlungsnachweise sowie geförderte Arbeiten für die Folgejahre gesondert nachhalten.",
+    relatedSources: [
+      ["Haushaltsplan-Entwurf M-V 2026/2027", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP13-Wissenschaft.pdf#page=116"],
+      ["Kulturportal MV · Landesförderung für das Historisch-Technische Museum Peenemünde", "https://www.kultur-mv.de/kultur-politik/landespolitik.html"]
+    ]
+  }],
+  "MV26-20-060": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landeszentrale dokumentiert den Standort, den Austausch mit Beteiligten und die vorgesehene Vergabe des Ausstellungskonzepts. Die Unterlagen des Finanzausschusses führen die Sanierung als eigene Maßnahme.",
+    sourceTitle: "BuD Prora: lpb-mv",
+    url: "https://www.lpb-mv.de/projekte/bud-prora/",
+    evidence: "Die Landeszentrale dokumentiert den Standort, den Austausch mit Beteiligten und die vorgesehene Vergabe des Ausstellungskonzepts. Die Unterlagen des Finanzausschusses führen die Sanierung als eigene Maßnahme.",
+    status: "active",
+    reason: "Die Landeszentrale dokumentiert den Standort, den Austausch mit Beteiligten und die vorgesehene Vergabe des Ausstellungskonzepts. Die Unterlagen des Finanzausschusses führen die Sanierung als eigene Maßnahme.",
+    open: "Eine veröffentlichte aktuelle Planungsstufe mit Freigabe, belastbare Kosten und Finanzierung sowie ein Terminplan für die nächsten Schritte.",
+    relatedSources: [
+      ["Beschlussempfehlung des FA zum Haushaltsplan-Entwurf M-V 2026/2027", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68630/8_5512_beschlussempfehlung_zu_drucksache_8_5200_und_8_5198#page=20"],
+      ["Prora: Geschichte verschwindet hinter Hochglanzfassaden", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/prora-geschichte-verschwindet-hinter-hochglanzfassaden%2Cprora-102.html"]
+    ],
+    checklist: [
+      { title: "Standort und Vorbereitung des Ausstellungskonzepts dokumentiert", detail: "Die Landeszentrale nennt Block V als Standort und die Vergabe des Ausstellungskonzepts als nächsten Planungsschritt.", source: 0 },
+      { title: "Vergebener Auftrag oder freigegebene nächste Planungsstufe veröffentlicht", detail: "Ein Vergabenachweis oder ein dokumentierter Abschluss der nächsten Planungsetappe steht aus." },
+      { title: "Aktualisierte Kosten, Finanzierung und verbindliche Folgetermine belegt", detail: "Für die folgenden Schritte werden aktualisierte Kosten, Finanzierungszusagen und Termine benötigt." }
+    ]
+  }],
+  "MV26-20-062": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landesregierung und Landtagspräsidentin erinnerten am 9. November 2026 an die Friedliche Revolution. Das Schweriner Programm zum Tag der Deutschen Einheit zeigt zusätzlich, wie örtliche Schauplätze der Revolution öffentlich vermittelt werden.",
+    sourceTitle: "Schwesig: Demokratie bewahren, Antisemitismus entgegentreten · Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/schwesig-demokratie-bewahren-antisemitismus-entgegentreten",
+    evidence: "Landesregierung und Landtagspräsidentin erinnerten am 9. November 2026 an die Friedliche Revolution. Das Schweriner Programm zum Tag der Deutschen Einheit zeigt zusätzlich, wie örtliche Schauplätze der Revolution öffentlich vermittelt werden.",
+    status: "done",
+    reason: "Landesregierung und Landtagspräsidentin erinnerten am 9. November 2026 an die Friedliche Revolution. Das Schweriner Programm zum Tag der Deutschen Einheit zeigt zusätzlich, wie örtliche Schauplätze der Revolution öffentlich vermittelt werden.",
+    open: "In den Folgejahren weitere öffentliche Gedenkformate und ihre Inhalte dokumentieren.",
+    relatedSources: [
+      ["Landtagspräsidentin Birgit Hesse: 9. November mahnt zu Wachsamkeit und erinnert an Mut der Wendezeit - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/presse/pressemitteilung/landtagspraesidentin-birgit-hesse-9-november-mahnt-zu-wachsamkeit-und-erinnert-an-mut-der-wendezeit"],
+      ["„Schwerin erinnert sich“: Rundgang auf den Spuren der Friedlichen Revolution - Landeshauptstadt Schwerin", "https://www4.d11854.imv.de/news/rundgang-auf-spuren-der-friedlichen-revolution/"]
+    ]
+  }],
+  "MV26-20-064": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Ministerpräsidentin und die Landtagspräsidentin würdigten am 9. November 2026 sowohl die Opfer der Novemberpogrome 1938 als auch die Friedliche Revolution und die Grenzöffnung 1989. Das Landtagsprogramm weist Termine zum Grenzgedenken aus.",
+    sourceTitle: "Schwesig: Demokratie bewahren, Antisemitismus entgegentreten · Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/schwesig-demokratie-bewahren-antisemitismus-entgegentreten",
+    evidence: "Die Ministerpräsidentin und die Landtagspräsidentin würdigten am 9. November 2026 sowohl die Opfer der Novemberpogrome 1938 als auch die Friedliche Revolution und die Grenzöffnung 1989. Das Landtagsprogramm weist Termine zum Grenzgedenken aus.",
+    status: "done",
+    reason: "Die Ministerpräsidentin und die Landtagspräsidentin würdigten am 9. November 2026 sowohl die Opfer der Novemberpogrome 1938 als auch die Friedliche Revolution und die Grenzöffnung 1989. Das Landtagsprogramm weist Termine zum Grenzgedenken aus.",
+    open: "Für den nächsten 9. November die Würdigung beider Ereignisse erneut mit Datums- und Programmnachweisen erfassen.",
+    relatedSources: [
+      ["Landtagspräsidentin Birgit Hesse: 9. November mahnt zu Wachsamkeit und erinnert an Mut der Wendezeit - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/presse/pressemitteilung/landtagspraesidentin-birgit-hesse-9-november-mahnt-zu-wachsamkeit-und-erinnert-an-mut-der-wendezeit"],
+      ["LANDTAG MECKLENBURG-VORPOMMERN", "https://www.landtag-mv.de/fileadmin/3.Stabsgruppe_SG/SG1_Pressestelle/Dokumente/Terminvorschau/Aktivitaeten_0911-15112026.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Gedenken an die Novemberpogrome 1938 am 9. November 2026 dokumentiert", detail: "Die Staatskanzlei dokumentiert das Gedenken der Ministerpräsidentin an die Angriffe auf jüdisches Leben im November 1938.", source: 0 },
+      { title: "Gedenken an die Friedliche Revolution und die Grenzöffnung 1989 am 9. November 2026 dokumentiert", detail: "Die Landtagspräsidentin würdigte die Friedliche Revolution von 1989 und die Öffnung der innerdeutschen Grenze.", source: 1 }
+    ]
+  }],
+  "MV26-20-065": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landesbeauftragte bietet Betroffenen der SED-Diktatur 2026 persönliche Beratung an. Sein Bericht dokumentiert regelmäßige Kontakte zu Stellen der Aufarbeitung und Opfervertretung.",
+    sourceTitle: "Bürgerberatung beim Landesbeauftragten 2026: Landesbeauftragte für MV",
+    url: "https://www.landesbeauftragter.de/aktuelles/beratungstermine/details/buergerberatung-beim-landesbeauftragten-2026-2",
+    evidence: "Der Landesbeauftragte bietet Betroffenen der SED-Diktatur 2026 persönliche Beratung an. Sein Bericht dokumentiert regelmäßige Kontakte zu Stellen der Aufarbeitung und Opfervertretung.",
+    status: "partial",
+    reason: "Der Landesbeauftragte bietet Betroffenen der SED-Diktatur 2026 persönliche Beratung an. Sein Bericht dokumentiert regelmäßige Kontakte zu Stellen der Aufarbeitung und Opfervertretung.",
+    open: "Datiert dokumentierte Treffen, Anhörungen oder gemeinsame Veranstaltungen der Landespolitik mit Betroffenen oder ihren Verbänden und Angaben zu deren Anliegen.",
+    relatedSources: [
+      ["Landesbeauftragter zur Aufarbeitung der SED-Diktatur · Jahresbericht, Kontakte zur Opfervertretung", "https://www.landesbeauftragter.de/index.php?eID=tx_pdfencrypter&h=2fb60cbe77595654faee0e2f9b1af7f87b89ab1c&t=0334a806910f72a506862a7b59ae9995#page=44"],
+      ["Aufarbeitung der SED-Diktatur - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/landtag/grundsaetzliches/beauftragte/aufarbeitung-der-sed-diktatur"]
+    ]
+  }],
+  "MV26-20-066": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landesbeauftragte und die Landeszentrale stellen Unterrichtsangebote zur DDR-Geschichte bereit. Geschichtskoffer können in Schulen und außerschulisch genutzt werden. Die Landeszentrale führt eine 2026 erschienene Publikation zur Regionalgeschichte im Kalten Krieg.",
+    sourceTitle: "Unterrichtsangebote: Landesbeauftragte für MV",
+    url: "https://www.landesbeauftragter.de/bildung-forschung/unterrichtsangebote",
+    evidence: "Der Landesbeauftragte und die Landeszentrale stellen Unterrichtsangebote zur DDR-Geschichte bereit. Geschichtskoffer können in Schulen und außerschulisch genutzt werden. Die Landeszentrale führt eine 2026 erschienene Publikation zur Regionalgeschichte im Kalten Krieg.",
+    status: "done",
+    reason: "Der Landesbeauftragte und die Landeszentrale stellen Unterrichtsangebote zur DDR-Geschichte bereit. Geschichtskoffer können in Schulen und außerschulisch genutzt werden. Die Landeszentrale führt eine 2026 erschienene Publikation zur Regionalgeschichte im Kalten Krieg.",
+    open: "Fortführung und tatsächliche Nutzung der Materialien und Veranstaltungen im nächsten Berichtszeitraum nachhalten.",
+    relatedSources: [
+      ["Mecklenburg-Vorpommern im Kalten Krieg – Publikation - Landeszentrale für politische Bildung MV: lpb-mv", "https://www.lpb-mv.de/nc/publikationen/detail/mecklenburg-vorpommern-im-kalten-krieg/"],
+      ["Geschichtskoffer: \"DDR-Lebensläufe in Mecklenburg-Vorpommern\" - Politische Memoriale MV e.V.", "https://www.polmem-mv.de/geschichtskoffer-ddr-lebenslaeufe-in-mecklenburg-vorpommern/"]
+    ]
+  }],
+  "MV26-20-067": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die ehemalige Stasi-Haftanstalt Neustrelitz zeigt 2026 eine multimediale Sonderausstellung zur Heimerziehung in der DDR. Ausstellungsbesuche und Führungen sind dokumentiert, ebenso die Vermittlungsarbeit an der Rostocker Gedenkstätte.",
+    sourceTitle: "Öffnungszeiten und Führungen – Stasi-Haftanstalt Neustrelitz",
+    url: "https://stasi-haftanstalt-neustrelitz.de/2026/09/05/oeffnungszeiten-und-fuehrungen/",
+    evidence: "Die ehemalige Stasi-Haftanstalt Neustrelitz zeigt 2026 eine multimediale Sonderausstellung zur Heimerziehung in der DDR. Ausstellungsbesuche und Führungen sind dokumentiert, ebenso die Vermittlungsarbeit an der Rostocker Gedenkstätte.",
+    status: "partial",
+    reason: "Die ehemalige Stasi-Haftanstalt Neustrelitz zeigt 2026 eine multimediale Sonderausstellung zur Heimerziehung in der DDR. Ausstellungsbesuche und Führungen sind dokumentiert, ebenso die Vermittlungsarbeit an der Rostocker Gedenkstätte.",
+    open: "Zusätzliche Lernangebote an weiteren Orten des DDR-Unrechts, mit Datum, Inhalt, Zielgruppe und Nachweisen der tatsächlichen Nutzung.",
+    relatedSources: [
+      ["Ausstellungsbesuch im Stasi-Gefängnis inmitten von Neustrelitz: lpb-mv", "https://www.lpb-mv.de/nc/veranstaltungen/details/?cHash=b3aee5e93767b673abc50caf5c5cc9d5&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=2708"],
+      ["DuG Rostock: lpb-mv", "https://www.lpb-mv.de/projekte/dug-rostock/"]
+    ]
+  }],
+  "MV26-20-068": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landesbeauftragter und Landeszentrale haben 2026 mit Oral-History.Digital ein zugängliches Videoarchiv zur Geschichte von SBZ und DDR aufgebaut. Die Interviews erschließen persönliche Erfahrungen aus Mecklenburg-Vorpommern.",
+    sourceTitle: "Zeitzeugenvideo-Online-Archiv zu SBZ und DDR: Landesbeauftragte für MV",
+    url: "https://www.landesbeauftragter.de/aktuelles/neuigkeiten/details/zeitzeugenvideo-online-archiv-zu-sbz-und-ddr",
+    evidence: "Landesbeauftragter und Landeszentrale haben 2026 mit Oral-History.Digital ein zugängliches Videoarchiv zur Geschichte von SBZ und DDR aufgebaut. Die Interviews erschließen persönliche Erfahrungen aus Mecklenburg-Vorpommern.",
+    status: "partial",
+    reason: "Landesbeauftragter und Landeszentrale haben 2026 mit Oral-History.Digital ein zugängliches Videoarchiv zur Geschichte von SBZ und DDR aufgebaut. Die Interviews erschließen persönliche Erfahrungen aus Mecklenburg-Vorpommern.",
+    open: "Beispiele für den tatsächlichen Einsatz neuer Interviews im Unterricht, in Gedenkstätten oder in öffentlichen Zeitzeugengesprächen und Angaben zur Reichweite.",
+    relatedSources: [
+      ["18.3.: Neues Interviewarchiv Mecklenburg-Vorpommern 1945-1990 • Oral-History.Digital: Portal für Zeitzeugen-Interviews der Oral History", "https://www.oral-history.digital/news/2026-03-18-zz-mv.html"],
+      ["Fachstelle Gedenkstättenarbeit MV · Archiv mit Zeitzeugenberichten", "https://www.gedenkstaetten-mv.de/gedenken-erinnern/projekte/archiv-fuer-zeitzeuginnenberichte-erinnerung-an-sbz-und-ddr"],
+      ["Unterrichtsangebote: Landesbeauftragte für MV", "https://www.landesbeauftragter.de/bildung-forschung/unterrichtsangebote"]
+    ],
+    checklist: [
+      { title: "Videoarchiv mit persönlichen Erinnerungen aus Mecklenburg-Vorpommern öffentlich zugänglich", detail: "Die Fachstelle erschließt das öffentliche Archiv mit Videoberichten zur Geschichte von SBZ und DDR in Mecklenburg-Vorpommern.", source: 2 },
+      { title: "Einsatz neuer Interviews oder Zeitzeugengespräche in konkreten Bildungsformaten belegt", detail: "Konkrete Schulprojekte oder Veranstaltungen sollen zeigen, wie die neuen Aufnahmen genutzt werden." },
+      { title: "Reichweite anhand von Schulklassen, Veranstaltungen oder Archivnutzung dokumentiert", detail: "Teilnahme-, Besuchs- oder Nutzungszahlen können zeigen, welche Zielgruppen erreicht wurden." }
+    ]
+  }],
+  "MV26-20-069": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landesbeauftragte legt einen Jahresbericht vor und dokumentiert eine arbeitende Landesbehörde. Für die Stelle gibt es einen eigenen Haushaltsabschnitt. Die veröffentlichte Beratungs- und Bildungsarbeit belegt den laufenden Betrieb.",
+    sourceTitle: "Landesbeauftragter zur Aufarbeitung der SED-Diktatur · Jahresbericht 2025",
+    url: "https://www.landesbeauftragter.de/index.php?eID=tx_pdfencrypter&h=30e1eaf227a2bd6ccd3c15dca2c377041a27fd49&t=55508f437c7d86243a3c6a53f9794328#page=1",
+    evidence: "Der Landesbeauftragte legt einen Jahresbericht vor und dokumentiert eine arbeitende Landesbehörde. Für die Stelle gibt es einen eigenen Haushaltsabschnitt. Die veröffentlichte Beratungs- und Bildungsarbeit belegt den laufenden Betrieb.",
+    status: "done",
+    reason: "Der Landesbeauftragte legt einen Jahresbericht vor und dokumentiert eine arbeitende Landesbehörde. Für die Stelle gibt es einen eigenen Haushaltsabschnitt. Die veröffentlichte Beratungs- und Bildungsarbeit belegt den laufenden Betrieb.",
+    open: "Im nächsten Zeitraum die personelle und finanzielle Ausstattung anhand der Haushalts- und Tätigkeitsberichte überprüfen.",
+    relatedSources: [
+      ["Behörde: Landesbeauftragte für MV", "https://www.landesbeauftragter.de/behoerde/"],
+      ["Haushaltsplan-Entwurf M-V 2026/2027", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP13-Wissenschaft.pdf#page=426"]
+    ]
+  }],
+  "MV26-20-072": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Regionalplanung und das Landesportal veröffentlichen bei Beteiligungsverfahren Angaben zu Entwürfen, Auslegung und Fristen. Das zeigt, wie Menschen bei konkreten Planungen Zugang zu den Unterlagen erhalten.",
+    sourceTitle: "Bekanntmachung des Regionalen Planungsverbandes Vorpommern vom 16.03.2026",
+    url: "https://www.rpv-vorpommern.de/fileadmin/Ablage/Regionalplanung/Dokumente/2026/Fortschreibung_RREP_VP_Bekanntmachung_Zweiter_Entwurf_2026.pdf#page=1",
+    evidence: "Die Regionalplanung und das Landesportal veröffentlichen bei Beteiligungsverfahren Angaben zu Entwürfen, Auslegung und Fristen. Das zeigt, wie Menschen bei konkreten Planungen Zugang zu den Unterlagen erhalten.",
+    status: "partial",
+    reason: "Die Regionalplanung und das Landesportal veröffentlichen bei Beteiligungsverfahren Angaben zu Entwürfen, Auslegung und Fristen. Das zeigt, wie Menschen bei konkreten Planungen Zugang zu den Unterlagen erhalten.",
+    open: "Weitere Beispiele aus der neuen Wahlperiode, die rechtzeitig veröffentlichte, verständliche Unterlagen auch außerhalb der Raumplanung belegen.",
+    relatedSources: [
+      ["Online-Beteiligung", "https://beteiligung.raumordnung-mv.de/vorpommern10/"],
+      ["Beteiligungsserver MV", "https://beteiligung.raumordnung-mv.de/cockpit/details.php?vart=1"]
+    ]
+  }],
+  "MV26-20-073": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Staatskanzlei kündigte neue Dialoge in kleineren Orten an. Die Bürgermeisterkonferenz und der MV-Investitionsgipfel dokumentieren bestehende Gespräche mit Kommunen, Wirtschaft und Gewerkschaften. Die Breite des Austauschs ist für frühere Termine belegt.",
+    sourceTitle: "Landesregierung setzt auf Bürgerdialog – erstes Bürgerforum in Süderholz · Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/landesregierung-setzt-auf-buergerdialog-erstes-buergerforum",
+    evidence: "Die Staatskanzlei kündigte neue Dialoge in kleineren Orten an. Die Bürgermeisterkonferenz und der MV-Investitionsgipfel dokumentieren bestehende Gespräche mit Kommunen, Wirtschaft und Gewerkschaften. Die Breite des Austauschs ist für frühere Termine belegt.",
+    status: "partial",
+    reason: "Die Staatskanzlei kündigte neue Dialoge in kleineren Orten an. Die Bürgermeisterkonferenz und der MV-Investitionsgipfel dokumentieren bestehende Gespräche mit Kommunen, Wirtschaft und Gewerkschaften. Die Breite des Austauschs ist für frühere Termine belegt.",
+    open: "Eine Übersicht über regelmäßige Termine, Themen und beteiligte Gruppen im Vergleich zum bisherigen Stand, einschließlich Gewerkschaften, Vereinen und kommunaler Ebene.",
+    relatedSources: [
+      ["Drucksache 8/6298", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70418#page=2"],
+      ["MV-Investitionsgipfel", "https://www.hwk-omv.de/artikel/mv-investitionsgipfel-18%2C0%2C2702.html"]
+    ]
+  }],
+  "MV26-20-076": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für die Landesraumentwicklung ist eine öffentliche Abwägungsdokumentation verfügbar. Der Landtag veröffentlichte Empfehlungen seiner Jugend-Enquete. Neubrandenburg dokumentiert ebenfalls Ergebnisse eines kommunalen Bürgerrats.",
+    sourceTitle: "Abwägungsdokumentation - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Landesregierung/wm/Raumordnung/Landesraumentwicklungsprogramm/aktuelles-Programm/Abw%C3%A4gungsdokumentation/",
+    evidence: "Für die Landesraumentwicklung ist eine öffentliche Abwägungsdokumentation verfügbar. Der Landtag veröffentlichte Empfehlungen seiner Jugend-Enquete. Neubrandenburg dokumentiert ebenfalls Ergebnisse eines kommunalen Bürgerrats.",
+    status: "partial",
+    reason: "Für die Landesraumentwicklung ist eine öffentliche Abwägungsdokumentation verfügbar. Der Landtag veröffentlichte Empfehlungen seiner Jugend-Enquete. Neubrandenburg dokumentiert ebenfalls Ergebnisse eines kommunalen Bürgerrats.",
+    open: "Für konkrete neue Landesverfahren die Einladung, die eingebrachten Vorschläge und eine begründete öffentliche Rückmeldung zu deren Berücksichtigung zusammenhängend veröffentlichen.",
+    relatedSources: [
+      ["Enquete-Kommission „Jung sein in Mecklenburg-Vorpommern“ beschließt die Arbeit mit über 130 Handlungsempfehlungen - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/presse/pressemitteilung/enquete-kommission-jung-sein-in-mecklenburg-vorpommern-beschliesst-die-arbeit-mit-ueber-130-handlungsempfehlungen"],
+      ["Bürgerrat 2025 / Stadt Neubrandenburg", "https://www.neubrandenburg.de/Leben-Wohnen/Vier-Tore-Stadt/B%C3%BCrgerrat/"]
+    ]
+  }],
+  "MV26-20-078": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Staatskanzlei und der kommunale Veranstaltungskalender dokumentieren die Einladung zum Bürgerforum am 17. November 2026 in Kandelin, einschließlich Ort und Uhrzeit.",
+    sourceTitle: "Landesregierung setzt auf Bürgerdialog – erstes Bürgerforum in Süderholz · Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/landesregierung-setzt-auf-buergerdialog-erstes-buergerforum",
+    evidence: "Die Staatskanzlei und der kommunale Veranstaltungskalender dokumentieren die Einladung zum Bürgerforum am 17. November 2026 in Kandelin, einschließlich Ort und Uhrzeit.",
+    status: "active",
+    reason: "Die Staatskanzlei und der kommunale Veranstaltungskalender dokumentieren die Einladung zum Bürgerforum am 17. November 2026 in Kandelin, einschließlich Ort und Uhrzeit.",
+    open: "Ein belastbarer Veranstaltungsbericht zu den tatsächlich besprochenen Themen in Kandelin und entsprechende Nachweise für weitere durchgeführte Dialoge in den Regionen.",
+    relatedSources: [
+      ["Einladung zum Bürgerforum - Miteinander reden. Zuhören. Mitgestalten. · Regierung MV", "https://land-mv.de/seite/einladung-zum-buergerforum-miteinander-reden-zuhoeren-mitgestalten"],
+      ["Bürgerforum mit Manuela Schwesig - Stadt Marlow", "https://www.stadtmarlow.de/veranstaltungen/3006337/2026/11/17/buergerforum-mit-manuela-schwesig"]
+    ],
+    checklist: [
+      { title: "Bürgerforum in Kandelin mit Datum, Ort und Uhrzeit offiziell angekündigt", detail: "Die Staatskanzlei lud am 12. November zum Bürgerforum am 17. November in Kandelin ein.", source: 0 },
+      { title: "Tatsächliche Durchführung und besprochene Themen dokumentiert", detail: "Ein Veranstaltungsbericht soll bestätigen, welche Fragen und Anliegen vor Ort besprochen wurden." },
+      { title: "Weitere durchgeführte regionale Bürgerdialoge mit Datum, Ort und Themen belegt", detail: "Für weitere Dialoge sind Durchführung, Datum, Ort und Themen festzuhalten." }
+    ]
+  }],
+  "MV26-20-079": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der MV-Investitionsgipfel vom Juli 2025 mit Landesregierung, Kommunen, Wirtschaft und Gewerkschaften ist belegt. Das Land berichtet im Dezember 2026 über die Umsetzung seiner Ergebnisse. Die geprüften Meldungen dokumentieren noch keinen neuen Gipfel in dieser Wahlperiode.",
+    sourceTitle: "Drucksache 8/5163",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/65452/8_5163_mv_plan_2035_ergebnisse_des_mv_investitionsgipfels_vom_15_juli_2025#page=6",
+    evidence: "Der MV-Investitionsgipfel vom Juli 2025 mit Landesregierung, Kommunen, Wirtschaft und Gewerkschaften ist belegt. Das Land berichtet im Dezember 2026 über die Umsetzung seiner Ergebnisse. Die geprüften Meldungen dokumentieren noch keinen neuen Gipfel in dieser Wahlperiode.",
+    status: "noEvidence",
+    reason: "Der MV-Investitionsgipfel vom Juli 2025 mit Landesregierung, Kommunen, Wirtschaft und Gewerkschaften ist belegt. Das Land berichtet im Dezember 2026 über die Umsetzung seiner Ergebnisse. Die geprüften Meldungen dokumentieren noch keinen neuen Gipfel in dieser Wahlperiode.",
+    open: "Einladungen, Beteiligte und Ergebnisse eines neuen MV-Gipfels in der laufenden Wahlperiode.",
+    relatedSources: [
+      ["MV-Investitionsgipfel", "https://www.hwk-omv.de/artikel/mv-investitionsgipfel-18%2C0%2C2702.html"],
+      ["MV-Plan 2035: Rund 30 Prozent der Mittel bereits bewilligt · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/mv-plan-2035-rund-30-prozent-der-mittel-bereits-bewilligt"],
+      ["Koalitionsvertrag · PDF-Seite 146", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=146"]
+    ]
+  }],
+  "MV26-20-080": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Eine Landtagsantwort dokumentiert die Bürgermeisterkonferenz vom Februar 2026, auf der eine Vereinbarung zur Umsetzung des Investitionsprogramms unterzeichnet wurde. Kommunale Spitzenverbände veröffentlichen außerdem Stellungnahmen zu Landesvorhaben.",
+    sourceTitle: "Drucksache 8/6298",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70418#page=2",
+    evidence: "Eine Landtagsantwort dokumentiert die Bürgermeisterkonferenz vom Februar 2026, auf der eine Vereinbarung zur Umsetzung des Investitionsprogramms unterzeichnet wurde. Kommunale Spitzenverbände veröffentlichen außerdem Stellungnahmen zu Landesvorhaben.",
+    status: "partial",
+    reason: "Eine Landtagsantwort dokumentiert die Bürgermeisterkonferenz vom Februar 2026, auf der eine Vereinbarung zur Umsetzung des Investitionsprogramms unterzeichnet wurde. Kommunale Spitzenverbände veröffentlichen außerdem Stellungnahmen zu Landesvorhaben.",
+    open: "Aktuelle Beispiele, aus denen sich ablesen lässt, dass Bürgermeister früher oder umfassender beteiligt wurden und welchen Einfluss ihre Vorschläge auf Landesentscheidungen hatten.",
+    relatedSources: [
+      ["Drucksache 8/5163", "https://www.dokumentation.landtag-mv.de/parldok/dokument/65452/8_5163_mv_plan_2035_ergebnisse_des_mv_investitionsgipfels_vom_15_juli_2025#page=6"],
+      ["Stellungnahmen", "https://www.stgt-mv.de/Publikationen/Stellungnahmen/"]
+    ]
+  }],
+  "MV26-20-084": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Ministerien und Landtag nutzen bereits Anhörungen und Stellungnahmen. Der Rechtsausschuss dokumentiert eine öffentliche Anhörung im November 2026. Die Geschäftsordnung wurde zu Beginn der Wahlperiode unverändert angenommen.",
+    sourceTitle: "GVOBL_Mecklenburg-Vorpommern_31_2026_v3.indd",
+    url: "https://land-mv.de/sites/default/files/2026-11/GVOBl.%20Nr.%2031%20v.%206.11.2026.pdf#page=26",
+    evidence: "Ministerien und Landtag nutzen bereits Anhörungen und Stellungnahmen. Der Rechtsausschuss dokumentiert eine öffentliche Anhörung im November 2026. Die Geschäftsordnung wurde zu Beginn der Wahlperiode unverändert angenommen.",
+    status: "noEvidence",
+    reason: "Ministerien und Landtag nutzen bereits Anhörungen und Stellungnahmen. Der Rechtsausschuss dokumentiert eine öffentliche Anhörung im November 2026. Die Geschäftsordnung wurde zu Beginn der Wahlperiode unverändert angenommen.",
+    open: "Ein Vergleich der Verfahren, der tatsächlich zusätzliche oder erweiterte Anhörungsmöglichkeiten für Kommunen, Gewerkschaften und Verbände auf beiden Ebenen zeigt.",
+    relatedSources: [
+      ["Öffentliche Anhörungen - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/plenum-und-ausschuesse/staendige-ausschuesse/rechtsausschuss/anhoerungen"],
+      ["Plenum kurz erklärt - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/landtag/grundsaetzliches/plenum"],
+      ["Stellungnahmen", "https://www.stgt-mv.de/Publikationen/Stellungnahmen/"]
+    ]
+  }],
+  "MV26-20-N001": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Vertrag enthält den Prüfauftrag. Es gibt kommunale Bürgerräte und ein Beratungsangebot. Bei den geprüften öffentlichen Fundstellen erschien kein den Fachministerien zurechenbarer Prüfauftrag mit dokumentiertem Arbeitsstand.",
+    sourceTitle: "Koalitionsvertrag · PDF-Seite 147",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=147",
+    evidence: "Der Vertrag enthält den Prüfauftrag. Es gibt kommunale Bürgerräte und ein Beratungsangebot. Bei den geprüften öffentlichen Fundstellen erschien kein den Fachministerien zurechenbarer Prüfauftrag mit dokumentiertem Arbeitsstand.",
+    status: "noEvidence",
+    reason: "Der Vertrag enthält den Prüfauftrag. Es gibt kommunale Bürgerräte und ein Beratungsangebot. Bei den geprüften öffentlichen Fundstellen erschien kein den Fachministerien zurechenbarer Prüfauftrag mit dokumentiertem Arbeitsstand.",
+    open: "Eine veröffentlichte Prüfung eines Fachministeriums mit geeigneten Themen, Zielgruppen und einer begründeten Einschätzung zur Eignung eines eigenen Bürgerrats.",
+    relatedSources: [
+      ["Bürgerbeteiligung stärken - Bürgerräte für MV", "https://buergerraete-mv.de/"],
+      ["Landtag MV · Tagesordnung vom 16. und 17. Dezember 2026", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PD1_Parlamentssekretariat_Aeltestenrat/Tagesordnungen_9._WP/TO-3-4-Sitzung.pdf"]
+    ]
+  }],
+  "MV26-20-088": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Projekt Bürgerräte für MV bietet Kommunen und Landkreisen bis Dezember 2026 Beratung und Begleitung. Neubrandenburg dokumentiert seinen Bürgerrat. In Röbel ist ein weiteres kommunales Beispiel belegt.",
+    sourceTitle: "Bürgerräte für MV – Fint",
+    url: "https://fint.team/buergerraete-mv/",
+    evidence: "Das Projekt Bürgerräte für MV bietet Kommunen und Landkreisen bis Dezember 2026 Beratung und Begleitung. Neubrandenburg dokumentiert seinen Bürgerrat. In Röbel ist ein weiteres kommunales Beispiel belegt.",
+    status: "partial",
+    reason: "Das Projekt Bürgerräte für MV bietet Kommunen und Landkreisen bis Dezember 2026 Beratung und Begleitung. Neubrandenburg dokumentiert seinen Bürgerrat. In Röbel ist ein weiteres kommunales Beispiel belegt.",
+    open: "Neue oder erweiterte Förderbedingungen, eine Anschlussfinanzierung oder zusätzliche Unterstützungsleistungen des Landes sowie weitere Nachweise aus der kommunalen Praxis.",
+    relatedSources: [
+      ["Bürgerbeteiligung stärken - Bürgerräte für MV", "https://buergerraete-mv.de/"],
+      ["Bürgerrat 2025 / Stadt Neubrandenburg", "https://www.neubrandenburg.de/Leben-Wohnen/Vier-Tore-Stadt/B%C3%BCrgerrat/"],
+      ["Bürgerrat Röbel/Müritz - Bürgerräte für MV", "https://buergerraete-mv.de/buergerraete-in-mv/roebel"]
+    ],
+    checklist: [
+      { title: "Beratung für Kommunen und Landkreise erreichbar", detail: "Das Projekt veröffentlicht Beratung und Begleitung für Kommunen und Landkreise, die Bürgerräte erproben möchten.", source: 1 },
+      { title: "Ein von der Kommune dokumentierter Bürgerrat liegt vor", detail: "Die Stadt Neubrandenburg dokumentiert ihren Bürgerrat als konkretes Anwendungsbeispiel.", source: 2 },
+      { title: "Erweiterte Förderung oder Anschlussfinanzierung mit zusätzlicher Unterstützung für Kommunen dokumentiert", detail: "Ein neuer Förder- oder Finanzierungsnachweis soll zeigen, wie weitere Kommunen zusätzliche Unterstützung erhalten." }
+    ]
+  }],
+  "MV26-20-089": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landeszentrale und der Städte- und Gemeindetag bieten eine Bürgermeisterfachtagung zu kommunaler Demokratie an. Hinzu kommen Beratung zu Bürgerräten und eine ausgeschriebene Qualifizierung für Kinder- und Jugendbeteiligung.",
+    sourceTitle: "Respekt und Fairness",
+    url: "https://www.stgt-mv.de/Themen/Respekt-und-Fairness/",
+    evidence: "Die Landeszentrale und der Städte- und Gemeindetag bieten eine Bürgermeisterfachtagung zu kommunaler Demokratie an. Hinzu kommen Beratung zu Bürgerräten und eine ausgeschriebene Qualifizierung für Kinder- und Jugendbeteiligung.",
+    status: "partial",
+    reason: "Die Landeszentrale und der Städte- und Gemeindetag bieten eine Bürgermeisterfachtagung zu kommunaler Demokratie an. Hinzu kommen Beratung zu Bürgerräten und eine ausgeschriebene Qualifizierung für Kinder- und Jugendbeteiligung.",
+    open: "Nachweise über durchgeführte Schulungen, neu hinzugekommene kommunale Beratungen sowie Beispiele, wie Kommunen die Methoden vor Ort einsetzen.",
+    relatedSources: [
+      ["4. Bürgermeisterfachtagung: lpb-mv", "https://www.lpb-mv.de/nc/veranstaltungen/details/4-buergermeisterfachtagung/"],
+      ["Bürgerbeteiligung stärken - Bürgerräte für MV", "https://buergerraete-mv.de/"],
+      ["K80/26 Qualifizierung zum/zur Kommunalberater:in Kinder- und Jugendbeteiligung in Güstrow - weiterbildung-mv.de", "https://www.weiterbildung-mv.de/kurs/k80-26-qualifizierung-zum-zur-kommunalberater-in-kinder-und-jugendbeteiligung-guestrow/id%3A381270/mode%3Asearchext/page%3A4"]
+    ]
   }]
 };
