@@ -7412,5 +7412,172 @@ const publishedReviews = {
       ["Stadt Stralsund · Erschließung Knieper Nord", "https://cms.stralsund.de/shared/Nachrichtenportal/Archiv/2026/09/Erschliessungsarbeiten-fuer-attraktives-LGE-Wohngebiet-gestartet"],
       ["Landtag · Frühere LGE-Projekte", "https://www.dokumentation.landtag-mv.de/parldok/dokument/62796/aufgaben_ziele_und_taetigkeiten_der_lge_mecklenburg_vorpommern_gmbh.pdf#page=8"]
     ]
+  }],
+  "MV26-09-004": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV hat ein Verkehrssicherheitskonzept und dokumentiert Maßnahmen für sichere Schulwege sowie für den Rad- und Fußverkehr. Das Innenministerium meldete 94 Verkehrstote für 2025, einen mehr als 2024. Destatis meldete für das erste Halbjahr 2026 in MV 22 Verkehrstote je Million Einwohner.",
+    sourceTitle: "Land · Verkehrssicherheitskonzept",
+    url: "https://www.land-mv.de/seite/verkehrssicherheitskonzept",
+    evidence: "MV hat ein Verkehrssicherheitskonzept und dokumentiert Maßnahmen für sichere Schulwege sowie für den Rad- und Fußverkehr. Das Innenministerium meldete 94 Verkehrstote für 2025, einen mehr als 2024. Destatis meldete für das erste Halbjahr 2026 in MV 22 Verkehrstote je Million Einwohner. Offen sind die Jahresbilanz 2026, weitere konkret umgesetzte Maßnahmen und der Nachweis eines dauerhaften Rückgangs schwerer und tödlicher Unfälle.",
+    status: "partial",
+    reason: "MV hat ein Verkehrssicherheitskonzept und dokumentiert Maßnahmen für sichere Schulwege sowie für den Rad- und Fußverkehr. Das Innenministerium meldete 94 Verkehrstote für 2025, einen mehr als 2024. Destatis meldete für das erste Halbjahr 2026 in MV 22 Verkehrstote je Million Einwohner.",
+    open: "Die Jahresbilanz 2026, weitere konkret umgesetzte Maßnahmen und der Nachweis eines dauerhaften Rückgangs schwerer und tödlicher Unfälle.",
+    relatedSources: [
+      ["Land · Maßnahmen für sichere Schulwege", "https://www.land-mv.de/thema/verkehrssicherheit-und-schulweg"],
+      ["Innenministerium · Unfallbilanz 2025", "https://www.presseportal.de/pdf/6232812-download.pdf#page=1"],
+      ["Destatis · Erstes Halbjahr 2026", "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_337_46241.html"]
+    ]
+  }],
+  "MV26-09-005": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Seit dem Fahrplanwechsel am 13. Dezember gibt es auf einzelnen Bahnstrecken mehr Fahrten, etwa abends zwischen Stralsund und Neubrandenburg. Der Netzplan führt Bahn und Regiobus samt Umsteigehaltestellen gemeinsam auf. Rufbusse sind in vielen Regionen verfügbar. Das Land erwartet die flächendeckende Abdeckung in allen Landkreisen im Laufe des Jahres 2027.",
+    sourceTitle: "Land · Fahrplanwechsel vom 13. Dezember",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/fahrplanwechsel-am-13122026",
+    evidence: "Seit dem Fahrplanwechsel am 13. Dezember gibt es auf einzelnen Bahnstrecken mehr Fahrten, etwa abends zwischen Stralsund und Neubrandenburg. Der Netzplan führt Bahn und Regiobus samt Umsteigehaltestellen gemeinsam auf. Rufbusse sind in vielen Regionen verfügbar. Das Land erwartet die flächendeckende Abdeckung in allen Landkreisen im Laufe des Jahres 2027. Offen sind die vollständige Rufbusabdeckung und belastbare Daten zur Zuverlässigkeit der Anschlüsse zwischen allen drei Angeboten.",
+    status: "partial",
+    reason: "Seit dem Fahrplanwechsel am 13. Dezember gibt es auf einzelnen Bahnstrecken mehr Fahrten, etwa abends zwischen Stralsund und Neubrandenburg. Der Netzplan führt Bahn und Regiobus samt Umsteigehaltestellen gemeinsam auf. Rufbusse sind in vielen Regionen verfügbar. Das Land erwartet die flächendeckende Abdeckung in allen Landkreisen im Laufe des Jahres 2027.",
+    open: "Die vollständige Rufbusabdeckung und belastbare Daten zur Zuverlässigkeit der Anschlüsse zwischen allen drei Angeboten.",
+    relatedSources: [
+      ["MV fährt gut · Netzplan ab 13. Dezember", "https://mvfaehrtgut.de/wp-content/uploads/2026/11/MV-Karte-2027.pdf#page=1"],
+      ["MV fährt gut · Rufbusgebiete und Buchung", "https://mvfaehrtgut.de/mobilitaetsoffensive/rufbus/"]
+    ],
+    checklist: [
+      { title: "Seit dem Fahrplanwechsel gibt es auf ausgewählten Bahnstrecken zusätzliche Fahrten", detail: "Der Jahresfahrplan bringt unter anderem zusätzliche Abendfahrten zwischen Stralsund und Neubrandenburg.", source: 0 },
+      { title: "Ein gemeinsamer Netzplan weist Bahnlinien, Regiobuslinien und Umsteigehaltestellen aus", detail: "Der gemeinsame Netzplan zeigt Linien und Umsteigehaltestellen.", source: 1 },
+      { title: "Rufbusse sind in allen Landkreisen flächendeckend verfügbar", detail: "Das Land erwartet eine flächendeckende Abdeckung in allen Landkreisen im Laufe des Jahres 2027." },
+      { title: "Daten zeigen, wie verlässlich Anschlüsse zwischen Bahn, Regiobus und Rufbus im Betrieb funktionieren", detail: "Offen bleiben Betriebsdaten zu den Anschlüssen zwischen allen drei Verkehrsmitteln." }
+    ]
+  }],
+  "MV26-09-006": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die VMV und kommunale Aufgabenträger stimmen geeignete Taktknoten für Bus und Bahn ab. Am Schweriner Hauptbahnhof entwickeln Stadt, Nahverkehr Schwerin und weitere Partner eine Mobilitätsstation für den Umstieg zwischen Rad und öffentlichem Verkehr. Die Stadt meldete im September 2026 das Richtfest.",
+    sourceTitle: "Landtag · Abstimmung von Verknüpfungspunkten, PDF-S. 9",
+    url: "https://www.cdu-fraktion.de/sites/www.cdu-fraktion.de/files/kleine_anfragen_2024/2024-10-25-umsetzung-der-mobilitaetsoffensive.pdf#page=9",
+    evidence: "Die VMV und kommunale Aufgabenträger stimmen geeignete Taktknoten für Bus und Bahn ab. Am Schweriner Hauptbahnhof entwickeln Stadt, Nahverkehr Schwerin und weitere Partner eine Mobilitätsstation für den Umstieg zwischen Rad und öffentlichem Verkehr. Die Stadt meldete im September 2026 das Richtfest. Offen sind die Inbetriebnahme in Schwerin, weitere Standorte mit ihren Beteiligten und der Nachweis, welche Umstiege sich im Betrieb verbessern.",
+    status: "partial",
+    reason: "Die VMV und kommunale Aufgabenträger stimmen geeignete Taktknoten für Bus und Bahn ab. Am Schweriner Hauptbahnhof entwickeln Stadt, Nahverkehr Schwerin und weitere Partner eine Mobilitätsstation für den Umstieg zwischen Rad und öffentlichem Verkehr. Die Stadt meldete im September 2026 das Richtfest.",
+    open: "Die Inbetriebnahme in Schwerin, weitere Standorte mit ihren Beteiligten und der Nachweis, welche Umstiege sich im Betrieb verbessern.",
+    relatedSources: [
+      ["Stadt Schwerin · Partner und Betriebskonzept", "https://mobil.schwerin.de/news/mobilitaetsstation-am-bahnhof/"],
+      ["Stadt Schwerin · Richtfest", "https://mobil.schwerin.de/news/richtfest-mobilitaetsstation/"]
+    ]
+  }],
+  "MV26-09-010-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Rufbusförderung ermöglicht Zuschüsse zu Betrieb und Vorhaltung. Die VMV stellt Antragsunterlagen für 2027 bereit. Laut Landesregierung gilt die Förderrichtlinie bis zum 31. Dezember 2028. Der Dezember-Fahrplanbericht bestätigt den weiteren Ausbau.",
+    sourceTitle: "Landtag · Förderlaufzeit und Mittel, PDF-S. 9",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70657#page=9",
+    evidence: "Die Rufbusförderung ermöglicht Zuschüsse zu Betrieb und Vorhaltung. Die VMV stellt Antragsunterlagen für 2027 bereit. Laut Landesregierung gilt die Förderrichtlinie bis zum 31. Dezember 2028. Der Dezember-Fahrplanbericht bestätigt den weiteren Ausbau. Offen sind die flächendeckende Versorgung und eine belastbare Anschlussfinanzierung über die Laufzeit der Richtlinie hinaus.",
+    status: "partial",
+    reason: "Die Rufbusförderung ermöglicht Zuschüsse zu Betrieb und Vorhaltung. Die VMV stellt Antragsunterlagen für 2027 bereit. Laut Landesregierung gilt die Förderrichtlinie bis zum 31. Dezember 2028. Der Dezember-Fahrplanbericht bestätigt den weiteren Ausbau.",
+    open: "Die flächendeckende Versorgung und eine belastbare Anschlussfinanzierung über die Laufzeit der Richtlinie hinaus.",
+    relatedSources: [
+      ["VMV · Förderanträge 2026 und 2027", "https://www.vmv-mbh.de/die-vmv/foerderung/downloads/"],
+      ["Land · Fortführung und geplanter Ausbau", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/fahrplanwechsel-am-13122026"]
+    ],
+    checklist: [
+      { title: "Eine Landesrichtlinie ermöglicht Zuschüsse zum Rufbusbetrieb bis Ende 2028", detail: "Die Landesregierung nennt den 31. Dezember 2028 als Ende der Richtlinienlaufzeit.", source: 0 },
+      { title: "Für 2027 stehen Antragsunterlagen zur Fortführung bereit", detail: "Die VMV stellt das Antragsformular für das Förderjahr 2027 bereit.", source: 1 },
+      { title: "In allen Landkreisen ist die flächendeckende Versorgung im Betrieb nachgewiesen", detail: "Offen bleibt der Nachweis im laufenden Betrieb in allen Landkreisen." },
+      { title: "Eine Anschlussfinanzierung über Ende 2028 hinaus ist dokumentiert", detail: "Offen bleibt die Finanzierung nach dem Auslaufen der derzeitigen Förderrichtlinie." }
+    ]
+  }],
+  "MV26-09-013": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die VLP erprobt in Hagenow einen autonomen Rufbus im öffentlichen Straßenverkehr mit Sicherheitsfahrer. Vorpommern-Rügen und Partner in Brandenburg dokumentieren mit LEAF ein weiteres Forschungsprojekt für autonome Zubringer.",
+    sourceTitle: "VLP · Testbetrieb in Hagenow",
+    url: "https://www.vlp-lup.de/autonomer-rufbus-im-testbetrieb-unterwegs/",
+    evidence: "Die VLP erprobt in Hagenow einen autonomen Rufbus im öffentlichen Straßenverkehr mit Sicherheitsfahrer. Vorpommern-Rügen und Partner in Brandenburg dokumentieren mit LEAF ein weiteres Forschungsprojekt für autonome Zubringer. Offen sind belastbare Ergebnisse aus dem Fahrgastbetrieb, Kostenvergleiche und der Nachweis, dass dadurch Anschlüsse oder die Erreichbarkeit verbessert werden.",
+    status: "partial",
+    reason: "Die VLP erprobt in Hagenow einen autonomen Rufbus im öffentlichen Straßenverkehr mit Sicherheitsfahrer. Vorpommern-Rügen und Partner in Brandenburg dokumentieren mit LEAF ein weiteres Forschungsprojekt für autonome Zubringer.",
+    open: "Belastbare Ergebnisse aus dem Fahrgastbetrieb, Kostenvergleiche und der Nachweis, dass dadurch Anschlüsse oder die Erreichbarkeit verbessert werden.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Rügen · LEAF-Förderzusage und Partner", "https://www.lk-vr.de/Willkommen/Aktuelles/%C3%9Cberall-in-Deutschland-selbstbestimmt-mobil-sein.php?FID=3034.20437.1&ModID=255"],
+      ["Kreistag · LEAF-Kooperation", "https://ris.kreis-vr.de/sessionnet/bi_vr/getfile.php?id=92670&type=do#page=1"]
+    ]
+  }],
+  "MV26-09-014-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bei der einheitlichen Umnummerierung im August 2026 wurden alle bestehenden Linien beibehalten. Das Land bestätigte im Dezember die Fortführung und den Ausbau. Für die landkreisübergreifende Linie mv83 ist eine Zuständigkeitsvereinbarung bis Ende 2028 dokumentiert.",
+    sourceTitle: "MV fährt gut · Fortbestand beim Nummernwechsel",
+    url: "https://mvfaehrtgut.de/2026/08/21/zum-start-des-schuljahres-regiobus-mv-eine-neue-linie-und-neue-einheitliche-liniennummern/",
+    evidence: "Bei der einheitlichen Umnummerierung im August 2026 wurden alle bestehenden Linien beibehalten. Das Land bestätigte im Dezember die Fortführung und den Ausbau. Für die landkreisübergreifende Linie mv83 ist eine Zuständigkeitsvereinbarung bis Ende 2028 dokumentiert. Offen sind vergleichbare Nachweise zur längerfristigen Finanzierung und zu den bestellten Verkehrsleistungen für das gesamte bestehende Netz.",
+    status: "partial",
+    reason: "Bei der einheitlichen Umnummerierung im August 2026 wurden alle bestehenden Linien beibehalten. Das Land bestätigte im Dezember die Fortführung und den Ausbau. Für die landkreisübergreifende Linie mv83 ist eine Zuständigkeitsvereinbarung bis Ende 2028 dokumentiert.",
+    open: "Vergleichbare Nachweise zur längerfristigen Finanzierung und zu den bestellten Verkehrsleistungen für das gesamte bestehende Netz.",
+    relatedSources: [
+      ["Land · Fahrplanjahr 2027", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/fahrplanwechsel-am-13122026"],
+      ["Landkreis Vorpommern-Greifswald · Vereinbarung zur mv83", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Kreistag-macht-Weg-f%C3%BCr-Taktbus-Linie-zwischen-Neubrandenburg-und-Greifswald-frei.php?FID=3079.47137.1&ModID=255"]
+    ]
+  }],
+  "MV26-09-016": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung berichtete im April, dass die VMV ein Evaluationskonzept für den Rufbus erstellt und mit den Aufgabenträgern abstimmt. Für Regiobusse gibt es Vorgaben zur Erfassung der Fahrgastzahlen und ein Formular zur Qualitätserhebung.",
+    sourceTitle: "Landtag · Rufbusevaluation, Frage 1a, PDF-S. 2",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70657#page=2",
+    evidence: "Die Landesregierung berichtete im April, dass die VMV ein Evaluationskonzept für den Rufbus erstellt und mit den Aufgabenträgern abstimmt. Für Regiobusse gibt es Vorgaben zur Erfassung der Fahrgastzahlen und ein Formular zur Qualitätserhebung. Offen sind vergleichbare Ergebnisse für beide Systeme, der Rhythmus ihrer Wiederholung und dokumentierte Angebotsanpassungen aus den Befunden.",
+    status: "active",
+    reason: "Die Landesregierung berichtete im April, dass die VMV ein Evaluationskonzept für den Rufbus erstellt und mit den Aufgabenträgern abstimmt. Für Regiobusse gibt es Vorgaben zur Erfassung der Fahrgastzahlen und ein Formular zur Qualitätserhebung.",
+    open: "Vergleichbare Ergebnisse für beide Systeme, der Rhythmus ihrer Wiederholung und dokumentierte Angebotsanpassungen aus den Befunden.",
+    relatedSources: [
+      ["VMV · Fahrgastzahlen laut Taktbusförderrichtlinie, PDF-S. 5", "https://www.vmv-mbh.de/wp-content/uploads/RL-15.11.23-mit-AL-Feld-aktuell.pdf#page=5"],
+      ["VMV · Formulare zur Qualitätserhebung", "https://www.vmv-mbh.de/die-vmv/foerderung/downloads/"]
+    ],
+    checklist: [
+      { title: "Die VMV bereitet die Rufbusevaluation gemeinsam mit den Aufgabenträgern vor", detail: "Die Landtagsantwort dokumentiert die Arbeit am Konzept und den Austausch mit den Aufgabenträgern.", source: 0 },
+      { title: "Für Regiobusse ist die Erfassung der Fahrgastzahlen in der Förderung vorgesehen", detail: "Die Förderrichtlinie verlangt die Erfassung der Fahrgastzahlen auf geförderten Linien.", source: 1 },
+      { title: "Auswertungen für beide Systeme dokumentieren Ergebnisse und den Rhythmus der nächsten Prüfung", detail: "Offen sind Ergebnisse für beide Angebote und ein verlässlicher Wiederholungsrhythmus." },
+      { title: "Es ist nachvollziehbar, welche Fahrpläne, Bediengebiete oder Anschlüsse aufgrund der Auswertungen angepasst werden", detail: "Offen sind dokumentierte Angebotsänderungen, die sich auf die Befunde stützen." }
+    ]
+  }],
+  "MV26-09-019": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Beide Angebote sind im aktuellen Berichtszeitraum erhältlich. Das Land bestätigte am 10. Dezember für beide Gruppen auch 2027 einen monatlichen Zuschuss von 20 Euro. Mit dem bundesweiten Preisanstieg erhöht sich der vergünstigte Monatsbetrag ab Januar von 43 auf 46,80 Euro.",
+    sourceTitle: "Land · Bestätigung für beide Gruppen",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/fahrplanwechsel-am-13122026",
+    evidence: "Beide Angebote sind im aktuellen Berichtszeitraum erhältlich. Das Land bestätigte am 10. Dezember für beide Gruppen auch 2027 einen monatlichen Zuschuss von 20 Euro. Mit dem bundesweiten Preisanstieg erhöht sich der vergünstigte Monatsbetrag ab Januar von 43 auf 46,80 Euro. Offen bleibt die Fortführung in späteren Berichtszeiträumen.",
+    status: "done",
+    reason: "Beide Angebote sind im aktuellen Berichtszeitraum erhältlich. Das Land bestätigte am 10. Dezember für beide Gruppen auch 2027 einen monatlichen Zuschuss von 20 Euro. Mit dem bundesweiten Preisanstieg erhöht sich der vergünstigte Monatsbetrag ab Januar von 43 auf 46,80 Euro.",
+    open: "Die Fortführung in späteren Berichtszeiträumen.",
+    relatedSources: [
+      ["VLP · Buchbare Angebote für beide Gruppen", "https://www.vlp-lup.de/tarife/deutschlandticket/"]
+    ]
+  }],
+  "MV26-09-023": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Programmportal und die App sind erreichbar. Das Land übernimmt bei teilnehmenden Unternehmen die Hälfte des Fahrtpreises zu den festgelegten Zeiten. Für 2025 sind Registrierungen und Auszahlungen an Taxiunternehmen dokumentiert.",
+    sourceTitle: "50:50 Taxi MV · Teilnahme und Abrechnung",
+    url: "https://www.5050mv.de/faq-company",
+    evidence: "Das Programmportal und die App sind erreichbar. Das Land übernimmt bei teilnehmenden Unternehmen die Hälfte des Fahrtpreises zu den festgelegten Zeiten. Für 2025 sind Registrierungen und Auszahlungen an Taxiunternehmen dokumentiert. Offen sind für 2026 die Zahl tatsächlich bezuschusster Fahrten, die regionale Verfügbarkeit und aktuelle Abrechnungsdaten.",
+    status: "partial",
+    reason: "Das Programmportal und die App sind erreichbar. Das Land übernimmt bei teilnehmenden Unternehmen die Hälfte des Fahrtpreises zu den festgelegten Zeiten. Für 2025 sind Registrierungen und Auszahlungen an Taxiunternehmen dokumentiert.",
+    open: "Für 2026 die Zahl tatsächlich bezuschusster Fahrten, die regionale Verfügbarkeit und aktuelle Abrechnungsdaten.",
+    relatedSources: [
+      ["Google Play · Anbieter-App", "https://play.google.com/store/apps/details?hl=de&id=de.ffmv.app"],
+      ["Landtag · Nutzung und Auszahlungen 2025, PDF-S. 2", "https://www.dokumentation.landtag-mv.de/parldok/dokument/67472/8_5413_probleme_bei_der_umsetzung_des_50_50_taxi_programms_fuer_jugendliche_in_mecklenburg_vorpommern#page=2"]
+    ],
+    checklist: [
+      { title: "Das Programm veröffentlicht Teilnahmebedingungen und das Verfahren für die anteilige Erstattung", detail: "Das Programmportal beschreibt die Erstattung des vom Land getragenen Fahrpreisanteils.", source: 0 },
+      { title: "Für 2025 sind Auszahlungen an Taxiunternehmen belegt", detail: "Die Landesregierung weist für 2025 Auszahlungen an Taxiunternehmen aus.", source: 2 },
+      { title: "Aktuelle Abrechnungs- und Nutzungszahlen zeigen, wie viele Fahrten 2026 bezuschusst wurden und in welchen Regionen das Angebot verfügbar war", detail: "Offen sind aktuelle Nutzungs- und Abrechnungsdaten sowie die regionale Abdeckung." }
+    ]
   }]
 };
