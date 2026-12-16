@@ -12545,5 +12545,706 @@ const publishedReviews = {
       { title: "Forderung der MPK-Ost nach gezielten Ansiedlungen außeruniversitärer Forschungseinrichtungen dokumentiert", detail: "Der gemeinsame Beschluss vom April 2025 fordert neue außeruniversitäre Forschungseinrichtungen in Ostdeutschland.", source: 1 },
       { title: "Aktuelle Forderung Mecklenburg-Vorpommerns nach verbindlichen Regeln für beide Einrichtungsarten in strukturschwachen ostdeutschen Regionen belegt", detail: "Benötigt wird ein aktueller Landesbeitrag, der verbindliche Ansiedlungsregeln für beide Einrichtungsarten in strukturschwachen ostdeutschen Regionen fordert." }
     ]
+  }],
+  "MV26-19-004-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Interreg führt das Informations- und Beratungsnetzwerk als bewilligtes Projekt. Die Partner benennen Beratungsstellen und deutsch- und polnischsprachige Angebote. Am 8. und 9. Dezember beriet der Begleitausschuss über die Fortsetzung.",
+    sourceTitle: "INT0100001 – IBN/SID - Interreg VI A MV/BB/PL",
+    url: "https://www.interreg6a.net/bewilligte-projekte/int0100001-ibn-sid/",
+    evidence: "Interreg führt das Informations- und Beratungsnetzwerk als bewilligtes Projekt. Die Partner benennen Beratungsstellen und deutsch- und polnischsprachige Angebote. Am 8. und 9. Dezember beriet der Begleitausschuss über die Fortsetzung.",
+    status: "done",
+    reason: "Interreg führt das Informations- und Beratungsnetzwerk als bewilligtes Projekt. Die Partner benennen Beratungsstellen und deutsch- und polnischsprachige Angebote. Am 8. und 9. Dezember beriet der Begleitausschuss über die Fortsetzung.",
+    open: "Für den nächsten Förderabschnitt sind die verbindliche Anschlussfinanzierung und aktuelle Tätigkeitsdaten zu belegen.",
+    relatedSources: [
+      ["Projekt: Informations- und Beratungsnetzwerk - GIP-GPI", "https://gip-gpi.eu/ueber-uns/projekt-informations-und-beratungsnetzwerk/"],
+      ["Begleitausschuss trifft neue Auswahlentscheidungen - Interreg VI A MV/BB/PL", "https://www.interreg6a.net/begleitausschuss-trifft-neue-auswahlentscheidungen/"]
+    ],
+    checklist: [
+      { title: "Bewilligtes grenzüberschreitendes Beratungsprojekt dokumentiert", detail: "Interreg führt das Informations- und Beratungsnetzwerk als bewilligtes Projekt.", source: 0 },
+      { title: "Erreichbare Anlaufstellen und Beratungsangebote veröffentlicht", detail: "Die Projektpartner veröffentlichen Anlaufstellen und Angebote auf beiden Seiten der Grenze.", source: 1 },
+      { title: "Anschlussfinanzierung und aktuelle Tätigkeitsdaten für den Folgeabschnitt belegt", detail: "Den nächsten Förderabschnitt anhand eines Finanzierungsnachweises und aktueller Tätigkeitsberichte prüfen." }
+    ]
+  }],
+  "MV26-19-004-B": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Am 15. Dezember wurden in Stettin die Registrierungsunterlagen für den EVTZ Pomerania unterzeichnet. Die Landesregierung nennt Wirtschaft, Infrastruktur und Kultur als Aufgaben. Das bisherige Beratungsnetz arbeitet bereits grenzüberschreitend.",
+    sourceTitle: "Deutsch-polnische Zusammenarbeit auf neuer Grundlage · Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/deutsch-polnische-zusammenarbeit-auf-neuer-grundlage",
+    evidence: "Am 15. Dezember wurden in Stettin die Registrierungsunterlagen für den EVTZ Pomerania unterzeichnet. Die Landesregierung nennt Wirtschaft, Infrastruktur und Kultur als Aufgaben. Das bisherige Beratungsnetz arbeitet bereits grenzüberschreitend.",
+    status: "active",
+    reason: "Am 15. Dezember wurden in Stettin die Registrierungsunterlagen für den EVTZ Pomerania unterzeichnet. Die Landesregierung nennt Wirtschaft, Infrastruktur und Kultur als Aufgaben. Das bisherige Beratungsnetz arbeitet bereits grenzüberschreitend.",
+    open: "Die Eintragung in das polnische Register, die Aufnahme des Geschäftsbetriebs und gemeinsam bearbeitete Aufgaben. Die Landesregierung erwartet die Eintragung im Januar 2027.",
+    relatedSources: [
+      ["Stettin: Verbund für grenzüberschreitende Zusammenarbeit", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/stettin-verbund-fuer-grenzueberschreitende-zusammenarbeit%2Cmvregioneubrandenburg-6162.html"],
+      ["INT0100001 – IBN/SID - Interreg VI A MV/BB/PL", "https://www.interreg6a.net/bewilligte-projekte/int0100001-ibn-sid/"]
+    ],
+    checklist: [
+      { title: "Registrierungsunterlagen am 15. Dezember 2026 unterzeichnet", detail: "Die Landesregierung dokumentiert die Unterzeichnung der Registrierungsunterlagen in Stettin.", source: 0 },
+      { title: "Eintragung im polnischen Register bestätigt", detail: "Die Eintragung ist laut Landesregierung für Januar 2027 vorgesehen. Ein Registerbeleg steht aus." },
+      { title: "Gemeinsamer Geschäftsbetrieb und bearbeitete Aufgaben dokumentiert", detail: "Ein Tätigkeitsbericht soll zeigen, wann der Verbund die Arbeit aufgenommen hat und welche Aufgaben er gemeinsam bearbeitet." }
+    ]
+  }],
+  "MV26-19-006": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Im gemeinsamen Interreg-Programm von Mecklenburg-Vorpommern, Brandenburg und Polen sind im Dezember neue Projektentscheidungen für den Grenzraum dokumentiert. Die Landesregierung kündigte zudem ein Gespräch des Staatssekretärs mit Brandenburgs Polenbeauftragtem in Stettin an.",
+    sourceTitle: "Mehr als sieben Millionen Euro für deutsch-polnische Zusammenarbeit · Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/mehr-als-sieben-millionen-euro-fuer-deutsch-polnische",
+    evidence: "Im gemeinsamen Interreg-Programm von Mecklenburg-Vorpommern, Brandenburg und Polen sind im Dezember neue Projektentscheidungen für den Grenzraum dokumentiert. Die Landesregierung kündigte zudem ein Gespräch des Staatssekretärs mit Brandenburgs Polenbeauftragtem in Stettin an.",
+    status: "partial",
+    reason: "Im gemeinsamen Interreg-Programm von Mecklenburg-Vorpommern, Brandenburg und Polen sind im Dezember neue Projektentscheidungen für den Grenzraum dokumentiert. Die Landesregierung kündigte zudem ein Gespräch des Staatssekretärs mit Brandenburgs Polenbeauftragtem in Stettin an.",
+    open: "Ein abgestimmtes Arbeitsprogramm mit Brandenburg und Westpommern sowie Berichte über die Durchführung der neuen Projekte und Ergebnisse der Gespräche.",
+    relatedSources: [
+      ["Begleitausschuss trifft neue Auswahlentscheidungen - Interreg VI A MV/BB/PL", "https://www.interreg6a.net/begleitausschuss-trifft-neue-auswahlentscheidungen/"],
+      ["Aktivitätenmeldung der Landesregierung für die Woche vom 14.12.2026 bis 20.12.2026 · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/aktivitaetenmeldung-der-landesregierung-fuer-die-woche-vom-5"]
+    ]
+  }],
+  "MV26-19-007": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Bildungsministerium dokumentiert Polnischunterricht. Die Kita Randow-Spatzen in Löcknitz beschreibt ihr zweisprachiges Angebot. Die Kreisvolkshochschule Vorpommern-Greifswald führt Polnischkurse.",
+    sourceTitle: "Polnisch",
+    url: "https://www.vhs-vg.de/kurse/sprachen/polnisch",
+    evidence: "Das Bildungsministerium dokumentiert Polnischunterricht. Die Kita Randow-Spatzen in Löcknitz beschreibt ihr zweisprachiges Angebot. Die Kreisvolkshochschule Vorpommern-Greifswald führt Polnischkurse.",
+    status: "partial",
+    reason: "Das Bildungsministerium dokumentiert Polnischunterricht. Die Kita Randow-Spatzen in Löcknitz beschreibt ihr zweisprachiges Angebot. Die Kreisvolkshochschule Vorpommern-Greifswald führt Polnischkurse.",
+    open: "Aktuelle Belegungs- und Teilnahmedaten getrennt für Kitas, Schulen und Erwachsenenbildung, damit Reichweite und Fortführung erkennbar werden.",
+    relatedSources: [
+      ["Polnischunterricht - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/bm/Schule/Internationales/Polnischunterricht/"],
+      ["Zweisprachigkeit · Löcknitz · Kita Randow Spatzen", "https://www.randow-spatzen.com/"],
+      ["kids of our neighbours · AWO Sozialdienste Uecker-Randow gGmbH", "https://awo-vg.de/kids-of-our-neighbours/"]
+    ],
+    checklist: [
+      { title: "Polnischunterricht an Schulen dokumentiert", detail: "Das Bildungsministerium dokumentiert das bestehende Unterrichtsangebot.", source: 0 },
+      { title: "Zweisprachiges Kita-Angebot veröffentlicht", detail: "Die Kita Randow-Spatzen in Löcknitz beschreibt ihr zweisprachiges Angebot.", source: 2 },
+      { title: "Teilnahme und Reichweite in allen drei Bildungsbereichen dokumentiert", detail: "Teilnahme und regionale Reichweite in Kitas, Schulen und Erwachsenenbildung getrennt erfassen." }
+    ]
+  }],
+  "MV26-19-008": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Tätigkeitsbericht der Landesintegrationsbeauftragten dokumentiert den wiederkehrenden deutsch-polnischen Dialog. Das Land förderte den Deutsch-Polnischen Kultursommer 2026 in Pasewalk. Der Veranstalter stellt das Programm öffentlich bereit.",
+    sourceTitle: "Landtag MV · Tätigkeitsbericht der Integrationsbeauftragten, Drucksache 8/6899",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72354#page=23",
+    evidence: "Der Tätigkeitsbericht der Landesintegrationsbeauftragten dokumentiert den wiederkehrenden deutsch-polnischen Dialog. Das Land förderte den Deutsch-Polnischen Kultursommer 2026 in Pasewalk. Der Veranstalter stellt das Programm öffentlich bereit.",
+    status: "partial",
+    reason: "Der Tätigkeitsbericht der Landesintegrationsbeauftragten dokumentiert den wiederkehrenden deutsch-polnischen Dialog. Das Land förderte den Deutsch-Polnischen Kultursommer 2026 in Pasewalk. Der Veranstalter stellt das Programm öffentlich bereit.",
+    open: "Eine aktuelle Übersicht über unterstützte Initiativen der polnischen Community und tatsächlich durchgeführte Kulturangebote mit Angaben zu Reichweite und Regionen.",
+    relatedSources: [
+      ["Aktuelle Pressemitteilungen - Regierungsportal M-V", "https://www.regierung-mv.de/Aktuell/?id=223234&processor=processor.sa.pressemitteilung"],
+      ["Deutsch-Polnischer Kultursommer 2026 – Evangelische Kirchengemeinden", "https://evangelisch-pasewalk.de/kirchenmusik/deutsch-polnischer-kultursommer-2026/"],
+      ["Deutsch-Polnische Gesellschaft Mecklenburg-Vorpommern · Bürgerforum in Löcknitz", "https://www.dpg-vorpommern.de/deutsch-polnische-zusammenarbeit-im-dialog/"]
+    ]
+  }],
+  "MV26-19-009": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Euroregion dokumentiert die Antragswege und bewilligte Kleinprojekte. Das Pommersche Landesmuseum und die Universität Stettin haben ein gemeinsames Interreg-Projekt gestartet. Der Begleitausschuss stimmte der Verlängerung des Kleinprojektefonds bis September 2029 zu. Das Pommersche Landesmuseum dokumentiert außerdem eine mit dem Nationalmuseum Stettin realisierte Ausstellung von November 2026.",
+    sourceTitle: "KPF Int6a Antragstellung – Kommunalgemeinschaft Europaregion POMERANIA e.V.",
+    url: "https://pomerania.net/projekte/kpf-int6a/kpf-int6a-antragstellung/",
+    evidence: "Die Euroregion dokumentiert die Antragswege und bewilligte Kleinprojekte. Das Pommersche Landesmuseum und die Universität Stettin haben ein gemeinsames Interreg-Projekt gestartet. Der Begleitausschuss stimmte der Verlängerung des Kleinprojektefonds bis September 2029 zu. Das Pommersche Landesmuseum dokumentiert außerdem eine mit dem Nationalmuseum Stettin realisierte Ausstellung von November 2026.",
+    status: "partial",
+    reason: "Die Euroregion dokumentiert die Antragswege und bewilligte Kleinprojekte. Das Pommersche Landesmuseum und die Universität Stettin haben ein gemeinsames Interreg-Projekt gestartet. Der Begleitausschuss stimmte der Verlängerung des Kleinprojektefonds bis September 2029 zu. Das Pommersche Landesmuseum dokumentiert außerdem eine mit dem Nationalmuseum Stettin realisierte Ausstellung von November 2026.",
+    open: "Ein Vergleich der alten und neuen Verfahren, der zeigt, welche Hürden tatsächlich gesunken sind, sowie Durchführungsberichte zu den geförderten zweisprachigen Angeboten.",
+    relatedSources: [
+      ["Die nächsten deutsch-polnischen Projekte haben Fördermittel erhalten – pomerania.org.pl", "https://pomerania.org.pl/?lang=de&p=8649"],
+      ["Neues Projekt: Geschichte im Dialog", "https://www.pommersches-landesmuseum.de/aktuelles/detail/neues-projekt-geschichte-im-dialog"],
+      ["Begleitausschuss trifft neue Auswahlentscheidungen - Interreg VI A MV/BB/PL", "https://www.interreg6a.net/begleitausschuss-trifft-neue-auswahlentscheidungen/"],
+      ["Pommersches Landesmuseum · Deutsch-polnisches Ausstellungsprojekt, 25. November 2026", "https://www.pommersches-landesmuseum.de/fileadmin/Redaktion/ueber_uns/Presse/2026-11-25-presseinfo-van-gogh-und-co.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Bewilligungen und grenzüberschreitende Projekte dokumentiert", detail: "Die Übersicht der Euroregion führt bewilligte Kleinprojekte auf.", source: 1 },
+      { title: "Gemeinsam mit dem Nationalmuseum Stettin realisierte Ausstellung dokumentiert", detail: "Das Pommersche Landesmuseum dokumentiert seine mit dem Nationalmuseum Stettin realisierte Ausstellung von November 2026.", source: 4 },
+      { title: "Abbau konkreter Antrags- oder Verfahrenshürden und Nutzung zweisprachiger Angebote belegt", detail: "Frühere und aktuelle Antragsregeln vergleichen und die tatsächliche Nutzung neuer zweisprachiger Angebote belegen." }
+    ]
+  }],
+  "MV26-19-010": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht eine Projektförderung für internationale Beziehungen und Regionalpartnerschaften. Die Förderdatenbank beschreibt die Zugangsvoraussetzungen. Greifswald dokumentiert Aktivitäten aus eigenen Städtepartnerschaften.",
+    sourceTitle: "Internationale Projektförderung · Regierung MV",
+    url: "https://land-mv.de/seite/projektfoerderung",
+    evidence: "Das Land veröffentlicht eine Projektförderung für internationale Beziehungen und Regionalpartnerschaften. Die Förderdatenbank beschreibt die Zugangsvoraussetzungen. Greifswald dokumentiert Aktivitäten aus eigenen Städtepartnerschaften.",
+    status: "partial",
+    reason: "Das Land veröffentlicht eine Projektförderung für internationale Beziehungen und Regionalpartnerschaften. Die Förderdatenbank beschreibt die Zugangsvoraussetzungen. Greifswald dokumentiert Aktivitäten aus eigenen Städtepartnerschaften.",
+    open: "Bewilligungen oder nachgewiesene Beratungen des Landes für konkrete Städte und Gemeinden, mit Namen der Partnerorte und durchgeführten Projekten.",
+    relatedSources: [
+      ["Förderprogramme - Förderung der internationalen Beziehungen und regionalen Partnerschaften", "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/internationale-beziehung-regio-partnerschaft.html"],
+      ["Europa und Internationales", "https://www.greifswald.de/de/verwaltung-politik/rathaus/staedtepartnerschaften-und-internationale-kontakte/"]
+    ]
+  }],
+  "MV26-19-011": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung dokumentiert die Beziehungen zu Westpommern. Die Dezembermeldungen belegen gemeinsame Projektarbeit und angekündigte Gespräche des Staatssekretärs in Stettin.",
+    sourceTitle: "Aktivitätenmeldung der Landesregierung für die Woche vom 14.12.2026 bis 20.12.2026 · Regierung MV",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/aktivitaetenmeldung-der-landesregierung-fuer-die-woche-vom-5",
+    evidence: "Die Landesregierung dokumentiert die Beziehungen zu Westpommern. Die Dezembermeldungen belegen gemeinsame Projektarbeit und angekündigte Gespräche des Staatssekretärs in Stettin.",
+    status: "noEvidence",
+    reason: "Die Landesregierung dokumentiert die Beziehungen zu Westpommern. Die Dezembermeldungen belegen gemeinsame Projektarbeit und angekündigte Gespräche des Staatssekretärs in Stettin.",
+    open: "Ein datierter Bericht über eine tatsächlich durchgeführte Regierungskonsultation mit der Woiwodschaft Westpommern und ihre Ergebnisse. Gespräche mit der Stadt Stettin sind ein eigener Austausch.",
+    relatedSources: [
+      ["Internationale Beziehungen · Regierung MV", "https://land-mv.de/seite/internationale-beziehungen"],
+      ["Mehr als sieben Millionen Euro für deutsch-polnische Zusammenarbeit · Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/mehr-als-sieben-millionen-euro-fuer-deutsch-polnische"]
+    ]
+  }],
+  "MV26-19-012": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die IHK dokumentiert den laufenden Betrieb des Hauses der Wirtschaft und dessen Angebote in Stettin. Ältere Haushaltsunterlagen dokumentieren die Unterstützung des Landes, die der neue Koalitionsvertrag fortführen will.",
+    sourceTitle: "Aktuelles Haus der Wirtschaft . IHK Neubrandenburg",
+    url: "https://www.neubrandenburg.ihk.de/international/haus-der-wirtschaft-szczecin/aktuelles-haus-der-wirtschaft",
+    evidence: "Die IHK dokumentiert den laufenden Betrieb des Hauses der Wirtschaft und dessen Angebote in Stettin. Ältere Haushaltsunterlagen dokumentieren die Unterstützung des Landes, die der neue Koalitionsvertrag fortführen will.",
+    status: "partial",
+    reason: "Die IHK dokumentiert den laufenden Betrieb des Hauses der Wirtschaft und dessen Angebote in Stettin. Ältere Haushaltsunterlagen dokumentieren die Unterstützung des Landes, die der neue Koalitionsvertrag fortführen will.",
+    open: "Ein Förderbescheid, eine aktuelle Haushaltsfundstelle oder eine Vereinbarung mit Laufzeit und Landesanteil für den laufenden Prüfzeitraum.",
+    relatedSources: [
+      ["Haushaltsplan-Entwurf M-V 2024/2025", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2024_2025/EP-03.pdf#page=29"],
+      ["Koalitionsvertrag · PDF-Seite 135", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=135"]
+    ]
+  }],
+  "MV26-19-013": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Falko Beitz wurde mit Wirkung zum 1. Dezember zum Parlamentarischen Staatssekretär für Vorpommern und das östliche Mecklenburg berufen. Die Landesregierung kündigte für Dezember Gespräche mit dem Stettiner Stadtpräsidenten und Brandenburgs Polenbeauftragtem an.",
+    sourceTitle: "Schwesig ernennt Staats­sekretä­rinnen und Staats­sekretäre · Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/schwesig-ernennt-staatssekretaerinnen-und-staatssekretaere",
+    evidence: "Falko Beitz wurde mit Wirkung zum 1. Dezember zum Parlamentarischen Staatssekretär für Vorpommern und das östliche Mecklenburg berufen. Die Landesregierung kündigte für Dezember Gespräche mit dem Stettiner Stadtpräsidenten und Brandenburgs Polenbeauftragtem an.",
+    status: "partial",
+    reason: "Falko Beitz wurde mit Wirkung zum 1. Dezember zum Parlamentarischen Staatssekretär für Vorpommern und das östliche Mecklenburg berufen. Die Landesregierung kündigte für Dezember Gespräche mit dem Stettiner Stadtpräsidenten und Brandenburgs Polenbeauftragtem an.",
+    open: "Eine aktuelle amtliche Zuordnung der landesweiten Polenkoordination und ein Bericht zu den durchgeführten Abstimmungen. Die Terminmeldungen belegen die Planung.",
+    relatedSources: [
+      ["Aktivitätenmeldung der Landesregierung für die Woche vom 14.12.2026 bis 20.12.2026 · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/aktivitaetenmeldung-der-landesregierung-fuer-die-woche-vom-5"],
+      ["Koalitionsvertrag · PDF-Seite 135", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=135"]
+    ]
+  }],
+  "MV26-19-014": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert seine Beteiligung an der Deutsch-Polnischen Regierungskommission in der vorigen Wahlperiode. 2026 übernahm Mecklenburg-Vorpommern laut Landkreis den deutschen Ko-Vorsitz ihrer Arbeitsgruppe Katastrophenschutz. Für die Oder-Partnerschaft sind Mitgliedschaft und ein politisches Spitzentreffen dokumentiert.",
+    sourceTitle: "DPRK tagt zu grenzüberschreitendem Verkehr, Rettungsdiensten und Grenzkontrollen",
+    url: "https://mweke.brandenburg.de/sixcms/detail.php?id=233418",
+    evidence: "Das Land dokumentiert seine Beteiligung an der Deutsch-Polnischen Regierungskommission in der vorigen Wahlperiode. 2026 übernahm Mecklenburg-Vorpommern laut Landkreis den deutschen Ko-Vorsitz ihrer Arbeitsgruppe Katastrophenschutz. Für die Oder-Partnerschaft sind Mitgliedschaft und ein politisches Spitzentreffen dokumentiert.",
+    status: "partial",
+    reason: "Das Land dokumentiert seine Beteiligung an der Deutsch-Polnischen Regierungskommission in der vorigen Wahlperiode. 2026 übernahm Mecklenburg-Vorpommern laut Landkreis den deutschen Ko-Vorsitz ihrer Arbeitsgruppe Katastrophenschutz. Für die Oder-Partnerschaft sind Mitgliedschaft und ein politisches Spitzentreffen dokumentiert.",
+    open: "Ein datierter Bericht zur Mitwirkung Mecklenburg-Vorpommerns am Spitzentreffen der Oder-Partnerschaft sowie weitere Ergebnisse seiner Arbeit in beiden Formaten.",
+    relatedSources: [
+      ["Ministerpräsident Woidke bei politischem Spitzentreffen der Oder-Partnerschaft in Posen · Landesregierung Brandenburg", "https://brandenburg.de/cms/detail.php/detail.php?gsid=brandenburg_06.c.904121.de"],
+      ["Die deutsch-polnische Zusammenarbeit - Auswärtiges Amt", "https://www.auswaertiges-amt.de/de/aussenpolitik/europa/zusammenarbeit-staaten/polen/210004-210004"],
+      ["Landesregierung MV · Bericht zu deutsch-polnischen Gremien, Drucksache 8/5486", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68360/8_5486_umsetzung_von_beschluessen_des_landtages_und_geplante_rechtsetzungsvorhaben_der_landesregierung_in_der_8_wahlperiode#page=18"],
+      ["Landkreis Vorpommern-Greifswald · Förderantrag CLIMARESCO und Ko-Vorsitz des Landes", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Deutsch-polnische-Partner-beantragen-Projekt-CLIMARESCO-f%C3%BCr-eine-gemeinsame-Task-Force-im-Katastrophenschutz.php?FID=3079.47865.1&ModID=255"]
+    ]
+  }],
+  "MV26-19-015": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Pommersche Landesmuseum und die Universität Stettin begannen im September 2026 ein kofinanziertes Projekt zur Aufarbeitung von NS-Verbrechen in Pommern. Eine Ausstellung ist für Juni 2027 vorgesehen.",
+    sourceTitle: "Geschichte im Dialog",
+    url: "https://www.pommersches-landesmuseum.de/geschichte-im-dialog",
+    evidence: "Das Pommersche Landesmuseum und die Universität Stettin begannen im September 2026 ein kofinanziertes Projekt zur Aufarbeitung von NS-Verbrechen in Pommern. Eine Ausstellung ist für Juni 2027 vorgesehen.",
+    status: "partial",
+    reason: "Das Pommersche Landesmuseum und die Universität Stettin begannen im September 2026 ein kofinanziertes Projekt zur Aufarbeitung von NS-Verbrechen in Pommern. Eine Ausstellung ist für Juni 2027 vorgesehen.",
+    open: "Durchführungs- und Besucherberichte zur gemeinsamen Ausstellung, Forschung und Vermittlung sowie Angaben dazu, welche Ziele und Gruppen über die Veranstaltungsorte hinaus erreicht wurden.",
+    relatedSources: [
+      ["Neues Projekt: Geschichte im Dialog", "https://www.pommersches-landesmuseum.de/aktuelles/detail/neues-projekt-geschichte-im-dialog"]
+    ]
+  }],
+  "MV26-19-017": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung führt Südwest-Finnland als Partnerregion. Ein Interreg-Projekt zur klinischen KI dokumentiert Beiträge der Universität und Universitätsmedizin Rostock sowie der Gesundheitsregion Südwest-Finnland.",
+    sourceTitle: "Internationale Beziehungen · Regierung MV",
+    url: "https://land-mv.de/seite/internationale-beziehungen",
+    evidence: "Die Landesregierung führt Südwest-Finnland als Partnerregion. Ein Interreg-Projekt zur klinischen KI dokumentiert Beiträge der Universität und Universitätsmedizin Rostock sowie der Gesundheitsregion Südwest-Finnland.",
+    status: "partial",
+    reason: "Die Landesregierung führt Südwest-Finnland als Partnerregion. Ein Interreg-Projekt zur klinischen KI dokumentiert Beiträge der Universität und Universitätsmedizin Rostock sowie der Gesundheitsregion Südwest-Finnland.",
+    open: "Ein gemeinsames Arbeitsprogramm der Regionen oder weitere bilaterale Vorhaben, die zeigen, wie die Regionalpartnerschaft weiterentwickelt wird.",
+    relatedSources: [
+      ["Osallistuminen yhteistyötapaamiseen Berliinissä Mecklenburg-Vorpommernin alueen kutsusta · Varsinais-Suomen liitto", "https://varsinais-suomi.cloudnc.fi/fi-FI/Toimielimet/Maakuntahallitus/Kokous_3012023/Osallistuminen_yhteistyotapaamiseen_Berl%285910%29"],
+      ["Interreg Ostseeraum · Projekt CAIDX, Partner und Ergebnisse", "https://interreg-baltic.eu/project/caidx/"]
+    ]
+  }],
+  "MV26-19-018": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Europaportal dokumentiert Zusammenarbeit mit Europa-Informationszentren und zivilgesellschaftlichen Trägern bei den Europawochen. Die Europäische Akademie Waren nennt ihre Kooperationspartner. Die EU-Kommissionsvertretung dokumentiert Ansprechpartner vor Ort.",
+    sourceTitle: "Europawochen",
+    url: "https://www.europa-mv.de/europapolitik/oeffentlichkeitsarbeit/europawochen/",
+    evidence: "Das Europaportal dokumentiert Zusammenarbeit mit Europa-Informationszentren und zivilgesellschaftlichen Trägern bei den Europawochen. Die Europäische Akademie Waren nennt ihre Kooperationspartner. Die EU-Kommissionsvertretung dokumentiert Ansprechpartner vor Ort.",
+    status: "partial",
+    reason: "Das Europaportal dokumentiert Zusammenarbeit mit Europa-Informationszentren und zivilgesellschaftlichen Trägern bei den Europawochen. Die Europäische Akademie Waren nennt ihre Kooperationspartner. Die EU-Kommissionsvertretung dokumentiert Ansprechpartner vor Ort.",
+    open: "Aktuelle Förder-, Tätigkeits- oder Kooperationsnachweise für alle im Vertrag genannten Partner, einschließlich der Euroregion Pomerania und der Europa-Union.",
+    relatedSources: [
+      ["Kooperationspartner - Europäische Akademie in Waren (Müritz)", "https://europaeische-akademie-mv.de/ueber-uns/kooperationspartner.html"],
+      ["Europa vor Ort in Mecklenburg-Vorpommern", "https://germany.representation.ec.europa.eu/europa-vor-ort-mecklenburg-vorpommern_de?prefLang=pt"]
+    ]
+  }],
+  "MV26-19-020": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Bildungsministerium stellt Förderinformationen für den Schüleraustausch bereit und veröffentlichte die Voltaire-Ausschreibung 2026/27 für Frankreich. Der Kreisjugendring Vorpommern-Greifswald dokumentiert einen deutsch-französischen Austausch. Eine Übersicht nennt weitere Träger und Programme.",
+    sourceTitle: "Schüleraustausch und Auslandsjahr",
+    url: "https://www.bildung-mv.de/schule/schulentwicklung/internationales/schueleraustausch-und-auslandsjahr/",
+    evidence: "Das Bildungsministerium stellt Förderinformationen für den Schüleraustausch bereit und veröffentlichte die Voltaire-Ausschreibung 2026/27 für Frankreich. Der Kreisjugendring Vorpommern-Greifswald dokumentiert einen deutsch-französischen Austausch. Eine Übersicht nennt weitere Träger und Programme.",
+    status: "partial",
+    reason: "Das Bildungsministerium stellt Förderinformationen für den Schüleraustausch bereit und veröffentlichte die Voltaire-Ausschreibung 2026/27 für Frankreich. Der Kreisjugendring Vorpommern-Greifswald dokumentiert einen deutsch-französischen Austausch. Eine Übersicht nennt weitere Träger und Programme.",
+    open: "Aktuelle Förder- und Durchführungsberichte mit Teilnehmenden, Partnerländern und Art der Landesunterstützung, insbesondere für Polen und weitere europäische Partnerregionen.",
+    relatedSources: [
+      ["Deutsch- Französischer Jugendaustausch von Kinder- und Jugendbeteiligungsgremien 2025/2026 – Kreisjugendring Vorpommern-Greifswald e.V.", "https://kjr-vg.de/uncategorized/deutsch-franzoesischer-jugendaustausch-von-kinder-und-jugendbeteiligungsgremien-2025-2026/"],
+      ["VOLTAIRE-PROGRAMM 2026/27", "https://www.bildung-mv.de/export/sites/bildungsserver/.galleries/dokumente/internationales/ausschreibungen/Voltaire-Ausschreibung_2026-27.pdf#page=1"],
+      ["Internationaler Jugend- und Schüleraustausch in Mecklenburg-Vorpommern · Austausch macht Schule", "https://www.austausch-macht-schule.org/portal-jugendaustausch/hilfen-und-werkzeuge/beratung-und-foerderprogramme/informationen-der-0"]
+    ],
+    checklist: [
+      { title: "Förderinformationen und Austauschprogramm veröffentlicht", detail: "Das Bildungsministerium führt Fördermöglichkeiten für Begegnungen und Schüleraustausch auf.", source: 0 },
+      { title: "Ein durchgeführter deutsch-französischer Jugendaustausch ist dokumentiert", detail: "Der Kreisjugendring berichtet von der Begegnungswoche mit Partnergruppen in Nordfrankreich im April 2026.", source: 1 },
+      { title: "Landesunterstützung, Teilnahme und tatsächliche Begegnungen nach Partnerregion belegt", detail: "Durchgeführte Begegnungen und die jeweilige Landesförderung nach Ländern und Partnerregionen nachweisen." }
+    ]
+  }],
+  "MV26-19-022": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht für die Europawochen 2026 ein Programm mit Beiträgen von Vereinen, Bildungsstellen und dem Landesjugendring und beschreibt seine Förderung. Rostock dokumentiert eine Europawettbewerb-Ausstellung im Mai.",
+    sourceTitle: "Europawochen",
+    url: "https://www.europa-mv.de/europapolitik/oeffentlichkeitsarbeit/europawochen/",
+    evidence: "Das Land veröffentlicht für die Europawochen 2026 ein Programm mit Beiträgen von Vereinen, Bildungsstellen und dem Landesjugendring und beschreibt seine Förderung. Rostock dokumentiert eine Europawettbewerb-Ausstellung im Mai.",
+    status: "done",
+    reason: "Das Land veröffentlicht für die Europawochen 2026 ein Programm mit Beiträgen von Vereinen, Bildungsstellen und dem Landesjugendring und beschreibt seine Förderung. Rostock dokumentiert eine Europawettbewerb-Ausstellung im Mai.",
+    open: "Programm, Förderentscheidungen und durchgeführte Veranstaltungen für 2027 im nächsten Prüfzeitraum gesondert nachhalten.",
+    relatedSources: [
+      ["Rostock - Ausstellung zum Europäischen Wettbewerb vom 18. bis 28. Mai 2026 im Rostocker Rathaus", "https://rathaus.rostock.de/de/aktuelles_medien/ausstellung_zum_europaeischen_wettbewerb_vom_18_bis_28_mai_2026_im_rostocker_rathaus/407151"],
+      ["Schüleraustausch und Auslandsjahr", "https://www.bildung-mv.de/schule/schulentwicklung/internationales/schueleraustausch-und-auslandsjahr/"]
+    ]
+  }],
+  "MV26-19-023": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert eine auswärtige Kabinettssitzung im September 2022 mit Gesprächen bei der EU-Kommission. Die Landesvertretung beschreibt ihre laufende Vermittlung und Vorbereitung von Gesprächen in Brüssel.",
+    sourceTitle: "Landesregierung MV · Auslandsreisen, Drucksache 8/3717",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/60557/auslandsreisen_der_ministerpraesidentin_minister_und_staatssekretaere_in_der_laufenden_wahlperiode.pdf#page=7",
+    evidence: "Das Land dokumentiert eine auswärtige Kabinettssitzung im September 2022 mit Gesprächen bei der EU-Kommission. Die Landesvertretung beschreibt ihre laufende Vermittlung und Vorbereitung von Gesprächen in Brüssel.",
+    status: "partial",
+    reason: "Das Land dokumentiert eine auswärtige Kabinettssitzung im September 2022 mit Gesprächen bei der EU-Kommission. Die Landesvertretung beschreibt ihre laufende Vermittlung und Vorbereitung von Gesprächen in Brüssel.",
+    open: "Datum, Tagesordnung und Ergebnis einer auswärtigen Kabinettssitzung in der neuen Wahlperiode samt konkreten Gesprächen mit EU-Institutionen.",
+    relatedSources: [
+      ["Landesregierung MV · Regierungsbilanz", "https://www.regierung-mv.de/static/Regierungsportal/Ministerpr%C3%A4sidentin%20und%20Staatskanzlei/Dateien/pdf-Dokumente/Regierungsbilanz1.pdf#page=8"],
+      ["Vertretung des Landes Mecklenburg-Vorpommern bei der EU", "https://www.europa-mv.de/eu-vertretung/"]
+    ]
+  }],
+  "MV26-19-024": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesvertretung ist erreichbar und veröffentlicht Aufgaben und Ansprechpartner. Die Landesvertretung dokumentiert Europa-Briefings und Informationsangebote für den Landtag und die Landesverwaltung.",
+    sourceTitle: "Mecklenburg-Vorpommern in Brüssel",
+    url: "https://www.europa-mv.de/eu-vertretung/ansprechpartner/",
+    evidence: "Die Landesvertretung ist erreichbar und veröffentlicht Aufgaben und Ansprechpartner. Die Landesvertretung dokumentiert Europa-Briefings und Informationsangebote für den Landtag und die Landesverwaltung.",
+    status: "done",
+    reason: "Die Landesvertretung ist erreichbar und veröffentlicht Aufgaben und Ansprechpartner. Die Landesvertretung dokumentiert Europa-Briefings und Informationsangebote für den Landtag und die Landesverwaltung.",
+    open: "Fortbestand und tatsächlich wahrgenommene Aufgaben der Vertretung in den Folgejahren nachhalten.",
+    relatedSources: [
+      ["Vertretung des Landes Mecklenburg-Vorpommern bei der EU", "https://www.europa-mv.de/eu-vertretung/"],
+      ["Europa-Informationen Mecklenburg-Vorpommern", "https://www.europa-mv.de/eu-vertretung/europa-informationen/"]
+    ]
+  }],
+  "MV26-19-025": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesvertretung stellt Europainformationen und Briefings bereit. Das Europaportal erschließt Unterlagen, Anlaufstellen und europäische Angebote auch für Kommunen.",
+    sourceTitle: "Europa-Informationen Mecklenburg-Vorpommern",
+    url: "https://www.europa-mv.de/eu-vertretung/europa-informationen/",
+    evidence: "Die Landesvertretung stellt Europainformationen und Briefings bereit. Das Europaportal erschließt Unterlagen, Anlaufstellen und europäische Angebote auch für Kommunen.",
+    status: "partial",
+    reason: "Die Landesvertretung stellt Europainformationen und Briefings bereit. Das Europaportal erschließt Unterlagen, Anlaufstellen und europäische Angebote auch für Kommunen.",
+    open: "Fortbildungs- oder Austauschangebote für Beschäftigte des Landes mit Durchführungs- und Teilnahmedaten nach Verwaltungsbereich.",
+    relatedSources: [
+      ["Vertretung des Landes Mecklenburg-Vorpommern bei der EU", "https://www.europa-mv.de/eu-vertretung/"],
+      ["Kommunen", "https://www.europa-mv.de/europapolitik/allgemeines/Kommunen/"]
+    ]
+  }],
+  "MV26-19-027": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Briefings und das Kommunalangebot der Landesvertretung machen EU-Vorhaben und Ansprechpartner sichtbar. Der Vertrag sieht zusätzlich frühere Prüfungen der Auswirkungen auf Städte und Gemeinden vor.",
+    sourceTitle: "Europa-Informationen Mecklenburg-Vorpommern",
+    url: "https://www.europa-mv.de/eu-vertretung/europa-informationen/",
+    evidence: "Die Briefings und das Kommunalangebot der Landesvertretung machen EU-Vorhaben und Ansprechpartner sichtbar. Der Vertrag sieht zusätzlich frühere Prüfungen der Auswirkungen auf Städte und Gemeinden vor.",
+    status: "noEvidence",
+    reason: "Die Briefings und das Kommunalangebot der Landesvertretung machen EU-Vorhaben und Ansprechpartner sichtbar. Der Vertrag sieht zusätzlich frühere Prüfungen der Auswirkungen auf Städte und Gemeinden vor.",
+    open: "Eine datierte Prüfung konkreter EU-Vorhaben, die kommunale Auswirkungen vor der Entscheidung untersucht und Stellungnahmen oder Beteiligung der Kommunen dokumentiert.",
+    relatedSources: [
+      ["Kommunen", "https://www.europa-mv.de/europapolitik/allgemeines/Kommunen/"],
+      ["Koalitionsvertrag · PDF-Seite 136", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=136"]
+    ]
+  }],
+  "MV26-19-028": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landtag und Mecklenburg County bestätigen den Delegationsbesuch im März 2026. Wirtschaft, Kultur und die seit 1994 bestehende Partnerschaft standen im Mittelpunkt. Die Landesregierung führt die Verbindung als Regionalpartnerschaft.",
+    sourceTitle: "Landtag stärkt Beziehungen zur Partnerregion Mecklenburg County (USA) - Landtag Mecklenburg-Vorpommern",
+    url: "https://www.landtag-mv.de/aktuelles/artikel/landtag-staerkt-beziehungen-zur-partnerregion-mecklenburg-county-usa",
+    evidence: "Der Landtag und Mecklenburg County bestätigen den Delegationsbesuch im März 2026. Wirtschaft, Kultur und die seit 1994 bestehende Partnerschaft standen im Mittelpunkt. Die Landesregierung führt die Verbindung als Regionalpartnerschaft.",
+    status: "partial",
+    reason: "Der Landtag und Mecklenburg County bestätigen den Delegationsbesuch im März 2026. Wirtschaft, Kultur und die seit 1994 bestehende Partnerschaft standen im Mittelpunkt. Die Landesregierung führt die Verbindung als Regionalpartnerschaft.",
+    open: "Aktuelle gemeinsame Termine, Projekte oder Arbeitsvereinbarungen ab Beginn der neuen Wahlperiode.",
+    relatedSources: [
+      ["Mecklenburg County, N.C. and Mecklenburg, Germany: Reinforcing a Business and Cultural Partnership · Mecklenburg County News Releases", "https://news.mecknc.gov/mecklenburg-county-nc-and-mecklenburg-germany-reinforcing-business-and-cultural-partnership"],
+      ["Internationale Beziehungen · Regierung MV", "https://land-mv.de/seite/internationale-beziehungen"]
+    ]
+  }],
+  "MV26-19-029": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung dokumentiert die Regionalpartnerschaft mit Tschernihiw und Beispiele ihrer Zusammenarbeit. Im Februar 2026 gründete sich in Schwerin zusätzlich ein Verein für Kontakte zwischen den Zivilgesellschaften. Im Doppelhaushalt sind laut Landtagsfraktion erneut Mittel eingestellt.",
+    sourceTitle: "Ukraine-Zusammenarbeit · Regierung MV",
+    url: "https://land-mv.de/seite/ukraine-zusammenarbeit",
+    evidence: "Die Landesregierung dokumentiert die Regionalpartnerschaft mit Tschernihiw und Beispiele ihrer Zusammenarbeit. Im Februar 2026 gründete sich in Schwerin zusätzlich ein Verein für Kontakte zwischen den Zivilgesellschaften. Im Doppelhaushalt sind laut Landtagsfraktion erneut Mittel eingestellt.",
+    status: "partial",
+    reason: "Die Landesregierung dokumentiert die Regionalpartnerschaft mit Tschernihiw und Beispiele ihrer Zusammenarbeit. Im Februar 2026 gründete sich in Schwerin zusätzlich ein Verein für Kontakte zwischen den Zivilgesellschaften. Im Doppelhaushalt sind laut Landtagsfraktion erneut Mittel eingestellt.",
+    open: "Neue oder erweiterte gemeinsame Vorhaben mit Tschernihiw im laufenden Prüfzeitraum, mit Zuständigkeiten, Finanzierungsnachweisen und Ergebnissen je Arbeitsbereich.",
+    relatedSources: [
+      ["Home – Deutsch-Ukraninische-Partnerschaft Mecklenburg-Vorpommern - DUP-MV", "https://www.dup-mv.de/"],
+      ["Hand in Hand für die Ukraine – Zwei Jahre Partnerschaft zwischen MV und der Oblast Tschernihiw", "https://www.spd-fraktion-mv.de/aktuelles/pressemitteilungen/hand-in-hand-fuer-die-ukraine-zwei-jahre-partnerschaft-zwischen-mv-und-der-oblast-tschernihiw"]
+    ]
+  }],
+  "MV26-19-030": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung dokumentiert die Ukraine-Zusammenarbeit. Die Servicestelle Kommunen in der Einen Welt listet Partnerschaften und bietet Bundesförderung für kommunale Ukraine-Partnerschaften an.",
+    sourceTitle: "Ukraine-Zusammenarbeit · Regierung MV",
+    url: "https://land-mv.de/seite/ukraine-zusammenarbeit",
+    evidence: "Die Landesregierung dokumentiert die Ukraine-Zusammenarbeit. Die Servicestelle Kommunen in der Einen Welt listet Partnerschaften und bietet Bundesförderung für kommunale Ukraine-Partnerschaften an.",
+    status: "noEvidence",
+    reason: "Die Landesregierung dokumentiert die Ukraine-Zusammenarbeit. Die Servicestelle Kommunen in der Einen Welt listet Partnerschaften und bietet Bundesförderung für kommunale Ukraine-Partnerschaften an.",
+    open: "Eine dokumentierte Landesberatung oder Abstimmung, die Kommunen aus MV konkret bei Nutzung dieser Bundesmittel unterstützt. Einzelne Bewilligungen und umgesetzte Projekte separat erfassen.",
+    relatedSources: [
+      ["Liste der Kommunalbeziehungen - SKEW", "https://skew.engagement-global.de/Liste-deutsch-ukrainischer-kommunalbeziehungen.html?partner=93"],
+      ["Förderaufruf – Weimar-Plus Partnerschaften mit der Ukraine - SKEW", "https://skew.engagement-global.de/weimar-plus-partnerschaften-mit-der-ukraine.html"]
+    ]
+  }],
+  "MV26-19-032": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Tätigkeitsbericht des Landesbeauftragten beschreibt die Mitwirkung des Landes im deutsch-israelischen Koordinierungsrat für Jugendaustausch. Für historisch-politische Bildung sind bestehende Kooperationen dokumentiert. Mecklenburg-Vorpommern stimmte am 20. November im Bundesrat für die Entschließung zur weiteren Forschungskooperation der EU mit Israel.",
+    sourceTitle: "1.10. ConAct",
+    url: "https://land-mv.de/sites/default/files/documents/T%25C3%25A4tigkeitsbericht%2520des%2520BjL%25202024-2025.pdf#page=7",
+    evidence: "Der Tätigkeitsbericht des Landesbeauftragten beschreibt die Mitwirkung des Landes im deutsch-israelischen Koordinierungsrat für Jugendaustausch. Für historisch-politische Bildung sind bestehende Kooperationen dokumentiert. Mecklenburg-Vorpommern stimmte am 20. November im Bundesrat für die Entschließung zur weiteren Forschungskooperation der EU mit Israel.",
+    status: "partial",
+    reason: "Der Tätigkeitsbericht des Landesbeauftragten beschreibt die Mitwirkung des Landes im deutsch-israelischen Koordinierungsrat für Jugendaustausch. Für historisch-politische Bildung sind bestehende Kooperationen dokumentiert. Mecklenburg-Vorpommern stimmte am 20. November im Bundesrat für die Entschließung zur weiteren Forschungskooperation der EU mit Israel.",
+    open: "Aktuelle Vorhaben mit Partnern aus Israel in den einzelnen Bereichen, insbesondere ein Nachweis der Beteiligung Mecklenburg-Vorpommerns in Wissenschaft und Gesundheitswirtschaft.",
+    relatedSources: [
+      ["Landtag Mecklenburg-Vorpommern - 8. Wahlperiode", "https://www.dokumentation.landtag-mv.de/parldok/dokument/66315/8_5294_umsetzung_von_massnahmen_gegen_antisemitismus#page=3"],
+      ["Landesregierung MV · Abstimmung im Bundesrat vom 20. November 2026, TOP 21", "https://www.land-mv.de/sites/default/files/2026-11/Abstimmungsverhalten%20des%20Landes%20M-V%20in%20der%201070.%20Sitzung%20des%20Bundesrates%20am%2020.%20November%202026.pdf#page=5"]
+    ]
+  }],
+  "MV26-19-033": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Bildungsministerium dokumentiert das bestehende Fortbildungsangebot mit Yad Vashem. Wegen der Lage in Israel konnten Fortbildungen vor Ort zeitweise nicht stattfinden. Das Land organisierte im Februar 2026 eine Fortbildung zur Auseinandersetzung mit Antisemitismus in Rom. Die Kultusministerkonferenz stimmte einer neuen Vereinbarung mit Yad Vashem zu.",
+    sourceTitle: "Yad Vashem",
+    url: "https://bildung-mv.de/schule/schulentwicklung/internationales/yad-vashem/",
+    evidence: "Das Bildungsministerium dokumentiert das bestehende Fortbildungsangebot mit Yad Vashem. Wegen der Lage in Israel konnten Fortbildungen vor Ort zeitweise nicht stattfinden. Das Land organisierte im Februar 2026 eine Fortbildung zur Auseinandersetzung mit Antisemitismus in Rom. Die Kultusministerkonferenz stimmte einer neuen Vereinbarung mit Yad Vashem zu.",
+    status: "partial",
+    reason: "Das Bildungsministerium dokumentiert das bestehende Fortbildungsangebot mit Yad Vashem. Wegen der Lage in Israel konnten Fortbildungen vor Ort zeitweise nicht stattfinden. Das Land organisierte im Februar 2026 eine Fortbildung zur Auseinandersetzung mit Antisemitismus in Rom. Die Kultusministerkonferenz stimmte einer neuen Vereinbarung mit Yad Vashem zu.",
+    open: "Eine tatsächlich durchgeführte Fortbildung oder ein Austausch aus MV, bei dem Yad Vashem nachweislich beteiligt war, sowie Angaben zu Teilnehmenden und Bildungsinhalten.",
+    relatedSources: [
+      ["Landtag Mecklenburg-Vorpommern - 8. Wahlperiode", "https://www.dokumentation.landtag-mv.de/parldok/dokument/66315/8_5294_umsetzung_von_massnahmen_gegen_antisemitismus#page=3"],
+      ["Aktuelle Meldungen des Jahres", "https://bildung-mv.de/aktuelles/"],
+      ["Mitteilung - Kultusministerkonferenz", "https://www.kmk.org/en/aktuelles/pressearchiv/mitteilung/kmk-stimmt-neuer-vereinbarung-mit-yad-vashem-zu.html"]
+    ]
+  }],
+  "MV26-19-037": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesnetzwerk und das Programm dokumentieren aktive Fachstellen. Die Landesstrategie nennt fünf über das Bund-Länder-Programm finanzierte Fachstellen und beschreibt Beiträge zur globalen Bildung und Partnerschaftsarbeit.",
+    sourceTitle: "Eine Welt-Landesnetzwerk Mecklenburg-Vorpommern · Eine Welt-Promotorinnen-Programm",
+    url: "https://www.einewelt-promotorinnen.de/programm/landesnetzwerke/mecklenburg-vorpommern/",
+    evidence: "Das Landesnetzwerk und das Programm dokumentieren aktive Fachstellen. Die Landesstrategie nennt fünf über das Bund-Länder-Programm finanzierte Fachstellen und beschreibt Beiträge zur globalen Bildung und Partnerschaftsarbeit.",
+    status: "partial",
+    reason: "Das Landesnetzwerk und das Programm dokumentieren aktive Fachstellen. Die Landesstrategie nennt fünf über das Bund-Länder-Programm finanzierte Fachstellen und beschreibt Beiträge zur globalen Bildung und Partnerschaftsarbeit.",
+    open: "Aktuelle Förderunterlagen getrennt für das Landesnetzwerk und das Promotorinnen-Programm mit Laufzeit, Landesanteil und Tätigkeiten im Prüfzeitraum.",
+    relatedSources: [
+      ["Engagementsstrategie Mecklenburg-Vorpommern", "https://land-mv.de/sites/default/files/2026-10/SM_Engagementstrategie.pdf#page=52"],
+      ["Landesregierung MV · Entwicklungszusammenarbeit", "https://www.land-mv.de/seite/entwicklungszusammenarbeit-ez"]
+    ]
+  }],
+  "MV26-19-039": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Ostseestrategie des Landes dokumentiert bestehende Kooperationsstrukturen. Das Interreg-Projekt CAIDX verbindet Akteure aus Rostock und dem Ostseeraum. Aktuelle Entscheidungen für den deutsch-polnischen Grenzraum zeigen eine weitere Projektentwicklung.",
+    sourceTitle: "Ostseekooperation · Regierung MV",
+    url: "https://www.land-mv.de/seite/mv-ostseekooperation",
+    evidence: "Die Ostseestrategie des Landes dokumentiert bestehende Kooperationsstrukturen. Das Interreg-Projekt CAIDX verbindet Akteure aus Rostock und dem Ostseeraum. Aktuelle Entscheidungen für den deutsch-polnischen Grenzraum zeigen eine weitere Projektentwicklung.",
+    status: "partial",
+    reason: "Die Ostseestrategie des Landes dokumentiert bestehende Kooperationsstrukturen. Das Interreg-Projekt CAIDX verbindet Akteure aus Rostock und dem Ostseeraum. Aktuelle Entscheidungen für den deutsch-polnischen Grenzraum zeigen eine weitere Projektentwicklung.",
+    open: "Eine Fortschrittsübersicht nach Ländern und Themen mit neu vereinbarten und tatsächlich durchgeführten Projekten.",
+    relatedSources: [
+      ["CAIDX - Interreg Baltic Sea Region", "https://interreg-baltic.eu/project/caidx/"],
+      ["Begleitausschuss trifft neue Auswahlentscheidungen - Interreg VI A MV/BB/PL", "https://www.interreg6a.net/begleitausschuss-trifft-neue-auswahlentscheidungen/"]
+    ]
+  }],
+  "MV26-19-040": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landkreis Vorpommern-Greifswald dokumentiert den gemeinsamen Förderantrag mit der Feuerwehr in Stettin und dem Landkreis Uckermark für ein Katastrophenschutzprojekt. Mecklenburg-Vorpommern hat 2026 den deutschen Ko-Vorsitz der zuständigen Arbeitsgruppe übernommen.",
+    sourceTitle: "Grenzüberschreitender Katastrophenschutz: Deutsche und polnische Partner stimmen gemeinsame Einsatzplanung ab / LK Vorpommern-Greifswald",
+    url: "https://www.kreis-vg.de/Landkreis/Gef%C3%B6rderte-Projekte/Grenz%C3%BCberschreitender-Katastrophenschutz-Deutsche-und-polnische-Partner-stimmen-gemeinsame-Einsatzplanung-ab.php?FID=3079.47284.1&ModID=7&NavID=3079.8&object=tx%2C3079.5",
+    evidence: "Der Landkreis Vorpommern-Greifswald dokumentiert den gemeinsamen Förderantrag mit der Feuerwehr in Stettin und dem Landkreis Uckermark für ein Katastrophenschutzprojekt. Mecklenburg-Vorpommern hat 2026 den deutschen Ko-Vorsitz der zuständigen Arbeitsgruppe übernommen.",
+    status: "partial",
+    reason: "Der Landkreis Vorpommern-Greifswald dokumentiert den gemeinsamen Förderantrag mit der Feuerwehr in Stettin und dem Landkreis Uckermark für ein Katastrophenschutzprojekt. Mecklenburg-Vorpommern hat 2026 den deutschen Ko-Vorsitz der zuständigen Arbeitsgruppe übernommen.",
+    open: "Öffentliche Nachweise über weitere gemeinsam umgesetzte Vorhaben mit Ostseepartnern zum Schutz wichtiger Infrastruktur und zur Krisenvorsorge, einschließlich des Umgangs mit hybriden Bedrohungen.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Greifswald · Förderantrag CLIMARESCO und Ko-Vorsitz des Landes", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Deutsch-polnische-Partner-beantragen-Projekt-CLIMARESCO-f%C3%BCr-eine-gemeinsame-Task-Force-im-Katastrophenschutz.php?FID=3079.47865.1&ModID=255"],
+      ["Gemeinsam für mehr Sicherheit im Oder-Raum / LK Vorpommern-Greifswald", "https://www.kreis-vg.de/index.php?FID=3079.47180.1&ModID=7&object=tx%2C3079.5"]
+    ],
+    checklist: [
+      { title: "Förderantrag mit Partnern aus Polen und Brandenburg eingereicht", detail: "Der Landkreis dokumentiert den gemeinsamen Förderantrag mit der Woiwodschaftskommandantur in Stettin und dem Landkreis Uckermark.", source: 1 },
+      { title: "Durchgeführte gemeinsame Übungen oder andere umgesetzte Vorsorgemaßnahmen für das beantragte Projekt belegt", detail: "Förderentscheidung, Projektbeginn und durchgeführte Übungen anhand öffentlicher Unterlagen nachhalten." },
+      { title: "Gemeinsame Maßnahmen zum Schutz wichtiger Infrastruktur und zum Umgang mit hybriden Bedrohungen dokumentiert", detail: "Auch gemeinsame Vorsorgemaßnahmen zu wichtiger Infrastruktur und hybriden Bedrohungen belegen." }
+    ]
+  }],
+  "MV26-19-041": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Mecklenburg-Vorpommerns Landtag führte 2026 den Vorsitz im Parlamentsforum Südliche Ostsee und dokumentiert dessen gemeinsame KI-Resolution. Die Mitwirkung an der Ostseeparlamentarierkonferenz 2026 ist ebenfalls dokumentiert.",
+    sourceTitle: "Das 22. Parlamentsforum Südliche Ostsee in Schwerin verabschiedet gemeinsame Resolution zur Künstlichen Intelligenz - Landtag Mecklenburg-Vorpommern",
+    url: "https://www.landtag-mv.de/aktuelles/artikel/das-22-parlamentsforum-suedliche-ostsee-in-schwerin-verabschiedet-gemeinsame-resolution-zur-kuenstlichen-intelligenz",
+    evidence: "Mecklenburg-Vorpommerns Landtag führte 2026 den Vorsitz im Parlamentsforum Südliche Ostsee und dokumentiert dessen gemeinsame KI-Resolution. Die Mitwirkung an der Ostseeparlamentarierkonferenz 2026 ist ebenfalls dokumentiert.",
+    status: "done",
+    reason: "Mecklenburg-Vorpommerns Landtag führte 2026 den Vorsitz im Parlamentsforum Südliche Ostsee und dokumentiert dessen gemeinsame KI-Resolution. Die Mitwirkung an der Ostseeparlamentarierkonferenz 2026 ist ebenfalls dokumentiert.",
+    open: "Beiträge, Beschlüsse und Beteiligung in beiden Formaten für den nächsten Prüfzeitraum nachhalten.",
+    relatedSources: [
+      ["Auf dem Weg zur 35. Ostseeparlamentarierkonferenz vom 30. August bis 2. September 2026 in Lübeck - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/aktuelles/artikel/auf-dem-weg-zur-35-ostseeparlamentarierkonferenz-vom-30-august-bis-2-september-2026-in-luebeck"],
+      ["Landtag MV · Ostseeparlamentarierkonferenz 2026", "https://www.landtag-mv.de/aktuelles/artikel/die-35-ostseeparlamentarierkonferenz-in-luebeck-jugendbeteiligung-informationssicherheit-und-meeresumweltschutz"]
+    ]
+  }],
+  "MV26-19-045": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung berichtet über ihr Einbringen in die Verhandlungen zum EU-Finanzrahmen 2028–2034. Die ostdeutschen Länder forderten in ihrem gemeinsamen Positionspapier und in Brüssel ausreichende Mittel für regionale Programme und wandten sich gegen Kürzungen.",
+    sourceTitle: "Drucksache 8/5177",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/65471/8_5177_ein_starkes_europa_braucht_starke_regionen_der_entwurf_der_eu_kommission_fuer_einen_mehrjaehrigen_finanzrahmen_2028_bis_2034_muss_grundlegend_ueberarb#page=2",
+    evidence: "Die Landesregierung berichtet über ihr Einbringen in die Verhandlungen zum EU-Finanzrahmen 2028–2034. Die ostdeutschen Länder forderten in ihrem gemeinsamen Positionspapier und in Brüssel ausreichende Mittel für regionale Programme und wandten sich gegen Kürzungen.",
+    status: "partial",
+    reason: "Die Landesregierung berichtet über ihr Einbringen in die Verhandlungen zum EU-Finanzrahmen 2028–2034. Die ostdeutschen Länder forderten in ihrem gemeinsamen Positionspapier und in Brüssel ausreichende Mittel für regionale Programme und wandten sich gegen Kürzungen.",
+    open: "Aktuelle Landesforderungen und Verhandlungsnachweise für die neue Wahlperiode. Die endgültigen Regeln und Mittel des EU-Finanzrahmens sind separat zu prüfen.",
+    relatedSources: [
+      ["Drs08-5486-Anlage 1.xlsx", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68360/8_5486_umsetzung_von_beschluessen_des_landtages_und_geplante_rechtsetzungsvorhaben_der_landesregierung_in_der_8_wahlperiode#page=60"],
+      ["54. Regionalkonferenz der Regierungschefin und der Regierungschefs der ostdeutschen Länder", "https://esf.brandenburg.de/sixcms/media.php/9/20250925_MPK-Ost-zum-MFR-und-EU-Foerderpolitik.pdf#page=1"],
+      ["Staatskanzlei", "https://brandenburg.de/media_fast/365/251106%20PM%20%20MPK%20Ost%20Gemeinsame%20Europa%20Erkl%C3%A4rung.pdf#page=1"],
+      ["Bundesregierung · EU-Finanzrahmen 2028–2034", "https://www.bundesregierung.de/breg-de/aktuelles/fragen-antworten-mfr-2462532"]
+    ]
+  }],
+  "MV26-19-046": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Mecklenburg-Vorpommern hat sich nach eigener Auskunft gegen die Verlagerung der Zuständigkeiten auf die nationale Ebene ausgesprochen. Gemeinsame Länderpositionen fordern regionale Gestaltungsspielräume bei der EU-Förderung.",
+    sourceTitle: "Drs08-5486-Anlage 1.xlsx",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/68360/8_5486_umsetzung_von_beschluessen_des_landtages_und_geplante_rechtsetzungsvorhaben_der_landesregierung_in_der_8_wahlperiode#page=60",
+    evidence: "Mecklenburg-Vorpommern hat sich nach eigener Auskunft gegen die Verlagerung der Zuständigkeiten auf die nationale Ebene ausgesprochen. Gemeinsame Länderpositionen fordern regionale Gestaltungsspielräume bei der EU-Förderung.",
+    status: "partial",
+    reason: "Mecklenburg-Vorpommern hat sich nach eigener Auskunft gegen die Verlagerung der Zuständigkeiten auf die nationale Ebene ausgesprochen. Gemeinsame Länderpositionen fordern regionale Gestaltungsspielräume bei der EU-Förderung.",
+    open: "Ein konkretisierter Beitrag zur Mitsprache der Kommunen sowie die endgültig beschlossenen Zuständigkeiten und der Nachweis, wer einzelne Projekte tatsächlich auswählt.",
+    relatedSources: [
+      ["Staatskanzlei", "https://brandenburg.de/media_fast/365/251106%20PM%20%20MPK%20Ost%20Gemeinsame%20Europa%20Erkl%C3%A4rung.pdf#page=1"],
+      ["Bundesrat Drucksache 460/25 (Beschluss) (2))", "https://dserver.bundestag.de/brd/2025/0460-25B%282%29.pdf#page=6"],
+      ["Bundesregierung · EU-Finanzrahmen 2028–2034", "https://www.bundesregierung.de/breg-de/aktuelles/fragen-antworten-mfr-2462532"]
+    ],
+    checklist: [
+      { title: "Landesposition gegen die vollständige Verlagerung der Förderung auf die nationale Ebene dokumentiert", detail: "Die Landesregierung beschreibt ihren Widerspruch gegen eine Verlagerung der Zuständigkeiten auf die nationale Ebene.", source: 0 },
+      { title: "Konkrete Mitsprache der Kommunen in einem Verhandlungsvorschlag benannt", detail: "Ein Verhandlungsvorschlag soll zeigen, welche Entscheidungen Städte, Gemeinden und Kreise mitgestalten können." },
+      { title: "Beschlossene Zuständigkeiten und tatsächliche Projektauswahl dokumentiert", detail: "Amtliche Zuständigkeiten und die tatsächliche Entscheidungspraxis nach der Reform getrennt erfassen." }
+    ]
+  }],
+  "MV26-19-047": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die geltenden EFRE-Regeln und die Förderunterlagen des Landes bilden die bisherige Einordnung ab. Die ostdeutschen Länder forderten höhere EU-Kofinanzierungssätze für Übergangsregionen, der Bundesrat griff diese Forderung auf.",
+    sourceTitle: "Europaportal MV · EFRE",
+    url: "https://www.europa-mv.de/foerderinstrumente/fonds_mv/efre/",
+    evidence: "Die geltenden EFRE-Regeln und die Förderunterlagen des Landes bilden die bisherige Einordnung ab. Die ostdeutschen Länder forderten höhere EU-Kofinanzierungssätze für Übergangsregionen, der Bundesrat griff diese Forderung auf.",
+    status: "partial",
+    reason: "Die geltenden EFRE-Regeln und die Förderunterlagen des Landes bilden die bisherige Einordnung ab. Die ostdeutschen Länder forderten höhere EU-Kofinanzierungssätze für Übergangsregionen, der Bundesrat griff diese Forderung auf.",
+    open: "Eine Landesposition oder gemeinsame Eingabe, die ausdrücklich den Fortbestand der Einstufung Mecklenburg-Vorpommerns als Übergangsregion verlangt, sowie später die amtliche Einstufung ab 2028.",
+    relatedSources: [
+      ["MPK-Ost · Beschluss zum EU-Finanzrahmen", "https://esf.brandenburg.de/sixcms/media.php/9/20250925_MPK-Ost-zum-MFR-und-EU-Foerderpolitik.pdf#page=2"],
+      ["Bundesrat Drucksache 460/25 (Beschluss) (2))", "https://dserver.bundestag.de/brd/2025/0460-25B%282%29.pdf#page=6"],
+      ["Koalitionsvertrag · PDF-Seite 138", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=138"]
+    ]
+  }],
+  "MV26-19-049": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Finanzplanung rechnet ab 2028 mit niedrigeren EU-Einnahmen. Der Bund beschreibt den EU-Finanzrahmen als weiterhin in Verhandlung. Die Koalition hat den Einsatz für einen Ausgleich in Aussicht gestellt.",
+    sourceTitle: "Landesregierung MV · Finanzplanung, Drucksache 8/5198",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5198.pdf#page=24",
+    evidence: "Die Finanzplanung rechnet ab 2028 mit niedrigeren EU-Einnahmen. Der Bund beschreibt den EU-Finanzrahmen als weiterhin in Verhandlung. Die Koalition hat den Einsatz für einen Ausgleich in Aussicht gestellt.",
+    status: "noEvidence",
+    reason: "Die Finanzplanung rechnet ab 2028 mit niedrigeren EU-Einnahmen. Der Bund beschreibt den EU-Finanzrahmen als weiterhin in Verhandlung. Die Koalition hat den Einsatz für einen Ausgleich in Aussicht gestellt.",
+    open: "Eine konkrete Landesforderung an den Bund, die drohende EU-Mittelverluste und einen finanziellen Ausgleich dafür benennt. Die Höhe eines möglichen Ausgleichs ist separat zu belegen.",
+    relatedSources: [
+      ["Bundesregierung · EU-Finanzrahmen 2028–2034", "https://www.bundesregierung.de/breg-de/aktuelles/fragen-antworten-mfr-2462532"],
+      ["Koalitionsvertrag · PDF-Seite 138", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=138"]
+    ]
+  }],
+  "MV26-19-051": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Enterprise Europe Network bietet Beratung zu EU-Förderprogrammen. Land und Euroregion veröffentlichen Interreg-Beratungswege für grenzüberschreitende Projekte. Diese Angebote belegen Anlaufstellen für verschiedene Projektträger.",
+    sourceTitle: "Enterprise Europe Network - Mecklenburg-Vorpommern: EU-Förderung",
+    url: "https://enterprise-europe-mv.de/dienstleistungen/eu-foerderung/",
+    evidence: "Das Enterprise Europe Network bietet Beratung zu EU-Förderprogrammen. Land und Euroregion veröffentlichen Interreg-Beratungswege für grenzüberschreitende Projekte. Diese Angebote belegen Anlaufstellen für verschiedene Projektträger.",
+    status: "partial",
+    reason: "Das Enterprise Europe Network bietet Beratung zu EU-Förderprogrammen. Land und Euroregion veröffentlichen Interreg-Beratungswege für grenzüberschreitende Projekte. Diese Angebote belegen Anlaufstellen für verschiedene Projektträger.",
+    open: "Tätigkeitsdaten nach Zielgruppen, Programmen und Regionen, insbesondere zur Beratung im ländlichen Raum. Daraus entstandene Wettbewerbsanträge und Bewilligungen separat zählen.",
+    relatedSources: [
+      ["Interreg in Mecklenburg-Vorpommern - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/wm/Wirtschaft/Europaeische-Territoriale-Zusammenarbeit/"],
+      ["Fördermöglichkeiten", "https://www.europa-mv.de/ostseekooperation/foerdermoeglichkeiten/"],
+      ["KPF Int6a Antragstellung – Kommunalgemeinschaft Europaregion POMERANIA e.V.", "https://pomerania.net/projekte/kpf-int6a/kpf-int6a-antragstellung/"]
+    ]
+  }],
+  "MV26-19-053": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht die derzeitigen Verwaltungs- und Kontrollstrukturen der EU-Fonds und hat ein neues Förderportal beschrieben. Die Rahmenbedingungen der EU-Förderperiode ab 2028 werden weiter verhandelt.",
+    sourceTitle: "Verwaltungs- und Kontrollsystem in Mecklenburg-Vorpommern",
+    url: "https://www.europa-mv.de/foerderinstrumente/fonds_mv/verwaltung/",
+    evidence: "Das Land veröffentlicht die derzeitigen Verwaltungs- und Kontrollstrukturen der EU-Fonds und hat ein neues Förderportal beschrieben. Die Rahmenbedingungen der EU-Förderperiode ab 2028 werden weiter verhandelt.",
+    status: "noEvidence",
+    reason: "Das Land veröffentlicht die derzeitigen Verwaltungs- und Kontrollstrukturen der EU-Fonds und hat ein neues Förderportal beschrieben. Die Rahmenbedingungen der EU-Förderperiode ab 2028 werden weiter verhandelt.",
+    open: "Ein Organisations- oder Verfahrensplan für die EU-Förderung ab 2028 mit konkret gebündelten Zuständigkeiten oder vereinfacht abgewickelten Arbeitsschritten.",
+    relatedSources: [
+      ["Neues Förderportal startet · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/neues-foerderportal-startet"],
+      ["Bundesregierung · EU-Finanzrahmen 2028–2034", "https://www.bundesregierung.de/breg-de/aktuelles/fragen-antworten-mfr-2462532"],
+      ["Koalitionsvertrag · PDF-Seite 139", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=139"]
+    ]
+  }],
+  "MV26-19-055": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht EFRE-Projektlisten und Angaben zum ESF Plus. Das Landesförderinstitut legt Förderzahlen vor, und Interreg dokumentiert Anträge und Projektauswahl für einzelne Förderaufrufe.",
+    sourceTitle: "Europaportal MV · EFRE",
+    url: "https://www.europa-mv.de/foerderinstrumente/fonds_mv/efre/",
+    evidence: "Das Land veröffentlicht EFRE-Projektlisten und Angaben zum ESF Plus. Das Landesförderinstitut legt Förderzahlen vor, und Interreg dokumentiert Anträge und Projektauswahl für einzelne Förderaufrufe.",
+    status: "partial",
+    reason: "Das Land veröffentlicht EFRE-Projektlisten und Angaben zum ESF Plus. Das Landesförderinstitut legt Förderzahlen vor, und Interreg dokumentiert Anträge und Projektauswahl für einzelne Förderaufrufe.",
+    open: "Eine vergleichbare Bilanz der EU-Zuweisungen, Mittelbindungen und tatsächlichen Auszahlungen sowie jährliche Zahlen der Wettbewerbsanträge nach Programm. Für die Vollausnutzung ist die Bilanz am Periodenende entscheidend.",
+    relatedSources: [
+      ["Europäischer Sozialfonds Plus 2021 bis 2027", "https://www.europa-mv.de/foerderinstrumente/fonds_mv/esf/"],
+      ["Statement der Geschäftsleitung zum Förderjahr 2025", "https://www.lfi-mv.de/ueber-uns/foerderstatistiken-und-jahresabschluesse/foerderjahr-2025/"],
+      ["Begleitausschuss trifft neue Auswahlentscheidungen - Interreg VI A MV/BB/PL", "https://www.interreg6a.net/begleitausschuss-trifft-neue-auswahlentscheidungen/"]
+    ],
+    checklist: [
+      { title: "Projektlisten und Auswahlentscheidungen für einzelne Programme veröffentlicht", detail: "Das Europaportal veröffentlicht EFRE-Projektlisten. Weitere Förderangaben finden sich in den unter Belege verlinkten Programmquellen.", source: 0 },
+      { title: "Zuweisungen, Mittelbindungen und Auszahlungen programmübergreifend gegenübergestellt", detail: "Förderbilanzen anhand einheitlicher Angaben je Fonds und Förderperiode vergleichen." },
+      { title: "Zahl der Wettbewerbsanträge im Zeitvergleich erfasst", detail: "Erfasste Wettbewerbsanträge im Zeitvergleich auswerten und Bewilligungen getrennt zählen." }
+    ]
+  }],
+  "MV26-19-059": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Interreg-Handbuch dokumentiert Pauschalen und Regeln für vereinfachte Abrechnung. Änderungen am Handbuch und der digitale Förderzugang zeigen einzelne Verfahrensschritte.",
+    sourceTitle: "Kooperationsprogramm Interreg VI A Mecklenburg-Vorpommern/Brandenburg/Polska",
+    url: "https://www.euro-access.eu/_media/file/987_20250922_DE-Version-Int6a_MV-BB-PL_Programmhandbuch_3.0_final.pdf#page=129",
+    evidence: "Das Interreg-Handbuch dokumentiert Pauschalen und Regeln für vereinfachte Abrechnung. Änderungen am Handbuch und der digitale Förderzugang zeigen einzelne Verfahrensschritte.",
+    status: "partial",
+    reason: "Das Interreg-Handbuch dokumentiert Pauschalen und Regeln für vereinfachte Abrechnung. Änderungen am Handbuch und der digitale Förderzugang zeigen einzelne Verfahrensschritte.",
+    open: "Ein Vergleich konkreter alter und neuer Antrags-, Nachweis- und Prüfvorgaben, der zeigt, welche Pflichten für welche Programme tatsächlich entfallen sind.",
+    relatedSources: [
+      ["Interreg · Programmhandbuch", "https://www.interreg6a.net/programmhandbuch/page/2/"],
+      ["Neues Förderportal startet · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/neues-foerderportal-startet"]
+    ]
+  }],
+  "MV26-19-060": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Haushaltsaufstellungserlass sieht die Abstimmung zur neuen Förderperiode spätestens bei der Planung des Doppelhaushalts 2028/29 vor. Die Landesregierung dokumentiert frühzeitige Verhandlungen und nennt für den Agrarbereich als Ziel einen genehmigten Plan zum 1. Januar 2028.",
+    sourceTitle: "Finanzministerium MV · Haushaltsaufstellungserlass",
+    url: "https://land-mv.de/sites/default/files/2026-10/Haushaltsaufstellungserlass%2B2026_2027%2Bnebst%2BAnlage-1.pdf#page=10",
+    evidence: "Der Haushaltsaufstellungserlass sieht die Abstimmung zur neuen Förderperiode spätestens bei der Planung des Doppelhaushalts 2028/29 vor. Die Landesregierung dokumentiert frühzeitige Verhandlungen und nennt für den Agrarbereich als Ziel einen genehmigten Plan zum 1. Januar 2028.",
+    status: "active",
+    reason: "Der Haushaltsaufstellungserlass sieht die Abstimmung zur neuen Förderperiode spätestens bei der Planung des Doppelhaushalts 2028/29 vor. Die Landesregierung dokumentiert frühzeitige Verhandlungen und nennt für den Agrarbereich als Ziel einen genehmigten Plan zum 1. Januar 2028.",
+    open: "Ein Zeit- und Übergangsplan je Fonds und betroffenen Förderbereichen, rechtzeitige Ausschreibungen und später die Nachweise über lückenlose Bewilligungen oder Weiterfinanzierung.",
+    relatedSources: [
+      ["Drs08-5486-Anlage 1.xlsx", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68360/8_5486_umsetzung_von_beschluessen_des_landtages_und_geplante_rechtsetzungsvorhaben_der_landesregierung_in_der_8_wahlperiode#page=60"],
+      ["4.8 EU-Förderperiode 2021-2027 und Ausblick", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5198.pdf#page=20"],
+      ["Bundesregierung · EU-Finanzrahmen 2028–2034", "https://www.bundesregierung.de/breg-de/aktuelles/fragen-antworten-mfr-2462532"]
+    ],
+    checklist: [
+      { title: "Zeitpunkt für die Abstimmung im Landeshaushalt vorgesehen", detail: "Der Erlass nennt die Haushaltsplanung 2028/29 als spätesten Zeitpunkt für die Abstimmung zur neuen Förderperiode.", source: 0 },
+      { title: "Übergangspläne und rechtzeitige Förderaufrufe je Förderbereich veröffentlicht", detail: "Für jeden betroffenen Fonds die Übergangsplanung und den Erscheinungstermin der Förderaufrufe dokumentieren." },
+      { title: "Lückenlose Weiterförderung anhand von Bewilligungen und Auszahlungen belegt", detail: "Anhand von Bewilligungen und Auszahlungen prüfen, ob bisherige Angebote weiter finanziert werden konnten." }
+    ]
+  }],
+  "MV26-19-061": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die ostdeutschen Länder brachten die Vereinfachung von EU-Förderprogrammen in Brüssel vor. Mecklenburg-Vorpommern dokumentiert seine Mitwirkung an Verhandlungen und Länderpositionen zum Finanzrahmen. Der Bundesrat hat eine Stellungnahme zu den Entwürfen verabschiedet.",
+    sourceTitle: "Staatskanzlei",
+    url: "https://brandenburg.de/media_fast/365/251106%20PM%20%20MPK%20Ost%20Gemeinsame%20Europa%20Erkl%C3%A4rung.pdf#page=1",
+    evidence: "Die ostdeutschen Länder brachten die Vereinfachung von EU-Förderprogrammen in Brüssel vor. Mecklenburg-Vorpommern dokumentiert seine Mitwirkung an Verhandlungen und Länderpositionen zum Finanzrahmen. Der Bundesrat hat eine Stellungnahme zu den Entwürfen verabschiedet.",
+    status: "partial",
+    reason: "Die ostdeutschen Länder brachten die Vereinfachung von EU-Förderprogrammen in Brüssel vor. Mecklenburg-Vorpommern dokumentiert seine Mitwirkung an Verhandlungen und Länderpositionen zum Finanzrahmen. Der Bundesrat hat eine Stellungnahme zu den Entwürfen verabschiedet.",
+    open: "Aktuelle, dem Land zurechenbare Vorschläge, die einzelne Schritte bei Antragstellung, Abrechnung und Berichterstattung benennen. Geänderte Regeln von Bund und EU separat prüfen.",
+    relatedSources: [
+      ["54. Regionalkonferenz der Regierungschefin und der Regierungschefs der ostdeutschen Länder", "https://esf.brandenburg.de/sixcms/media.php/9/20250925_MPK-Ost-zum-MFR-und-EU-Foerderpolitik.pdf#page=1"],
+      ["Bundesrat Drucksache 460/25 (Beschluss) (2))", "https://dserver.bundestag.de/brd/2025/0460-25B%282%29.pdf#page=6"],
+      ["Drs08-5486-Anlage 1.xlsx", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68360/8_5486_umsetzung_von_beschluessen_des_landtages_und_geplante_rechtsetzungsvorhaben_der_landesregierung_in_der_8_wahlperiode#page=60"]
+    ]
+  }],
+  "MV26-19-062": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat im Mai 2026 im Bundesrat ein befristetes Moratorium für nationale Berichtspflichten beantragt und die Bundesregierung aufgefordert, sich auch auf EU-Ebene für Erleichterungen einzusetzen. Der Antrag umfasst zudem vereinfachte Nachweise im Agrarbereich. Der Bundesrat überwies den Antrag an die Ausschüsse.",
+    sourceTitle: "Bundesrat · Antrag Mecklenburg-Vorpommerns, Drucksache 275/26",
+    url: "https://dserver.bundestag.de/brd/2026/0275-26.pdf#page=1",
+    evidence: "Das Land hat im Mai 2026 im Bundesrat ein befristetes Moratorium für nationale Berichtspflichten beantragt und die Bundesregierung aufgefordert, sich auch auf EU-Ebene für Erleichterungen einzusetzen. Der Antrag umfasst zudem vereinfachte Nachweise im Agrarbereich. Der Bundesrat überwies den Antrag an die Ausschüsse.",
+    status: "partial",
+    reason: "Das Land hat im Mai 2026 im Bundesrat ein befristetes Moratorium für nationale Berichtspflichten beantragt und die Bundesregierung aufgefordert, sich auch auf EU-Ebene für Erleichterungen einzusetzen. Der Antrag umfasst zudem vereinfachte Nachweise im Agrarbereich. Der Bundesrat überwies den Antrag an die Ausschüsse.",
+    open: "Ein aktueller Vorstoß, der die Dauer und Reichweite eines EU-weiten Moratoriums für neue Berichts- und Dokumentationspflichten sowie Kriterien für notwendige neue EU-Regeln konkret festlegt.",
+    relatedSources: [
+      ["Bundesrat · Plenarprotokoll der 1065. Sitzung, TOP 81", "https://dserver.bundestag.de/brp/1065.pdf#page=55"],
+      ["Anträge und Länderinitiativen · Regierung MV", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"]
+    ]
   }]
 };
