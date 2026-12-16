@@ -12485,5 +12485,65 @@ const publishedReviews = {
       { title: "Schutzmaßnahmen für beide Gemeinden amtlich dokumentiert", detail: "Der Tätigkeitsbericht 2024/25 bestätigt öffentlich, dass Schutzmaßnahmen beide Gemeinden betreffen.", source: 1 },
       { title: "Aktueller Bericht zu den Einzelmaßnahmen und öffentlicher Nachweis zum Fortgang der Schutzmaßnahmen für beide Gemeinden vorhanden", detail: "Für die neue Wahlperiode fehlen ein aktualisierter Maßnahmenbericht und öffentliche Bestätigungen zum Fortgang. Für Schwerin steht eine Bestätigung zum Abschluss der begonnenen Arbeiten aus." }
     ]
+  }],
+  "MV26-18-002": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die ostdeutschen Regierungschefs griffen im März 2026 Erfahrungen mit dem Umbruch nach 1990 ausdrücklich auf. In ihrem Beschluss schlugen sie vor, künftige Reformen in Ostdeutschland mit befristeten Spielräumen zu erproben und die Erfahrungen über das Zukunftszentrum in Halle für den weiteren Wandel zu nutzen. Für die neue Wahlperiode hat die Staatskanzlei Bürgerforen in kleineren Orten angekündigt.",
+    sourceTitle: "MPK-Ost · Beschluss „Zukunftsraum Ostdeutschland“, TOP 6.2",
+    url: "https://www.berlin.de/rbmskzl/_assets/politik/bundesangelegenheiten/zukunftsraum-ostdeutschland.pdf",
+    evidence: "Die ostdeutschen Regierungschefs griffen im März 2026 Erfahrungen mit dem Umbruch nach 1990 ausdrücklich auf. In ihrem Beschluss schlugen sie vor, künftige Reformen in Ostdeutschland mit befristeten Spielräumen zu erproben und die Erfahrungen über das Zukunftszentrum in Halle für den weiteren Wandel zu nutzen. Für die neue Wahlperiode hat die Staatskanzlei Bürgerforen in kleineren Orten angekündigt.",
+    status: "partial",
+    reason: "Die ostdeutschen Regierungschefs griffen im März 2026 Erfahrungen mit dem Umbruch nach 1990 ausdrücklich auf. In ihrem Beschluss schlugen sie vor, künftige Reformen in Ostdeutschland mit befristeten Spielräumen zu erproben und die Erfahrungen über das Zukunftszentrum in Halle für den weiteren Wandel zu nutzen. Für die neue Wahlperiode hat die Staatskanzlei Bürgerforen in kleineren Orten angekündigt.",
+    open: "Ein Beteiligungsbericht oder eine Entscheidungsbegründung der neuen Wahlperiode, die benennt, welche konkreten Erfahrungen seit 1989/90 eingebracht wurden und wie sie den Inhalt eines Landesvorhabens oder einer von Mecklenburg-Vorpommern mitgetragenen Entscheidung beeinflusst haben.",
+    relatedSources: [
+      ["Berliner Senatskanzlei · Teilnahme Mecklenburg-Vorpommerns", "https://www.berlin.de/rbmskzl/aktuelles/media/mpk-ost-unter-berliner-vorsitz-1657174.php"],
+      ["Staatskanzlei MV · Ankündigung des Bürgerforums in Süderholz", "https://land-mv.de/aktuelles/presse/pressemitteilung/landesregierung-setzt-auf-buergerdialog-erstes-buergerforum"]
+    ]
+  }],
+  "MV26-18-003": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die MPK-Ost forderte bereits im April 2025 mehr Unterstützung des Bundes bei der demografisch bedingten Fachkräftelücke. Mecklenburg-Vorpommern nahm im März 2026 an der MPK-Ost mit dem Bundeskanzler teil. Im gemeinsamen Beschluss brachten die Länder ostdeutsche Modellregionen für Reformen ins Gespräch. Im Bundesrat trug das Land im September 2026 die Forderung nach einem Stufenplan zur Übernahme der aus DDR-Zusatzversorgungssystemen stammenden Lasten durch den Bund mit. Im Dezember berichtete die Tagesschau über offene Fragen zur Fortführung der MPK-Ost.",
+    sourceTitle: "MPK-Ost · Forderungen zur Fachkräftesicherung vom April 2025",
+    url: "https://thueringen.de/fileadmin/user_upload/2025-04-03_MPK-O_TOP_1_Zukunftsregion_OD_RS.pdf#page=2",
+    evidence: "Die MPK-Ost forderte bereits im April 2025 mehr Unterstützung des Bundes bei der demografisch bedingten Fachkräftelücke. Mecklenburg-Vorpommern nahm im März 2026 an der MPK-Ost mit dem Bundeskanzler teil. Im gemeinsamen Beschluss brachten die Länder ostdeutsche Modellregionen für Reformen ins Gespräch. Im Bundesrat trug das Land im September 2026 die Forderung nach einem Stufenplan zur Übernahme der aus DDR-Zusatzversorgungssystemen stammenden Lasten durch den Bund mit. Im Dezember berichtete die Tagesschau über offene Fragen zur Fortführung der MPK-Ost.",
+    status: "partial",
+    reason: "Die MPK-Ost forderte bereits im April 2025 mehr Unterstützung des Bundes bei der demografisch bedingten Fachkräftelücke. Mecklenburg-Vorpommern nahm im März 2026 an der MPK-Ost mit dem Bundeskanzler teil. Im gemeinsamen Beschluss brachten die Länder ostdeutsche Modellregionen für Reformen ins Gespräch. Im Bundesrat trug das Land im September 2026 die Forderung nach einem Stufenplan zur Übernahme der aus DDR-Zusatzversorgungssystemen stammenden Lasten durch den Bund mit. Im Dezember berichtete die Tagesschau über offene Fragen zur Fortführung der MPK-Ost.",
+    open: "Aktuelle, Mecklenburg-Vorpommern zurechenbare Beiträge gegenüber dem Bund und in der MPK-Ost. Besonders fehlen neue Forderungen zur Digitalisierung, zur demografischen Entwicklung und zur sozialen Ausgestaltung des Wirtschaftsumbaus. Reaktionen und Entscheidungen des Bundes werden gesondert nachgehalten.",
+    relatedSources: [
+      ["MPK-Ost · Beschluss „Zukunftsraum Ostdeutschland“ vom März 2026", "https://www.berlin.de/rbmskzl/_assets/politik/bundesangelegenheiten/zukunftsraum-ostdeutschland.pdf"],
+      ["Bundesregierung · Gespräch des Bundeskanzlers mit der MPK-Ost", "https://www.bundesregierung.de/breg-de/suche/mpk-ost-pressekonferenz-2416218"],
+      ["Landesvertretung Sachsen-Anhalts · Gemeinsame Bundesrats-Protokollerklärung vom 25. September 2026", "https://lv.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/Landesvertretung/LV/Bundesrat_Erlaeuterungen_Ergebnisse/2026/Ergebnisse_1068._BR_am_25.09.2026___Abstimmungsverhalten_von_Sachsen-Anhalt.pdf#page=35"],
+      ["Tagesschau · Debatte über die Fortführung der MPK-Ost, 13. Dezember 2026", "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html"]
+    ],
+    checklist: [
+      { title: "Forderung der MPK-Ost zur demografisch bedingten Fachkräftelücke dokumentiert", detail: "Die ostdeutschen Länder forderten im April 2025 mehr Unterstützung des Bundes bei der demografisch bedingten Fachkräftelücke.", source: 0 },
+      { title: "Gemeinsame Forderung zur Entlastung von DDR-bedingten Versorgungslasten mit Mecklenburg-Vorpommern im Bundesrat dokumentiert", detail: "Mecklenburg-Vorpommern ist in der gemeinsamen Protokollerklärung vom 25. September 2026 ausdrücklich als beteiligtes Land genannt.", source: 3 },
+      { title: "Beiträge der aktuellen Landesregierung zu den vier Vertragsthemen gegenüber dem Bund und in der MPK-Ost dokumentiert", detail: "Für die aktuelle Wahlperiode fehlen zurechenbare Beiträge zu den vier Vertragsthemen gegenüber dem Bund und in der MPK-Ost." }
+    ]
+  }],
+  "MV26-18-005": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung dokumentierte 2018 ihren gemeinsamen Einsatz mit den ostdeutschen Ländern für mehr Bundesbehörden im Osten. Im April 2025 forderte die MPK-Ost gezielt neue außeruniversitäre Forschungseinrichtungen in Ostdeutschland. Der Bericht der Ostbeauftragten dokumentiert ergänzend das Ansiedlungskonzept des Bundeskabinetts von 2024 für strukturschwache Regionen. Damit sind ein früherer Landesbeitrag, eine konkrete gemeinsame Länderforderung und eine Maßnahme des Bundes jeweils belegt.",
+    sourceTitle: "Landesregierung MV · Antwort zu Bundesbehörden, Drucksache 7/2127, Frage 3",
+    url: "https://www.dokumentation.landtag-mv.de/Parldok/dokument/41130/stellenverteilung-der-bundesbeh%C3%B6rden-in-mecklenburg-vorpommern.pdf#page=2",
+    evidence: "Die Landesregierung dokumentierte 2018 ihren gemeinsamen Einsatz mit den ostdeutschen Ländern für mehr Bundesbehörden im Osten. Im April 2025 forderte die MPK-Ost gezielt neue außeruniversitäre Forschungseinrichtungen in Ostdeutschland. Der Bericht der Ostbeauftragten dokumentiert ergänzend das Ansiedlungskonzept des Bundeskabinetts von 2024 für strukturschwache Regionen. Damit sind ein früherer Landesbeitrag, eine konkrete gemeinsame Länderforderung und eine Maßnahme des Bundes jeweils belegt.",
+    status: "partial",
+    reason: "Die Landesregierung dokumentierte 2018 ihren gemeinsamen Einsatz mit den ostdeutschen Ländern für mehr Bundesbehörden im Osten. Im April 2025 forderte die MPK-Ost gezielt neue außeruniversitäre Forschungseinrichtungen in Ostdeutschland. Der Bericht der Ostbeauftragten dokumentiert ergänzend das Ansiedlungskonzept des Bundeskabinetts von 2024 für strukturschwache Regionen. Damit sind ein früherer Landesbeitrag, eine konkrete gemeinsame Länderforderung und eine Maßnahme des Bundes jeweils belegt.",
+    open: "Eine aktuelle Landesinitiative oder dokumentierte Verhandlung mit dem Bund, in der Mecklenburg-Vorpommern für beide Einrichtungsarten verbindliche Ansiedlungsregeln zugunsten strukturschwacher Regionen in Ostdeutschland fordert. Bundesentscheidungen über einzelne Standorte und tatsächliche Eröffnungen werden separat erfasst.",
+    relatedSources: [
+      ["MPK-Ost · Forderung zur Ansiedlung von Forschungseinrichtungen, April 2025", "https://thueringen.de/fileadmin/user_upload/2025-04-03_MPK-O_TOP_1_Zukunftsregion_OD_RS.pdf#page=1"],
+      ["Ostbeauftragte des Bundes · Bericht 2025 zum Ansiedlungskonzept", "https://dserver.bundestag.de/btd/21/022/2102200.pdf#page=97"]
+    ],
+    checklist: [
+      { title: "Früherer Einsatz des Landes für mehr Bundesbehörden in Ostdeutschland belegt", detail: "Die Landesregierung beschreibt in ihrer Antwort auf Drucksache 7/2127 den gemeinsamen Einsatz mit den ostdeutschen Ländern für mehr Bundesbehörden.", source: 0 },
+      { title: "Forderung der MPK-Ost nach gezielten Ansiedlungen außeruniversitärer Forschungseinrichtungen dokumentiert", detail: "Der gemeinsame Beschluss vom April 2025 fordert neue außeruniversitäre Forschungseinrichtungen in Ostdeutschland.", source: 1 },
+      { title: "Aktuelle Forderung Mecklenburg-Vorpommerns nach verbindlichen Regeln für beide Einrichtungsarten in strukturschwachen ostdeutschen Regionen belegt", detail: "Benötigt wird ein aktueller Landesbeitrag, der verbindliche Ansiedlungsregeln für beide Einrichtungsarten in strukturschwachen ostdeutschen Regionen fordert." }
+    ]
   }]
 };
