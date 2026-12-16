@@ -7317,5 +7317,100 @@ const publishedReviews = {
       { title: "Ein abgeschlossenes serielles Sanierungsprojekt an einem Wohngebäude in MV ist dokumentiert", detail: "Das Gebäudeforum dokumentiert die abgeschlossene serielle Sanierung in Tentzerow.", source: 2 },
       { title: "Vergleichbare Bauzeit- und Kostendaten sowie umgesetzte Vorhaben mit wiederverwendeten Bauteilen liegen vor", detail: "Offen sind Vergleichsdaten und praktische Nachweise für den Einsatz wiederverwendeter Bauteile." }
     ]
+  }],
+  "MV26-08-045": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Rostock dokumentiert als Pilotkommune des Landes die durchgängig digitale Bearbeitung von Bauanträgen. Das Landesförderinstitut nimmt Anträge für Sozialwohnungsbaudarlehen online an. Das Bau- und Planungsportal stellt kommunale Pläne bereit.",
+    sourceTitle: "Stadt Rostock · Digitaler Bauantrag",
+    url: "https://rathaus.rostock.de/de/digital_statt_papierstapel_rostock_startet_als_pilotkommune_den_digitalen_bauantrag_in_m_v/404518",
+    evidence: "Rostock dokumentiert als Pilotkommune des Landes die durchgängig digitale Bearbeitung von Bauanträgen. Das Landesförderinstitut nimmt Anträge für Sozialwohnungsbaudarlehen online an. Das Bau- und Planungsportal stellt kommunale Pläne bereit. Offen sind durchgehend digitale Planungs- und Förderverfahren bis zum Bescheid, die Unterstützung weiterer Kommunen bei der Einführung sowie Vergleichszahlen zu Nutzung, Aufwand und Verfahrensdauer.",
+    status: "partial",
+    reason: "Rostock dokumentiert als Pilotkommune des Landes die durchgängig digitale Bearbeitung von Bauanträgen. Das Landesförderinstitut nimmt Anträge für Sozialwohnungsbaudarlehen online an. Das Bau- und Planungsportal stellt kommunale Pläne bereit.",
+    open: "Durchgehend digitale Planungs- und Förderverfahren bis zum Bescheid, die Unterstützung weiterer Kommunen bei der Einführung sowie Vergleichszahlen zu Nutzung, Aufwand und Verfahrensdauer.",
+    relatedSources: [
+      ["LFI · Förderportal und verfügbare Programme", "https://www.lfi-mv.de/faq-foerderportal/"],
+      ["Land · Bau- und Planungsportal", "https://bplan.geodaten-mv.de/bauportal/"]
+    ],
+    checklist: [
+      { title: "Eine Pilotkommune bearbeitet Bauanträge durchgängig digital", detail: "Rostock dokumentiert die Online-Einreichung und Bearbeitung im selben digitalen Vorgangsraum.", source: 0 },
+      { title: "Anträge auf Sozialwohnungsbaudarlehen können online eingereicht werden", detail: "Das LFI führt das Darlehen für Sozialwohnungsbau unter den online verfügbaren Verfahren.", source: 1 },
+      { title: "Planungs- und Förderverfahren laufen durchgängig digital und für weitere Kommunen sind Einführung, Nutzung und Aufwand dokumentiert", detail: "Offen bleiben durchgängige Verfahren für Planung und Förderung sowie belastbare Daten zum Einsatz in weiteren Kommunen." }
+    ]
+  }],
+  "MV26-08-046": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Rostock erweiterte den Dienst im Februar 2026 von Vorbescheiden auf Bauanträge. Der NDR berichtete zum Start von rund zwei Monaten Bearbeitungszeit im Rostocker Test, etwa halb so lang wie zuvor. Das MV-Serviceportal dokumentiert die Verfügbarkeit des Dienstes nach Orten.",
+    sourceTitle: "Stadt Rostock · Funktionsausbau",
+    url: "https://rathaus.rostock.de/de/digital_statt_papierstapel_rostock_startet_als_pilotkommune_den_digitalen_bauantrag_in_m_v/404518",
+    evidence: "Rostock erweiterte den Dienst im Februar 2026 von Vorbescheiden auf Bauanträge. Der NDR berichtete zum Start von rund zwei Monaten Bearbeitungszeit im Rostocker Test, etwa halb so lang wie zuvor. Das MV-Serviceportal dokumentiert die Verfügbarkeit des Dienstes nach Orten. Offen sind vergleichbare Vorher-Nachher-Daten aus dem Regelbetrieb, die Zahl der digital bearbeiteten Anträge und Nachforderungen sowie die weitere Verbreitung in MV.",
+    status: "partial",
+    reason: "Rostock erweiterte den Dienst im Februar 2026 von Vorbescheiden auf Bauanträge. Der NDR berichtete zum Start von rund zwei Monaten Bearbeitungszeit im Rostocker Test, etwa halb so lang wie zuvor. Das MV-Serviceportal dokumentiert die Verfügbarkeit des Dienstes nach Orten.",
+    open: "Vergleichbare Vorher-Nachher-Daten aus dem Regelbetrieb, die Zahl der digital bearbeiteten Anträge und Nachforderungen sowie die weitere Verbreitung in MV.",
+    relatedSources: [
+      ["NDR · Rostocker Test", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/deutlich-schneller-bauen-digitale-baugenehmigung-in-rostock,mvregiorostock-2498.html"],
+      ["MV-Serviceportal · Online-Abdeckung", "https://statistik.mv-serviceportal.de/online-dienst-abdeckung/leistung/106175730?leistungGruppeId=114628011"]
+    ]
+  }],
+  "MV26-08-049": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Neubrandenburg begann 2026 mit der Entsiegelung zweier ehemaliger Garagenstandorte in Monckeshof und am Datzeberg. Das kommunale Vorhaben ist bundesgefördert. Das Land hat eine Klimaanpassungsstrategie veröffentlicht.",
+    sourceTitle: "Stadt Neubrandenburg · Gefördertes Entsiegelungskonzept",
+    url: "https://www.neubrandenburg.de/Politik-Verwaltung/Presse/Pressemitteilungen/F%C3%B6rdermittel-f%C3%BCr-innovatives-Entsiegelungskonzept.php?FID=3330.6553.1&ModID=255",
+    evidence: "Neubrandenburg begann 2026 mit der Entsiegelung zweier ehemaliger Garagenstandorte in Monckeshof und am Datzeberg. Das kommunale Vorhaben ist bundesgefördert. Das Land hat eine Klimaanpassungsstrategie veröffentlicht. Offen sind landesweit vergleichbare Angaben zu fertiggestellten Maßnahmen, entsiegelten oder begrünten Flächen und nachgewiesenen Effekten auf Versickerung und Hitze.",
+    status: "partial",
+    reason: "Neubrandenburg begann 2026 mit der Entsiegelung zweier ehemaliger Garagenstandorte in Monckeshof und am Datzeberg. Das kommunale Vorhaben ist bundesgefördert. Das Land hat eine Klimaanpassungsstrategie veröffentlicht.",
+    open: "Landesweit vergleichbare Angaben zu fertiggestellten Maßnahmen, entsiegelten oder begrünten Flächen und nachgewiesenen Effekten auf Versickerung und Hitze.",
+    relatedSources: [
+      ["NDR · Beginn der Pilotmaßnahmen", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/in-neubrandenburg-werden-flaechen-entsiegelt,mvregioneubrandenburg-2984.html"],
+      ["Land · Klimaanpassungsstrategie", "https://www.land-mv.de/seite/klimaanpassung-mv"]
+    ],
+    checklist: [
+      { title: "An zwei kommunalen Pilotstandorten hat die Entsiegelung begonnen", detail: "Der NDR dokumentiert den Beginn auf zwei ehemaligen Garagenstandorten in Neubrandenburg.", source: 1 },
+      { title: "Fertiggestellte Projekte weisen die entsiegelten und begrünten Flächen aus", detail: "Offen bleibt eine Übersicht mit fertiggestellten Projekten und Flächengrößen." },
+      { title: "Messdaten zeigen, wie sich Versickerung und Hitzebelastung vor Ort entwickeln", detail: "Benötigt werden vergleichbare Messdaten zur Entwicklung von Hitze und Versickerung." }
+    ]
+  }],
+  "MV26-08-051": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Das Land fördert Modernisierungen, die Energie sparen oder Emissionen senken. Die Richtlinie begrenzt die Nettokaltmiete bei der Vermietung geförderter belegungsgebundener Wohnungen und regelt, wie Fördervorteile in die Berechnung einfließen. Das LFI weist für 2025 insgesamt 22 bearbeitete Anträge auf Modernisierungsdarlehen aus.",
+    sourceTitle: "LFI · Modernisierungsdarlehen, PDF-S. 1",
+    url: "https://www.lfi-mv.de/export/sites/lfi/.galleries/modernisierung/merkblatt-modernisierungsdarlehen.pdf#page=1",
+    evidence: "Das Land fördert Modernisierungen, die Energie sparen oder Emissionen senken. Die Richtlinie begrenzt die Nettokaltmiete bei der Vermietung geförderter belegungsgebundener Wohnungen und regelt, wie Fördervorteile in die Berechnung einfließen. Das LFI weist für 2025 insgesamt 22 bearbeitete Anträge auf Modernisierungsdarlehen aus. Offen sind Bewilligungen und Fertigstellungen für energetische Maßnahmen nach Region sowie Vergleichsdaten zu Warmmiete, Energieverbrauch und Emissionen.",
+    status: "partial",
+    reason: "Das Land fördert Modernisierungen, die Energie sparen oder Emissionen senken. Die Richtlinie begrenzt die Nettokaltmiete bei der Vermietung geförderter belegungsgebundener Wohnungen und regelt, wie Fördervorteile in die Berechnung einfließen. Das LFI weist für 2025 insgesamt 22 bearbeitete Anträge auf Modernisierungsdarlehen aus.",
+    open: "Bewilligungen und Fertigstellungen für energetische Maßnahmen nach Region sowie Vergleichsdaten zu Warmmiete, Energieverbrauch und Emissionen.",
+    relatedSources: [
+      ["Förderdatenbank · Richtlinie, Abschnitt 11.3", "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/modernisierung-und-instandsetzung-von-miet-und-ge.html"],
+      ["LFI · Förderjahr 2025", "https://www.lfi-mv.de/ueber-uns/foerderstatistiken-und-jahresabschluesse/foerderjahr-2025/"]
+    ],
+    checklist: [
+      { title: "Das Landesprogramm fördert Maßnahmen zur Energieeinsparung und Emissionsminderung", detail: "Das LFI nennt bauliche Maßnahmen zum Energie- und Emissionssparen als förderfähig.", source: 0 },
+      { title: "Die Richtlinie begrenzt die Nettokaltmiete bei Vermietung belegungsgebundener Wohnungen", detail: "Abschnitt 11.3 der Richtlinie regelt die Nettokaltmiete der belegungsgebundenen Wohnungen.", source: 1 },
+      { title: "Geförderte energetische Sanierungen sind mit regionaler Verteilung, Warmmieten, Energieverbrauch und Emissionen vor und nach den Arbeiten dokumentiert", detail: "Benötigt werden Daten zu realisierten Projekten und ihren Auswirkungen auf Warmmieten, Energie und Emissionen." }
+    ]
+  }],
+  "MV26-08-052": [{
+    date: "2026-12-15",
+    reviewed: "2026-12-15",
+    type: "Quellenprüfung",
+    text: "Die LGE dokumentiert die langjährige Zusammenarbeit mit Sternberg und einem lokalen Wohnungsunternehmen. Das lokale Wohnungsunternehmen hat laut LGE heute über 100 bezahlbare Wohnungen im Bestand. Stralsund meldete im September 2026 den Erschließungsstart eines weiteren LGE-Wohngebiets mit 256 geplanten Wohneinheiten.",
+    sourceTitle: "LGE · Sternberger Modell",
+    url: "https://www.lge-mv.de/aktuelles/erfolgreiche-stadterneuerung-und-bezahlbares-wohnen-sternberg",
+    evidence: "Die LGE dokumentiert die langjährige Zusammenarbeit mit Sternberg und einem lokalen Wohnungsunternehmen. Das lokale Wohnungsunternehmen hat laut LGE heute über 100 bezahlbare Wohnungen im Bestand. Stralsund meldete im September 2026 den Erschließungsstart eines weiteren LGE-Wohngebiets mit 256 geplanten Wohneinheiten. Offen sind konkrete Miet- und Belegungsbindungen für das Stralsunder Vorhaben sowie neue Kooperationen, die zeigen, wo und wie die LGE ihre Tätigkeit für bezahlbares Wohnen verstärkt.",
+    status: "partial",
+    reason: "Die LGE dokumentiert die langjährige Zusammenarbeit mit Sternberg und einem lokalen Wohnungsunternehmen. Das lokale Wohnungsunternehmen hat laut LGE heute über 100 bezahlbare Wohnungen im Bestand. Stralsund meldete im September 2026 den Erschließungsstart eines weiteren LGE-Wohngebiets mit 256 geplanten Wohneinheiten.",
+    open: "Konkrete Miet- und Belegungsbindungen für das Stralsunder Vorhaben sowie neue Kooperationen, die zeigen, wo und wie die LGE ihre Tätigkeit für bezahlbares Wohnen verstärkt.",
+    relatedSources: [
+      ["Stadt Stralsund · Erschließung Knieper Nord", "https://cms.stralsund.de/shared/Nachrichtenportal/Archiv/2026/09/Erschliessungsarbeiten-fuer-attraktives-LGE-Wohngebiet-gestartet"],
+      ["Landtag · Frühere LGE-Projekte", "https://www.dokumentation.landtag-mv.de/parldok/dokument/62796/aufgaben_ziele_und_taetigkeiten_der_lge_mecklenburg_vorpommern_gmbh.pdf#page=8"]
+    ]
   }]
 };
