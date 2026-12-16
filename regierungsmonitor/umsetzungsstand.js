@@ -10036,5 +10036,1011 @@ const publishedReviews = {
       { title: "Weitere Gespräche zu Öl und Gas mit Gegenstand und Ergebnis nachgewiesen", detail: "Für den weiteren Austausch fehlen datierte Gesprächsunterlagen zu Öl und Gas." },
       { title: "Landesbeitrag zum Austausch über CO₂-Speicherung belegt", detail: "Offen ist, ob das Land auch die CO₂-Speicherung in Gesprächen mit Polen angesprochen hat." }
     ]
+  }],
+  "MV26-12-010": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Aktionsprogramm Starkes Mandat bietet in MV Beratung und Workshops für kommunal Engagierte. Die Landtagsantwort dokumentiert den früheren Beratungsbedarf.",
+    sourceTitle: "Aktionsprogramm „Starkes Mandat“ startet in Mecklenburg-Vorpommern • Körber-Stiftung",
+    url: "https://koerber-stiftung.de/presse/mitteilungen/aktionsprogramm-starkes-mandat-startet-in-mecklenburg-vorpommern/",
+    evidence: "Das Aktionsprogramm Starkes Mandat bietet in MV Beratung und Workshops für kommunal Engagierte. Die Landtagsantwort dokumentiert den früheren Beratungsbedarf.",
+    status: "partial",
+    reason: "Das Aktionsprogramm Starkes Mandat bietet in MV Beratung und Workshops für kommunal Engagierte. Die Landtagsantwort dokumentiert den früheren Beratungsbedarf.",
+    open: "Dokumentierte Unterstützung auch für Sicherheitsbehörden und Zivilgesellschaft sowie Reichweite und tatsächliche Nutzung in den Kommunen.",
+    relatedSources: [
+      ["Landtag · Schutz kommunaler Amts- und Mandatsträger, Drs. 8/2534", "https://www.dokumentation.landtag-mv.de/parldok/dokument/57650/beratungsangebot_des_landes_fuer_kommunale_amts_und_mandatstraeger.pdf#page=1"]
+    ]
+  }],
+  "MV26-12-016": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land meldete im November 2026 neu vereidigten Polizeinachwuchs. Eine frühere Landtagsantwort enthält Einstellungszahlen nach Jahr und Laufbahn als Vergleichsgrundlage.",
+    sourceTitle: "Innenministerium · Vereidigung des Polizeinachwuchses am 20. November 2026",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/innenminister-christian-pegel-die-polizei-ist-das-fundament",
+    evidence: "Das Land meldete im November 2026 neu vereidigten Polizeinachwuchs. Eine frühere Landtagsantwort enthält Einstellungszahlen nach Jahr und Laufbahn als Vergleichsgrundlage.",
+    status: "partial",
+    reason: "Das Land meldete im November 2026 neu vereidigten Polizeinachwuchs. Eine frühere Landtagsantwort enthält Einstellungszahlen nach Jahr und Laufbahn als Vergleichsgrundlage.",
+    open: "Durchgehend vergleichbare Jahreszahlen und Bewerbungsdaten für die gesamte laufende Wahlperiode.",
+    relatedSources: [
+      ["Landtag · Einstellungen für die Polizeiausbildung seit 2021", "https://www.dokumentation.landtag-mv.de/parldok/dokument/64080/8_4688_personalbestand_krankenstand_und_ueberstunden_der_polizei_in_mecklenburg_vorpommern_seit_dem_jahr_2021#page=1"]
+    ],
+    checklist: [
+      { title: "2026 neu vereidigter Polizeinachwuchs amtlich dokumentiert", detail: "Das Innenministerium dokumentiert die Vereidigung des Polizeinachwuchses am 20. November 2026.", source: 0 },
+      { title: "Jährliche Einstellungen nach Laufbahn im Vergleich ausgewiesen", detail: "Benötigt werden vergleichbare Einstellungszahlen je Jahr für beide Laufbahnen." },
+      { title: "Bewerbungslage mit den Einstellungsmöglichkeiten abgeglichen", detail: "Bewerberzahlen müssen zeigen, ob die Voraussetzung für mehr Einstellungen vorlag." }
+    ]
+  }],
+  "MV26-12-019-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das amtliche Dienststellenverzeichnis dokumentiert die gegenwärtige Revierstruktur. Der MV-Plan dokumentiert zusätzliche Bauplanungen, die von Standorterhalt und möglichen Umzügen zu unterscheiden sind.",
+    sourceTitle: "Landespolizei · Kontakt und Dienststellen",
+    url: "https://www.polizei.mvnet.de/Kontakt/",
+    evidence: "Das amtliche Dienststellenverzeichnis dokumentiert die gegenwärtige Revierstruktur. Der MV-Plan dokumentiert zusätzliche Bauplanungen, die von Standorterhalt und möglichen Umzügen zu unterscheiden sind.",
+    status: "partial",
+    reason: "Das amtliche Dienststellenverzeichnis dokumentiert die gegenwärtige Revierstruktur. Der MV-Plan dokumentiert zusätzliche Bauplanungen, die von Standorterhalt und möglichen Umzügen zu unterscheiden sind.",
+    open: "Ein vollständiger Standortabgleich mit dem Beginn der Wahlperiode, der Umzüge, organisatorische Änderungen und mögliche Wegfälle nachvollziehbar macht.",
+    relatedSources: [
+      ["Landespolizei · Organisation", "https://www.polizei.mvnet.de/Polizei/Organisation/"],
+      ["Staatskanzlei · Stand des MV-Plans vom 1. Dezember 2026", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/mv-plan-2035-rund-30-prozent-der-mittel-bereits-bewilligt"]
+    ]
+  }],
+  "MV26-12-020": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Polizei führt Stationen in der Fläche, etwa in Dorf Mecklenburg. Für Warnemünde beschreibt sie im November 2026 ein neues Präsenz- und Sprechstundenkonzept.",
+    sourceTitle: "Landespolizei · Dienste und Sprechzeiten in der Polizeiinspektion Wismar",
+    url: "https://www.polizei.mvnet.de/Polizei/PPHRO/PI-WIS",
+    evidence: "Die Polizei führt Stationen in der Fläche, etwa in Dorf Mecklenburg. Für Warnemünde beschreibt sie im November 2026 ein neues Präsenz- und Sprechstundenkonzept.",
+    status: "partial",
+    reason: "Die Polizei führt Stationen in der Fläche, etwa in Dorf Mecklenburg. Für Warnemünde beschreibt sie im November 2026 ein neues Präsenz- und Sprechstundenkonzept.",
+    open: "Eine landesweite Gegenüberstellung von Stationen, geänderten Zugangspunkten und ihren tatsächlich angebotenen Kontaktzeiten.",
+    relatedSources: [
+      ["Landespolizei · Präsenz in Warnemünde, 10. November 2026", "https://www.polizei.mvnet.de/Presse/Pressemitteilungen/?id=224666&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-12-022": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Polizei weist Kontaktbeamtinnen und Kontaktbeamte mit Sprechzeiten in der Polizeiinspektion Wismar aus. In Warnemünde hat sie zusätzliche Kontaktmöglichkeiten im neuen Präsenzkonzept angekündigt.",
+    sourceTitle: "Landespolizei · Präsenz in Warnemünde, 10. November 2026",
+    url: "https://www.polizei.mvnet.de/Presse/Pressemitteilungen/?id=224666&processor=processor.sa.pressemitteilung",
+    evidence: "Die Polizei weist Kontaktbeamtinnen und Kontaktbeamte mit Sprechzeiten in der Polizeiinspektion Wismar aus. In Warnemünde hat sie zusätzliche Kontaktmöglichkeiten im neuen Präsenzkonzept angekündigt.",
+    status: "partial",
+    reason: "Die Polizei weist Kontaktbeamtinnen und Kontaktbeamte mit Sprechzeiten in der Polizeiinspektion Wismar aus. In Warnemünde hat sie zusätzliche Kontaktmöglichkeiten im neuen Präsenzkonzept angekündigt.",
+    open: "Tätigkeits- und Kontaktzahlen vor und nach den Änderungen, auch für Dörfer und weitere Stadtteile.",
+    relatedSources: [
+      ["Landespolizei · Dienste und Sprechzeiten in der Polizeiinspektion Wismar", "https://www.polizei.mvnet.de/Polizei/PPHRO/PI-WIS"]
+    ]
+  }],
+  "MV26-12-023": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Polizei begründet ihre Neuaufstellung in Warnemünde unter anderem mit Sprechstunden, Streifen und Bürgerkontakt. Damit liegt ein konkreter Fall vor, in dem organisatorische Folgen dargestellt werden.",
+    sourceTitle: "Landespolizei · Präsenz in Warnemünde, 10. November 2026",
+    url: "https://www.polizei.mvnet.de/Presse/Pressemitteilungen/?id=224666&processor=processor.sa.pressemitteilung",
+    evidence: "Die Polizei begründet ihre Neuaufstellung in Warnemünde unter anderem mit Sprechstunden, Streifen und Bürgerkontakt. Damit liegt ein konkreter Fall vor, in dem organisatorische Folgen dargestellt werden.",
+    status: "active",
+    reason: "Die Polizei begründet ihre Neuaufstellung in Warnemünde unter anderem mit Sprechstunden, Streifen und Bürgerkontakt. Damit liegt ein konkreter Fall vor, in dem organisatorische Folgen dargestellt werden.",
+    open: "Eine nachvollziehbare Prüfung aller vier Kriterien und vergleichbare Daten, unter anderem zu Reaktionszeiten und Sicherheit.",
+    relatedSources: [
+      ["Landespolizei · Organisation", "https://www.polizei.mvnet.de/Polizei/Organisation/"]
+    ]
+  }],
+  "MV26-12-024": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Bundespolizei meldete für Dezember Schwerpunkteinsätze an Bahnhöfen und in Zügen in Abstimmung mit Landespolizeien, Ordnungsämtern und DB Sicherheit. Ein Bericht vom 4. Dezember dokumentiert den laufenden Einsatz.",
+    sourceTitle: "Bundespolizei · Schwerpunkteinsatz an Bahnhöfen, Dezember 2026",
+    url: "https://www.presseportal.de/blaulicht/pm/70256/6401995",
+    evidence: "Die Bundespolizei meldete für Dezember Schwerpunkteinsätze an Bahnhöfen und in Zügen in Abstimmung mit Landespolizeien, Ordnungsämtern und DB Sicherheit. Ein Bericht vom 4. Dezember dokumentiert den laufenden Einsatz.",
+    status: "partial",
+    reason: "Die Bundespolizei meldete für Dezember Schwerpunkteinsätze an Bahnhöfen und in Zügen in Abstimmung mit Landespolizeien, Ordnungsämtern und DB Sicherheit. Ein Bericht vom 4. Dezember dokumentiert den laufenden Einsatz.",
+    open: "Maßnahmen auch an Haltestellen und in Bussen sowie vergleichbare Nutzungs-, Befragungs- oder Vorfalldaten.",
+    relatedSources: [
+      ["dpa beim Landtag · laufender Einsatz im Bahnverkehr", "https://www.landtag-mv.de/dpa-ticker/dpa-mitteilung?cHash=5af7877b443fe648ee8647892d497f4e&tx_w3dpa_dpalist%5Baction%5D=detail&tx_w3dpa_dpalist%5Bcontroller%5D=Dpa&tx_w3dpa_dpalist%5Buid%5D=8678"]
+    ],
+    checklist: [
+      { title: "Abgestimmter Bahneinsatz für MV im Dezember 2026 belegt", detail: "Der Bericht vom 4. Dezember dokumentiert den abgestimmten Einsatz im Bahnverkehr in Mecklenburg-Vorpommern." },
+      { title: "Maßnahmen auf Buslinien und an Haltestellen dokumentiert", detail: "Offen sind entsprechende Maßnahmen für Busse und Haltestellen.", source: 1 },
+      { title: "Veränderungen anhand vergleichbarer Vorfall- oder Befragungsdaten nachvollziehbar", detail: "Vergleichsdaten zu Vorfällen oder Befragungen fehlen." }
+    ]
+  }],
+  "MV26-12-026": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land schreibt Polizeiausbildung und Studium in Güstrow aus und dokumentiert neue Jahrgänge. Die Planungsvergabe belegt die Vorbereitung der Standorterneuerung.",
+    sourceTitle: "Ausbildung oder Studium bei der Polizei - Karriereportal MV",
+    url: "https://karriere-in-mv.de/pol",
+    evidence: "Das Land schreibt Polizeiausbildung und Studium in Güstrow aus und dokumentiert neue Jahrgänge. Die Planungsvergabe belegt die Vorbereitung der Standorterneuerung.",
+    status: "partial",
+    reason: "Das Land schreibt Polizeiausbildung und Studium in Güstrow aus und dokumentiert neue Jahrgänge. Die Planungsvergabe belegt die Vorbereitung der Standorterneuerung.",
+    open: "Kapazitäts- und Zulassungsdaten für Ausbildung, reguläres Studium und Aufstiegsstudium im Zeitvergleich.",
+    relatedSources: [
+      ["Innenminister Christian Pegel: „Die Polizei ist das Fundament unseres Rechtsstaates“  Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/innenminister-christian-pegel-die-polizei-ist-das-fundament"],
+      ["Bekanntmachungsservice des Bundes · Vergabe der Objektplanung zur Grundsanierung", "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=27bd312c-3ab2-45d8-9880-0e4e11912b3f&noticeVersion=01"]
+    ]
+  }],
+  "MV26-12-030": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Polizeikarriereportal bietet einen Y-Studiengang für den Direkteinstieg an und nennt kriminalistische Ermittlungsführung als Schwerpunkt. Der neue Polizeijahrgang ist amtlich dokumentiert.",
+    sourceTitle: "Studium",
+    url: "https://www.polizei.mvnet.de/Karriere/Bewerbungsunterlagen/",
+    evidence: "Das Polizeikarriereportal bietet einen Y-Studiengang für den Direkteinstieg an und nennt kriminalistische Ermittlungsführung als Schwerpunkt. Der neue Polizeijahrgang ist amtlich dokumentiert.",
+    status: "partial",
+    reason: "Das Polizeikarriereportal bietet einen Y-Studiengang für den Direkteinstieg an und nennt kriminalistische Ermittlungsführung als Schwerpunkt. Der neue Polizeijahrgang ist amtlich dokumentiert.",
+    open: "Zulassungs- und Jahrgangszahlen eigens für den kriminalpolizeilichen Zweig sowie Änderungen an Lehrplan oder Kapazität.",
+    relatedSources: [
+      ["Ausbildung oder Studium bei der Polizei - Karriereportal MV", "https://karriere-in-mv.de/pol"],
+      ["Innenminister Christian Pegel: „Die Polizei ist das Fundament unseres Rechtsstaates“  Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/innenminister-christian-pegel-die-polizei-ist-das-fundament"]
+    ]
+  }],
+  "MV26-12-031": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung dokumentiert ein digitales Service- und Kompetenzzentrum im Landeskriminalamt zur Unterstützung von Ermittlungen. Die Landespolizei beschreibt ihre zentrale IT-Unterstützung.",
+    sourceTitle: "Landtag · digitale Expertise und Ermittlungsunterstützung, Drs. 8/6147",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/69461#page=4",
+    evidence: "Die Landesregierung dokumentiert ein digitales Service- und Kompetenzzentrum im Landeskriminalamt zur Unterstützung von Ermittlungen. Die Landespolizei beschreibt ihre zentrale IT-Unterstützung.",
+    status: "partial",
+    reason: "Die Landesregierung dokumentiert ein digitales Service- und Kompetenzzentrum im Landeskriminalamt zur Unterstützung von Ermittlungen. Die Landespolizei beschreibt ihre zentrale IT-Unterstützung.",
+    open: "Konkrete Betriebs- und Fortbildungsnachweise dazu, welche kriminalpolizeilichen Stellen neue Fachunterstützung und Forensiksoftware nutzen können.",
+    relatedSources: [
+      ["Informations- und Kommunikationstechnik", "https://www.polizei.mvnet.de/Polizei/LPBK-MV/Informations%E2%80%93-und-Kommunikationstechnik/"]
+    ]
+  }],
+  "MV26-12-033": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landtagsantworten belegen Fortbildungen zur interkulturellen Kompetenz in der Landesverwaltung und Angebote im Fachbereich Polizei der Fachhochschule.",
+    sourceTitle: "LANDTAG MECKLENBURG-VORPOMMERN",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/65092#page=1",
+    evidence: "Landtagsantworten belegen Fortbildungen zur interkulturellen Kompetenz in der Landesverwaltung und Angebote im Fachbereich Polizei der Fachhochschule.",
+    status: "partial",
+    reason: "Landtagsantworten belegen Fortbildungen zur interkulturellen Kompetenz in der Landesverwaltung und Angebote im Fachbereich Polizei der Fachhochschule.",
+    open: "Aktuelle Durchführung, Teilnahme sowie dokumentierte Anwendung und neue Maßnahmen im Polizeialltag.",
+    relatedSources: [
+      ["Landtag · Interkulturelle Aus- und Fortbildung, Drs. 8/2541", "https://www.fdpltmv.de/sites/default/files/resolutions/2025-04/8_2541_aus_und_fortbildung_der_landesverwaltung_im_bereich_der_interkulturellen_kommunikation_und_im_umgang_mit_interkulturellen_herausforderungen.pdf#page=14"]
+    ]
+  }],
+  "MV26-12-034": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Digitalisierungsprojekte und Vorgangsbearbeitung sind dokumentiert. Das Polizeipräsidium meldet eine konkrete organisatorische Neuaufstellung in Warnemünde.",
+    sourceTitle: "Landespolizei Mecklenburg-Vorpommern · Digitalisierungsprojekte",
+    url: "https://www.polizei.mvnet.de/Polizei/LPBK-MV/Digitalisierung/",
+    evidence: "Digitalisierungsprojekte und Vorgangsbearbeitung sind dokumentiert. Das Polizeipräsidium meldet eine konkrete organisatorische Neuaufstellung in Warnemünde.",
+    status: "partial",
+    reason: "Digitalisierungsprojekte und Vorgangsbearbeitung sind dokumentiert. Das Polizeipräsidium meldet eine konkrete organisatorische Neuaufstellung in Warnemünde.",
+    open: "Eine nach Technik, Gebäuden und Abläufen gegliederte Übersicht mit Inbetriebnahmen und belegten Verbesserungen.",
+    relatedSources: [
+      ["Landesrechnungshof · Projekt zur Vorgangsbearbeitung, Landesfinanzbericht 2026", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70775#page=114"],
+      ["Landespolizei · Präsenz in Warnemünde, 10. November 2026", "https://www.polizei.mvnet.de/Presse/Pressemitteilungen/?id=224666&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-12-037": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landeskriminalamt hat digitale Fachexpertise unter anderem für Cybercrime gebündelt. Die Polizeistatistik liefert einen Ausgangsstand für die Einordnung von Fallzahlen.",
+    sourceTitle: "Landtag · digitale Expertise und Ermittlungsunterstützung, Drs. 8/6147",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/69461#page=4",
+    evidence: "Das Landeskriminalamt hat digitale Fachexpertise unter anderem für Cybercrime gebündelt. Die Polizeistatistik liefert einen Ausgangsstand für die Einordnung von Fallzahlen.",
+    status: "partial",
+    reason: "Das Landeskriminalamt hat digitale Fachexpertise unter anderem für Cybercrime gebündelt. Die Polizeistatistik liefert einen Ausgangsstand für die Einordnung von Fallzahlen.",
+    open: "Zusätzliche Ressourcen und Tätigkeitsdaten getrennt nach Cybercrime, organisierter Kriminalität und digitaler Gewalt.",
+    relatedSources: [
+      ["Land MV · Polizeiliche Kriminalstatistik 2025", "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1687409#page=1"]
+    ],
+    checklist: [
+      { title: "Digitale Fachexpertise zur Unterstützung von Cybercrime-Ermittlungen gebündelt", detail: "Der Landtag dokumentiert ein digitales Service- und Kompetenzzentrum mit Expertise für Ermittlungen im Bereich Cybercrime.", source: 0 },
+      { title: "Zusätzliches Personal oder Fortbildungen zur organisierten Kriminalität dokumentiert", detail: "Offen sind zusätzliche Kapazitäten und Fortbildungen zur organisierten Kriminalität." },
+      { title: "Einsatz neuer Ressourcen gegen digitale Ausbeutung und andere digitale Gewalt belegt", detail: "Ein Tätigkeitsnachweis zur Nutzung neuer Ressourcen gegen digitale Gewalt fehlt." }
+    ]
+  }],
+  "MV26-12-039": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das digitale Service- und Kompetenzzentrum unterstützt Ermittlungsstellen. Die Landespolizei dokumentiert laufende Digitalisierungsprojekte.",
+    sourceTitle: "Landtag · digitale Expertise und Ermittlungsunterstützung, Drs. 8/6147",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/69461#page=4",
+    evidence: "Das digitale Service- und Kompetenzzentrum unterstützt Ermittlungsstellen. Die Landespolizei dokumentiert laufende Digitalisierungsprojekte.",
+    status: "partial",
+    reason: "Das digitale Service- und Kompetenzzentrum unterstützt Ermittlungsstellen. Die Landespolizei dokumentiert laufende Digitalisierungsprojekte.",
+    open: "Welche spezialisierte Hard- und Software an den Zielstellen betriebsbereit ist und ob sie Abläufe bei den genannten Ermittlungen nachweislich entlastet.",
+    relatedSources: [
+      ["Landespolizei Mecklenburg-Vorpommern · Digitalisierungsprojekte", "https://www.polizei.mvnet.de/Polizei/LPBK-MV/Digitalisierung/"]
+    ]
+  }],
+  "MV26-12-047": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert Fachberatung für von sexualisierter Gewalt betroffene Kinder und die bestehende staatsanwaltschaftliche Zuständigkeit.",
+    sourceTitle: "Landesstrategie · Fachberatung bei sexualisierter Gewalt",
+    url: "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=29",
+    evidence: "Das Land dokumentiert Fachberatung für von sexualisierter Gewalt betroffene Kinder und die bestehende staatsanwaltschaftliche Zuständigkeit.",
+    status: "partial",
+    reason: "Das Land dokumentiert Fachberatung für von sexualisierter Gewalt betroffene Kinder und die bestehende staatsanwaltschaftliche Zuständigkeit.",
+    open: "Ressourcen und Praxisnachweise für eine gestärkte, durchgehende Zusammenarbeit von Ermittlungsstellen, Schwerpunktstaatsanwaltschaft und Kinderschutz.",
+    relatedSources: [
+      ["Staatsanwaltschaft Rostock · Aufgaben und bestehende Geschäftsverteilung", "https://www.mv-justiz.de/gerichte-und-staatsanwaltschaften/staatsanwaltschaften/staatsanwaltschaft-rostock/Die-Staatsanwaltschaft/Zust%C3%A4ndigkeit/"]
+    ]
+  }],
+  "MV26-12-049-B": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die damalige Landesregierung dokumentierte die Nichtteilnahme an Bundes-VeRA. Die aktuelle Bund-Länder-Suche nach Alternativen ist dokumentiert.",
+    sourceTitle: "Landtag · Keine Einführung von Bundes-VeRA, Drs. 8/2580",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/57744/keine_einfuehrung_der_polizeilichen_recherche_und_analyseplattform_bundes_vera_und_auswirkungen_auf_die_landespolizei_in_mecklenburg_vorpommern.pdf#page=1",
+    evidence: "Die damalige Landesregierung dokumentierte die Nichtteilnahme an Bundes-VeRA. Die aktuelle Bund-Länder-Suche nach Alternativen ist dokumentiert.",
+    status: "partial",
+    reason: "Die damalige Landesregierung dokumentierte die Nichtteilnahme an Bundes-VeRA. Die aktuelle Bund-Länder-Suche nach Alternativen ist dokumentiert.",
+    open: "Aktuelle Vergabe- und Betriebsunterlagen, die den Ausschluss auch für die Systeme der laufenden Wahlperiode belegen.",
+    relatedSources: [
+      ["NDR und tagesschau.de · Stand der Bund-Länder-Suche nach einer Alternative", "https://www.tagesschau.de/investigativ/ndr/palantir-polizei-daten-software-100.html"]
+    ]
+  }],
+  "MV26-12-051": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie dokumentiert fünf Interventionsstellen, die nach polizeilicher Meldung Kontakt aufnehmen. Das SOG regelt außerdem Fallkonferenzen.",
+    sourceTitle: "Landesstrategie · Schutz- und Hilfenetz",
+    url: "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=29",
+    evidence: "Die Landesstrategie dokumentiert fünf Interventionsstellen, die nach polizeilicher Meldung Kontakt aufnehmen. Das SOG regelt außerdem Fallkonferenzen.",
+    status: "partial",
+    reason: "Die Landesstrategie dokumentiert fünf Interventionsstellen, die nach polizeilicher Meldung Kontakt aufnehmen. Das SOG regelt außerdem Fallkonferenzen.",
+    open: "Regionale Vereinbarungen und Vermittlungsnachweise, die die Zusammenarbeit mit Justiz, allgemeiner Opferhilfe und spezialisierten Beratungsstellen zusammen zeigen.",
+    relatedSources: [
+      ["Gesetz- und Verordnungsblatt M-V · § 52e SOG zu Fallkonferenzen", "https://land-mv.de/sites/default/files/2026-05/GVOBl.%20Nr.%2015%20v.%2029.5.2026.pdf#page=7"]
+    ],
+    checklist: [
+      { title: "Polizeiliche Weitervermittlung an Interventionsstellen dokumentiert", detail: "Die Landesstrategie beschreibt die proaktive Kontaktaufnahme der Interventionsstellen nach einer Meldung durch die Polizei.", source: 0 },
+      { title: "Regionale Zusammenarbeit mit der Justiz und allgemeinen Opferhilfe belegt", detail: "Offen sind regionale Vereinbarungen mit Justiz und allgemeiner Opferhilfe." },
+      { title: "Gemeinsame Vermittlung mit spezialisierten Stellen anhand anonymisierter Praxisdaten nachvollziehbar", detail: "Regionale anonymisierte Praxisberichte müssen die gemeinsame Vermittlung belegen." }
+    ]
+  }],
+  "MV26-12-055": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie beschreibt die Anwendung systematischer Risikobewertungen, auch durch die Polizei. Der Rechtsrahmen sieht Fallkonferenzen vor.",
+    sourceTitle: "Landesstrategie · polizeiliche Risikoeinschätzung",
+    url: "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=37",
+    evidence: "Die Landesstrategie beschreibt die Anwendung systematischer Risikobewertungen, auch durch die Polizei. Der Rechtsrahmen sieht Fallkonferenzen vor.",
+    status: "partial",
+    reason: "Die Landesstrategie beschreibt die Anwendung systematischer Risikobewertungen, auch durch die Polizei. Der Rechtsrahmen sieht Fallkonferenzen vor.",
+    open: "Aktuelle Schulungs- und anonymisierte Anwendungsdaten, welche die laufende Nutzung im Prüfzeitraum bestätigen.",
+    relatedSources: [
+      ["Gesetz- und Verordnungsblatt M-V · § 52e SOG zu Fallkonferenzen", "https://land-mv.de/sites/default/files/2026-05/GVOBl.%20Nr.%2015%20v.%2029.5.2026.pdf#page=7"]
+    ]
+  }],
+  "MV26-12-057": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landesrat und die kommunalen Präventionsräte dokumentieren organisatorisch die etablierte Zusammenarbeit vor Ort.",
+    sourceTitle: "Der Landesrat",
+    url: "https://www.kriminalpraevention-mv.de/Landesrat/",
+    evidence: "Der Landesrat und die kommunalen Präventionsräte dokumentieren organisatorisch die etablierte Zusammenarbeit vor Ort.",
+    status: "partial",
+    reason: "Der Landesrat und die kommunalen Präventionsräte dokumentieren organisatorisch die etablierte Zusammenarbeit vor Ort.",
+    open: "Aktuelle Programm- und Tätigkeitsberichte, aus denen Beteiligung und tatsächlich genutzte Angebote in den drei genannten Präventionsfeldern hervorgehen.",
+    relatedSources: [
+      ["Kommunale Räte", "https://www.kriminalpraevention-mv.de/Kommunale-R%C3%A4te/"]
+    ]
+  }],
+  "MV26-12-066": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landespolizei dokumentiert Digitalisierungsprojekte und eine konkrete organisatorische Änderung in Warnemünde.",
+    sourceTitle: "Landespolizei Mecklenburg-Vorpommern · Digitalisierungsprojekte",
+    url: "https://www.polizei.mvnet.de/Polizei/LPBK-MV/Digitalisierung/",
+    evidence: "Die Landespolizei dokumentiert Digitalisierungsprojekte und eine konkrete organisatorische Änderung in Warnemünde.",
+    status: "active",
+    reason: "Die Landespolizei dokumentiert Digitalisierungsprojekte und eine konkrete organisatorische Änderung in Warnemünde.",
+    open: "Ein aktualisiertes Entlastungs- oder Optimierungskonzept und nach Änderung vergleichbare Angaben zur Arbeitsbelastung.",
+    relatedSources: [
+      ["Landespolizei · Präsenz in Warnemünde, 10. November 2026", "https://www.polizei.mvnet.de/Presse/Pressemitteilungen/?id=224666&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-12-073": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert Investitionen in freiwillige Feuerwehren, neue Ausstattung für Katastrophenschutzeinheiten und ein Lehrgangsangebot. Die Maßnahmen zeigen Zusammenarbeit mit kommunalen Trägern.",
+    sourceTitle: "Richtfest in Rukieten: Musterfeuerwehrgerätehaus nimmt Gestalt an  Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/richtfest-rukieten-musterfeuerwehrgeraetehaus-nimmt-gestalt",
+    evidence: "Das Land dokumentiert Investitionen in freiwillige Feuerwehren, neue Ausstattung für Katastrophenschutzeinheiten und ein Lehrgangsangebot. Die Maßnahmen zeigen Zusammenarbeit mit kommunalen Trägern.",
+    status: "partial",
+    reason: "Das Land dokumentiert Investitionen in freiwillige Feuerwehren, neue Ausstattung für Katastrophenschutzeinheiten und ein Lehrgangsangebot. Die Maßnahmen zeigen Zusammenarbeit mit kommunalen Trägern.",
+    open: "Förder-, Schulungs- und Tätigkeitsdaten, die die erreichte Unterstützung für Hauptamt und Ehrenamt getrennt nachvollziehbar machen.",
+    relatedSources: [
+      ["Bund übergibt CBRN-Erkundungswagen an Mecklenburg-Vorpommern  Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/bund-uebergibt-cbrn-erkundungswagen-mecklenburg-vorpommern"],
+      ["Landesschule · Lehrgangsplan 2026", "https://kfv-rostock.de/media/Unterlagen_TM__Downloads/2026/LP%20Land%202026.pdf#page=1"]
+    ]
+  }],
+  "MV26-12-074": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land bestätigt den Förderrahmen von 50 Millionen Euro für das Gerätehausprogramm, nennt begünstigte Gemeinden und dokumentiert mit dem Richtfest in Rukieten einen konkreten Baufortschritt.",
+    sourceTitle: "Bevölkerungsschutz MV  Informationen zu Sicherheit & Vorsorge",
+    url: "https://www.land-mv.de/thema/sicherheit",
+    evidence: "Das Land bestätigt den Förderrahmen von 50 Millionen Euro für das Gerätehausprogramm, nennt begünstigte Gemeinden und dokumentiert mit dem Richtfest in Rukieten einen konkreten Baufortschritt.",
+    status: "done",
+    reason: "Das Land bestätigt den Förderrahmen von 50 Millionen Euro für das Gerätehausprogramm, nennt begünstigte Gemeinden und dokumentiert mit dem Richtfest in Rukieten einen konkreten Baufortschritt.",
+    open: "Für die nächste turnusmäßige Prüfung bleiben spätere Bewilligungen und realisierte Standorte zu erfassen.",
+    relatedSources: [
+      ["Richtfest in Rukieten: Musterfeuerwehrgerätehaus nimmt Gestalt an  Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/richtfest-rukieten-musterfeuerwehrgeraetehaus-nimmt-gestalt"],
+      ["Staatskanzlei · Stand des Gerätehausprogramms, 4. September 2026", "https://www.regierung-mv.de/Landesregierung/stk/Presse/?id=223181&processor=processor.sa.pressemitteilung"]
+    ],
+    checklist: [
+      { title: "50 Millionen Euro als Programmrahmen amtlich bestätigt", detail: "Das Land nennt für das Programm einen Finanzrahmen von 50 Millionen Euro.", source: 0 },
+      { title: "Geförderte Gemeinden und mindestens ein im Bau befindlicher Standort dokumentiert", detail: "Begünstigte Gemeinden sind benannt. Beim ersten Musterfeuerwehrgerätehaus in Rukieten wurde im November 2026 Richtfest gefeiert.", source: 1 }
+    ]
+  }],
+  "MV26-12-079": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für Gerätehäuser beschreibt das Land ein standardisiertes Rahmenverfahren. Beim Fahrzeugprogramm gibt es ebenfalls zentrale Rahmenvergaben.",
+    sourceTitle: "Bevölkerungsschutz MV  Informationen zu Sicherheit & Vorsorge",
+    url: "https://www.land-mv.de/thema/sicherheit",
+    evidence: "Für Gerätehäuser beschreibt das Land ein standardisiertes Rahmenverfahren. Beim Fahrzeugprogramm gibt es ebenfalls zentrale Rahmenvergaben.",
+    status: "partial",
+    reason: "Für Gerätehäuser beschreibt das Land ein standardisiertes Rahmenverfahren. Beim Fahrzeugprogramm gibt es ebenfalls zentrale Rahmenvergaben.",
+    open: "Die Verstetigung der Förderkriterien, mehrjährige Planung und Vergleichsdaten zu Antragsaufwand und Bestellzeiten.",
+    relatedSources: [
+      ["Richtfest in Rukieten: Musterfeuerwehrgerätehaus nimmt Gestalt an  Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/richtfest-rukieten-musterfeuerwehrgeraetehaus-nimmt-gestalt"],
+      ["Landesamt für zentrale Aufgaben und Technik · Ausschreibung der Rahmenvereinbarungen für LF 20 und HLF 20", "https://www.brand-kats-mv.de/Brandschutz/Zentralausschreibung/Information-LF-20-M-V-und-HLF-20-M-V/"]
+    ]
+  }],
+  "MV26-12-085-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die im Oktober eingesetzte Enquete-Kommission untersucht die Krisenvorsorge und den Bevölkerungsschutz. Das Landeskatastrophenschutzgesetz dokumentiert bereits wirksame Organisationsregeln. Die Klimaanpassungsstrategie enthält eine Bestandsdarstellung zum Bevölkerungsschutz.",
+    sourceTitle: "Landtag · Einsetzung der Enquete-Kommission, Plenarprotokoll vom 20. Oktober 2026",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72331#page=23",
+    evidence: "Die im Oktober eingesetzte Enquete-Kommission untersucht die Krisenvorsorge und den Bevölkerungsschutz. Das Landeskatastrophenschutzgesetz dokumentiert bereits wirksame Organisationsregeln. Die Klimaanpassungsstrategie enthält eine Bestandsdarstellung zum Bevölkerungsschutz.",
+    status: "active",
+    reason: "Die im Oktober eingesetzte Enquete-Kommission untersucht die Krisenvorsorge und den Bevölkerungsschutz. Das Landeskatastrophenschutzgesetz dokumentiert bereits wirksame Organisationsregeln. Die Klimaanpassungsstrategie enthält eine Bestandsdarstellung zum Bevölkerungsschutz.",
+    open: "Eine veröffentlichte Bestandsaufnahme, die Zuständigkeiten, Finanzierung, Organisation und Schnittstellen zusammen bewertet und Änderungsbedarf festhält.",
+    relatedSources: [
+      ["Gesetz- und Verordnungsblatt M-V · Landeskatastrophenschutzgesetz", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72070#page=18"],
+      ["Klimaanpassungsstrategie · Bestehende Strukturen im Bevölkerungsschutz", "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=78"]
+    ]
+  }],
+  "MV26-12-093": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung dokumentiert 2026 verteilte Fahrzeuge für den Katastrophenschutz. Am Warntag erprobte das Land mehrere Warnkanäle.",
+    sourceTitle: "Bund übergibt CBRN-Erkundungswagen an Mecklenburg-Vorpommern  Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/bund-uebergibt-cbrn-erkundungswagen-mecklenburg-vorpommern",
+    evidence: "Die Landesregierung dokumentiert 2026 verteilte Fahrzeuge für den Katastrophenschutz. Am Warntag erprobte das Land mehrere Warnkanäle.",
+    status: "partial",
+    reason: "Die Landesregierung dokumentiert 2026 verteilte Fahrzeuge für den Katastrophenschutz. Am Warntag erprobte das Land mehrere Warnkanäle.",
+    open: "Eine Übersicht über beschaffte und betriebsbereite Infrastruktur auch bei Notstrom, Lagerhaltung und geschützter Kommunikation. Technische Einsatzdetails sind dafür entbehrlich.",
+    relatedSources: [
+      ["Innenministerium · Ergebnis des Warntags 2026", "https://www.regierung-mv.de/Landesregierung/im/Aktuell/?id=223380&processor=processor.sa.pressemitteilung"],
+      ["Klimaanpassungsstrategie · Maßnahmen im Bevölkerungsschutz", "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=81"]
+    ],
+    checklist: [
+      { title: "Übergabe neuer Fahrzeuge für Katastrophenschutzeinheiten belegt", detail: "Die Landesregierung dokumentiert die Übergabe von Fahrzeugen für mehrere Katastrophenschutzeinheiten im November 2026.", source: 0 },
+      { title: "Erprobung von Warnkanälen beim Warntag dokumentiert", detail: "Am Warntag am 10. September wurden unter anderem Warn-Apps und Sirenen erprobt.", source: 1 },
+      { title: "Betriebsbereite Notstrom-, Lager- und Kommunikationsausstattung nachgewiesen", detail: "Weitere öffentliche Betriebsnachweise zu Notstrom, Lagerung und geschützter Kommunikation sind offen." }
+    ]
+  }],
+  "MV26-12-096": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert bestehende Notfallanlaufstellen. Ein Landkreis hat 2026 einen mehrtägigen Krisenablauf geübt. Die Klimaanpassungsstrategie benennt weiteren Handlungsbedarf.",
+    sourceTitle: "Landtag · Auskunft zur Krisenvorsorge, Drs. 8/6159",
+    url: "https://www.dokumentation.landtag-mv.de/Parldok/dokument/08/art/Drs/num/6159/jahr/2026/seite/1#page=2",
+    evidence: "Das Land dokumentiert bestehende Notfallanlaufstellen. Ein Landkreis hat 2026 einen mehrtägigen Krisenablauf geübt. Die Klimaanpassungsstrategie benennt weiteren Handlungsbedarf.",
+    status: "partial",
+    reason: "Das Land dokumentiert bestehende Notfallanlaufstellen. Ein Landkreis hat 2026 einen mehrtägigen Krisenablauf geübt. Die Klimaanpassungsstrategie benennt weiteren Handlungsbedarf.",
+    open: "Ressourcen- und Auswertungsberichte dazu, welche länger andauernden Ausfälle Land und Kommunen tatsächlich abdecken können.",
+    relatedSources: [
+      ["Katastrophenschutz-Übung im Landkreis Ludwigslust-Parchim", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/katastrophenschutzuebung-im-landkreis-ludwigslust-parchim%2Cmvregioschwerin-6562.html"],
+      ["Klimaanpassungsstrategie · Bestehende Strukturen im Bevölkerungsschutz", "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=78"]
+    ]
+  }],
+  "MV26-12-097": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land beschreibt Vorsorge bei Energieengpässen und Vorgaben für kommunale Wärmeinseln. Ein Landkreis veröffentlicht seine eingerichteten Anlaufstellen.",
+    sourceTitle: "Energie-Infoportal MV: Notfallversorgung",
+    url: "https://www.mv-energieportal.de/notfallversorgung",
+    evidence: "Das Land beschreibt Vorsorge bei Energieengpässen und Vorgaben für kommunale Wärmeinseln. Ein Landkreis veröffentlicht seine eingerichteten Anlaufstellen.",
+    status: "partial",
+    reason: "Das Land beschreibt Vorsorge bei Energieengpässen und Vorgaben für kommunale Wärmeinseln. Ein Landkreis veröffentlicht seine eingerichteten Anlaufstellen.",
+    open: "Nachweise über Beratung oder Förderung kommunaler Pläne auch für Trinkwasser und dokumentierte Übungen für Strom-, Wärme- und Wasserausfälle.",
+    relatedSources: [
+      ["Landtag · Auskunft zur Krisenvorsorge, Drs. 8/6159", "https://www.dokumentation.landtag-mv.de/Parldok/dokument/08/art/Drs/num/6159/jahr/2026/seite/1#page=2"],
+      ["Wärmeinseln und Leuchttürme / LK Vorpommern-Greifswald", "https://www.kreis-vg.de/Krisenvorsorge/W%C3%A4rmeinseln-und-Leuchtt%C3%BCrme/"]
+    ]
+  }],
+  "MV26-12-098": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Ludwigslust-Parchim führte im November 2026 eine wiederholte regionale Krisenübung durch. Das BBK dokumentiert die Bundesübung, das Land plant auch landesweite Großübungen.",
+    sourceTitle: "Katastrophenschutz-Übung im Landkreis Ludwigslust-Parchim",
+    url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/katastrophenschutzuebung-im-landkreis-ludwigslust-parchim%2Cmvregioschwerin-6562.html",
+    evidence: "Ludwigslust-Parchim führte im November 2026 eine wiederholte regionale Krisenübung durch. Das BBK dokumentiert die Bundesübung, das Land plant auch landesweite Großübungen.",
+    status: "partial",
+    reason: "Ludwigslust-Parchim führte im November 2026 eine wiederholte regionale Krisenübung durch. Das BBK dokumentiert die Bundesübung, das Land plant auch landesweite Großübungen.",
+    open: "Übungsberichte, die konkrete Teilnahme von MV an landesweiten Übungen und deren wiederkehrende Durchführung belegen.",
+    relatedSources: [
+      ["Presse - LÜKEX 26: Große übergreifende Krisenmanagementübung startet", "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/11/pm-02-luekex26-start.html"],
+      ["Klimaanpassungsstrategie · Maßnahmen im Bevölkerungsschutz", "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=81"]
+    ]
+  }],
+  "MV26-12-099": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Vorpommern-Greifswald dokumentiert die Auswertung einer realen Waldbrandsaison, Ludwigslust-Parchim eine durchgeführte Übung.",
+    sourceTitle: "Landkreis zieht Bilanz der Waldbrandsaison 2026 / LK Vorpommern-Greifswald",
+    url: "https://www.kreis-vg.de/index.php?FID=3079.47452.1&ModID=7&object=tx%2C3079.5",
+    evidence: "Vorpommern-Greifswald dokumentiert die Auswertung einer realen Waldbrandsaison, Ludwigslust-Parchim eine durchgeführte Übung.",
+    status: "partial",
+    reason: "Vorpommern-Greifswald dokumentiert die Auswertung einer realen Waldbrandsaison, Ludwigslust-Parchim eine durchgeführte Übung.",
+    open: "Datierte Auswertungen von Übungen und konkrete Nachweise, welche Lehren in Einsatzplanung, Fortbildung oder Ausstattung übernommen wurden.",
+    relatedSources: [
+      ["Katastrophenschutz-Übung im Landkreis Ludwigslust-Parchim", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/katastrophenschutzuebung-im-landkreis-ludwigslust-parchim%2Cmvregioschwerin-6562.html"]
+    ]
+  }],
+  "MV26-12-101": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land nutzte mit NINA einen Kanal, für den das BBK auch verständlich aufbereitete Informationen und Funktionen dokumentiert.",
+    sourceTitle: "Innenministerium · Ergebnis des Warntags 2026",
+    url: "https://www.regierung-mv.de/Landesregierung/im/Aktuell/?id=223380&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land nutzte mit NINA einen Kanal, für den das BBK auch verständlich aufbereitete Informationen und Funktionen dokumentiert.",
+    status: "partial",
+    reason: "Das Land nutzte mit NINA einen Kanal, für den das BBK auch verständlich aufbereitete Informationen und Funktionen dokumentiert.",
+    open: "Konkrete mehrsprachige Meldungen des Landes und eine Prüfung der barrierefreien Nutzbarkeit über die jeweiligen Warn- und Informationskanäle.",
+    relatedSources: [
+      ["BBK · Warntag in Leichter Sprache", "https://www.bbk.bund.de/DE/Service/LeichteSprache/LS-Warnung/LS-Warntag/ls-warntag.html"],
+      ["BBK · Informationen zur Warn-App NINA", "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warn-App-NINA/warn-app-nina_node.html"]
+    ]
+  }],
+  "MV26-12-102": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert die jährliche Warnprobe, ein Landkreis veröffentlicht zusätzlich Informationen zu seinen Notfallanlaufstellen.",
+    sourceTitle: "Innenministerium · Ergebnis des Warntags 2026",
+    url: "https://www.regierung-mv.de/Landesregierung/im/Aktuell/?id=223380&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land dokumentiert die jährliche Warnprobe, ein Landkreis veröffentlicht zusätzlich Informationen zu seinen Notfallanlaufstellen.",
+    status: "partial",
+    reason: "Das Land dokumentiert die jährliche Warnprobe, ein Landkreis veröffentlicht zusätzlich Informationen zu seinen Notfallanlaufstellen.",
+    open: "Landesweit nachvollziehbare regelmäßige Aktualisierung und Bekanntmachung der Anlaufstellen in allen Kreisen und kreisfreien Städten.",
+    relatedSources: [
+      ["BBK · Bundesweiter Warntag 2026", "https://www.bbk.bund.de/SharedDocs/Pressemitteilungen/DE/2026/09/pm-03-warntag-ankuendigung.html"],
+      ["Wärmeinseln und Leuchttürme / LK Vorpommern-Greifswald", "https://www.kreis-vg.de/Krisenvorsorge/W%C3%A4rmeinseln-und-Leuchtt%C3%BCrme/"]
+    ]
+  }],
+  "MV26-12-103": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land erprobt mehrere Warnkanäle und dokumentiert Anlaufstellen als Alternative bei Kommunikationsausfällen.",
+    sourceTitle: "Innenministerium · Ergebnis des Warntags 2026",
+    url: "https://www.regierung-mv.de/Landesregierung/im/Aktuell/?id=223380&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land erprobt mehrere Warnkanäle und dokumentiert Anlaufstellen als Alternative bei Kommunikationsausfällen.",
+    status: "partial",
+    reason: "Das Land erprobt mehrere Warnkanäle und dokumentiert Anlaufstellen als Alternative bei Kommunikationsausfällen.",
+    open: "Ein veröffentlichter Nachweis, welche zusätzlichen Wege neu festgelegt und in einer Übung mit angenommenem Netzausfall getestet wurden.",
+    relatedSources: [
+      ["Landtag · Auskunft zur Krisenvorsorge, Drs. 8/6159", "https://www.dokumentation.landtag-mv.de/Parldok/dokument/08/art/Drs/num/6159/jahr/2026/seite/1#page=2"],
+      ["Klimaanpassungsstrategie · Maßnahmen im Bevölkerungsschutz", "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=81"]
+    ]
+  }],
+  "MV26-12-105": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Zwei Landkreise veröffentlichen Wärmeinseln und Leuchttürme. Die Landesregierung dokumentiert ihre Vorgabe an die kommunalen Aufgabenträger.",
+    sourceTitle: "Wärmeinseln und Leuchttürme / LK Vorpommern-Greifswald",
+    url: "https://www.kreis-vg.de/Krisenvorsorge/W%C3%A4rmeinseln-und-Leuchtt%C3%BCrme/",
+    evidence: "Zwei Landkreise veröffentlichen Wärmeinseln und Leuchttürme. Die Landesregierung dokumentiert ihre Vorgabe an die kommunalen Aufgabenträger.",
+    status: "partial",
+    reason: "Zwei Landkreise veröffentlichen Wärmeinseln und Leuchttürme. Die Landesregierung dokumentiert ihre Vorgabe an die kommunalen Aufgabenträger.",
+    open: "Datierte Übungen zu beiden Angeboten und ein Nachweis, welche praktische Unterstützung weitere Kommunen vom Land erhalten.",
+    relatedSources: [
+      ["Wärmeinseln und Leuchttürme", "https://www.nordwestmecklenburg.de/de/waermeinseln-und-leuchttuerme.html"],
+      ["Landtag · Auskunft zur Krisenvorsorge, Drs. 8/6159", "https://www.dokumentation.landtag-mv.de/Parldok/dokument/08/art/Drs/num/6159/jahr/2026/seite/1#page=2"]
+    ]
+  }],
+  "MV26-12-106": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Im Oder-Raum laufen deutsch-polnische Vorbereitungen, darunter abgestimmte Einsatzplanung und ein weiterer Projektantrag. Der Vertrag nennt darüber hinaus den Rahmen der Ostseestrategien.",
+    sourceTitle: "Grenzüberschreitender Katastrophenschutz: Deutsche und polnische Partner stimmen gemeinsame Einsatzplanung ab / LK Vorpommern-Greifswald",
+    url: "https://www.kreis-vg.de/Landkreis/Gef%C3%B6rderte-Projekte/Grenz%C3%BCberschreitender-Katastrophenschutz-Deutsche-und-polnische-Partner-stimmen-gemeinsame-Einsatzplanung-ab.php?FID=3079.47284.1&ModID=7&NavID=3079.8&object=tx%2C3079.5",
+    evidence: "Im Oder-Raum laufen deutsch-polnische Vorbereitungen, darunter abgestimmte Einsatzplanung und ein weiterer Projektantrag. Der Vertrag nennt darüber hinaus den Rahmen der Ostseestrategien.",
+    status: "active",
+    reason: "Im Oder-Raum laufen deutsch-polnische Vorbereitungen, darunter abgestimmte Einsatzplanung und ein weiterer Projektantrag. Der Vertrag nennt darüber hinaus den Rahmen der Ostseestrategien.",
+    open: "Ein diesem Rahmen zugeordneter Landesbeitrag mit Aktivitäten von Bund, Ländern und weiteren Ostseeanrainern.",
+    relatedSources: [
+      ["Deutsch-polnische Partner beantragen Projekt CLIMARESCO für eine gemeinsame Task Force im Katastrophenschutz / LK Vorpommern-Greifswald", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Deutsch-polnische-Partner-beantragen-Projekt-CLIMARESCO-f%C3%BCr-eine-gemeinsame-Task-Force-im-Katastrophenschutz.php?FID=3079.47865.1&ModID=255"],
+      ["Koalitionsvertrag · EU- und MV-Ostseestrategie", "https://uv-mv.de/wp-content/uploads/2026/11/Koalitionsvertrag_2026-2031.pdf#page=115"]
+    ]
+  }],
+  "MV26-12-107": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Deutsche und polnische Partner haben im Projekt OdraClimateGuard ihre Einsatzplanung abgestimmt. Eine erste gemeinsame Übung ist für das zweite Halbjahr 2027 vorgesehen.",
+    sourceTitle: "Grenzüberschreitender Katastrophenschutz: Deutsche und polnische Partner stimmen gemeinsame Einsatzplanung ab / LK Vorpommern-Greifswald",
+    url: "https://www.kreis-vg.de/Landkreis/Gef%C3%B6rderte-Projekte/Grenz%C3%BCberschreitender-Katastrophenschutz-Deutsche-und-polnische-Partner-stimmen-gemeinsame-Einsatzplanung-ab.php?FID=3079.47284.1&ModID=7&NavID=3079.8&object=tx%2C3079.5",
+    evidence: "Deutsche und polnische Partner haben im Projekt OdraClimateGuard ihre Einsatzplanung abgestimmt. Eine erste gemeinsame Übung ist für das zweite Halbjahr 2027 vorgesehen.",
+    status: "partial",
+    reason: "Deutsche und polnische Partner haben im Projekt OdraClimateGuard ihre Einsatzplanung abgestimmt. Eine erste gemeinsame Übung ist für das zweite Halbjahr 2027 vorgesehen.",
+    open: "Durchgeführte Übungen, gemeinsame Risikoanalysen und verwendete Verfahren zum Lageaustausch sowie Nachweise für weitere Ostseeanrainer.",
+    relatedSources: [
+      ["Deutsch-polnische Partner beantragen Projekt CLIMARESCO für eine gemeinsame Task Force im Katastrophenschutz / LK Vorpommern-Greifswald", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Deutsch-polnische-Partner-beantragen-Projekt-CLIMARESCO-f%C3%BCr-eine-gemeinsame-Task-Force-im-Katastrophenschutz.php?FID=3079.47865.1&ModID=255"]
+    ],
+    checklist: [
+      { title: "Abgestimmte deutsch-polnische Einsatzplanung im Oder-Raum dokumentiert", detail: "Der Landkreis dokumentiert die Abstimmung der Einsatzplanung mit polnischen Partnern im Projekt OdraClimateGuard.", source: 0 },
+      { title: "Gemeinsame Risikoanalysen und Verfahren zum Lageaustausch belegt", detail: "Gemeinsame Risikoanalysen und genutzte Verfahren zum Lageaustausch sind noch zu belegen." },
+      { title: "Vorgesehene grenzüberschreitende Übungen durchgeführt", detail: "Die erste Übung im Projekt ist für das zweite Halbjahr 2027 vorgesehen." },
+      { title: "Zusammenarbeit mit weiteren Ostseeanrainern dokumentiert", detail: "Eigenständige Nachweise für weitere Ostseeanrainer fehlen." }
+    ]
+  }],
+  "MV26-12-112": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Innenministerium dokumentiert fortgesetzte Bund-Länder-Zusammenarbeit zum Maritimen Sicherheitszentrum. Die Landtagsantwort beschreibt bestehende Koordination im maritimen Bereich.",
+    sourceTitle: "Innenministerium · Ergebnisse der Innenministerkonferenz im Dezember 2026",
+    url: "https://www.presseportal.de/blaulicht/pm/108531/6404190",
+    evidence: "Das Innenministerium dokumentiert fortgesetzte Bund-Länder-Zusammenarbeit zum Maritimen Sicherheitszentrum. Die Landtagsantwort beschreibt bestehende Koordination im maritimen Bereich.",
+    status: "partial",
+    reason: "Das Innenministerium dokumentiert fortgesetzte Bund-Länder-Zusammenarbeit zum Maritimen Sicherheitszentrum. Die Landtagsantwort beschreibt bestehende Koordination im maritimen Bereich.",
+    open: "Ein öffentlicher Tätigkeitsnachweis, der die konkrete Beteiligung des Gemeinsamen Abwehrzentrums Hybrid an der Zusammenarbeit bestätigt.",
+    relatedSources: [
+      ["Landtag · Auskunft zur maritimen Sicherheit, Drs. 8/6601", "https://www.dokumentation.landtag-mv.de/parldok/dokument/71513#page=4"]
+    ]
+  }],
+  "MV26-12-117": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Ein Landkreis bilanziert seine Waldbrandvorsorge, neue Ausstattung für weitere Gefahren ist für mehrere Orte dokumentiert und die Landesstrategie nennt einschlägige Maßnahmen.",
+    sourceTitle: "Landkreis zieht Bilanz der Waldbrandsaison 2026 / LK Vorpommern-Greifswald",
+    url: "https://www.kreis-vg.de/index.php?FID=3079.47452.1&ModID=7&object=tx%2C3079.5",
+    evidence: "Ein Landkreis bilanziert seine Waldbrandvorsorge, neue Ausstattung für weitere Gefahren ist für mehrere Orte dokumentiert und die Landesstrategie nennt einschlägige Maßnahmen.",
+    status: "partial",
+    reason: "Ein Landkreis bilanziert seine Waldbrandvorsorge, neue Ausstattung für weitere Gefahren ist für mehrere Orte dokumentiert und die Landesstrategie nennt einschlägige Maßnahmen.",
+    open: "Teilnahme- und Durchführungsberichte nach Gebiet und Gefahrenlage, insbesondere zu Hochwasser, Starkregen und Ausfällen kritischer Infrastruktur.",
+    relatedSources: [
+      ["Bund übergibt CBRN-Erkundungswagen an Mecklenburg-Vorpommern  Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/bund-uebergibt-cbrn-erkundungswagen-mecklenburg-vorpommern"],
+      ["Klimaanpassungsstrategie · Maßnahmen im Bevölkerungsschutz", "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=81"]
+    ]
+  }],
+  "MV26-12-126": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landeshaushalt weist Personalstellen unter anderem beim Landesverfassungsgericht aus. Das Justizministerium meldet Einstellungen für Gerichte und Staatsanwaltschaften. Die amtliche Standortübersicht dokumentiert die Struktur.",
+    sourceTitle: "Landeshaushalt · Personalübersicht einschließlich Landesverfassungsgericht",
+    url: "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=185",
+    evidence: "Der Landeshaushalt weist Personalstellen unter anderem beim Landesverfassungsgericht aus. Das Justizministerium meldet Einstellungen für Gerichte und Staatsanwaltschaften. Die amtliche Standortübersicht dokumentiert die Struktur.",
+    status: "partial",
+    reason: "Der Landeshaushalt weist Personalstellen unter anderem beim Landesverfassungsgericht aus. Das Justizministerium meldet Einstellungen für Gerichte und Staatsanwaltschaften. Die amtliche Standortübersicht dokumentiert die Struktur.",
+    open: "Aktuelle Besetzungs- und Tätigkeitsdaten, die die tatsächliche Ausstattung und Belastung der Justiz einschließlich des Landesverfassungsgerichts zeigen.",
+    relatedSources: [
+      ["Rekordzahl bei Proberichterinnen und Proberichter gehalten  Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/rekordzahl-bei-proberichterinnen-und-proberichter-gehalten"],
+      ["Startseite - Justiz Online in M-V", "https://www.mv-justiz.de/"]
+    ]
+  }],
+  "MV26-12-128": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Justizportal veröffentlicht Standorte einschließlich Zweigstellen sowie ein amtliches Gerichtsverzeichnis.",
+    sourceTitle: "Startseite - Justiz Online in M-V",
+    url: "https://www.mv-justiz.de/",
+    evidence: "Das Justizportal veröffentlicht Standorte einschließlich Zweigstellen sowie ein amtliches Gerichtsverzeichnis.",
+    status: "partial",
+    reason: "Das Justizportal veröffentlicht Standorte einschließlich Zweigstellen sowie ein amtliches Gerichtsverzeichnis.",
+    open: "Der Vergleich mit der vollständigen Standortliste zu Beginn der Wahlperiode und amtliche Entscheidungen zu etwaigen späteren Änderungen.",
+    relatedSources: [
+      ["Orts- und Gerichtsverzeichnis - Justiz Online in M-V", "https://www.mv-justiz.de/gerichte-und-staatsanwaltschaften/staatsanwaltschaften/generalstaatsanwaltschaft/Service/Orts%E2%80%93-und-Gerichtsverzeichnis/"]
+    ]
+  }],
+  "MV26-12-129": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesjustiz erläutert Beratungshilfe, Prozesskostenhilfe und Verfahrenskostenhilfe und bietet Antragsinformationen an. Damit ist die Verfügbarkeit für den aktuellen Prüfzeitraum belegt.",
+    sourceTitle: "Beratungshilfe - Justiz Online in M-V",
+    url: "https://www.mv-justiz.de/gerichte-und-staatsanwaltschaften/staatsanwaltschaften/generalstaatsanwaltschaft/Informationen/Beratungshilfe/",
+    evidence: "Die Landesjustiz erläutert Beratungshilfe, Prozesskostenhilfe und Verfahrenskostenhilfe und bietet Antragsinformationen an. Damit ist die Verfügbarkeit für den aktuellen Prüfzeitraum belegt.",
+    status: "done",
+    reason: "Die Landesjustiz erläutert Beratungshilfe, Prozesskostenhilfe und Verfahrenskostenhilfe und bietet Antragsinformationen an. Damit ist die Verfügbarkeit für den aktuellen Prüfzeitraum belegt.",
+    open: "Antrags- und Bewilligungszahlen können bei der Folgeprüfung zeigen, wie häufig die drei Hilfen genutzt werden.",
+    relatedSources: [
+      ["Prozesskostenhilfe - Justiz Online in M-V", "https://www.mv-justiz.de/gerichte-und-staatsanwaltschaften/staatsanwaltschaften/staatsanwaltschaft-rostock/Informationen/Prozesskostenhilfe/"],
+      ["§ 76 FamFG · Verfahrenskostenhilfe", "https://www.gesetze-im-internet.de/famfg/__76.html"]
+    ]
+  }],
+  "MV26-12-130-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bund und Länder haben den neuen Pakt mit Personal- und Digitalisierungssäule beschlossen. Das Land hat den Einsatz für seine zügige Umsetzung bekräftigt und Einstellungen dokumentiert.",
+    sourceTitle: "Bund und Länder beschließen neuen \"Pakt für den Rechtsstaat\": Bund stellt insgesamt 450 Millionen Euro für die Stärkung der Justiz zur Verfügung",
+    url: "https://www.justiz.bayern.de/presse-und-medien/pressemitteilungen/archiv/2026/61.php",
+    evidence: "Bund und Länder haben den neuen Pakt mit Personal- und Digitalisierungssäule beschlossen. Das Land hat den Einsatz für seine zügige Umsetzung bekräftigt und Einstellungen dokumentiert.",
+    status: "active",
+    reason: "Bund und Länder haben den neuen Pakt mit Personal- und Digitalisierungssäule beschlossen. Das Land hat den Einsatz für seine zügige Umsetzung bekräftigt und Einstellungen dokumentiert.",
+    open: "Eine MV-spezifische Umsetzungstabelle, die Stellen, tatsächlich eingesetzte Mittel und Digitalvorhaben dem Pakt zuordnet.",
+    relatedSources: [
+      ["Bundestag · Angaben zum Justizpakt, Drs. 21/6457", "https://dserver.bundestag.de/btd/21/064/2106457.pdf#page=89"],
+      ["Rekordzahl bei Proberichterinnen und Proberichter gehalten  Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/rekordzahl-bei-proberichterinnen-und-proberichter-gehalten"]
+    ]
+  }],
+  "MV26-12-136": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land und die Programmträgerin dokumentieren Mentoring in der Justiz und den Abschluss des zweiten Durchgangs.",
+    sourceTitle: "Justizministerium · Abschluss des zweiten Mentoring-Durchgangs und Frauenanteil",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/zweites-mentoring-in-der-justiz-erfolgreich-abgeschlossen",
+    evidence: "Das Land und die Programmträgerin dokumentieren Mentoring in der Justiz und den Abschluss des zweiten Durchgangs.",
+    status: "partial",
+    reason: "Das Land und die Programmträgerin dokumentieren Mentoring in der Justiz und den Abschluss des zweiten Durchgangs.",
+    open: "Dienstvereinbarungen oder Nutzungsdaten zu mobilem Arbeiten, flexiblen Arbeitszeiten und familienfreundlichen Modellen für den Prüfzeitraum.",
+    relatedSources: [
+      ["Programmträgerin · Mentoring in der Justiz M-V", "https://www.mentoring-mv.de/mentoring-programme/mentoring-in-der-justiz-mv"]
+    ],
+    checklist: [
+      { title: "Fortgeführtes Mentoring einschließlich abgeschlossenem Durchgang belegt", detail: "Das Justizministerium dokumentiert den Abschluss des zweiten Mentoring-Durchgangs.", source: 0 },
+      { title: "Mobile Arbeit und flexible Arbeitszeiten durch aktuelle Regelungen belegt", detail: "Aktuelle dienstliche Regelungen zu mobilem Arbeiten und flexiblen Zeiten fehlen." },
+      { title: "Nutzung familienfreundlicher Angebote dokumentiert", detail: "Die tatsächliche Nutzung familienfreundlicher Angebote ist noch zu belegen." }
+    ]
+  }],
+  "MV26-12-139": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Mecklenburg-Vorpommern führte auf der Justizministerkonferenz 2026 die Berichterstattung zu materiellen Grenzen und Transparenz bei externen Einzelfallweisungen. Der veröffentlichte Beschluss belegt den Einsatz auf Bund-Länder-Ebene.",
+    sourceTitle: "Justizministerkonferenz · Beschluss zum externen Weisungsrecht",
+    url: "https://www.hamburg.de/resource/blob/1179714/a48a79c482743d819374fd0eec6df55b/ii-2-materielle-grenzen-und-transparenz-bei-der-ausuebung-des-externen-weisungsrechts-im-einzelfall-data.pdf#page=1",
+    evidence: "Mecklenburg-Vorpommern führte auf der Justizministerkonferenz 2026 die Berichterstattung zu materiellen Grenzen und Transparenz bei externen Einzelfallweisungen. Der veröffentlichte Beschluss belegt den Einsatz auf Bund-Länder-Ebene.",
+    status: "done",
+    reason: "Mecklenburg-Vorpommern führte auf der Justizministerkonferenz 2026 die Berichterstattung zu materiellen Grenzen und Transparenz bei externen Einzelfallweisungen. Der veröffentlichte Beschluss belegt den Einsatz auf Bund-Länder-Ebene.",
+    open: "Eine Änderung der bundesrechtlichen Regeln wird separat weiterverfolgt.",
+    relatedSources: [
+      ["Keine Weisungen: MV-Justizministerin lässt Staatsanwaltschaften freie Hand", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/keine-weisungen-mv-justizministerin-laesst-staatsanwaltschaften-freie-hand%2Cweisungsrecht-100.html"]
+    ]
+  }],
+  "MV26-12-143": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert den elektronischen Teil der Zweiten Staatsprüfung sowie Klausurenkurse und ein Probeexamen. Das Referendariatsprogramm enthält praktische Stationen.",
+    sourceTitle: "Referendariat in M-V - Justiz Online in M-V",
+    url: "https://www.mv-justiz.de/karriere/referendariat",
+    evidence: "Das Land dokumentiert den elektronischen Teil der Zweiten Staatsprüfung sowie Klausurenkurse und ein Probeexamen. Das Referendariatsprogramm enthält praktische Stationen.",
+    status: "partial",
+    reason: "Das Land dokumentiert den elektronischen Teil der Zweiten Staatsprüfung sowie Klausurenkurse und ein Probeexamen. Das Referendariatsprogramm enthält praktische Stationen.",
+    open: "Eine datierte Übersicht der neu geänderten Ausbildungsbausteine und Rückmeldungen zur praktischen Ausbildung und Qualität.",
+    relatedSources: [
+      ["E-Examen  Regierung MV", "https://land-mv.de/seite/e-examen"],
+      ["68. Sitzung des Rechtsausschusses – Verfassungsänderung und E-Examen in der juristischen Ausbildung", "https://www.landtag-mv.de/aktuelles/artikel/68-sitzung-des-rechtsausschusses-verfassungsaenderung-und-e-examen-in-der-juristischen-ausbildung?type=28032013#page=2"]
+    ]
+  }],
+  "MV26-12-144": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das elektronische Zweite Examen wird seit Februar 2026 angeboten; weitere Prüfungsteile sind angekündigt. Die Ausbildungsseite dokumentiert Bewerbungs- und Vorbereitungsangebote.",
+    sourceTitle: "E-Examen  Regierung MV",
+    url: "https://land-mv.de/seite/e-examen",
+    evidence: "Das elektronische Zweite Examen wird seit Februar 2026 angeboten; weitere Prüfungsteile sind angekündigt. Die Ausbildungsseite dokumentiert Bewerbungs- und Vorbereitungsangebote.",
+    status: "partial",
+    reason: "Das elektronische Zweite Examen wird seit Februar 2026 angeboten; weitere Prüfungsteile sind angekündigt. Die Ausbildungsseite dokumentiert Bewerbungs- und Vorbereitungsangebote.",
+    open: "Kapazitätszahlen im Verhältnis zur Nachfrage sowie Praxisdaten darüber, wie sich die neuen Prüfungsformate auf Belastung und Zugang auswirken.",
+    relatedSources: [
+      ["68. Sitzung des Rechtsausschusses – Verfassungsänderung und E-Examen in der juristischen Ausbildung", "https://www.landtag-mv.de/aktuelles/artikel/68-sitzung-des-rechtsausschusses-verfassungsaenderung-und-e-examen-in-der-juristischen-ausbildung?type=28032013#page=2"],
+      ["Referendariat in M-V - Justiz Online in M-V", "https://www.mv-justiz.de/karriere/referendariat"]
+    ]
+  }],
+  "MV26-12-145": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das elektronische Zweite Examen wird angeboten. Die Landesjustiz nennt Klausurenkurs, Probeexamen und Informationen zum digitalen Verfahren.",
+    sourceTitle: "E-Examen  Regierung MV",
+    url: "https://land-mv.de/seite/e-examen",
+    evidence: "Das elektronische Zweite Examen wird angeboten. Die Landesjustiz nennt Klausurenkurs, Probeexamen und Informationen zum digitalen Verfahren.",
+    status: "partial",
+    reason: "Das elektronische Zweite Examen wird angeboten. Die Landesjustiz nennt Klausurenkurs, Probeexamen und Informationen zum digitalen Verfahren.",
+    open: "Eine Terminserie für den dauerhaften Betrieb und datierte Nachweise über zusätzlich eingeführte digitale Hilfsmittel und Übungen.",
+    relatedSources: [
+      ["Referendariat in M-V - Justiz Online in M-V", "https://www.mv-justiz.de/karriere/referendariat"],
+      ["Landesjustizprüfungsamt · Informationen zum E-Examen", "https://www.regierung-mv.de/static/Regierungsportal/JM/Dateien/Allgemeine%20Informationen%20zur%20Einfu%CC%88hrung%20des%20E-Examens%20in%20M-V.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Elektronische Zweite Staatsprüfung seit Februar 2026 angeboten", detail: "Die Landesregierung nennt Februar 2026 als Beginn des elektronischen Zweiten Staatsexamens.", source: 0 },
+      { title: "Klausurenkurs und Probeexamen laut Ausbildungsportal verfügbar", detail: "Die Referendariatsseite dokumentiert einen freiwilligen Klausurenkurs und ein Probeexamen.", source: 1 },
+      { title: "Erweiterte digitale Übungsangebote und Hilfsmittel sowie fortgesetzter Betrieb belegt", detail: "Weitere digitale Übungsangebote und wiederholte Durchführung sind nachzuweisen." }
+    ]
+  }],
+  "MV26-12-146": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landtag und Justizportal dokumentieren ein stufenweises Sicherheitskonzept und angewandte Einlasskontrollen an mehreren Dienststellen.",
+    sourceTitle: "Landtag · Stufenweises Konzept für Einlasskontrollen, Drucksache 8/2493",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/57598/technische_ausstattung_der_gerichte.pdf#page=6",
+    evidence: "Landtag und Justizportal dokumentieren ein stufenweises Sicherheitskonzept und angewandte Einlasskontrollen an mehreren Dienststellen.",
+    status: "partial",
+    reason: "Landtag und Justizportal dokumentieren ein stufenweises Sicherheitskonzept und angewandte Einlasskontrollen an mehreren Dienststellen.",
+    open: "Ein aktueller, öffentlich überprüfbarer Nachweis zur Anwendung und bedarfsgerechten Fortschreibung an den vorgesehenen Standorten. Betriebsdetails sind entbehrlich.",
+    relatedSources: [
+      ["Justizportal M-V · Öffentliche Bestätigung von Einlasskontrollen", "https://www.mv-justiz.de/gerichte-und-staatsanwaltschaften/ordentliche-gerichte/landgericht-schwerin"],
+      ["Landtag · Auskunft zur Sicherheit der Gerichte, Drs. 7/2084", "https://www.dokumentation.landtag-mv.de/Parldok/dokument/41080/sicherheit-der-gerichte-mecklenburg-vorpommerns.pdf#page=2"]
+    ]
+  }],
+  "MV26-12-149": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesjustiz dokumentiert die E-Akte in bestehenden Verfahren. Der neue Pakt enthält eine Digitalisierungssäule und schafft einen Rahmen für weitere Verbundprojekte.",
+    sourceTitle: "Gerichte & Staatsanwaltschaften MV  Digitale Justizinformationen",
+    url: "https://www.land-mv.de/thema/gerichte-und-staatsanwaltschaft",
+    evidence: "Die Landesjustiz dokumentiert die E-Akte in bestehenden Verfahren. Der neue Pakt enthält eine Digitalisierungssäule und schafft einen Rahmen für weitere Verbundprojekte.",
+    status: "partial",
+    reason: "Die Landesjustiz dokumentiert die E-Akte in bestehenden Verfahren. Der neue Pakt enthält eine Digitalisierungssäule und schafft einen Rahmen für weitere Verbundprojekte.",
+    open: "Projekt- und Betriebsberichte zur erneuerten IT-Infrastruktur, zum Beitrag des Landes in Länderverbünden und zum konkreten Stand der Justizcloud.",
+    relatedSources: [
+      ["Elektronische Akte - Justiz Online in M-V", "https://www.mv-justiz.de/gerichte-und-staatsanwaltschaften/fachgerichte/sozialgerichte/landessozialgericht/Service/Elektronische-Akte/"],
+      ["Bund und Länder beschließen neuen \"Pakt für den Rechtsstaat\": Bund stellt insgesamt 450 Millionen Euro für die Stärkung der Justiz zur Verfügung", "https://www.justiz.bayern.de/presse-und-medien/pressemitteilungen/archiv/2026/61.php"]
+    ]
+  }],
+  "MV26-12-150": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Justiz veröffentlicht Gerichtsadressen und Antragsformulare für Beratungshilfe mit Möglichkeiten der Antragstellung außerhalb eines Onlineverfahrens.",
+    sourceTitle: "Beratungshilfe - Justiz Online in M-V",
+    url: "https://www.mv-justiz.de/gerichte-und-staatsanwaltschaften/staatsanwaltschaften/generalstaatsanwaltschaft/Informationen/Beratungshilfe/",
+    evidence: "Die Justiz veröffentlicht Gerichtsadressen und Antragsformulare für Beratungshilfe mit Möglichkeiten der Antragstellung außerhalb eines Onlineverfahrens.",
+    status: "partial",
+    reason: "Die Justiz veröffentlicht Gerichtsadressen und Antragsformulare für Beratungshilfe mit Möglichkeiten der Antragstellung außerhalb eines Onlineverfahrens.",
+    open: "Aktuelle Nachweise über persönliche Anlaufstellen und ihre Nutzung auch bei anderen Verfahren, in denen Menschen Unterstützung ohne digitalen Zugang brauchen.",
+    relatedSources: [
+      ["Antrag auf Bewilligung von Beratungshilfe", "https://www.mv-justiz.de/static/MVJ/Zentrale%20Formulare/Amtsgerichte/Beratungshilfe/agI1.pdf#page=5"],
+      ["Startseite - Justiz Online in M-V", "https://www.mv-justiz.de/"]
+    ]
+  }],
+  "MV26-12-153": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Elektronischer Rechtsverkehr bei Staatsanwaltschaften und E-Akte bei Gerichten sind belegt. Damit sind Teile der digitalen Infrastruktur vorhanden.",
+    sourceTitle: "Elektronischer Rechtsverkehr - Justiz Online in M-V",
+    url: "https://www.mv-justiz.de/gerichte-und-staatsanwaltschaften/staatsanwaltschaften/generalstaatsanwaltschaft/Service/Elektronischer-Rechtsverkehr/",
+    evidence: "Elektronischer Rechtsverkehr bei Staatsanwaltschaften und E-Akte bei Gerichten sind belegt. Damit sind Teile der digitalen Infrastruktur vorhanden.",
+    status: "partial",
+    reason: "Elektronischer Rechtsverkehr bei Staatsanwaltschaften und E-Akte bei Gerichten sind belegt. Damit sind Teile der digitalen Infrastruktur vorhanden.",
+    open: "Ein Betriebsbericht über neu verknüpfte Arbeitsabläufe und tatsächlichen elektronischen Austausch zwischen Polizei, Staatsanwaltschaften, Gerichten und Vollzug.",
+    relatedSources: [
+      ["Elektronische Akte - Justiz Online in M-V", "https://www.mv-justiz.de/gerichte-und-staatsanwaltschaften/fachgerichte/sozialgerichte/landessozialgericht/Service/Elektronische-Akte/"],
+      ["Gerichte & Staatsanwaltschaften MV  Digitale Justizinformationen", "https://www.land-mv.de/thema/gerichte-und-staatsanwaltschaft"]
+    ]
+  }],
+  "MV26-12-156": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV hat den Bundesratsantrag zu geschlechtsbezogenen Tatmotiven mit eingebracht. Der Bund berichtete Anfang Dezember, dass er an einem Gesetzentwurf zu einem neuen Mordmerkmal arbeitet.",
+    sourceTitle: "Bundesrat · Antrag zu geschlechtsbezogenen Tatmotiven, Drs. 345/26",
+    url: "https://dserver.bundestag.de/brd/2026/0345-26.pdf",
+    evidence: "MV hat den Bundesratsantrag zu geschlechtsbezogenen Tatmotiven mit eingebracht. Der Bund berichtete Anfang Dezember, dass er an einem Gesetzentwurf zu einem neuen Mordmerkmal arbeitet.",
+    status: "active",
+    reason: "MV hat den Bundesratsantrag zu geschlechtsbezogenen Tatmotiven mit eingebracht. Der Bund berichtete Anfang Dezember, dass er an einem Gesetzentwurf zu einem neuen Mordmerkmal arbeitet.",
+    open: "Eine ausdrücklich auf die Strafverfolgungsstatistik bezogene Landesforderung unter der vereinbarten Bedingung eines entsprechenden Mordmerkmals.",
+    relatedSources: [
+      ["Bundestag · Stand der Gesetzesinitiative des Bundes, Drs. 21/9065", "https://dserver.bundestag.de/btd/21/090/2109065.pdf#page=9"],
+      ["Koalitionsvertrag · Justiz und Gewaltschutz", "https://uv-mv.de/wp-content/uploads/2026/11/Koalitionsvertrag_2026-2031.pdf#page=100"]
+    ]
+  }],
+  "MV26-12-157": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie benennt Gewaltschutz im Sorge- und Umgangsrecht als Fortbildungsfeld. Der amtliche Bericht zur Istanbul-Konvention dokumentiert die Vorbereitung einer Fachtagung für mehrere Justizberufe einschließlich Familienrichterschaft.",
+    sourceTitle: "Landesstrategie · Fortbildungen für die Justiz",
+    url: "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=25",
+    evidence: "Die Landesstrategie benennt Gewaltschutz im Sorge- und Umgangsrecht als Fortbildungsfeld. Der amtliche Bericht zur Istanbul-Konvention dokumentiert die Vorbereitung einer Fachtagung für mehrere Justizberufe einschließlich Familienrichterschaft.",
+    status: "active",
+    reason: "Die Landesstrategie benennt Gewaltschutz im Sorge- und Umgangsrecht als Fortbildungsfeld. Der amtliche Bericht zur Istanbul-Konvention dokumentiert die Vorbereitung einer Fachtagung für mehrere Justizberufe einschließlich Familienrichterschaft.",
+    open: "Aktuelle Programme und Durchführung für Familienrichterinnen und Familienrichter, insbesondere zu neuen Regeln und Schutzmaßnahmen in Sorge- und Umgangsverfahren.",
+    relatedSources: [
+      ["Landesbericht zur Istanbul-Konvention · Fortbildungen der Justiz", "https://www.bmbfsfj.bund.de/resource/blob/272456/86900848b0662ac950b664a4ab877bfa/grevio-evaluierungsbericht-istanbul-konvention-2025-data.pdf#page=226"]
+    ]
+  }],
+  "MV26-12-158": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat Fortbildungen zu Gewaltschutz in seiner Strategie vorgesehen und frühere Fortbildungsaktivitäten im Länderbericht benannt.",
+    sourceTitle: "Landesstrategie · Fortbildungen für die Justiz",
+    url: "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=25",
+    evidence: "Das Land hat Fortbildungen zu Gewaltschutz in seiner Strategie vorgesehen und frühere Fortbildungsaktivitäten im Länderbericht benannt.",
+    status: "active",
+    reason: "Das Land hat Fortbildungen zu Gewaltschutz in seiner Strategie vorgesehen und frühere Fortbildungsaktivitäten im Länderbericht benannt.",
+    open: "Veranstaltungsberichte für Landesangebote in dieser Wahlperiode sowie nachweisbare Beteiligung an länderübergreifenden Formaten.",
+    relatedSources: [
+      ["Landesbericht zur Istanbul-Konvention · Fortbildungen der Justiz", "https://www.bmbfsfj.bund.de/resource/blob/272456/86900848b0662ac950b664a4ab877bfa/grevio-evaluierungsbericht-istanbul-konvention-2025-data.pdf#page=226"],
+      ["Koalitionsvertrag · Justiz und Gewaltschutz", "https://uv-mv.de/wp-content/uploads/2026/11/Koalitionsvertrag_2026-2031.pdf#page=100"]
+    ]
+  }],
+  "MV26-12-160": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land erläutert die Prozessbegleitung, die Opferhilfe bietet sie regional an. Die Landesstrategie dokumentiert zusätzlich den Einsatz für einen erweiterten bundesrechtlichen Anspruch.",
+    sourceTitle: "Psychosoziale Prozessbegleitung  Regierung MV",
+    url: "https://www.land-mv.de/seite/psychosoziale-prozessbegleitung",
+    evidence: "Das Land erläutert die Prozessbegleitung, die Opferhilfe bietet sie regional an. Die Landesstrategie dokumentiert zusätzlich den Einsatz für einen erweiterten bundesrechtlichen Anspruch.",
+    status: "partial",
+    reason: "Das Land erläutert die Prozessbegleitung, die Opferhilfe bietet sie regional an. Die Landesstrategie dokumentiert zusätzlich den Einsatz für einen erweiterten bundesrechtlichen Anspruch.",
+    open: "Aktuelle Finanzierung, Zahl verfügbarer qualifizierter Begleitpersonen und regionale Tätigkeitsdaten zum tatsächlich erreichten Angebot.",
+    relatedSources: [
+      ["Psychosoziale Prozessbegleitung: Opferhilfe M-V", "https://www.opferhilfe-mv.de/sie-brauchen-hilfe/psychosoziale-prozessbegleitung"],
+      ["Landesstrategie · Einsatz für psychosoziale Prozessbegleitung", "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=42"]
+    ]
+  }],
+  "MV26-12-163": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die JVA Stralsund dokumentiert Übergangsmanagement mit Arbeitsverwaltung und Bildungsträgern. Das Landesamt nennt die Rückfallvermeidung als Ziel ambulanter Arbeit.",
+    sourceTitle: "Vollzugsplanung - Behandlungsangebote",
+    url: "https://www.justiz-in-mv.de/jvahst/Die-JVA/Behandlung%E2%80%93und%E2%80%93Betreuung/Vollzugsplanung-%E2%80%93-Behandlungsangebote/",
+    evidence: "Die JVA Stralsund dokumentiert Übergangsmanagement mit Arbeitsverwaltung und Bildungsträgern. Das Landesamt nennt die Rückfallvermeidung als Ziel ambulanter Arbeit.",
+    status: "partial",
+    reason: "Die JVA Stralsund dokumentiert Übergangsmanagement mit Arbeitsverwaltung und Bildungsträgern. Das Landesamt nennt die Rückfallvermeidung als Ziel ambulanter Arbeit.",
+    open: "Die landesweite Reichweite der Nachsorge und vergleichbare Rückfalldaten für Entlassungsjahrgänge.",
+    relatedSources: [
+      ["Landesamt für ambulante Straffälligenarbeit  Regierung MV", "https://land-mv.de/seite/landesamt-fuer-ambulante-straffaelligenarbeit"]
+    ]
+  }],
+  "MV26-12-164": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bützow und Waldeck beschreiben medizinische und psychologische Versorgung. Bützow dokumentiert zusätzlich Behandlungs- und Betreuungsangebote.",
+    sourceTitle: "Berufsgruppen",
+    url: "https://www.justiz-in-mv.de/jvab/Die-JVA/Berufsgruppen",
+    evidence: "Bützow und Waldeck beschreiben medizinische und psychologische Versorgung. Bützow dokumentiert zusätzlich Behandlungs- und Betreuungsangebote.",
+    status: "partial",
+    reason: "Bützow und Waldeck beschreiben medizinische und psychologische Versorgung. Bützow dokumentiert zusätzlich Behandlungs- und Betreuungsangebote.",
+    open: "Eine entsprechende Übersicht für alle Anstalten mit Personal- und anonymisierten Nutzungsdaten.",
+    relatedSources: [
+      ["Berufsgruppen", "https://www.justiz-in-mv.de/jvaw/Die-JVA/Berufsgruppen/"],
+      ["Behandlung und Betreuung", "https://www.justiz-in-mv.de/jvab/Die-JVA/Behandlung-und-Betreuung/"]
+    ],
+    checklist: [
+      { title: "Medizinische und psychologische Versorgung in Bützow und Waldeck dokumentiert", detail: "Die Berufsgruppenbeschreibungen beider Anstalten weisen medizinische und psychologische Dienste aus.", source: 0 },
+      { title: "Landesweite Verfügbarkeit einschließlich der übrigen Anstalten belegt", detail: "Entsprechende aktuelle Angebotsnachweise für die übrigen Anstalten fehlen." },
+      { title: "Personal- und anonymisierte Nutzungsdaten vorgelegt", detail: "Übergreifende Personal- und anonymisierte Nutzungsdaten sind noch zu belegen." }
+    ]
+  }],
+  "MV26-12-165": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die JVA Bützow dokumentiert Arbeitsbetriebe und auf Fähigkeiten ausgerichtete Beschäftigung. Eine Landtagsantwort erfasst vorhandene Beschäftigungsplätze als Planungsgrundlage.",
+    sourceTitle: "Arbeitsbetriebe",
+    url: "https://www.justiz-in-mv.de/jvab/Die-JVA/Arbeitsbetriebe/",
+    evidence: "Die JVA Bützow dokumentiert Arbeitsbetriebe und auf Fähigkeiten ausgerichtete Beschäftigung. Eine Landtagsantwort erfasst vorhandene Beschäftigungsplätze als Planungsgrundlage.",
+    status: "partial",
+    reason: "Die JVA Bützow dokumentiert Arbeitsbetriebe und auf Fähigkeiten ausgerichtete Beschäftigung. Eine Landtagsantwort erfasst vorhandene Beschäftigungsplätze als Planungsgrundlage.",
+    open: "Vergleichbare Kurs- und Beschäftigungsdaten, Abschlüsse und dokumentierte Angebotsänderungen nach Bedarf und Arbeitsmarkt.",
+    relatedSources: [
+      ["Landtag · Beschäftigungsplätze im Justizvollzug, Drs. 8/6169", "https://www.dokumentation.landtag-mv.de/parldok/Dokument/70168#page=4"],
+      ["Vollzugsplanung - Behandlungsangebote", "https://www.justiz-in-mv.de/jvahst/Die-JVA/Behandlung%E2%80%93und%E2%80%93Betreuung/Vollzugsplanung-%E2%80%93-Behandlungsangebote/"]
+    ]
+  }],
+  "MV26-12-166": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Qualitätshandbuch der Sozialen Dienste beschreibt die Vermittlungsunterstützung bei Ausbildung und Arbeit. Das Landesamt weist die regionalen Dienststellen aus.",
+    sourceTitle: "Landesamt · Qualitätshandbuch der Sozialen Dienste",
+    url: "https://www.justiz-in-mv.de/static/STRAFA/LASTAR/Dateien/Qualit%C3%A4tshandbuch%20der%20Sozialen%20Dienste%20der%20Justiz%20%28Teil%201%29.pdf#page=31",
+    evidence: "Das Qualitätshandbuch der Sozialen Dienste beschreibt die Vermittlungsunterstützung bei Ausbildung und Arbeit. Das Landesamt weist die regionalen Dienststellen aus.",
+    status: "partial",
+    reason: "Das Qualitätshandbuch der Sozialen Dienste beschreibt die Vermittlungsunterstützung bei Ausbildung und Arbeit. Das Landesamt weist die regionalen Dienststellen aus.",
+    open: "Aktuelle Kooperationen sowie anonymisierte Beratungs- und Vermittlungszahlen, die eine Verbesserung für die Bewährungshilfe belegen.",
+    relatedSources: [
+      ["Soziale Dienste", "https://www.justiz-in-mv.de/lastar/Soziale-Dienste"]
+    ]
+  }],
+  "MV26-12-167": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für den Justizvollzug gibt es ein Fortbildungsprogramm. Eine Landtagsantwort dokumentiert einen Personalstand und das Land berichtet über Ausbildungsabschlüsse in der Justiz.",
+    sourceTitle: "Fortbildungskatalog 2026",
+    url: "https://www.justiz-in-mv.de/bjv/Fortbildung/Fortbildungskatalog/",
+    evidence: "Für den Justizvollzug gibt es ein Fortbildungsprogramm. Eine Landtagsantwort dokumentiert einen Personalstand und das Land berichtet über Ausbildungsabschlüsse in der Justiz.",
+    status: "partial",
+    reason: "Für den Justizvollzug gibt es ein Fortbildungsprogramm. Eine Landtagsantwort dokumentiert einen Personalstand und das Land berichtet über Ausbildungsabschlüsse in der Justiz.",
+    open: "Vergleichbare Daten zu Arbeitsbedingungen und Gesundheitsschutz der Vollzugsbeschäftigten sowie Nutzung konkreter Entwicklungs- und Fortbildungsangebote.",
+    relatedSources: [
+      ["Landtag · Personalsituation im Justizvollzug, Drs. 8/5241", "https://www.dokumentation.landtag-mv.de/parldok/dokument/66002/8_5241_situation_der_landesjustiz#page=12"],
+      ["Zeugnisse für Nachwuchskräfte in der Justiz übergeben  Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/zeugnisse-fuer-nachwuchskraefte-der-justiz-uebergeben"]
+    ]
+  }],
+  "MV26-12-168": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesbauunterlagen weisen Maßnahmen zur Grundinstandsetzung und Ersteinrichtung der JVA Bützow aus. Das Land beschreibt die bestehenden Vollzugseinrichtungen.",
+    sourceTitle: "Landeshaushalt · Grundinstandsetzung JVA Bützow",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP12-Hochbaumassnahmen.pdf#page=71",
+    evidence: "Die Landesbauunterlagen weisen Maßnahmen zur Grundinstandsetzung und Ersteinrichtung der JVA Bützow aus. Das Land beschreibt die bestehenden Vollzugseinrichtungen.",
+    status: "active",
+    reason: "Die Landesbauunterlagen weisen Maßnahmen zur Grundinstandsetzung und Ersteinrichtung der JVA Bützow aus. Das Land beschreibt die bestehenden Vollzugseinrichtungen.",
+    open: "Abnahmen, Betriebsnachweise und öffentliche Übersichten über tatsächlich erreichte Verbesserungen bei Unterbringung, Behandlung und Sicherheit.",
+    relatedSources: [
+      ["Landeshaushalt · Ersteinrichtung JVA Bützow", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP12-Hochbaumassnahmen.pdf#page=24"],
+      ["Justizvollzug  Regierung MV", "https://www.land-mv.de/seite/justizvollzug"]
+    ]
+  }],
+  "MV26-12-170": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Justizministerin berichtete über einen Rückgang der durchschnittlichen täglichen Belegung wegen Ersatzfreiheitsstrafen von 71,2 im Jahr 2023 auf 50,4 im Jahr 2025. Die Gerichtshilfe vermittelt unter anderem gemeinnützige Arbeit.",
+    sourceTitle: "MV: Jeder 19. Häftling wegen nicht bezahlter Geldstrafen im Gefängnis",
+    url: "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/mv-jeder-19-haeftling-wegen-nicht-bezahlter-geldstrafen-im-gefaengnis%2Cgefaengnis-128.html",
+    evidence: "Die Justizministerin berichtete über einen Rückgang der durchschnittlichen täglichen Belegung wegen Ersatzfreiheitsstrafen von 71,2 im Jahr 2023 auf 50,4 im Jahr 2025. Die Gerichtshilfe vermittelt unter anderem gemeinnützige Arbeit.",
+    status: "partial",
+    reason: "Die Justizministerin berichtete über einen Rückgang der durchschnittlichen täglichen Belegung wegen Ersatzfreiheitsstrafen von 71,2 im Jahr 2023 auf 50,4 im Jahr 2025. Die Gerichtshilfe vermittelt unter anderem gemeinnützige Arbeit.",
+    open: "Aktuelle, vergleichbare Jahreszahlen der betroffenen Personen. Die tägliche Belegung unterscheidet sich von der Zahl der Personen und wird zusätzlich durch die Haftdauer beeinflusst.",
+    relatedSources: [
+      ["Landtag · Auskunft zu Ersatzfreiheitsstrafen, Drs. 8/6031", "https://www.dokumentation.landtag-mv.de/parldok/dokument/69040/8_6031_ersatzfreiheitsstrafe_aufgrund_einer_verurteilung_wegen_schwarzfahrens_nach_265a_stgb#page=2"],
+      ["Soziale Dienste", "https://www.justiz-in-mv.de/lastar/Soziale-Dienste"]
+    ],
+    checklist: [
+      { title: "Vermittlung in freie Arbeit zur Haftvermeidung als Angebot belegt", detail: "Die Sozialen Dienste dokumentieren Vermittlung in freie Arbeit zur Vermeidung von Ersatzfreiheitsstrafen.", source: 2 },
+      { title: "Zahl der Personen, die eine Ersatzfreiheitsstrafe verbüßen, nach Jahren vergleichbar ausgewiesen", detail: "Die gemeldete tägliche Belegung ersetzt keine Jahresstatistik der betroffenen Personen." },
+      { title: "Rückgang der Personenzahl im aktuellen Prüfzeitraum belegt", detail: "Vergleichbare Jahreszahlen müssen den Rückgang für die aktuelle Prüfperiode belegen." }
+    ]
   }]
 };
