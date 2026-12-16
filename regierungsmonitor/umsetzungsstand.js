@@ -16625,5 +16625,151 @@ const publishedReviews = {
       ["Hochschule Neubrandenburg · BLU-Studienangebot 2026", "https://www.hs-nb.de/storages/hs-neubrandenburg/Hochschule/PDF/Flyer/Bauingenieurwesen.pdf#page=1"],
       ["Hochschule Neubrandenburg · Kooperatives Bauingenieurstudium", "https://www.hs-nb.de/studiengaenge/bachelor/bauingenieurwesen/"]
     ]
+  }],
+  "MV26-01-004": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesmarketing hält die Dachkampagne „MV tut gut“ öffentlich präsent. Invest in MV dokumentiert die 2025 gestartete Wirtschafts- und Industriemarketingkampagne. Die Tourismusgesellschaft zog im Dezember Bilanz zu ihrer Herbstkampagne, die im September und Oktober lief.",
+    sourceTitle: "Landesmarketing · Kampagnenportal MV tut gut",
+    url: "https://www.mv-tut-gut.de/startseite",
+    evidence: "Das Landesmarketing hält die Dachkampagne „MV tut gut“ öffentlich präsent. Invest in MV dokumentiert die 2025 gestartete Wirtschafts- und Industriemarketingkampagne. Die Tourismusgesellschaft zog im Dezember Bilanz zu ihrer Herbstkampagne, die im September und Oktober lief.",
+    status: "partial",
+    reason: "Das Landesmarketing hält die Dachkampagne „MV tut gut“ öffentlich präsent. Invest in MV dokumentiert die 2025 gestartete Wirtschafts- und Industriemarketingkampagne. Die Tourismusgesellschaft zog im Dezember Bilanz zu ihrer Herbstkampagne, die im September und Oktober lief.",
+    open: "Offen bleibt ein Tätigkeitsnachweis für die gemeinsame Weiterentwicklung der Dachkampagne seit Vertragsbeginn, einschließlich der Zusammenarbeit mit dem Agrar- und Ernährungsmarketing und neu erreichter Zielgruppen.",
+    relatedSources: [
+      ["Invest in MV · Wirtschafts- und Industriemarketingkampagne", "https://www.invest-in-mv.de/kampagne"],
+      ["MV Tourismus · Dezember-Rückblick auf die Herbstkampagne", "https://tourismus.mv/artikel/bundesweit-ausgespielte-kampagne-herbstlich-willkommen-erfolgreich-beendet"],
+      ["Koalitionsvertrag · Standort- und Industriestrategie, PDF-S. 14", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=14"]
+    ]
+  }],
+  "MV26-01-006": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Investitionsgipfel 2025 dokumentiert ressortübergreifende Aufträge als Ausgangsstand. In den geprüften öffentlichen Unterlagen findet sich seit Vertragsbeginn kein Ergebnis der zugesagten Beratung mit den Partnern des Zukunftsbündnisses über Großinvestitionen.",
+    sourceTitle: "Landtagsdrucksache 8/5163 · Ergebnisse des Investitionsgipfels 2025",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/65452/8_5163_mv_plan_2035_ergebnisse_des_mv_investitionsgipfels_vom_15_juli_2025#page=6",
+    evidence: "Der Investitionsgipfel 2025 dokumentiert ressortübergreifende Aufträge als Ausgangsstand. In den geprüften öffentlichen Unterlagen findet sich seit Vertragsbeginn kein Ergebnis der zugesagten Beratung mit den Partnern des Zukunftsbündnisses über Großinvestitionen.",
+    status: "noEvidence",
+    reason: "Der Investitionsgipfel 2025 dokumentiert ressortübergreifende Aufträge als Ausgangsstand. In den geprüften öffentlichen Unterlagen findet sich seit Vertragsbeginn kein Ergebnis der zugesagten Beratung mit den Partnern des Zukunftsbündnisses über Großinvestitionen.",
+    open: "Ein datierter Termin, die beteiligten Partner und dokumentierte Ergebnisse zur gemeinsamen Abstimmung von Wohnungsbau, Gewerbestandorten, Fachkräftesicherung und Infrastruktur bleiben zu belegen.",
+    relatedSources: [
+      ["Koalitionsvertrag · Standort- und Industriestrategie, PDF-S. 14", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=14"]
+    ]
+  }],
+  "MV26-01-007": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Staatskanzlei dokumentiert ihre Außenwirtschaftsberatung und das Angebot der einzelbetrieblichen Messeförderung. Bei der MEDICA vom 16. bis 19. November präsentierten sich laut Wirtschaftsministerium neun Unternehmen und Einrichtungen aus MV. Die IHKs veröffentlichen Reiseangebote für Unternehmen.",
+    sourceTitle: "Staatskanzlei · Beratung, Außenwirtschaft und Messeförderung",
+    url: "https://land-mv.de/seite/aussenwirtschaft-und-messen",
+    evidence: "Die Staatskanzlei dokumentiert ihre Außenwirtschaftsberatung und das Angebot der einzelbetrieblichen Messeförderung. Bei der MEDICA vom 16. bis 19. November präsentierten sich laut Wirtschaftsministerium neun Unternehmen und Einrichtungen aus MV. Die IHKs veröffentlichen Reiseangebote für Unternehmen.",
+    status: "partial",
+    reason: "Die Staatskanzlei dokumentiert ihre Außenwirtschaftsberatung und das Angebot der einzelbetrieblichen Messeförderung. Bei der MEDICA vom 16. bis 19. November präsentierten sich laut Wirtschaftsministerium neun Unternehmen und Einrichtungen aus MV. Die IHKs veröffentlichen Reiseangebote für Unternehmen.",
+    open: "Offen sind der konkrete Bedarf der Betriebe bei der Wahl der Märkte und Leistungen sowie die Nutzung von Beratung, Förderung und Reisen über die belegten Fälle hinaus.",
+    relatedSources: [
+      ["Wirtschaftsministerium · MV auf der MEDICA vom 16. bis 19. November", "https://land-mv.de/aktuelles/presse/pressemitteilung/gesundheitswirtschaft-aus-mv-praesentiert-innovationen-auf"],
+      ["IHK Neubrandenburg · Liste der Delegationsreisen", "https://www.neubrandenburg.ihk.de/international/veranstaltungen-messen/delegationsreisen"]
+    ]
+  }],
+  "MV26-01-009": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die dritte Ausgabe wurde am 16. April 2026 in Rostock durchgeführt. Die Landesregierung nennt für die vierte Ausgabe den 6. April 2028 in Rostock. Damit ist der nächste Termin öffentlich festgelegt.",
+    sourceTitle: "Veranstalter · Rückblick Baltic Sea Business Day 2026",
+    url: "https://www.balticsea-business-day.de/de/",
+    evidence: "Die dritte Ausgabe wurde am 16. April 2026 in Rostock durchgeführt. Die Landesregierung nennt für die vierte Ausgabe den 6. April 2028 in Rostock. Damit ist der nächste Termin öffentlich festgelegt.",
+    status: "active",
+    reason: "Die dritte Ausgabe wurde am 16. April 2026 in Rostock durchgeführt. Die Landesregierung nennt für die vierte Ausgabe den 6. April 2028 in Rostock. Damit ist der nächste Termin öffentlich festgelegt.",
+    open: "Das konkrete Programm, die Durchführung und ein Veranstaltungsbericht der nächsten Ausgabe stehen aus.",
+    relatedSources: [
+      ["Landesregierung · Nächster Baltic Sea Business Day am 6. April 2028", "https://www.land-mv.de/thema/aussenwirtschaft-des-landes-mecklenburg-vorpommern"]
+    ],
+    checklist: [
+      { title: "Letzte durchgeführte Ausgabe dokumentiert", detail: "Der Veranstalter berichtet über die Ausgabe vom 16. April 2026.", source: 0 },
+      { title: "Nächste Ausgabe terminiert", detail: "Das Land nennt den 6. April 2028 in Rostock.", source: 1 },
+      { title: "Nächste Ausgabe durchgeführt", detail: "Programm und Veranstaltungsbericht sind als Nachweise vorgesehen." }
+    ]
+  }],
+  "MV26-01-010": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die IHK Neubrandenburg listet eine Markterkundungsreise nach Indien für Landtechnik vom 23. bis 27. November 2026. Das Programm der AHK Indien dokumentiert die Zielbranche. Das Netzwerk EEN MV hat zudem einen Beratungstermin zur Markterschließung in Zentralasien für den 3. November veröffentlicht.",
+    sourceTitle: "IHK Neubrandenburg · Liste der Delegationsreisen",
+    url: "https://www.neubrandenburg.ihk.de/international/veranstaltungen-messen/delegationsreisen",
+    evidence: "Die IHK Neubrandenburg listet eine Markterkundungsreise nach Indien für Landtechnik vom 23. bis 27. November 2026. Das Programm der AHK Indien dokumentiert die Zielbranche. Das Netzwerk EEN MV hat zudem einen Beratungstermin zur Markterschließung in Zentralasien für den 3. November veröffentlicht.",
+    status: "partial",
+    reason: "Die IHK Neubrandenburg listet eine Markterkundungsreise nach Indien für Landtechnik vom 23. bis 27. November 2026. Das Programm der AHK Indien dokumentiert die Zielbranche. Das Netzwerk EEN MV hat zudem einen Beratungstermin zur Markterschließung in Zentralasien für den 3. November veröffentlicht.",
+    open: "Für die Reise fehlt ein Teilnahme- oder Ergebnisbericht, der Betriebe aus MV ausweist. Bei weiteren Nicht-Ostseemärkten ist zu belegen, ob Betriebe die Beratung oder Reisen tatsächlich genutzt haben.",
+    relatedSources: [
+      ["AHK Indien · Programm der Markterkundungsreise vom 23. bis 27. November", "https://indien.ahk.de/en/content/pdf-download/958730/18990779?inLanguage=eng-GB#page=1"],
+      ["Enterprise Europe Network MV · Zentralasien-Beratung", "https://enterprise-europe-mv.de/"]
+    ]
+  }],
+  "MV26-01-011": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Auf der internationalen MEDICA präsentierten sich im November neun MV-Unternehmen und Einrichtungen der Gesundheitswirtschaft. Beim MVpreneur Day dokumentiert die Universität ein Gründungsformat mit Internationalisierung im Programm.",
+    sourceTitle: "Wirtschaftsministerium · MV auf der MEDICA vom 16. bis 19. November",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/gesundheitswirtschaft-aus-mv-praesentiert-innovationen-auf",
+    evidence: "Auf der internationalen MEDICA präsentierten sich im November neun MV-Unternehmen und Einrichtungen der Gesundheitswirtschaft. Beim MVpreneur Day dokumentiert die Universität ein Gründungsformat mit Internationalisierung im Programm.",
+    status: "partial",
+    reason: "Auf der internationalen MEDICA präsentierten sich im November neun MV-Unternehmen und Einrichtungen der Gesundheitswirtschaft. Beim MVpreneur Day dokumentiert die Universität ein Gründungsformat mit Internationalisierung im Programm.",
+    open: "Welche Gründungen konkret an internationalem Austausch teilgenommen haben, welche neuen Partnerschaften entstanden sind und in welchen Zukunftsbranchen sich der Austausch gegenüber dem bisherigen Stand ausgeweitet hat, bleibt offen.",
+    relatedSources: [
+      ["Universität Rostock · Rückblick MVpreneur Day 2026", "https://www.uni-rostock.de/universitaet/kommunikation-und-aktuelles/presse-und-kommunikationsstelle/medieninformationen/detailansicht/n/mvpreneur-day-transfer-edition-in-rostock-bringt-rund-400-menschen-aus-forschung-gruendung-und-wirtschaft-zusammen-293527"],
+      ["Universität Rostock · Programm Start-up & Alumni Day mit Internationalisierung", "https://www.uicampus.de/en/mvp/startup-alumni"]
+    ]
+  }],
+  "MV26-01-013": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Am 15. Dezember wurde in Stettin ein Europäischer Verbund für die deutsch-polnische grenzüberschreitende Zusammenarbeit gegründet. Am 8. und 9. Dezember wurden in Stettin zudem Interreg-Förderentscheidungen getroffen. Für Kopenhagen ist eine Delegationsreise nach Medicon Valley vor Vertragsbeginn dokumentiert. Für Hamburg gibt es einen bestehenden Förderfonds.",
+    sourceTitle: "NDR · Gründung des deutsch-polnischen Verbunds in Stettin am 15. Dezember",
+    url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/stettin-verbund-fuer-grenzueberschreitende-zusammenarbeit%2Cmvregioneubrandenburg-6162.html",
+    evidence: "Am 15. Dezember wurde in Stettin ein Europäischer Verbund für die deutsch-polnische grenzüberschreitende Zusammenarbeit gegründet. Am 8. und 9. Dezember wurden in Stettin zudem Interreg-Förderentscheidungen getroffen. Für Kopenhagen ist eine Delegationsreise nach Medicon Valley vor Vertragsbeginn dokumentiert. Für Hamburg gibt es einen bestehenden Förderfonds.",
+    status: "partial",
+    reason: "Am 15. Dezember wurde in Stettin ein Europäischer Verbund für die deutsch-polnische grenzüberschreitende Zusammenarbeit gegründet. Am 8. und 9. Dezember wurden in Stettin zudem Interreg-Förderentscheidungen getroffen. Für Kopenhagen ist eine Delegationsreise nach Medicon Valley vor Vertragsbeginn dokumentiert. Für Hamburg gibt es einen bestehenden Förderfonds.",
+    open: "Für Stettin bleibt die Arbeit des neuen Verbunds zu verfolgen. Für Hamburg, Berlin und Greater Copenhagen fehlen im Prüfzeitraum vergleichbare Belege zu neuen Vereinbarungen oder gemeinsamen Projekten. Bestehende Formate dienen als Ausgangsstand.",
+    relatedSources: [
+      ["Landesregierung · Interreg-Förderentscheidungen vom 8. und 9. Dezember", "https://land-mv.de/aktuelles/presse/pressemitteilung/mehr-als-sieben-millionen-euro-fuer-deutsch-polnische"],
+      ["Wirtschaftsfördergesellschaft Nordwestmecklenburg · Delegation nach Kopenhagen", "https://www.wfg-nwm.de/2026/11/13/wirtschaftsdelegation-nordwestmecklenburg-daenemark-medicon-valley/"],
+      ["Metropolregion Hamburg · Förderfonds und beteiligte Kommunen", "https://metropolregion.hamburg.de/resource/blob/8492/2d23c13bef22e275623b9017da8be529/hinweise-fuer-antragsteller-foerderfonds-data.pdf#page=2"],
+      ["Koalitionsvertrag · Außenwirtschaft und Partnerschaften, PDF-S. 15", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=15"]
+    ],
+    checklist: [
+      { title: "Neue Zusammenarbeit in Stettin dokumentiert", detail: "Der Europäische Verbund wurde am 15. Dezember gegründet.", source: 0 },
+      { title: "Vertiefte Zusammenarbeit mit Hamburg dokumentiert", detail: "Ein neues Vorhaben oder eine Vereinbarung im Prüfzeitraum bleibt offen." },
+      { title: "Vertiefte Zusammenarbeit mit Berlin dokumentiert", detail: "Ein gemeinsames Arbeitsformat, Projekt oder eine neue Vereinbarung bleibt offen." },
+      { title: "Vertiefte Zusammenarbeit mit Greater Copenhagen dokumentiert", detail: "Für die Zeit seit Vertragsbeginn wird ein gemeinsames Projekt oder eine verbindliche Absprache benötigt." }
+    ]
+  }],
+  "MV26-01-014": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie beschreibt Verfahren für die Vorbereitung, Vermittlung und Begleitung internationaler Beschäftigter. Die IHK Rostock bot für den 1. bis 3. Dezember ein Kontaktformat an. DEHOGA MV dokumentiert am 14. Dezember ein laufendes Landesangebot zur Förderung von Einstellung und Ausbildung aus Drittstaaten.",
+    sourceTitle: "Landesstrategie zur Fachkräftezuwanderung · Vermittlung und Begleitung",
+    url: "https://land-mv.de/sites/default/files/2026-10/FKZS_Endversion.pdf#page=22",
+    evidence: "Die Landesstrategie beschreibt Verfahren für die Vorbereitung, Vermittlung und Begleitung internationaler Beschäftigter. Die IHK Rostock bot für den 1. bis 3. Dezember ein Kontaktformat an. DEHOGA MV dokumentiert am 14. Dezember ein laufendes Landesangebot zur Förderung von Einstellung und Ausbildung aus Drittstaaten.",
+    status: "partial",
+    reason: "Die Landesstrategie beschreibt Verfahren für die Vorbereitung, Vermittlung und Begleitung internationaler Beschäftigter. Die IHK Rostock bot für den 1. bis 3. Dezember ein Kontaktformat an. DEHOGA MV dokumentiert am 14. Dezember ein laufendes Landesangebot zur Förderung von Einstellung und Ausbildung aus Drittstaaten.",
+    open: "Für die im Vertrag besonders genannten Partner Vietnam, Brasilien und Zentralasien fehlen veröffentlichte Vereinbarungen oder Praxisberichte, die faire Auswahl, Kostenübernahme, Vorbereitung und Unterstützung nach Ankunft je Partnerschaft konkret belegen.",
+    relatedSources: [
+      ["IHK Rostock · Recruiting Days vom 1. bis 3. Dezember", "https://www.ihk.de/rostock/fachkraeftesicherung-und-digitalisierung/fachkraeftesicherung/fachkraeftezuwanderung/recruiting-day-5325552"],
+      ["DEHOGA MV · Landesförderung für Einstellung und Ausbildung, Meldung vom 14. Dezember", "https://www.dehoga-mv.de/artikel/bis-zu-8-000-euro-foerderung-fuer-internationale-fachkraefte-in-hotellerie-und-gastronomie-2"],
+      ["Koalitionsvertrag · Außenwirtschaft und Partnerschaften, PDF-S. 15", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=15"]
+    ],
+    checklist: [
+      { title: "Vermittlung und Begleitung in der Landesstrategie beschrieben", detail: "Die Strategie benennt bestehende Verfahren und Beteiligte.", source: 0 },
+      { title: "Faire Regeln je Partnervereinbarung belegt", detail: "Für die genannten Partnerregionen sind insbesondere Kosten, Auswahl und Arbeitsbedingungen zu dokumentieren." },
+      { title: "Vorbereitung und Unterstützung in der Praxis belegt", detail: "Tätigkeitsberichte sollen Sprachvorbereitung, Anerkennung und Unterstützung nach Ankunft nachvollziehbar machen." }
+    ]
   }]
 };
