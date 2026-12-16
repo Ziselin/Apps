@@ -15687,5 +15687,943 @@ const publishedReviews = {
     relatedSources: [
 
     ]
+  }],
+  "MV26-03-112-B": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat Landesfachklassen und ihre schulübergreifende Planung geregelt. Das Schulgesetz schafft einen allgemeinen Rahmen für digital unterstütztes Lernen.",
+    sourceTitle: "Ministerium · Schulentwicklungsplanung und Landesfachklassen",
+    url: "https://land-mv.de/sites/default/files/2026-10/2.AK_Mitteilungsblatt_5_2026.pdf#page=3",
+    evidence: "Das Land hat Landesfachklassen und ihre schulübergreifende Planung geregelt. Das Schulgesetz schafft einen allgemeinen Rahmen für digital unterstütztes Lernen.",
+    status: "noEvidence",
+    reason: "Das Land hat Landesfachklassen und ihre schulübergreifende Planung geregelt. Das Schulgesetz schafft einen allgemeinen Rahmen für digital unterstütztes Lernen.",
+    open: "Welche neuen digitalen oder gemeinsamen Angebote einzelne Ausbildungsgänge tatsächlich leichter erreichbar machen, ist anhand von Schulprogrammen und Nutzungsdaten zu belegen.",
+    relatedSources: [
+      ["Schulgesetzänderung · digital unterstütztes Lernen", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70431#page=3"]
+    ]
+  }],
+  "MV26-03-117": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "AVdual sieht im Schuljahr 2026/27 für Jugendliche ohne Ausbildungsplatz individuelle Begleitung und betriebliche Praxis an elf beruflichen Schulen vor. Damit ist ein Teilbereich der zugesagten Unterstützung abgedeckt.",
+    sourceTitle: "Bildungsministerium · AVdual ab Schuljahr 2026/27",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/avdual-startet-nach-den-sommerferien",
+    evidence: "AVdual sieht im Schuljahr 2026/27 für Jugendliche ohne Ausbildungsplatz individuelle Begleitung und betriebliche Praxis an elf beruflichen Schulen vor. Damit ist ein Teilbereich der zugesagten Unterstützung abgedeckt.",
+    status: "partial",
+    reason: "AVdual sieht im Schuljahr 2026/27 für Jugendliche ohne Ausbildungsplatz individuelle Begleitung und betriebliche Praxis an elf beruflichen Schulen vor. Damit ist ein Teilbereich der zugesagten Unterstützung abgedeckt.",
+    open: "Neue Wahlangebote, Zugänge zu Teilqualifizierungen und die Reichweite inklusiver Angebote über AVdual hinaus sind noch zu belegen.",
+    relatedSources: [
+
+    ]
+  }],
+  "MV26-03-118": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die veröffentlichte Änderung der Prüfungsordnung vom Juli 2026 dokumentiert Änderungen am bestehenden Regelwerk. Sie enthält kein Ergebnis der zugesagten Untersuchung mehrerer Prüfungszeiträume.",
+    sourceTitle: "Gesetz- und Verordnungsblatt · Prüfungsordnung Berufliche Schulen",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=67",
+    evidence: "Die veröffentlichte Änderung der Prüfungsordnung vom Juli 2026 dokumentiert Änderungen am bestehenden Regelwerk. Sie enthält kein Ergebnis der zugesagten Untersuchung mehrerer Prüfungszeiträume.",
+    status: "noEvidence",
+    reason: "Die veröffentlichte Änderung der Prüfungsordnung vom Juli 2026 dokumentiert Änderungen am bestehenden Regelwerk. Sie enthält kein Ergebnis der zugesagten Untersuchung mehrerer Prüfungszeiträume.",
+    open: "Benötigt wird ein Auftrag mit Arbeitsstand oder ein Prüfergebnis über Lernplanung, Belastung und Organisation bei mehreren Prüfungszeiträumen.",
+    relatedSources: [
+      ["Koalitionsvertrag · Berufliche Bildung", "https://www.die-linke-mv.de/wp-content/uploads/2026/11/koalitionsvertrag-2026-2031-1.pdf#page=40"]
+    ]
+  }],
+  "MV26-03-120": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Vertrag nennt die mögliche Ausweitung der Mitwirkung. Die Schulentwicklungsplanung regelt die Beteiligung zuständiger Stellen an der Planung. Diese Beteiligung betrifft ein anderes Verfahren.",
+    sourceTitle: "Koalitionsvertrag · Berufliche Bildung",
+    url: "https://www.die-linke-mv.de/wp-content/uploads/2026/11/koalitionsvertrag-2026-2031-1.pdf#page=40",
+    evidence: "Der Vertrag nennt die mögliche Ausweitung der Mitwirkung. Die Schulentwicklungsplanung regelt die Beteiligung zuständiger Stellen an der Planung. Diese Beteiligung betrifft ein anderes Verfahren.",
+    status: "noEvidence",
+    reason: "Der Vertrag nennt die mögliche Ausweitung der Mitwirkung. Die Schulentwicklungsplanung regelt die Beteiligung zuständiger Stellen an der Planung. Diese Beteiligung betrifft ein anderes Verfahren.",
+    open: "Offen ist ein eigener Prüfauftrag oder ein Ergebnis zur Mitwirkung von Jugend- und Auszubildendenvertretungen und Gewerkschaften an beruflichen Schulen.",
+    relatedSources: [
+      ["Ministerium · Schulentwicklungsplanung und Landesfachklassen", "https://land-mv.de/sites/default/files/2026-10/2.AK_Mitteilungsblatt_5_2026.pdf#page=3"]
+    ]
+  }],
+  "MV26-03-121": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land führt AVdual als Modell mit individueller Übergangsbegleitung ein. Die IHK Neubrandenburg schulte am 9. November zwölf neue Ausbildungsbotschafter für den Einsatz in Schulen.",
+    sourceTitle: "Bildungsministerium · AVdual ab Schuljahr 2026/27",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/avdual-startet-nach-den-sommerferien",
+    evidence: "Das Land führt AVdual als Modell mit individueller Übergangsbegleitung ein. Die IHK Neubrandenburg schulte am 9. November zwölf neue Ausbildungsbotschafter für den Einsatz in Schulen.",
+    status: "partial",
+    reason: "Das Land führt AVdual als Modell mit individueller Übergangsbegleitung ein. Die IHK Neubrandenburg schulte am 9. November zwölf neue Ausbildungsbotschafter für den Einsatz in Schulen.",
+    open: "Zu belegen sind erreichte Jugendliche, eine Ausweitung der Kooperation in der laufenden Wahlperiode und Übergangsquoten in Ausbildung.",
+    relatedSources: [
+      ["IHK Neubrandenburg · Zwölf neue Ausbildungsbotschafter", "https://www.neubrandenburg.ihk.de/aus-und-weiterbildung/aktuelles-aus-und-weiterbildung/aktuelles-aus-und-weiterbildung-detailansicht/von-azubis-zu-schuelern-ihk-ausbildungsbotschafter-starten-durch"]
+    ],
+    checklist: [
+      { title: "Individuelle Übergangsbegleitung im Schuljahr 2026/27 eingerichtet", detail: "AVdual startet als Modell an elf beruflichen Schulen.", source: 0 },
+      { title: "Kooperation der beruflichen Orientierung dokumentiert", detail: "Die IHK schulte im November neue Ausbildungsbotschafter.", source: 1 },
+      { title: "Reichweite und Übergänge in Ausbildung dokumentiert", detail: "Es fehlen vergleichbare Teilnahme- und Übergangszahlen." }
+    ]
+  }],
+  "MV26-03-122-B": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "BOJE dokumentiert, dass das frühere Programm 2024 in MV ausgesetzt war. Das 2026 eingeführte AVdual hat eine eigene Begleitung und einen anderen Zuschnitt.",
+    sourceTitle: "BOJE MV · Berufseinstiegsbegleitung",
+    url: "https://www.boje-mv.de/glossar/Berufseinstiegsbegleitung",
+    evidence: "BOJE dokumentiert, dass das frühere Programm 2024 in MV ausgesetzt war. Das 2026 eingeführte AVdual hat eine eigene Begleitung und einen anderen Zuschnitt.",
+    status: "noEvidence",
+    reason: "BOJE dokumentiert, dass das frühere Programm 2024 in MV ausgesetzt war. Das 2026 eingeführte AVdual hat eine eigene Begleitung und einen anderen Zuschnitt.",
+    open: "Für eine Wiederaufnahme der Berufseinstiegsbegleitung fehlen ein dokumentierter Prüfschritt und ein Ergebnis zu Zuständigkeit, Finanzierung und Bedingungen.",
+    relatedSources: [
+      ["Bildungsministerium · AVdual ab Schuljahr 2026/27", "https://land-mv.de/aktuelles/presse/pressemitteilung/avdual-startet-nach-den-sommerferien"],
+      ["Koalitionsvertrag · Berufliche Bildung", "https://www.die-linke-mv.de/wp-content/uploads/2026/11/koalitionsvertrag-2026-2031-1.pdf#page=40"]
+    ]
+  }],
+  "MV26-03-125": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Bildungsministerium beschreibt Praxislerntage, Schülerfirmen und Unternehmenspatenschaften als bestehende Angebote. Das Landeskonzept regelt den Praxislerntag, und AVdual eröffnet einen zusätzlichen betrieblichen Praxisweg.",
+    sourceTitle: "Bildungsministerium · Angebote zur beruflichen Orientierung",
+    url: "https://www.land-mv.de/thema/berufliche-orientierung",
+    evidence: "Das Bildungsministerium beschreibt Praxislerntage, Schülerfirmen und Unternehmenspatenschaften als bestehende Angebote. Das Landeskonzept regelt den Praxislerntag, und AVdual eröffnet einen zusätzlichen betrieblichen Praxisweg.",
+    status: "partial",
+    reason: "Das Bildungsministerium beschreibt Praxislerntage, Schülerfirmen und Unternehmenspatenschaften als bestehende Angebote. Das Landeskonzept regelt den Praxislerntag, und AVdual eröffnet einen zusätzlichen betrieblichen Praxisweg.",
+    open: "Je Instrument fehlen datierte Praxisberichte darüber, welche Lerntage stattfinden, welche Schülerfirmen Unterstützung erhalten und welche Patenschaften aktiv sind.",
+    relatedSources: [
+      ["Bildungsministerium · Ausgestaltung des Praxislerntags", "https://land-mv.de/sites/default/files/documents/250707_NEU_BO-Konzept011225.pdf#page=15"],
+      ["Bildungsministerium · AVdual ab Schuljahr 2026/27", "https://land-mv.de/aktuelles/presse/pressemitteilung/avdual-startet-nach-den-sommerferien"]
+    ],
+    checklist: [
+      { title: "Praxislerntag organisatorisch verankert", detail: "Das Landesportal und das Konzept beschreiben das Angebot und die Organisation.", source: 1 },
+      { title: "Aktive Schülerfirmen und Patenschaften belegt", detail: "Benötigt werden datierte Nachweise zu Unterstützung und aktiven Partnerschaften." },
+      { title: "Durchgeführte Lerntage dokumentiert", detail: "Schul- oder Betriebsberichte sollen die praktische Durchführung belegen." }
+    ]
+  }],
+  "MV26-03-127": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das AVdual-Modell dokumentiert einen konkreten Rahmen für Zusammenarbeit zwischen beruflichen Schulen, Betrieben und Berufsberatung. Bei der Schulentwicklungsplanung werden die zuständigen Stellen für anerkannte Ausbildungsberufe einbezogen.",
+    sourceTitle: "Bildungsministerium · AVdual ab Schuljahr 2026/27",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/avdual-startet-nach-den-sommerferien",
+    evidence: "Das AVdual-Modell dokumentiert einen konkreten Rahmen für Zusammenarbeit zwischen beruflichen Schulen, Betrieben und Berufsberatung. Bei der Schulentwicklungsplanung werden die zuständigen Stellen für anerkannte Ausbildungsberufe einbezogen.",
+    status: "partial",
+    reason: "Das AVdual-Modell dokumentiert einen konkreten Rahmen für Zusammenarbeit zwischen beruflichen Schulen, Betrieben und Berufsberatung. Bei der Schulentwicklungsplanung werden die zuständigen Stellen für anerkannte Ausbildungsberufe einbezogen.",
+    open: "Offen bleiben dokumentierte Treffen und Ergebnisse der Zusammenarbeit nach Ausbildungsberuf sowie Verbesserungen seit Beginn dieser Wahlperiode.",
+    relatedSources: [
+      ["Ministerium · Schulentwicklungsplanung und Landesfachklassen", "https://land-mv.de/sites/default/files/2026-10/2.AK_Mitteilungsblatt_5_2026.pdf#page=3"]
+    ]
+  }],
+  "MV26-03-130": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Bundesagentur stellt YouConnect für den Datenaustausch beteiligter Sozialleistungsträger bereit. In Vorpommern-Greifswald bündelt ein regionales Bündnis Informationen auf einer öffentlichen Website.",
+    sourceTitle: "Bundesagentur · Datenaustausch mit YouConnect",
+    url: "https://www.arbeitsagentur.de/institutionen/youconnect/faq",
+    evidence: "Die Bundesagentur stellt YouConnect für den Datenaustausch beteiligter Sozialleistungsträger bereit. In Vorpommern-Greifswald bündelt ein regionales Bündnis Informationen auf einer öffentlichen Website.",
+    status: "noEvidence",
+    reason: "Die Bundesagentur stellt YouConnect für den Datenaustausch beteiligter Sozialleistungsträger bereit. In Vorpommern-Greifswald bündelt ein regionales Bündnis Informationen auf einer öffentlichen Website.",
+    open: "Für die Zusage fehlen dokumentierte Vereinbarungen und Praxisberichte über den rechtlich zulässigen Austausch personenbezogener Falldaten mit den konkret beteiligten Stellen in MV.",
+    relatedSources: [
+      ["Servicestelle Jugendberufsagenturen · Kooperationen in MV", "https://www.servicestelle-jba.de/wws/aktivitaet_in_bundeslaendern.php"],
+      ["NDR · Digitale Anlaufstelle der Jugendberufsagentur Vorpommern-Greifswald", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/vorpommern/jugendberufsagentur-vg-neue-website-laeuft-langsam-an%2Cmvregiogreifswald-5788.html"]
+    ]
+  }],
+  "MV26-03-133": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht die geltenden Zuschüsse zur auswärtigen Unterbringung und zu Fahrtkosten einschließlich der Regeln zum Azubi-Deutschlandticket.",
+    sourceTitle: "Landesportal · Förderung von Fahrt und Unterbringung",
+    url: "https://www.mecklenburg-vorpommern.de/seite/unterstuetzung-von-berufsschuelerinnen-und-schuelern",
+    evidence: "Das Land veröffentlicht die geltenden Zuschüsse zur auswärtigen Unterbringung und zu Fahrtkosten einschließlich der Regeln zum Azubi-Deutschlandticket.",
+    status: "noEvidence",
+    reason: "Das Land veröffentlicht die geltenden Zuschüsse zur auswärtigen Unterbringung und zu Fahrtkosten einschließlich der Regeln zum Azubi-Deutschlandticket.",
+    open: "Ein Prüfauftrag oder eine Auswertung zur Nutzung und Wirkung beider Hilfen sowie zu möglichen Änderungen ist noch zu belegen.",
+    relatedSources: [
+      ["Koalitionsvertrag · Berufliche Bildung", "https://www.die-linke-mv.de/wp-content/uploads/2026/11/koalitionsvertrag-2026-2031-1.pdf#page=40"]
+    ]
+  }],
+  "MV26-03-134": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Gutachten zum beruflichen Schulnetz beschreibt die Aufgabe der Schulträger bei Internaten. Der Träger dokumentiert den Betrieb des Internats Torgelow.",
+    sourceTitle: "Gutachten zum beruflichen Schulnetz · Internate und Wohnheime",
+    url: "https://land-mv.de/sites/default/files/2026-10/033-24%2BGutachten%2Bberufliche%2BSchulen_gesamt.pdf#page=46",
+    evidence: "Das Gutachten zum beruflichen Schulnetz beschreibt die Aufgabe der Schulträger bei Internaten. Der Träger dokumentiert den Betrieb des Internats Torgelow.",
+    status: "noEvidence",
+    reason: "Das Gutachten zum beruflichen Schulnetz beschreibt die Aufgabe der Schulträger bei Internaten. Der Träger dokumentiert den Betrieb des Internats Torgelow.",
+    open: "Eine Zusage, Bewilligung oder Beratung des Landes für ein namentlich benanntes Internatsbau- oder Sanierungsvorhaben bleibt offen.",
+    relatedSources: [
+      ["Trägerwerk · Internat Torgelow", "https://www.twsd-mv.de/angebote-und-leistungen/kinder-jugendliche-und-familie/internate/internat-torgelow-ii/"],
+      ["Koalitionsvertrag · Berufliche Bildung", "https://www.die-linke-mv.de/wp-content/uploads/2026/11/koalitionsvertrag-2026-2031-1.pdf#page=40"]
+    ]
+  }],
+  "MV26-03-135": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der VHS-Landesverband dokumentiert Gesprächsformate in Schwerin und der Mecklenburgischen Seenplatte sowie eine Fortbildungskooperation mit dem NDR zur Demokratiebildung.",
+    sourceTitle: "VHS-Landesverband · Formate zum Tag der Demokratie",
+    url: "https://www.vhs-verband-mv.de/news-artikel/internationaler-tag-der-demokratie",
+    evidence: "Der VHS-Landesverband dokumentiert Gesprächsformate in Schwerin und der Mecklenburgischen Seenplatte sowie eine Fortbildungskooperation mit dem NDR zur Demokratiebildung.",
+    status: "partial",
+    reason: "Der VHS-Landesverband dokumentiert Gesprächsformate in Schwerin und der Mecklenburgischen Seenplatte sowie eine Fortbildungskooperation mit dem NDR zur Demokratiebildung.",
+    open: "Für die Bewertung der Landeszusage fehlen ein konkreter Landesbeitrag und Reichweitendaten, die eine Ausweitung der Angebote im Berichtszeitraum zeigen.",
+    relatedSources: [
+      ["VHS-Landesverband · Demokratiebildung mit dem NDR", "https://www.vhs-verband-mv.de/news-artikel/auf-kurs-bleiben-vhs-und-ndr-im-gemeinsamen-einsatz-fuer-demokratiebildung"]
+    ]
+  }],
+  "MV26-03-136": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landesverband führt Angebote zu Grundbildung und Schulabschlüssen im Programm 2026. Rostock hat außerdem ein VHS-Programm für 2027 veröffentlicht.",
+    sourceTitle: "VHS-Landesverband · Kurs- und Prüfungsprogramm",
+    url: "https://www.vhs-verband-mv.de/kurssuche/liste?browse=forward&knr=26-2-805&knradd=26-2-201&orderby=kurzbez",
+    evidence: "Der Landesverband führt Angebote zu Grundbildung und Schulabschlüssen im Programm 2026. Rostock hat außerdem ein VHS-Programm für 2027 veröffentlicht.",
+    status: "partial",
+    reason: "Der Landesverband führt Angebote zu Grundbildung und Schulabschlüssen im Programm 2026. Rostock hat außerdem ein VHS-Programm für 2027 veröffentlicht.",
+    open: "Benötigt wird ein Vergleich der verfügbaren Angebote und Abschlüsse in Stadt und Land einschließlich der Abendgymnasien und tatsächlicher Kursteilnahme.",
+    relatedSources: [
+      ["Stadt Rostock · VHS-Programm 2027", "https://rathaus.rostock.de/de/rathaus/aktuelles_medien/entdecken_ausprobieren_durchstarten_das_neue_programm_der_volkshochschule_rostock/416064"]
+    ]
+  }],
+  "MV26-03-138": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Kreisvolkshochschule Vorpommern-Rügen und der Fachdienst Bevölkerungs- und Brandschutz haben fünf Veranstaltungen zur Notfallvorsorge angekündigt, darunter am 3. Dezember in Grimmen.",
+    sourceTitle: "Landkreis Vorpommern-Rügen · VHS-Reihe zur Krisenvorsorge",
+    url: "https://www.lk-vr.de/Willkommen/Aktuelles/Vorsorgen-f%C3%BCr-den-Krisenfall-Informationsveranstaltungen-zur-pers%C3%B6nlichen-Notfallvorsorge.php?FID=3034.46470.1&ModID=255",
+    evidence: "Die Kreisvolkshochschule Vorpommern-Rügen und der Fachdienst Bevölkerungs- und Brandschutz haben fünf Veranstaltungen zur Notfallvorsorge angekündigt, darunter am 3. Dezember in Grimmen.",
+    status: "partial",
+    reason: "Die Kreisvolkshochschule Vorpommern-Rügen und der Fachdienst Bevölkerungs- und Brandschutz haben fünf Veranstaltungen zur Notfallvorsorge angekündigt, darunter am 3. Dezember in Grimmen.",
+    open: "Offen sind die Durchführung und Teilnahmezahlen der Reihe sowie vergleichbare Kooperationen in weiteren Regionen des Landes.",
+    relatedSources: [
+
+    ],
+    checklist: [
+      { title: "Veranstaltungsreihe geplant", detail: "Kreisvolkshochschule und Bevölkerungsschutz veröffentlichten fünf Termine.", source: 0 },
+      { title: "Durchführung und Reichweite belegt", detail: "Benötigt werden ein Rückblick oder Teilnahmezahlen." },
+      { title: "Weitere Kooperationsstandorte dokumentiert", detail: "Geprüft wird, ob ähnliche Formate in anderen Regionen angeboten werden." }
+    ]
+  }],
+  "MV26-03-140": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der kommunale Eigenbetrieb in Lubmin dokumentiert sein Programm 2026 und veröffentlicht Bildungsurlaubsangebote für 2027. Das belegt ein fortgeführtes Angebot an diesem Standort.",
+    sourceTitle: "Heimvolkshochschule Lubmin · Programm 2026",
+    url: "https://www.heimvolkshochschule.de/seite/312106/neuigkeiten.html",
+    evidence: "Der kommunale Eigenbetrieb in Lubmin dokumentiert sein Programm 2026 und veröffentlicht Bildungsurlaubsangebote für 2027. Das belegt ein fortgeführtes Angebot an diesem Standort.",
+    status: "partial",
+    reason: "Der kommunale Eigenbetrieb in Lubmin dokumentiert sein Programm 2026 und veröffentlicht Bildungsurlaubsangebote für 2027. Das belegt ein fortgeführtes Angebot an diesem Standort.",
+    open: "Für die landesweite Dauerzusage sind die einschlägigen Standorte, der Betrieb im Prüfzeitraum und gegebenenfalls die Fortführung der Landesunterstützung abzugleichen.",
+    relatedSources: [
+      ["Heimvolkshochschule Lubmin · Angebote 2027", "https://www.heimvolkshochschule.de/seite/426265/bildungsurlaub.html"]
+    ]
+  }],
+  "MV26-03-143": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die amtliche Rechtsübersicht führt das geltende Bildungsfreistellungsgesetz und das Verfahren zur Anerkennung von Weiterbildungen.",
+    sourceTitle: "Landesrecht · Bildungsfreistellungsgesetz und Durchführungsrecht",
+    url: "https://land-mv.de/sites/default/files/2026-11/1-System%20%C3%9Cbersicht%20Stand%2031_2026.pdf#page=156",
+    evidence: "Die amtliche Rechtsübersicht führt das geltende Bildungsfreistellungsgesetz und das Verfahren zur Anerkennung von Weiterbildungen.",
+    status: "noEvidence",
+    reason: "Die amtliche Rechtsübersicht führt das geltende Bildungsfreistellungsgesetz und das Verfahren zur Anerkennung von Weiterbildungen.",
+    open: "Gesucht werden ein beauftragter Evaluationsbericht oder ein dokumentierter Prüfstand mit Nutzung, Wirkung und Änderungsbedarf.",
+    relatedSources: [
+
+    ]
+  }],
+  "MV26-05-009": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landeskrankenhausplan nennt Erreichbarkeit als Planungsgrundlage. Am 15. Dezember veröffentlichte das Land die Entscheidung zur Zuteilung von Leistungsgruppen und begründete sie auch mit wohnortnaher Versorgung.",
+    sourceTitle: "Gesundheitsministerium · Krankenhausplanung vom 15. Dezember",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/krankenhausreform-alle-37-haeuser-bleiben-erhalten",
+    evidence: "Der Landeskrankenhausplan nennt Erreichbarkeit als Planungsgrundlage. Am 15. Dezember veröffentlichte das Land die Entscheidung zur Zuteilung von Leistungsgruppen und begründete sie auch mit wohnortnaher Versorgung.",
+    status: "partial",
+    reason: "Der Landeskrankenhausplan nennt Erreichbarkeit als Planungsgrundlage. Am 15. Dezember veröffentlichte das Land die Entscheidung zur Zuteilung von Leistungsgruppen und begründete sie auch mit wohnortnaher Versorgung.",
+    open: "Für einzelne Leistungsgruppen und Regionen fehlt der öffentlich nachvollziehbare Abgleich von Fahrtzeiten, regionaler Verteilung und Bevölkerungsprognosen mit den konkreten Zuteilungsentscheidungen.",
+    relatedSources: [
+      ["Landeskrankenhausplan 2026 · Planungsgrundlagen", "https://land-mv.de/sites/default/files/2026-10/Krankenhausplan%20Mecklenburg-Vorpommern%202026.pdf#page=15"]
+    ],
+    checklist: [
+      { title: "Erreichbarkeit als Planungsgrundlage ausgewiesen", detail: "Der Landeskrankenhausplan benennt Erreichbarkeit.", source: 1 },
+      { title: "Zuteilung von Leistungsgruppen veröffentlicht", detail: "Das Ministerium hat die Vergabe am 15. Dezember öffentlich begründet.", source: 0 },
+      { title: "Fahrtzeiten und Bevölkerungsentwicklung je relevanter Entscheidung nachvollziehbar", detail: "Dazu werden standort- und leistungsbezogene Unterlagen benötigt." }
+    ]
+  }],
+  "MV26-05-021": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Kassenärztliche Vereinigung dokumentiert persönliche Termine über Bereitschaftspraxen sowie den Zugang über die Rufnummer 116117. Das Landesportal beschreibt die koordinierende Rolle der Hausarztpraxen.",
+    sourceTitle: "Kassenärztliche Vereinigung · Bereitschaftsdienst",
+    url: "https://www.kvmv.de/patienten/arzt-finden/bereitschaftsdienst/index.html",
+    evidence: "Die Kassenärztliche Vereinigung dokumentiert persönliche Termine über Bereitschaftspraxen sowie den Zugang über die Rufnummer 116117. Das Landesportal beschreibt die koordinierende Rolle der Hausarztpraxen.",
+    status: "partial",
+    reason: "Die Kassenärztliche Vereinigung dokumentiert persönliche Termine über Bereitschaftspraxen sowie den Zugang über die Rufnummer 116117. Das Landesportal beschreibt die koordinierende Rolle der Hausarztpraxen.",
+    open: "Außerhalb des Bereitschaftsdienstes fehlen vergleichbare regionale Versorgungsdaten und Beispiele dafür, wie Menschen bei Bedarf von einem digitalen Angebot in persönliche Behandlung vermittelt werden.",
+    relatedSources: [
+      ["Landesportal · Gesundheitsversorgung 2030", "https://land-mv.de/thema/gesundheitsversorgung-2030"]
+    ]
+  }],
+  "MV26-05-023-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Universität Rostock dokumentiert Zugänge zu Human- und Zahnmedizin. Das Land weist für den Studienbeginn im Wintersemester 2026/27 auch die Vergabe über die erweiterten Quoten für Zahnmedizin und Pharmazie aus.",
+    sourceTitle: "Universität Rostock · Zulassung zu grundständigen Studiengängen",
+    url: "https://www.uni-rostock.de/studium/deutsche-studieninteressierte/studienplatzbewerbung/grundstaendige-studiengaenge/",
+    evidence: "Die Universität Rostock dokumentiert Zugänge zu Human- und Zahnmedizin. Das Land weist für den Studienbeginn im Wintersemester 2026/27 auch die Vergabe über die erweiterten Quoten für Zahnmedizin und Pharmazie aus.",
+    status: "partial",
+    reason: "Die Universität Rostock dokumentiert Zugänge zu Human- und Zahnmedizin. Das Land weist für den Studienbeginn im Wintersemester 2026/27 auch die Vergabe über die erweiterten Quoten für Zahnmedizin und Pharmazie aus.",
+    open: "Für den Erhalt ist ein amtlicher Vergleich der Gesamtkapazitäten pro Standort und Fach mit dem Vorjahr nötig. Die Quoten allein beziffern die Gesamtkapazität nicht.",
+    relatedSources: [
+      ["Ministerium · Landarzt-, Landzahnarzt- und Landapothekerquote", "https://www.regierung-mv.de/Landesregierung/sm/Aktuell/?id=218834&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-05-045": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das gemeinsame Portal verzeichnet 19 Pflegestützpunkte. Der Landkreis Rostock beschreibt alle drei Zugänge konkret, mit persönlicher Beratung vor Ort, telefonisch und auf Wunsch zu Hause.",
+    sourceTitle: "Gemeinsames Portal der 19 Pflegestützpunkte",
+    url: "https://www.pflegestuetzpunktemv.de/",
+    evidence: "Das gemeinsame Portal verzeichnet 19 Pflegestützpunkte. Der Landkreis Rostock beschreibt alle drei Zugänge konkret, mit persönlicher Beratung vor Ort, telefonisch und auf Wunsch zu Hause.",
+    status: "partial",
+    reason: "Das gemeinsame Portal verzeichnet 19 Pflegestützpunkte. Der Landkreis Rostock beschreibt alle drei Zugänge konkret, mit persönlicher Beratung vor Ort, telefonisch und auf Wunsch zu Hause.",
+    open: "Die flächendeckende Verfügbarkeit aller drei Zugänge im Berichtszeitraum und ihre tatsächliche Nutzung sind anhand weiterer regionaler Beratungsberichte zu prüfen.",
+    relatedSources: [
+      ["Landkreis Rostock · Beratung vor Ort, per Telefon und als Hausbesuch", "https://www.landkreis-rostock.de/de/zustaendigkeit-sozialamt/leistung/291/pflegest%C3%BCtzpunkte%3A_beratung_erhalten.html"]
+    ],
+    checklist: [
+      { title: "Beratung an Pflegestützpunkten ausgewiesen", detail: "Die gemeinsame Übersicht führt 19 Stützpunkte.", source: 0 },
+      { title: "Alle drei Zugänge in einem Landkreis dokumentiert", detail: "Der Landkreis Rostock nennt persönliche Sprechstunde, Telefonberatung und Hausbesuche.", source: 1 },
+      { title: "Alle drei Zugänge landesweit im Prüfzeitraum nachgewiesen", detail: "Erforderlich sind regionale Übersichten und Beratungsberichte." }
+    ]
+  }],
+  "MV26-05-067-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Amtsblatt dokumentiert die schulgeldersetzende Förderung für benannte Bildungsgänge. Ein Ausbildungsanbieter weist auf Schulgeldfreiheit bei vorliegender Förderzusage hin.",
+    sourceTitle: "Amtsblatt · Richtlinie zur Schulgeldersatzfinanzierung",
+    url: "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/AmtsBl.M-V/Amtsblatt%20M-V_52_2025-1.pdf#page=16",
+    evidence: "Das Amtsblatt dokumentiert die schulgeldersetzende Förderung für benannte Bildungsgänge. Ein Ausbildungsanbieter weist auf Schulgeldfreiheit bei vorliegender Förderzusage hin.",
+    status: "partial",
+    reason: "Das Amtsblatt dokumentiert die schulgeldersetzende Förderung für benannte Bildungsgänge. Ein Ausbildungsanbieter weist auf Schulgeldfreiheit bei vorliegender Förderzusage hin.",
+    open: "Für den aktuellen Ausbildungszeitraum fehlen flächendeckende Bewilligungs- oder Abrechnungsdaten je einschlägigem Bildungsgang. Die Zusage eines einzelnen Trägers deckt das Land nicht ab.",
+    relatedSources: [
+      ["BFG Campus · Schulgeldfreiheit abhängig von Förderzusage", "https://bfg.schule/ausbildung/physiotherapeut/"]
+    ]
+  }],
+  "MV26-05-076": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Ministerium dokumentiert einen Förderbescheid über 100.000 Euro im Jahr 2026. Die Rostocker Stadtmission veröffentlicht das aktuelle Beratungsangebot einschließlich Vor-Ort-Beratung.",
+    sourceTitle: "Ministerium · 100.000 Euro Förderung für die FASD-Fachstelle 2026",
+    url: "https://www.regierung-mv.de/Landesregierung/sm/Aktuell/?id=222417&processor=processor.sa.pressemitteilung",
+    evidence: "Das Ministerium dokumentiert einen Förderbescheid über 100.000 Euro im Jahr 2026. Die Rostocker Stadtmission veröffentlicht das aktuelle Beratungsangebot einschließlich Vor-Ort-Beratung.",
+    status: "partial",
+    reason: "Das Ministerium dokumentiert einen Förderbescheid über 100.000 Euro im Jahr 2026. Die Rostocker Stadtmission veröffentlicht das aktuelle Beratungsangebot einschließlich Vor-Ort-Beratung.",
+    open: "Der genaue Förderzeitraum des Bescheids und die Finanzierung der anschließenden Periode bleiben zu bestätigen. Ein Tätigkeitsbericht würde die Nutzung im Berichtszeitraum belegen.",
+    relatedSources: [
+      ["Rostocker Stadtmission · Laufende FASD-Beratung", "https://rostocker-stadtmission.de/fasd-beratungsstelle-m-v"]
+    ],
+    checklist: [
+      { title: "Landesförderung bewilligt", detail: "Das Ministerium meldet die Übergabe eines Bescheids über 100.000 Euro.", source: 0 },
+      { title: "Beratungsangebot veröffentlicht", detail: "Die Stadtmission nennt Zugänge und Beratungsleistungen.", source: 1 },
+      { title: "Anschlussfinanzierung und Nutzung im Prüfzeitraum belegt", detail: "Dazu fehlen die genauen Laufzeiten und aktuelle Tätigkeitsdaten." }
+    ]
+  }],
+  "MV26-05-083": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesvereinigung dokumentiert die gemeinsame Strategie. Der Landkreis Vorpommern-Greifswald weist ein von 2026 bis 2029 angelegtes Projekt zur Gesundheitsförderung in Wolgast, Penkun und Jarmen aus.",
+    sourceTitle: "Landesvereinigung · Landesstrategie für Gesundheitsförderung und Prävention",
+    url: "https://gesundheitsfoerderung-mv.de/neue-landestrategie-gesundheitsfoerderung-praevention/",
+    evidence: "Die Landesvereinigung dokumentiert die gemeinsame Strategie. Der Landkreis Vorpommern-Greifswald weist ein von 2026 bis 2029 angelegtes Projekt zur Gesundheitsförderung in Wolgast, Penkun und Jarmen aus.",
+    status: "partial",
+    reason: "Die Landesvereinigung dokumentiert die gemeinsame Strategie. Der Landkreis Vorpommern-Greifswald weist ein von 2026 bis 2029 angelegtes Projekt zur Gesundheitsförderung in Wolgast, Penkun und Jarmen aus.",
+    open: "Für die Fortführung sind laufende Maßnahmen, Zuständigkeiten und Finanzierung in allen vier vereinbarten Bereichen je Zeitraum nachzuweisen. Das kommunale Projekt belegt einen Teilbereich.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Greifswald · Gesundheitsförderung in drei Gemeinden", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Landkreis-startet-Gesundheitsf%C3%B6rderung-vor-Ort-in-den-Gemeinden-Wolgast-Penkun-und-Jarmen.php?FID=3079.46346.1&ModID=255"],
+      ["Koalitionsvertrag · Gesundheit und Pflege", "https://spd-mv.de/koalitionsvertrag-mv-2026-rot-rot-gruen"]
+    ]
+  }],
+  "MV26-05-091-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Träger schrieb im Dezember eine Stelle für die Landesfachstelle mit geplantem Beginn 2027 aus. Der KipsFam-Newsletter beschreibt bestehende Arbeit im Jahr 2026.",
+    sourceTitle: "Landesverband Sozialpsychiatrie · Personalausschreibung KipsFam für 2027",
+    url: "https://sozialpsychiatrie-mv.de/wp-content/uploads/2026/12/Ausschreibung-PM-KipsFam2027_final.pdf#page=1",
+    evidence: "Der Träger schrieb im Dezember eine Stelle für die Landesfachstelle mit geplantem Beginn 2027 aus. Der KipsFam-Newsletter beschreibt bestehende Arbeit im Jahr 2026.",
+    status: "partial",
+    reason: "Der Träger schrieb im Dezember eine Stelle für die Landesfachstelle mit geplantem Beginn 2027 aus. Der KipsFam-Newsletter beschreibt bestehende Arbeit im Jahr 2026.",
+    open: "Benötigt werden die bestätigte Finanzierung, die tatsächliche Besetzung und ein aktueller Nachweis, welche Angebote der Landesfachstelle im Berichtszeitraum verfügbar sind.",
+    relatedSources: [
+      ["KipsFam · Tätigkeitsnachrichten Juli 2026", "https://www.blickauf-kipsfam.de/newsletter/blickpost-juli-2026"]
+    ]
+  }],
+  "MV26-06-040": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landesbericht nennt den Leitfaden Barrierefreies Bauen für einschlägige neu geplante Landesbaumaßnahmen. Dieser Rahmen gilt als Ausgangsstand für die Projektprüfung.",
+    sourceTitle: "Landtag · Bericht zum Maßnahmenplan 2.0 mit Regeln für Landesbauten",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/64024/8_4651_bericht_ueber_den_stand_der_umsetzung_des_massnahmenplans_2_0_der_landesregierung_mecklenburg_vorpommern_zur_umsetzung_der_un_behindertenrechtskonvent#page=18",
+    evidence: "Der Landesbericht nennt den Leitfaden Barrierefreies Bauen für einschlägige neu geplante Landesbaumaßnahmen. Dieser Rahmen gilt als Ausgangsstand für die Projektprüfung.",
+    status: "noEvidence",
+    reason: "Der Landesbericht nennt den Leitfaden Barrierefreies Bauen für einschlägige neu geplante Landesbaumaßnahmen. Dieser Rahmen gilt als Ausgangsstand für die Projektprüfung.",
+    open: "Die Prüfung und Erfüllung der Anforderungen ist an konkreten neuen Landesinvestitionen anhand von Planungs-, Vergabe- und Abnahmeunterlagen zu belegen.",
+    relatedSources: [
+      ["Koalitionsvertrag · Soziales, Jugend und Teilhabe", "https://spd-mv.de/koalitionsvertrag-mv-2026-rot-rot-gruen"]
+    ]
+  }],
+  "MV26-06-056": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Förderrichtlinie dokumentiert die Unterstützung von Schulsozialarbeit und sozialraumorientierter SchulsozialarbeitPlus mit Landes- und ESF-Mitteln über die Kommunen.",
+    sourceTitle: "Förderdatenbank · Schulsozialarbeit und SchulsozialarbeitPlus",
+    url: "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/schulsozialarbeit-mv.html",
+    evidence: "Die Förderrichtlinie dokumentiert die Unterstützung von Schulsozialarbeit und sozialraumorientierter SchulsozialarbeitPlus mit Landes- und ESF-Mitteln über die Kommunen.",
+    status: "partial",
+    reason: "Die Förderrichtlinie dokumentiert die Unterstützung von Schulsozialarbeit und sozialraumorientierter SchulsozialarbeitPlus mit Landes- und ESF-Mitteln über die Kommunen.",
+    open: "Für den Berichtszeitraum fehlen Daten zu besetzten Stellen und zur Fortführung der Jugendsozialarbeit sowie Vereinbarungen und Praxisberichte über die Zusammenarbeit in den zugesagten Bereichen.",
+    relatedSources: [
+      ["Koalitionsvertrag · Soziales, Jugend und Teilhabe", "https://spd-mv.de/koalitionsvertrag-mv-2026-rot-rot-gruen"]
+    ]
+  }],
+  "MV26-06-058": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land führt fünf eigenständige Produktionsschulen mit insgesamt 320 Plätzen auf. Es nennt 27,7 Millionen Euro aus der laufenden ESF+-Förderperiode bis 2028.",
+    sourceTitle: "Landesregierung · Standorte, Plätze und Förderung der Produktionsschulen",
+    url: "https://www.land-mv.de/seite/produktionsschulen",
+    evidence: "Das Land führt fünf eigenständige Produktionsschulen mit insgesamt 320 Plätzen auf. Es nennt 27,7 Millionen Euro aus der laufenden ESF+-Förderperiode bis 2028.",
+    status: "partial",
+    reason: "Das Land führt fünf eigenständige Produktionsschulen mit insgesamt 320 Plätzen auf. Es nennt 27,7 Millionen Euro aus der laufenden ESF+-Förderperiode bis 2028.",
+    open: "Ein aktueller Beleg zur Belegung oder tatsächlich betreuten Zahl Jugendlicher je Standort würde die Durchführung im Berichtszeitraum vervollständigen.",
+    relatedSources: [
+
+    ],
+    checklist: [
+      { title: "Produktionsschulen und Plätze ausgewiesen", detail: "Die Landesübersicht nennt fünf Standorte beziehungsweise Einrichtungen mit 320 Plätzen.", source: 0 },
+      { title: "Finanzierung in der Förderperiode ausgewiesen", detail: "Das Land nennt 27,7 Mio. Euro aus dem ESF+ bis 2028.", source: 0 },
+      { title: "Tatsächliche Teilnahme im Berichtszeitraum dokumentiert", detail: "Nötig sind Belegungs- oder Teilnehmerzahlen pro Einrichtung." }
+    ]
+  }],
+  "MV26-06-060": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung führt unter anderem die landesweite Hotline und die Kontaktstelle Kinderschutz als bestehende Angebote. Damit ist ein Teil der zugesagten Infrastruktur belegt.",
+    sourceTitle: "Landesregierung · Kinderschutz im Land",
+    url: "https://land-mv.de/thema/kinderrechte-und-kinderschutz",
+    evidence: "Die Landesregierung führt unter anderem die landesweite Hotline und die Kontaktstelle Kinderschutz als bestehende Angebote. Damit ist ein Teil der zugesagten Infrastruktur belegt.",
+    status: "partial",
+    reason: "Die Landesregierung führt unter anderem die landesweite Hotline und die Kontaktstelle Kinderschutz als bestehende Angebote. Damit ist ein Teil der zugesagten Infrastruktur belegt.",
+    open: "Für alle vier im Vertrag genannten Angebote fehlen vollständige Förderentscheidungen und Tätigkeitsnachweise im aktuellen Zeitraum.",
+    relatedSources: [
+      ["Landesregierung · Kinderschutzangebote und Kontaktstelle", "https://land-mv.de/seite/kinderschutz"],
+      ["Koalitionsvertrag · Soziales, Jugend und Teilhabe", "https://spd-mv.de/koalitionsvertrag-mv-2026-rot-rot-gruen"]
+    ]
+  }],
+  "MV26-06-061": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Schwerin dokumentiert den Betrieb des Childhood-Hauses und die Beteiligung des Landes und dreier Kommunen an der Finanzierung. Die Stadt erläutert Zuständigkeiten und Unterstützungsangebot.",
+    sourceTitle: "Stadt Schwerin · Angebot und Förderung des Childhood-Hauses",
+    url: "https://www.wirtschaft.schwerin.de/mein-schwerin/leben/kinder-jugend-familie/Kinder-Jugendliche-Familie/beraten-unterstuetzen/Childhood-Haus/index.html",
+    evidence: "Schwerin dokumentiert den Betrieb des Childhood-Hauses und die Beteiligung des Landes und dreier Kommunen an der Finanzierung. Die Stadt erläutert Zuständigkeiten und Unterstützungsangebot.",
+    status: "partial",
+    reason: "Schwerin dokumentiert den Betrieb des Childhood-Hauses und die Beteiligung des Landes und dreier Kommunen an der Finanzierung. Die Stadt erläutert Zuständigkeiten und Unterstützungsangebot.",
+    open: "Ein aktueller Tätigkeitsbericht und die Laufzeiten der zugesagten Finanzierung für die weitere Wahlperiode bleiben zu belegen.",
+    relatedSources: [
+      ["Stadt Schwerin · Beteiligung der Landkreise an der Finanzierung", "https://www.schwerin.de/news/chh-finanzierung-landkreise/"]
+    ],
+    checklist: [
+      { title: "Angebot öffentlich beschrieben", detail: "Schwerin benennt die Leistungen und beteiligten Stellen.", source: 0 },
+      { title: "Öffentliche Partner der Finanzierung dokumentiert", detail: "Die Stadt benennt drei Kommunen und das Land.", source: 0 },
+      { title: "Fortlaufende Finanzierung und Betrieb belegt", detail: "Ein datierter Finanzierungs- und Tätigkeitsnachweis für den Berichtszeitraum bleibt offen." }
+    ]
+  }],
+  "MV26-06-065": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Ministerium benennt Schabernack als beauftragtes Fortbildungszentrum. Das Zentrum hat ein Programm für 2027 veröffentlicht.",
+    sourceTitle: "Landesregierung · Fortbildung in der Jugendhilfe",
+    url: "https://www.regierung-mv.de/Landesregierung/sm/Familie/Kinder-%26-Jugend/Fortbildung-in-der-Kinder%E2%80%93-und-Jugendhilfe/",
+    evidence: "Das Ministerium benennt Schabernack als beauftragtes Fortbildungszentrum. Das Zentrum hat ein Programm für 2027 veröffentlicht.",
+    status: "partial",
+    reason: "Das Ministerium benennt Schabernack als beauftragtes Fortbildungszentrum. Das Zentrum hat ein Programm für 2027 veröffentlicht.",
+    open: "Für die finanzielle Dauerzusage fehlen aktuelle Förderbeträge, Laufzeiten und ein Tätigkeitsnachweis zum laufenden Zeitraum.",
+    relatedSources: [
+      ["Schabernack · Fortbildungsprogramm 2027", "https://www.schabernack-guestrow.de/fileadmin/Schabernack/PDFs/aktuelles_Programm.pdf#page=1"]
+    ]
+  }],
+  "MV26-06-067": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Wahlbehörden erläutern die Voraussetzungen aus dem Landes- und Kommunalwahlgesetz. Der Landtag dokumentiert das aktive Wahlrecht ab 16 für die Landtags- und Kommunalwahlen. Das Ministerium bestätigte seine Anwendung bei der Landtagswahl 2026.",
+    sourceTitle: "Landeswahlleitung · Wahlberechtigung und Rechtsgrundlagen",
+    url: "https://www.laiv-mv.de/Wahlen/FAQ/",
+    evidence: "Die Wahlbehörden erläutern die Voraussetzungen aus dem Landes- und Kommunalwahlgesetz. Der Landtag dokumentiert das aktive Wahlrecht ab 16 für die Landtags- und Kommunalwahlen. Das Ministerium bestätigte seine Anwendung bei der Landtagswahl 2026.",
+    status: "done",
+    reason: "Die Wahlbehörden erläutern die Voraussetzungen aus dem Landes- und Kommunalwahlgesetz. Der Landtag dokumentiert das aktive Wahlrecht ab 16 für die Landtags- und Kommunalwahlen. Das Ministerium bestätigte seine Anwendung bei der Landtagswahl 2026.",
+    open: "Das Wahlalter ist für den geprüften Rechtsstand belegt. Bei einer Gesetzesänderung ist das Kriterium erneut zu prüfen.",
+    relatedSources: [
+      ["Landtag · Bericht zum Wahlalter in Land und Kommunen", "https://www.dokumentation.landtag-mv.de/parldok/dokument/62783/8_4190_gesellschaftliche_beteiligung_junger_menschen_in_mecklenburg_vorpommern#page=21"],
+      ["Ministerium · Wahlalter 16 bei der Landtagswahl 2026", "https://www.regierung-mv.de/Landesregierung/sm/Service/Presse/?id=223700&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-06-069-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesförderung stellt einen Zugang für Beteiligungsvorhaben in den Kommunen bereit. Der Landesjugendring dokumentiert die Fragenparty 2026 als landesgefördertes Beteiligungsformat.",
+    sourceTitle: "Stadt Greifswald · Landesförderung der Kinder- und Jugendbeteiligung",
+    url: "https://www.greifswald.de/de/verwaltung-politik/verwaltungsleistungen_basis/Foerderung-Zuwendungen-des-Landes-zur-Foerderung-von-Vorhaben-der-Kinder-und-Jugendbeteiligung-beantragen/",
+    evidence: "Die Landesförderung stellt einen Zugang für Beteiligungsvorhaben in den Kommunen bereit. Der Landesjugendring dokumentiert die Fragenparty 2026 als landesgefördertes Beteiligungsformat.",
+    status: "partial",
+    reason: "Die Landesförderung stellt einen Zugang für Beteiligungsvorhaben in den Kommunen bereit. Der Landesjugendring dokumentiert die Fragenparty 2026 als landesgefördertes Beteiligungsformat.",
+    open: "Offen bleibt, welche weiteren bestehenden Formate im aktuellen Zeitraum gefördert werden und welche Beteiligung tatsächlich stattgefunden hat.",
+    relatedSources: [
+      ["Landesjugendring · Fragenparty mit Förderung aus Landesmitteln", "https://fragenparty.ljrmv.de/"]
+    ]
+  }],
+  "MV26-06-071": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landesjugendring dokumentiert seine Zusammenarbeit mit Landtag und Beteiligungsnetzwerk sowie Landesförderung für die Fragenparty 2026.",
+    sourceTitle: "Landesjugendring · Jugend im Landtag",
+    url: "https://www.ljrmv.de/jugend-im-landtag",
+    evidence: "Der Landesjugendring dokumentiert seine Zusammenarbeit mit Landtag und Beteiligungsnetzwerk sowie Landesförderung für die Fragenparty 2026.",
+    status: "partial",
+    reason: "Der Landesjugendring dokumentiert seine Zusammenarbeit mit Landtag und Beteiligungsnetzwerk sowie Landesförderung für die Fragenparty 2026.",
+    open: "Eine aktuelle Gremienunterlage oder ein gemeinsames Vorhaben mit der Jugendhilfe sowie ein Nachweis über die weiterlaufende Förderung des Landesjugendrings als Organisation bleiben offen.",
+    relatedSources: [
+      ["Landesjugendring · Fragenparty mit Förderung aus Landesmitteln", "https://fragenparty.ljrmv.de/"],
+      ["Koalitionsvertrag · Soziales, Jugend und Teilhabe", "https://spd-mv.de/koalitionsvertrag-mv-2026-rot-rot-gruen"]
+    ]
+  }],
+  "MV26-06-083": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht Koordinierungsstellen und Antragsunterlagen ab 2026. In der Mecklenburgischen Seenplatte dokumentiert der Verbund Arbeitstreffen regionaler Netzwerke zu Frühen Hilfen, Familienbildung und Kinderschutz.",
+    sourceTitle: "Landesregierung · Landeskonzept und Ansprechpartner Frühe Hilfen",
+    url: "https://www.land-mv.de/seite/fruehe-hilfen",
+    evidence: "Das Land veröffentlicht Koordinierungsstellen und Antragsunterlagen ab 2026. In der Mecklenburgischen Seenplatte dokumentiert der Verbund Arbeitstreffen regionaler Netzwerke zu Frühen Hilfen, Familienbildung und Kinderschutz.",
+    status: "partial",
+    reason: "Das Land veröffentlicht Koordinierungsstellen und Antragsunterlagen ab 2026. In der Mecklenburgischen Seenplatte dokumentiert der Verbund Arbeitstreffen regionaler Netzwerke zu Frühen Hilfen, Familienbildung und Kinderschutz.",
+    open: "Weitere regionale Belege und anonymisierte Beispiele der tatsächlichen Beratung oder Weitervermittlung fehlen. So lässt sich auch der zusätzliche Nutzen der Vernetzung prüfen.",
+    relatedSources: [
+      ["Verbund Mecklenburgische Seenplatte · Regionale Netzwerktermine", "https://www.vnfhk-mse.de/"],
+      ["LAGuS · Anträge für Frühe Hilfen ab 2026", "https://www.lagus.mv-regierung.de/Foerderungen/MV/"]
+    ]
+  }],
+  "MV26-06-097": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der LSVD⁺ dokumentiert die erreichbare Beratung der Landesgeschäftsstelle und die Vernetzung queerer Anlaufstellen. Der Landesaktionsplan bildet den fachlichen Rahmen der bisherigen Maßnahmen.",
+    sourceTitle: "LSVD⁺ · Angebote der Landesgeschäftsstelle MV",
+    url: "https://www.lsvd.de/de/ct/16542-Beratungs-und-Unterstuetzungsangebote-der-LSVD-Landesverbaende",
+    evidence: "Der LSVD⁺ dokumentiert die erreichbare Beratung der Landesgeschäftsstelle und die Vernetzung queerer Anlaufstellen. Der Landesaktionsplan bildet den fachlichen Rahmen der bisherigen Maßnahmen.",
+    status: "partial",
+    reason: "Der LSVD⁺ dokumentiert die erreichbare Beratung der Landesgeschäftsstelle und die Vernetzung queerer Anlaufstellen. Der Landesaktionsplan bildet den fachlichen Rahmen der bisherigen Maßnahmen.",
+    open: "Aktuelle Bewilligungen und Tätigkeitsberichte für spezialisierte Gesundheitsberatung und weitere Träger im Berichtszeitraum bleiben offen.",
+    relatedSources: [
+      ["Landesaktionsplan für die Gleichstellung und Akzeptanz sexueller und geschlechtlicher Vielfalt", "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Soziales%2C%20Integration%20und%20Gleichstellung/Dateien/LAP%20Vielfalt%20Fortschreibung_2024.pdf#page=43"]
+    ]
+  }],
+  "MV26-06-106": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land beschreibt die SilverSurfer-Angebote und seine Beteiligung am DigitalPakt Alter. Der Landesseniorenbeirat führt seine Vertretungsarbeit öffentlich auf.",
+    sourceTitle: "Landesregierung · SilverSurfer und Medienkompetenz",
+    url: "https://www.regierung-mv.de/Landesregierung/sm/Soziales/Senioren/Medienkompetenz/",
+    evidence: "Das Land beschreibt die SilverSurfer-Angebote und seine Beteiligung am DigitalPakt Alter. Der Landesseniorenbeirat führt seine Vertretungsarbeit öffentlich auf.",
+    status: "partial",
+    reason: "Das Land beschreibt die SilverSurfer-Angebote und seine Beteiligung am DigitalPakt Alter. Der Landesseniorenbeirat führt seine Vertretungsarbeit öffentlich auf.",
+    open: "Aktuelle Förder- und Tätigkeitsnachweise für alle drei genannten Angebote, besonders die Seniortrainer, und eine konkrete Verbindung zu Treffpunkten gegen Einsamkeit bleiben zu belegen.",
+    relatedSources: [
+      ["Landesseniorenbeirat MV · Aufgaben und Mitwirkung", "https://www.landesseniorenbeirat-mv.de/"],
+      ["Koalitionsvertrag · Soziales, Jugend, Sport und Ehrenamt", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=73"]
+    ]
+  }],
+  "MV26-06-119": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Engagementstrategie dokumentiert Ehrenamtskarte und Ehrenamtspreis sowie die Rolle der Stiftung. Für 2026 liegen Teilnahmebedingungen zum Landespreis vor.",
+    sourceTitle: "Landesregierung · Engagementstrategie mit Ehrenamtskarte und Preis",
+    url: "https://land-mv.de/sites/default/files/2026-10/SM_Engagementstrategie.pdf#page=49",
+    evidence: "Die Engagementstrategie dokumentiert Ehrenamtskarte und Ehrenamtspreis sowie die Rolle der Stiftung. Für 2026 liegen Teilnahmebedingungen zum Landespreis vor.",
+    status: "partial",
+    reason: "Die Engagementstrategie dokumentiert Ehrenamtskarte und Ehrenamtspreis sowie die Rolle der Stiftung. Für 2026 liegen Teilnahmebedingungen zum Landespreis vor.",
+    open: "Zu prüfen sind die tatsächlichen Vergaben und die Erreichbarkeit, Nutzung oder Finanzierung der Anlaufstellen im Berichtszeitraum.",
+    relatedSources: [
+      ["Ehrenamtsstiftung · Teilnahmebedingungen Ehrenamtspreis 2026", "https://www.ehrenamtsstiftung-mv.de/downloads/Teilnahmebedingungen-Ehrenamtspreis-MV-2026.pdf#page=1"]
+    ]
+  }],
+  "MV26-06-125": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesförderinstitut dokumentiert den Kulturzweig des Fonds bis Ende 2026. Die Fragenparty des Landesjugendrings nennt Bürgerfondsmittel als Förderung für ein konkretes Projekt im Jahr 2026.",
+    sourceTitle: "LFI · Bürgerfonds Kultur, Laufzeit bis Ende 2026",
+    url: "https://www.lfi-mv.de/foerderfinder/buergerfonds-kultur/",
+    evidence: "Das Landesförderinstitut dokumentiert den Kulturzweig des Fonds bis Ende 2026. Die Fragenparty des Landesjugendrings nennt Bürgerfondsmittel als Förderung für ein konkretes Projekt im Jahr 2026.",
+    status: "partial",
+    reason: "Das Landesförderinstitut dokumentiert den Kulturzweig des Fonds bis Ende 2026. Die Fragenparty des Landesjugendrings nennt Bürgerfondsmittel als Förderung für ein konkretes Projekt im Jahr 2026.",
+    open: "Für die zugesagte Fortführung fehlen veröffentlichte Förderentscheidungen für weitere Projekte, der Nachweis zum Zugang in der Praxis und die Regelung ab 2027.",
+    relatedSources: [
+      ["Landesjugendring · Mit Mitteln des Bürgerfonds gefördertes Projekt", "https://fragenparty.ljrmv.de/"]
+    ],
+    checklist: [
+      { title: "Landesfonds und konkrete Förderung dokumentiert", detail: "Der Landesjugendring nennt Mittel aus dem Bürgerfonds für die Fragenparty.", source: 1 },
+      { title: "Förderentscheidungen und Zugang im Berichtszeitraum belegt", detail: "Benötigt werden weitere Einzelbewilligungen und Angaben zur Bearbeitung." }
+    ]
+  }],
+  "MV26-06-126": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die amtliche Richtlinie für Dritte Orte ist veröffentlicht. Sie definiert, für welche Begegnungs- und Gemeinschaftsorte Zuschüsse beantragt werden können.",
+    sourceTitle: "Amtsblatt · Förderrichtlinie Dritte Orte",
+    url: "https://www.lagus.mv-regierung.de/static/LAGUS/Inhalte/Seiten/F%C3%B6rderungen/MV/Begegnungs-%20und%20Gemeinschaftsorte/Dritte%20Orte/Dokumente/Richtlinie%20Dritte%20Orte.pdf#page=1",
+    evidence: "Die amtliche Richtlinie für Dritte Orte ist veröffentlicht. Sie definiert, für welche Begegnungs- und Gemeinschaftsorte Zuschüsse beantragt werden können.",
+    status: "active",
+    reason: "Die amtliche Richtlinie für Dritte Orte ist veröffentlicht. Sie definiert, für welche Begegnungs- und Gemeinschaftsorte Zuschüsse beantragt werden können.",
+    open: "Konkrete Bewilligungen und Berichte mit eröffneten oder im Berichtszeitraum tatsächlich zugänglichen Angeboten sind noch zu belegen.",
+    relatedSources: [
+
+    ]
+  }],
+  "MV26-06-133": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Förderinstitut und DLRG dokumentieren die Fortsetzung der ergänzenden Schwimmausbildung bis zum Jahresende 2026.",
+    sourceTitle: "LFI · M-V kann schwimmen, Förderrunde 2026",
+    url: "https://www.lfi-mv.de/foerderfinder/m-v-kann-schwimmen/",
+    evidence: "Förderinstitut und DLRG dokumentieren die Fortsetzung der ergänzenden Schwimmausbildung bis zum Jahresende 2026.",
+    status: "partial",
+    reason: "Förderinstitut und DLRG dokumentieren die Fortsetzung der ergänzenden Schwimmausbildung bis zum Jahresende 2026.",
+    open: "Teilnahme-, Abschluss- und Standortzahlen sowie ein Vorjahresvergleich müssen zeigen, wo das Programm im Sinne der Zusage weiterentwickelt wurde.",
+    relatedSources: [
+      ["DLRG-Landesverband · Programm und Laufzeit 2026", "https://mecklenburg-vorpommern.dlrg.de/lehrgaenge/schwimmausbildung/mv-kann-schwimmen/"]
+    ],
+    checklist: [
+      { title: "Förderrunde 2026 gesichert", detail: "Das LFI veröffentlicht die aktuelle Förderrunde für ergänzende Schwimmangebote.", source: 0 },
+      { title: "Durchgeführte Kurse und Teilnahme belegt", detail: "Erforderlich sind Tätigkeits- und Teilnahmezahlen." },
+      { title: "Ausweitung erkennbar", detail: "Die regionale und zahlenmäßige Entwicklung wird mit dem Vorjahr verglichen." }
+    ]
+  }],
+  "MV26-06-135": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung beschreibt sowohl das Kinderbewegungsland als auch Gemeinsam Sport in Schule und Verein. Für das Schul- und Vereinsprogramm nennt sie beteiligte Vereine und erreichte Kinder, der Landessportbund dokumentiert die Förderung.",
+    sourceTitle: "Landesregierung · Kinderbewegungsland und Sport in Schule und Verein",
+    url: "https://www.land-mv.de/seite/gemeinsam-sport-schule-und-verein",
+    evidence: "Die Landesregierung beschreibt sowohl das Kinderbewegungsland als auch Gemeinsam Sport in Schule und Verein. Für das Schul- und Vereinsprogramm nennt sie beteiligte Vereine und erreichte Kinder, der Landessportbund dokumentiert die Förderung.",
+    status: "partial",
+    reason: "Die Landesregierung beschreibt sowohl das Kinderbewegungsland als auch Gemeinsam Sport in Schule und Verein. Für das Schul- und Vereinsprogramm nennt sie beteiligte Vereine und erreichte Kinder, der Landessportbund dokumentiert die Förderung.",
+    open: "Für beide Programme bleiben datierte Förder- und Durchführungsnachweise für das aktuelle Schuljahr anhand vergleichbarer Daten zu prüfen.",
+    relatedSources: [
+      ["Landessportbund · Gemeinsame Projekte an Schulen", "https://www.lsb-mv.de/sportfoerderung/programm-gemeinsam-sport-in-schule-und-verein/"]
+    ]
+  }],
+  "MV26-06-145": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landessportbund dokumentiert das bestehende Test- und Beratungsangebot, die Zusammenarbeit von Schulen und Vereinen sowie einen Workshop in der Mecklenburgischen Seenplatte als Ausgangsstand.",
+    sourceTitle: "Landessportbund · BewegungsCHECK MV",
+    url: "https://www.lsb-mv.de/sportwelten/sportentwicklung/bewegungs-check-mv",
+    evidence: "Der Landessportbund dokumentiert das bestehende Test- und Beratungsangebot, die Zusammenarbeit von Schulen und Vereinen sowie einen Workshop in der Mecklenburgischen Seenplatte als Ausgangsstand.",
+    status: "partial",
+    reason: "Der Landessportbund dokumentiert das bestehende Test- und Beratungsangebot, die Zusammenarbeit von Schulen und Vereinen sowie einen Workshop in der Mecklenburgischen Seenplatte als Ausgangsstand.",
+    open: "Für 2026/27 fehlen zusammengefasste Zahlen durchgeführter Checks und anonymisierte Angaben dazu, wie viele Kinder an passende Angebote vermittelt wurden.",
+    relatedSources: [
+
+    ]
+  }],
+  "MV26-07-010": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Kabinett verabschiedete ein landesweites Gleichstellungsrahmenprogramm. Die Landesforschungsanstalt konkretisiert seine Anwendung mit einem eigenen Gleichstellungsplan.",
+    sourceTitle: "Gleichstellungspolitisches Rahmenprogramm des Landes",
+    url: "https://fokus-gleichstellung.de/wp-content/uploads/Gleichstellungspolitisches-Rahmenprogramm-M-V.pdf#page=14",
+    evidence: "Das Kabinett verabschiedete ein landesweites Gleichstellungsrahmenprogramm. Die Landesforschungsanstalt konkretisiert seine Anwendung mit einem eigenen Gleichstellungsplan.",
+    status: "partial",
+    reason: "Das Kabinett verabschiedete ein landesweites Gleichstellungsrahmenprogramm. Die Landesforschungsanstalt konkretisiert seine Anwendung mit einem eigenen Gleichstellungsplan.",
+    open: "Für die breite Zusage braucht es Beispiele von Landesvorhaben mit konkreter Folgenabschätzung und dokumentierter Berücksichtigung in der Entscheidung oder Finanzierung.",
+    relatedSources: [
+      ["Landesforschungsanstalt · Gleichstellungsplan und Landesbeauftragte", "https://www.landwirtschaft-mv.de/Service/GEP/"]
+    ]
+  }],
+  "MV26-07-011": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das vom Landesfrauenrat getragene Landeszentrum läuft als gefördertes Projekt bis Dezember 2027. Stellungnahmen zu Landesvorhaben und die Eckpfeiler zur Regierungsbildung dokumentieren fachlichen Austausch.",
+    sourceTitle: "Landeszentrum für Gleichstellung und Vereinbarkeit · ESF+-Projekt bis 2027",
+    url: "https://landeszentrum-mv.de/",
+    evidence: "Das vom Landesfrauenrat getragene Landeszentrum läuft als gefördertes Projekt bis Dezember 2027. Stellungnahmen zu Landesvorhaben und die Eckpfeiler zur Regierungsbildung dokumentieren fachlichen Austausch.",
+    status: "partial",
+    reason: "Das vom Landesfrauenrat getragene Landeszentrum läuft als gefördertes Projekt bis Dezember 2027. Stellungnahmen zu Landesvorhaben und die Eckpfeiler zur Regierungsbildung dokumentieren fachlichen Austausch.",
+    open: "Für den Ausbau sind neue gemeinsame Beratungen, Vereinbarungen oder Vorhaben sowie Belege zur Finanzierung des Landesfrauenrats über das einzelne Projekt hinaus nötig.",
+    relatedSources: [
+      ["Landesfrauenrat · Stellungnahmen zu Landesvorhaben", "https://www.landesfrauenrat-mv.de/kontakt-service/stellungnahmen/"],
+      ["Landesfrauenrat · Eckpfeiler für die Koalitionsverhandlungen", "https://www.landesfrauenrat-mv.de/gleichstellung-gehoert-in-den-koalitionsvertrag-landesfrauenrat-m-v-legt-eckpfeiler-vor/"]
+    ],
+    checklist: [
+      { title: "Projektförderung belegt", detail: "Das Landeszentrum dokumentiert seine Förderung und Laufzeit bis Dezember 2027.", source: 0 },
+      { title: "Fachliche Mitwirkung belegt", detail: "Der Landesfrauenrat veröffentlicht seine Stellungnahmen.", source: 1 },
+      { title: "Erweiterte Zusammenarbeit und weitere Finanzierung belegt", detail: "Dazu werden aktuelle gemeinsame Vorhaben und Förderunterlagen für die Organisation benötigt." }
+    ]
+  }],
+  "MV26-07-012": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das kommunale Treffen in Ludwigslust und die Stellungnahmen des Landesfrauenrats dokumentieren bereits bestehende Austauschwege im Jahr 2026.",
+    sourceTitle: "Hansestadt Wismar · Kommunales Treffen in Ludwigslust",
+    url: "https://www.wismar.de/Aktuelles-Medien/Pressemitteilungen/Gemeinsam-f%C3%BCr-Gleichstellung-vor-Ort-Kommunale-Gleichstellungsbeauftragte-aus-Mecklenburg-Vorpommern-treffen-sich-in-Ludwigslust.php?FID=4176.4179.1&ModID=255",
+    evidence: "Das kommunale Treffen in Ludwigslust und die Stellungnahmen des Landesfrauenrats dokumentieren bereits bestehende Austauschwege im Jahr 2026.",
+    status: "partial",
+    reason: "Das kommunale Treffen in Ludwigslust und die Stellungnahmen des Landesfrauenrats dokumentieren bereits bestehende Austauschwege im Jahr 2026.",
+    open: "Seit Vertragsbeginn sind datierte Gespräche oder Ergebnisse mit kommunalen Gleichstellungsstellen und zivilgesellschaftlichen Initiativen nachzuweisen. Das kommunale Treffen allein belegt keine laufende Beteiligung des Landes.",
+    relatedSources: [
+      ["Landesfrauenrat · Stellungnahmen zu Landesvorhaben", "https://www.landesfrauenrat-mv.de/kontakt-service/stellungnahmen/"]
+    ]
+  }],
+  "MV26-07-023": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Digitalstrategie und Gleichstellungsrahmenprogramm bilden einen Bezugsrahmen für Landesvorhaben.",
+    sourceTitle: "Landesregierung · Rahmenstrategie Digitalisierung und IT",
+    url: "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=22",
+    evidence: "Digitalstrategie und Gleichstellungsrahmenprogramm bilden einen Bezugsrahmen für Landesvorhaben.",
+    status: "noEvidence",
+    reason: "Digitalstrategie und Gleichstellungsrahmenprogramm bilden einen Bezugsrahmen für Landesvorhaben.",
+    open: "Benötigt werden Planungs- oder Prüfunterlagen eines konkreten digitalen Landesangebots, die Gleichstellung und Diskriminierungsrisiken behandeln und daraus Verbesserungen ableiten.",
+    relatedSources: [
+      ["Gleichstellungspolitisches Rahmenprogramm des Landes", "https://fokus-gleichstellung.de/wp-content/uploads/Gleichstellungspolitisches-Rahmenprogramm-M-V.pdf#page=14"]
+    ]
+  }],
+  "MV26-07-024": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Vertrag sieht die Befassung der KI-Kommission vor. Die Digitalisierungsstrategie beschreibt den Einsatz und die Steuerung von KI für die Verwaltung.",
+    sourceTitle: "Koalitionsvertrag · Gleichstellung",
+    url: "https://spd-mv.de/koalitionsvertrag-mv-2026-rot-rot-gruen",
+    evidence: "Der Vertrag sieht die Befassung der KI-Kommission vor. Die Digitalisierungsstrategie beschreibt den Einsatz und die Steuerung von KI für die Verwaltung.",
+    status: "noEvidence",
+    reason: "Der Vertrag sieht die Befassung der KI-Kommission vor. Die Digitalisierungsstrategie beschreibt den Einsatz und die Steuerung von KI für die Verwaltung.",
+    open: "Gesucht werden eine datierte Tagesordnung, ein Protokoll oder Empfehlungen zu Benachteiligungen durch Trainingsdaten aus der KI-Kommission selbst.",
+    relatedSources: [
+      ["Landesregierung · Rahmenstrategie Digitalisierung und IT", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=22"]
+    ]
+  }],
+  "MV26-07-027": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "§ 2 des Feiertagsgesetzes führt den Frauentag am 8. März in den gesetzlichen Feiertagen. Auch der Landtag dokumentiert den Feiertag im Jahr 2026.",
+    sourceTitle: "Feiertagsgesetz Mecklenburg-Vorpommern, § 2",
+    url: "https://www.umwelt-online.de/regelwerk/cgi-bin/suchausgabe.cgi?pfad=%2Farbeitss%2Farbeitsrecht%2Flaender%2Fmv%2Ffeiertg.htm&such=Gesetz",
+    evidence: "§ 2 des Feiertagsgesetzes führt den Frauentag am 8. März in den gesetzlichen Feiertagen. Auch der Landtag dokumentiert den Feiertag im Jahr 2026.",
+    status: "done",
+    reason: "§ 2 des Feiertagsgesetzes führt den Frauentag am 8. März in den gesetzlichen Feiertagen. Auch der Landtag dokumentiert den Feiertag im Jahr 2026.",
+    open: "Für den geprüften Rechtsstand ist die Zusage erfüllt. Bei einer Gesetzesänderung ist das Kriterium erneut zu prüfen.",
+    relatedSources: [
+      ["Landtag · Internationaler Frauentag 2026", "https://www.landtag-mv.de/aktuelles/artikel/internationaler-frauentag-landtagspraesidentin-birgit-hesse-laedt-mitarbeiterinnen-zum-austausch-ein"]
+    ]
+  }],
+  "MV26-07-028": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Fachstelle EFRE des Landesfrauenrats berät für die Förderperiode 2021–2027 zu Gleichstellung als Querschnittsziel und unterstützt Stellen, die das Programm umsetzen.",
+    sourceTitle: "Landesfrauenrat · Fachstelle EFRE 2021–2027",
+    url: "https://www.landesfrauenrat-mv.de/themen-projekte/projekte/fachstelle-efre/",
+    evidence: "Die Fachstelle EFRE des Landesfrauenrats berät für die Förderperiode 2021–2027 zu Gleichstellung als Querschnittsziel und unterstützt Stellen, die das Programm umsetzen.",
+    status: "partial",
+    reason: "Die Fachstelle EFRE des Landesfrauenrats berät für die Förderperiode 2021–2027 zu Gleichstellung als Querschnittsziel und unterstützt Stellen, die das Programm umsetzen.",
+    open: "Für den Vollzug fehlen aktuelle Auswahlunterlagen aus relevanten Förderrichtlinien und Beispiele bewilligter Vorhaben mit konkret angewandten Gleichstellungskriterien.",
+    relatedSources: [
+
+    ]
+  }],
+  "MV26-07-043": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Justizministerium hat im Juni die Landesstrategie und den institutionellen Beitrag zur Koordinierung nach Artikel 10 der Konvention beschrieben. Der Landesfrauenrat dokumentiert die fachliche Beteiligung.",
+    sourceTitle: "Justizministerium · Koordinierung der Istanbul-Konvention",
+    url: "https://www.regierung-mv.de/Landesregierung/jm/Aktuell/?id=220969&processor=processor.sa.pressemitteilung",
+    evidence: "Das Justizministerium hat im Juni die Landesstrategie und den institutionellen Beitrag zur Koordinierung nach Artikel 10 der Konvention beschrieben. Der Landesfrauenrat dokumentiert die fachliche Beteiligung.",
+    status: "partial",
+    reason: "Das Justizministerium hat im Juni die Landesstrategie und den institutionellen Beitrag zur Koordinierung nach Artikel 10 der Konvention beschrieben. Der Landesfrauenrat dokumentiert die fachliche Beteiligung.",
+    open: "Für die dauerhafte Absicherung fehlen aktuelle Organisations- und Haushaltsunterlagen nach der Ressortneuordnung sowie ein Tätigkeitsbericht der Koordinierungsstelle.",
+    relatedSources: [
+      ["Landesfrauenrat · Stellungnahmen zu Landesvorhaben", "https://www.landesfrauenrat-mv.de/kontakt-service/stellungnahmen/"]
+    ],
+    checklist: [
+      { title: "Landesstrategie und Koordinierungsaufgabe dokumentiert", detail: "Das Land beschreibt seine Koordinierungsaufgabe zur Umsetzung der Konvention.", source: 0 },
+      { title: "Dauerhafte Zuordnung und Finanzierung bestätigt", detail: "Gesucht werden aktuelle Organisations- und Haushaltsunterlagen." },
+      { title: "Laufende Tätigkeit nachgewiesen", detail: "Ein Tätigkeitsbericht der Stelle soll den Berichtszeitraum abdecken." }
+    ]
+  }],
+  "MV26-08-002": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Seit September gilt eine aktualisierte Förderrichtlinie für belegungsgebundenen Wohnraum. Das Landesförderinstitut bietet den Antragsweg an. Der Bewilligungsfall Pasewalk dokumentiert frühere Förderung als Ausgangsstand.",
+    sourceTitle: "Ministerium · Förderrichtlinie Wohnungsbau Sozial seit September 2026",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/wohnungsbau-sozial-neue-regelungen-fuer-mecklenburg-vorpommern",
+    evidence: "Seit September gilt eine aktualisierte Förderrichtlinie für belegungsgebundenen Wohnraum. Das Landesförderinstitut bietet den Antragsweg an. Der Bewilligungsfall Pasewalk dokumentiert frühere Förderung als Ausgangsstand.",
+    status: "partial",
+    reason: "Seit September gilt eine aktualisierte Förderrichtlinie für belegungsgebundenen Wohnraum. Das Landesförderinstitut bietet den Antragsweg an. Der Bewilligungsfall Pasewalk dokumentiert frühere Förderung als Ausgangsstand.",
+    open: "Für den Berichtszeitraum sind Haushaltsmittel und tatsächliche Bewilligungen unter der neuen Richtlinie mit Zahl der geförderten Wohnungen zusammenzuführen.",
+    relatedSources: [
+      ["Landesförderinstitut · Programm, Anträge und Bedingungen", "https://www.lfi-mv.de/foerderfinder/wohnungsbau-sozial/"],
+      ["NDR · Bewilligung für 18 Sozialwohnungen in Pasewalk", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/foerderung-fuer-sozialen-wohnungsbau-in-pasewalk%2Cmvregioneubrandenburg-4080.html"]
+    ],
+    checklist: [
+      { title: "Aktuelle Förderrichtlinie in Kraft", detail: "Das Land dokumentiert das Inkrafttreten im September 2026.", source: 0 },
+      { title: "Antragsweg verfügbar", detail: "Das Landesförderinstitut veröffentlicht die Antragsunterlagen und digitalen Zugänge.", source: 1 },
+      { title: "Bewilligungen nach neuer Richtlinie dokumentiert", detail: "Nötig sind konkrete Förderentscheidungen und die geförderte Wohnungszahl im Prüfzeitraum." }
+    ]
+  }],
+  "MV26-08-015": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Mietpreisbremse gilt nach dem Landesportal in Rostock und Greifswald bis einschließlich 30. September 2028. Die Küstenverordnung erfasst außerdem Binz, Graal-Müritz, Heringsdorf, Kühlungsborn, Rerik, Sellin, Zingst und Zinnowitz bis einschließlich 18. März 2031.",
+    sourceTitle: "Landesregierung · Mietpreisbremse in Rostock und Greifswald",
+    url: "https://land-mv.de/seite/mietpreisbremse",
+    evidence: "Die Mietpreisbremse gilt nach dem Landesportal in Rostock und Greifswald bis einschließlich 30. September 2028. Die Küstenverordnung erfasst außerdem Binz, Graal-Müritz, Heringsdorf, Kühlungsborn, Rerik, Sellin, Zingst und Zinnowitz bis einschließlich 18. März 2031.",
+    status: "done",
+    reason: "Die Mietpreisbremse gilt nach dem Landesportal in Rostock und Greifswald bis einschließlich 30. September 2028. Die Küstenverordnung erfasst außerdem Binz, Graal-Müritz, Heringsdorf, Kühlungsborn, Rerik, Sellin, Zingst und Zinnowitz bis einschließlich 18. März 2031.",
+    open: "Die Fortgeltung ist für den Prüfzeitraum belegt. Neuvertragsmieten und Wirkung sind gesondert zu prüfen, bevor eine Aussage über die Mietentwicklung getroffen wird.",
+    relatedSources: [
+      ["Gesetz- und Verordnungsblatt · Mietenbegrenzungs- und Kappungsgrenzenlandesverordnung Küste", "https://land-mv.de/sites/default/files/2026-10/Mietpreisbegrenzungds-%20und%20Kappungsgrenze-LVO%20K%C3%BCste.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Fortgeltung für Rostock und Greifswald dokumentiert", detail: "Das Land nennt die Laufzeit bis einschließlich 30. September 2028.", source: 0 },
+      { title: "Fortgeltung in den acht Küstenorten verkündet", detail: "Die Küstenverordnung nennt Orte und Geltung bis einschließlich 18. März 2031.", source: 1 }
+    ]
+  }],
+  "MV26-08-033": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land führt die Städtebauförderung mit dem Programmaufruf für 2027 fort. Zwei Ziele sind im Förderrahmen dokumentiert, stabile Quartiere und die Stärkung der Innenstädte und Ortskerne.",
+    sourceTitle: "Landesregierung · Städtebau und Stadterneuerung",
+    url: "https://www.land-mv.de/seite/staedtebau-und-stadterneuerung",
+    evidence: "Das Land führt die Städtebauförderung mit dem Programmaufruf für 2027 fort. Zwei Ziele sind im Förderrahmen dokumentiert, stabile Quartiere und die Stärkung der Innenstädte und Ortskerne.",
+    status: "partial",
+    reason: "Das Land führt die Städtebauförderung mit dem Programmaufruf für 2027 fort. Zwei Ziele sind im Förderrahmen dokumentiert, stabile Quartiere und die Stärkung der Innenstädte und Ortskerne.",
+    open: "Für den aktuellen Förderzeitraum fehlen zugeordnete Bewilligungen mit Haushaltsmitteln und konkreten Projektzielen zu bezahlbarem Wohnen oder Ortskernentwicklung.",
+    relatedSources: [
+      ["Landesregierung · Programmaufruf Städtebauförderung 2027", "https://land-mv.de/sites/default/files/2026-09/Programmaufruf%20St%C3%A4dtebauf%C3%B6rderung%202027.pdf#page=2"],
+      ["Programmaufruf · Sozialer Zusammenhalt und förderfähige Investitionen", "https://land-mv.de/sites/default/files/2026-09/Programmaufruf%20St%C3%A4dtebauf%C3%B6rderung%202027.pdf#page=3"]
+    ]
+  }],
+  "MV26-08-034": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Städtebauförderung und die Richtlinie Dritte Orte schaffen Förderwege für Begegnungs- und Gemeinschaftsangebote. Die Richtlinien geben vor, welche Projekte für Unterstützung infrage kommen.",
+    sourceTitle: "Amtsblatt · Richtlinie zu generationenübergreifenden Begegnungsorten",
+    url: "https://www.lagus.mv-regierung.de/static/LAGUS/Inhalte/Seiten/F%C3%B6rderungen/MV/Begegnungs-%20und%20Gemeinschaftsorte/Dritte%20Orte/Dokumente/Richtlinie%20Dritte%20Orte.pdf#page=1",
+    evidence: "Die Städtebauförderung und die Richtlinie Dritte Orte schaffen Förderwege für Begegnungs- und Gemeinschaftsangebote. Die Richtlinien geben vor, welche Projekte für Unterstützung infrage kommen.",
+    status: "partial",
+    reason: "Die Städtebauförderung und die Richtlinie Dritte Orte schaffen Förderwege für Begegnungs- und Gemeinschaftsangebote. Die Richtlinien geben vor, welche Projekte für Unterstützung infrage kommen.",
+    open: "In Planungs- oder Förderunterlagen eines konkreten öffentlichen Investitionsprojekts ist nachzuweisen, wo ein Treffpunkt geprüft, vorgesehen oder gebaut wurde.",
+    relatedSources: [
+      ["Programmaufruf · Sozialer Zusammenhalt und förderfähige Investitionen", "https://land-mv.de/sites/default/files/2026-09/Programmaufruf%20St%C3%A4dtebauf%C3%B6rderung%202027.pdf#page=3"]
+    ]
+  }],
+  "MV26-08-037": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesbauordnung 2026 regelt weiterhin bautechnische Nachweise mit differenzierten Prüfpflichten für Standsicherheit und Brandschutz. Damit sind geltende Sicherheitsanforderungen im vereinfachten bauaufsichtlichen Rahmen nachweisbar.",
+    sourceTitle: "Landesbauordnung 2026 · Standsicherheits- und Brandschutznachweise",
+    url: "https://land-mv.de/sites/default/files/2026-10/LBauO_2026.pdf#page=66",
+    evidence: "Die Landesbauordnung 2026 regelt weiterhin bautechnische Nachweise mit differenzierten Prüfpflichten für Standsicherheit und Brandschutz. Damit sind geltende Sicherheitsanforderungen im vereinfachten bauaufsichtlichen Rahmen nachweisbar.",
+    status: "partial",
+    reason: "Die Landesbauordnung 2026 regelt weiterhin bautechnische Nachweise mit differenzierten Prüfpflichten für Standsicherheit und Brandschutz. Damit sind geltende Sicherheitsanforderungen im vereinfachten bauaufsichtlichen Rahmen nachweisbar.",
+    open: "Für später konkret vereinfachte Bauweisen sind einschlägige Regeln, Genehmigungen und Fachnachweise einschließlich der Voraussetzungen für nachhaltige Materialien und Bauweisen zu vergleichen.",
+    relatedSources: [
+
+    ]
+  }],
+  "MV26-08-048": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert eine Wohnraummodernisierungsförderung und das LFI beschreibt Anforderungen für technische Klimaschutzinvestitionen von Kommunen. Der Städtebauförderaufruf behandelt die Programme für städtebauliche Investitionen.",
+    sourceTitle: "MV-Serviceportal · Wohnraummodernisierung",
+    url: "https://www.mv-serviceportal.de/leistung/106182084",
+    evidence: "Das Land dokumentiert eine Wohnraummodernisierungsförderung und das LFI beschreibt Anforderungen für technische Klimaschutzinvestitionen von Kommunen. Der Städtebauförderaufruf behandelt die Programme für städtebauliche Investitionen.",
+    status: "partial",
+    reason: "Das Land dokumentiert eine Wohnraummodernisierungsförderung und das LFI beschreibt Anforderungen für technische Klimaschutzinvestitionen von Kommunen. Der Städtebauförderaufruf behandelt die Programme für städtebauliche Investitionen.",
+    open: "Benötigt werden Richtlinien und konkrete Bewilligungen, aus denen sich die Anwendung der zugesagten Kriterien für Sanierung, Hitze, Starkregen und erneuerbare Energien je Bauförderung ergibt.",
+    relatedSources: [
+      ["LFI · Fördermerkblatt Technischer Klimaschutz für Kommunen", "https://www.lfi-mv.de/export/sites/lfi/.galleries/klimaschutz-projekte-in-nicht-wirtschaftlich-taetigen-organisationen/merkblatt-kommunen.pdf#page=1"],
+      ["Landesregierung · Programmaufruf Städtebauförderung 2027", "https://land-mv.de/sites/default/files/2026-09/Programmaufruf%20St%C3%A4dtebauf%C3%B6rderung%202027.pdf#page=2"]
+    ]
+  }],
+  "MV26-08-055": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Universität Rostock dokumentiert die Teilzielvereinbarung der drei Hochschulen mit dem Land. Die Hochschule Neubrandenburg weist 2026 ein kooperatives Bauingenieurstudium als Teil des BLU-Konzepts aus.",
+    sourceTitle: "Universität Rostock · Gemeinsame Teilzielvereinbarung mit dem Land",
+    url: "https://www.auf.uni-rostock.de/fakultaet/ueber-uns/aktuelles/detailansicht-der-news/n/standortuebergreifende-bauingenieurausbildung-in-mecklenburg-vorpommern-2/",
+    evidence: "Die Universität Rostock dokumentiert die Teilzielvereinbarung der drei Hochschulen mit dem Land. Die Hochschule Neubrandenburg weist 2026 ein kooperatives Bauingenieurstudium als Teil des BLU-Konzepts aus.",
+    status: "partial",
+    reason: "Die Universität Rostock dokumentiert die Teilzielvereinbarung der drei Hochschulen mit dem Land. Die Hochschule Neubrandenburg weist 2026 ein kooperatives Bauingenieurstudium als Teil des BLU-Konzepts aus.",
+    open: "Benötigt werden aktuelle Angaben aller Standorte zu gemeinsamen Lehrangeboten, Einschreibungen und überprüfbaren Änderungen an der hochschulübergreifenden Ausbildung.",
+    relatedSources: [
+      ["Hochschule Neubrandenburg · BLU-Studienangebot 2026", "https://www.hs-nb.de/storages/hs-neubrandenburg/Hochschule/PDF/Flyer/Bauingenieurwesen.pdf#page=1"],
+      ["Hochschule Neubrandenburg · Kooperatives Bauingenieurstudium", "https://www.hs-nb.de/studiengaenge/bachelor/bauingenieurwesen/"]
+    ]
   }]
 };
