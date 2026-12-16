@@ -11181,5 +11181,452 @@ const publishedReviews = {
       { title: "Örtliche Zustimmung, Wirtschaftlichkeitsprüfung und Landesunterstützung in konkreten Fällen belegt", detail: "An konkreten Projekten sind örtlicher Beschluss, Wirtschaftlichkeit und Landesunterstützung gemeinsam nachzuweisen." },
       { title: "Entsprechende Unterstützung bei tatsächlich gewollten Rekommunalisierungen nachgewiesen", detail: "Offen bleibt ein entsprechender Nachweis für Rückübernahmen von Aufgaben durch Kommunen." }
     ]
+  }],
+  "MV26-14-005": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesamt dokumentiert das Aufnahmeverfahren und die medizinische Erstversorgung und listet einen Landeserlass zur Umsetzung der EU-Aufnahmerichtlinie. Der Flüchtlingsrat bietet unabhängige Migrationsberatung an und weist auf Lücken beim regulären Schulzugang in Erstaufnahmen hin.",
+    sourceTitle: "Landesamt für innere Verwaltung · Aufnahmeverfahren",
+    url: "https://www.laiv-mv.de/Migration/Aufnahme/",
+    evidence: "Das Landesamt dokumentiert das Aufnahmeverfahren und die medizinische Erstversorgung und listet einen Landeserlass zur Umsetzung der EU-Aufnahmerichtlinie. Der Flüchtlingsrat bietet unabhängige Migrationsberatung an und weist auf Lücken beim regulären Schulzugang in Erstaufnahmen hin.",
+    status: "partial",
+    reason: "Das Landesamt dokumentiert das Aufnahmeverfahren und die medizinische Erstversorgung und listet einen Landeserlass zur Umsetzung der EU-Aufnahmerichtlinie. Der Flüchtlingsrat bietet unabhängige Migrationsberatung an und weist auf Lücken beim regulären Schulzugang in Erstaufnahmen hin.",
+    open: "Aktuelle Verfahrens- und Kontrollberichte zum tatsächlichen Zugang zum Asylverfahren und zur Behandlung besonderer Schutzbedarfe. Aus einzelnen Angeboten lässt sich keine flächendeckende Rechtswahrung ableiten.",
+    relatedSources: [
+      ["Landesamt für innere Verwaltung · Rechtsvorschriften zur Aufnahme einschließlich Landeserlass", "https://www.laiv-mv.de/Migration/Rechtsvorschriften/"],
+      ["Flüchtlingsrat MV · Migrationsberatung", "https://www.fluechtlingsrat-mv.de/migrationsberatung/"],
+      ["Flüchtlingsrat MV · Bericht zum Zugang zu regulären Schulen", "https://www.fluechtlingsrat-mv.de/wartelisten-statt-schulbesuch-mecklenburg-vorpommern-missachtet-eu-recht/12060/"]
+    ]
+  }],
+  "MV26-14-007": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert die Interkulturelle Woche und die Verleihung des Integrationspreises 2026. Die RAA berichtet über ein Netzwerktreffen von Kitas zur Qualifizierung für Vielfalt und Mehrsprachigkeit. Der Tätigkeitsbericht der Integrationsbeauftragten beschreibt weitere Begegnungsangebote.",
+    sourceTitle: "Landesintegrationsbeauftragte · Interkulturelle Woche 2026",
+    url: "https://www.regierung-mv.de/Aktuell/?id=223838&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land dokumentiert die Interkulturelle Woche und die Verleihung des Integrationspreises 2026. Die RAA berichtet über ein Netzwerktreffen von Kitas zur Qualifizierung für Vielfalt und Mehrsprachigkeit. Der Tätigkeitsbericht der Integrationsbeauftragten beschreibt weitere Begegnungsangebote.",
+    status: "partial",
+    reason: "Das Land dokumentiert die Interkulturelle Woche und die Verleihung des Integrationspreises 2026. Die RAA berichtet über ein Netzwerktreffen von Kitas zur Qualifizierung für Vielfalt und Mehrsprachigkeit. Der Tätigkeitsbericht der Integrationsbeauftragten beschreibt weitere Begegnungsangebote.",
+    open: "Aktuelle Förder- und Teilnahmedaten sowie Nachweise über dauerhaft geänderte Abläufe in beteiligten Einrichtungen.",
+    relatedSources: [
+      ["Land MV · Verleihung des Integrationspreises 2026", "https://www.regierung-mv.de/Landesregierung/im/Aktuell/?id=223433&processor=processor.sa.pressemitteilung"],
+      ["RAA MV · Qualifizierungsreihe zu Vielfalt und Mehrsprachigkeit in Kitas", "https://www.raa-mv.de/2026/07/10/leinen-los-mut-zur-mehrsprachigkeit-in-mv/"],
+      ["Landesregierung · Tätigkeitsbericht der Integrationsbeauftragten 2022–2026", "https://land-mv.de/aktuelles/presse/pressemitteilung/landesintegrationsbeauftragte-jana-michael-stellt"]
+    ]
+  }],
+  "MV26-14-009": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die unabhängige Antidiskriminierungsberatung wird seit März 2026 landesweit fortgeführt. Der Träger berichtet über eine gemeinsame Finanzierung von Land und Bund bis Januar 2028 und bietet vertrauliche Beratung an.",
+    sourceTitle: "Antidiskriminierungsberatung MV · Fortführung und Finanzierung",
+    url: "https://antidiskriminierung-mv.de/pressemitteilung-2/",
+    evidence: "Die unabhängige Antidiskriminierungsberatung wird seit März 2026 landesweit fortgeführt. Der Träger berichtet über eine gemeinsame Finanzierung von Land und Bund bis Januar 2028 und bietet vertrauliche Beratung an.",
+    status: "partial",
+    reason: "Die unabhängige Antidiskriminierungsberatung wird seit März 2026 landesweit fortgeführt. Der Träger berichtet über eine gemeinsame Finanzierung von Land und Bund bis Januar 2028 und bietet vertrauliche Beratung an.",
+    open: "Anonymisierte Tätigkeitsdaten zur regionalen Erreichbarkeit und ein gesonderter Nachweis, welche Schutzangebote auch bedrohte oder angefeindete Engagierte erreichen.",
+    relatedSources: [
+      ["Antidiskriminierungsberatung MV · Beratungsangebot", "https://antidiskriminierung-mv.de/beratungsangebot/"],
+      ["Landesregierung · Tätigkeitsbericht der Integrationsbeauftragten 2022–2026", "https://land-mv.de/aktuelles/presse/pressemitteilung/landesintegrationsbeauftragte-jana-michael-stellt"]
+    ],
+    checklist: [
+      { title: "Beratungszugang und Finanzierung des Antidiskriminierungsangebots belegt", detail: "Der Träger dokumentiert den Ausbau seit März 2026 und gemeinsame Förderung von Land und Bund bis Januar 2028.", source: 0 },
+      { title: "Regionale Beratungsreichweite anhand anonymisierter Angaben nachgewiesen", detail: "Offen bleibt die nach Regionen aufgeschlüsselte tatsächliche Reichweite." },
+      { title: "Gesonderte Schutzangebote für bedrohte Engagierte belegt", detail: "Für bedrohte Engagierte ist die gezielte Verfügbarkeit von Schutzangeboten gesondert nachzuweisen." }
+    ]
+  }],
+  "MV26-14-010": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Integrationsfachdienste bieten kostenlose, mehrsprachige Beratung. Ein Landkreis veröffentlicht seine regionalen Angebote und die Zentralstelle weist laufende und geplante Erstorientierungskurse nach Landkreisen aus.",
+    sourceTitle: "Integrationsfachdienste Migration · Angebote und Standorte",
+    url: "https://ifdm.genres-mv.de/",
+    evidence: "Die Integrationsfachdienste bieten kostenlose, mehrsprachige Beratung. Ein Landkreis veröffentlicht seine regionalen Angebote und die Zentralstelle weist laufende und geplante Erstorientierungskurse nach Landkreisen aus.",
+    status: "partial",
+    reason: "Die Integrationsfachdienste bieten kostenlose, mehrsprachige Beratung. Ein Landkreis veröffentlicht seine regionalen Angebote und die Zentralstelle weist laufende und geplante Erstorientierungskurse nach Landkreisen aus.",
+    open: "Ein landesweit vergleichbarer Nachweis zu Sprachen, Barrierefreiheit, Wartezeiten und tatsächlicher Erreichbarkeit auch in ländlichen Gemeinden.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Rügen · Beratungsstellen und Hilfsangebote", "https://www.lk-vr.de/Kreisverwaltung/Integration-Migration/Beratungsstellen-Hilfsangebote/"],
+      ["Zentralstelle MV · Erstorientierungskurse und Standorte", "https://www.erstorientierung-mv.de/"]
+    ]
+  }],
+  "MV26-14-011": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Verwaltungsportal erläutert Voraussetzungen und Verfahren für die Teilnahme am Integrationskurs. Die Zentralstelle erklärt Zielgruppe und Zugang der Erstorientierungskurse.",
+    sourceTitle: "MV-Serviceportal · Teilnahme am Integrationskurs",
+    url: "https://web05720.pvm.imv.de/de/verwaltung-politik/verwaltungsleistungen_basis/Integrationskurse-fuer-Auslaender-Teilnahme-beantragen/",
+    evidence: "Das Verwaltungsportal erläutert Voraussetzungen und Verfahren für die Teilnahme am Integrationskurs. Die Zentralstelle erklärt Zielgruppe und Zugang der Erstorientierungskurse.",
+    status: "partial",
+    reason: "Das Verwaltungsportal erläutert Voraussetzungen und Verfahren für die Teilnahme am Integrationskurs. Die Zentralstelle erklärt Zielgruppe und Zugang der Erstorientierungskurse.",
+    open: "Eine Stichprobe über verschiedene staatlich geförderte Angebote, die belegt, wie Freiwilligkeit und gesetzliche Verpflichtungen verständlich und zugänglich erklärt werden.",
+    relatedSources: [
+      ["Bund · Integrationskursverordnung", "https://www.gesetze-im-internet.de/intv/BJNR337000004.html"],
+      ["Zentralstelle MV · Erstorientierungskurse und Standorte", "https://www.erstorientierung-mv.de/"]
+    ]
+  }],
+  "MV26-14-012": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Zentralstelle dokumentiert laufende und geplante Erstorientierungskurse, die seit November 2026 aus dem AMIF gefördert werden. BAMF und Flüchtlingsrat erklären Kursinhalt und Beratungszugang.",
+    sourceTitle: "Zentralstelle MV · Erstorientierungskurse und Standorte",
+    url: "https://www.erstorientierung-mv.de/",
+    evidence: "Die Zentralstelle dokumentiert laufende und geplante Erstorientierungskurse, die seit November 2026 aus dem AMIF gefördert werden. BAMF und Flüchtlingsrat erklären Kursinhalt und Beratungszugang.",
+    status: "partial",
+    reason: "Die Zentralstelle dokumentiert laufende und geplante Erstorientierungskurse, die seit November 2026 aus dem AMIF gefördert werden. BAMF und Flüchtlingsrat erklären Kursinhalt und Beratungszugang.",
+    open: "Wie viele Personen die Informationen zu Rechten, Pflichten und Teilhabe tatsächlich früh nach Ankunft oder Antragstellung erhalten.",
+    relatedSources: [
+      ["BAMF · Informationen zu Erstorientierungskursen", "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Erstorientierung/flyer-erstorientierungskurse.pdf?__blob=publicationFile&v=10#page=5"],
+      ["Flüchtlingsrat MV · Migrationsberatung", "https://www.fluechtlingsrat-mv.de/migrationsberatung/"]
+    ],
+    checklist: [
+      { title: "Zentralstelle dokumentiert laufende und geplante Erstorientierungskurse", detail: "Die Zentralstelle veröffentlicht laufende und geplante Kurse. Die laufende Förderperiode begann im November 2026.", source: 0 },
+      { title: "Kurse und Beratungsangebote erklären alltagsnahe Themen sowie Zugangswege", detail: "Das BAMF-Infoblatt erklärt Zielgruppe, Inhalte und Anmeldung zu den Kursen.", source: 1 },
+      { title: "Zeitpunkt und Reichweite der Information nach Ankunft oder Antragstellung belegt", detail: "Benötigt werden Angaben dazu, wann und wie viele Menschen die Angebote nach Ankunft oder Antragstellung erreichen." }
+    ]
+  }],
+  "MV26-14-013": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Integrations- und Teilhabegesetz sowie Fachkräftezuwanderungsstrategie liegen vor. Integrationsfachdienste und kommunale Integrationsbeauftragte dokumentieren Angebote in Stadt und Land.",
+    sourceTitle: "Gesetz- und Verordnungsblatt · Integrations- und Teilhabegesetz MV",
+    url: "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%207%20vom%2028.3.2024.pdf#page=19",
+    evidence: "Integrations- und Teilhabegesetz sowie Fachkräftezuwanderungsstrategie liegen vor. Integrationsfachdienste und kommunale Integrationsbeauftragte dokumentieren Angebote in Stadt und Land.",
+    status: "partial",
+    reason: "Integrations- und Teilhabegesetz sowie Fachkräftezuwanderungsstrategie liegen vor. Integrationsfachdienste und kommunale Integrationsbeauftragte dokumentieren Angebote in Stadt und Land.",
+    open: "Vergleichbare regionale Berichte zu beiden Grundlagen mit eingerichteten Maßnahmen, Reichweite und weiter bestehenden Unterschieden.",
+    relatedSources: [
+      ["Land · Fachkräftezuwanderungsstrategie 2026, PDF-Seite 14", "https://land-mv.de/sites/default/files/2026-10/FKZS_Endversion.pdf#page=14"],
+      ["Integrationsfachdienste Migration · Angebote und Standorte", "https://ifdm.genres-mv.de/"],
+      ["Landkreis Vorpommern-Rügen · Koordination der Integrationsarbeit", "https://www.lk-vr.de/Kreisverwaltung/Integration-Migration/"]
+    ]
+  }],
+  "MV26-14-016": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesintegrationsbeauftragte beschreibt Unterstützung und Vernetzung kommunaler Migrantinnen- und Migrantenbeiräte. Die frühere Landtagsantwort weist aus, dass damals keine direkte Landesfinanzierung kommunaler Beiräte erfolgte.",
+    sourceTitle: "Tätigkeitsbericht · Stärkung der kommunalen Beiräte",
+    url: "https://cache.pressmailing.net/content/4f86dd73-6f0f-4eb8-9c6e-d100f42a5956/20261029_T%C3%A4tigkeitsb~ionsbeauftragte.pdf#page=27",
+    evidence: "Die Landesintegrationsbeauftragte beschreibt Unterstützung und Vernetzung kommunaler Migrantinnen- und Migrantenbeiräte. Die frühere Landtagsantwort weist aus, dass damals keine direkte Landesfinanzierung kommunaler Beiräte erfolgte.",
+    status: "partial",
+    reason: "Die Landesintegrationsbeauftragte beschreibt Unterstützung und Vernetzung kommunaler Migrantinnen- und Migrantenbeiräte. Die frühere Landtagsantwort weist aus, dass damals keine direkte Landesfinanzierung kommunaler Beiräte erfolgte.",
+    open: "Aktuelle Unterlagen über Beratung und Unterstützung bei Gründungen sowie Beschlüsse und Sitzungsberichte weiterer kommunaler Beiräte.",
+    relatedSources: [
+      ["Landtag · Landesunterstützung kommunaler Beiräte, Drs. 8/5250", "https://www.dokumentation.landtag-mv.de/parldok/dokument/66102/8_5250_kommunale_beteiligungsstrukturen_nach_integrations_und_teilhabegesetz_mecklenburg_vorpommern#page=9"],
+      ["Land MV · Informationen für kommunale Integrationsbeiräte", "https://www.regierung-mv.de/Landesregierung/im/Integration/Aktuelle-Infos-zu-Integration-in-M%E2%80%93V/"]
+    ]
+  }],
+  "MV26-14-019": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land fördert berufliche Integrationsberatung mit ESF-Plus-Mitteln. Der Landkreis Vorpommern-Rügen benennt eine Anlaufstelle für haupt- und ehrenamtliche Aktive. Der Tätigkeitsbericht dokumentiert Vernetzung.",
+    sourceTitle: "Landeshauptstadt Schwerin · Landesförderung der Integrationsfachdienste",
+    url: "https://www.schwerin.de/politik-verwaltung/dienstleistungen/verwaltungsleistungen/Foerderung-Beratung-und-Begleitung-bei-der-beruflichen-Integration-von-Migrantinnen-und-Migranten-erhalten/",
+    evidence: "Das Land fördert berufliche Integrationsberatung mit ESF-Plus-Mitteln. Der Landkreis Vorpommern-Rügen benennt eine Anlaufstelle für haupt- und ehrenamtliche Aktive. Der Tätigkeitsbericht dokumentiert Vernetzung.",
+    status: "partial",
+    reason: "Das Land fördert berufliche Integrationsberatung mit ESF-Plus-Mitteln. Der Landkreis Vorpommern-Rügen benennt eine Anlaufstelle für haupt- und ehrenamtliche Aktive. Der Tätigkeitsbericht dokumentiert Vernetzung.",
+    open: "Aktuelle Förderungen, Qualifizierung und Personalentwicklung getrennt für haupt- und ehrenamtliche Integrationsarbeit.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Rügen · Koordination der Integrationsarbeit", "https://www.lk-vr.de/Kreisverwaltung/Integration-Migration/"],
+      ["Tätigkeitsbericht · Integration 2022–2026", "https://cache.pressmailing.net/content/4f86dd73-6f0f-4eb8-9c6e-d100f42a5956/20261029_T%C3%A4tigkeitsb~ionsbeauftragte.pdf#page=2"]
+    ]
+  }],
+  "MV26-14-021": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie nennt landesgeförderte psychosoziale Beratungsstellen in vier Städten. Das Rostocker Zentrum dokumentiert sein Beratungsangebot und laufende Aktivitäten.",
+    sourceTitle: "Land · Fachkräftezuwanderungsstrategie, psychosoziale Beratungsstellen",
+    url: "https://land-mv.de/sites/default/files/2026-10/FKZS_Endversion.pdf#page=52",
+    evidence: "Die Landesstrategie nennt landesgeförderte psychosoziale Beratungsstellen in vier Städten. Das Rostocker Zentrum dokumentiert sein Beratungsangebot und laufende Aktivitäten.",
+    status: "partial",
+    reason: "Die Landesstrategie nennt landesgeförderte psychosoziale Beratungsstellen in vier Städten. Das Rostocker Zentrum dokumentiert sein Beratungsangebot und laufende Aktivitäten.",
+    open: "Finanzierungs- und anonymisierte Versorgungsdaten aller vier Standorte mit Reichweite, Wartezeit und Zugängen im Prüfzeitraum.",
+    relatedSources: [
+      ["Psychosoziales Zentrum Rostock · Angebote", "https://psz-rostock.de/"],
+      ["Förderdatenbank · bisherige Integrationsfondsrichtlinie", "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/integration-mv.html"]
+    ],
+    checklist: [
+      { title: "Psychosoziales Beratungsangebot beispielhaft im Prüfzeitraum verfügbar", detail: "Das Rostocker Zentrum beschreibt den Zugang zur Beratung und dokumentiert laufende Aktivitäten.", source: 1 },
+      { title: "Finanzierung und Betrieb aller vier Standorte für den Prüfzeitraum nachgewiesen", detail: "Für alle vier Standorte fehlen gemeinsam auswertbare Finanzierungs- und Betriebsnachweise des Prüfzeitraums." },
+      { title: "Anonymisierte Versorgungsdaten und regionale Wartezeiten veröffentlicht", detail: "Nachweise über Reichweite, Zugänge und Wartezeiten stehen aus." }
+    ]
+  }],
+  "MV26-14-022": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesrichtlinie von September 2026 fördert arbeitsmarktbezogene Sprachkurse für Erwerbspersonen aus Drittstaaten. Das Land dokumentiert Sprachförderung in Kita und Schule, die Integrationsfachdienste vermitteln in Kurse und Qualifizierung.",
+    sourceTitle: "Amtsblatt · Richtlinie zu Sprachkursen für Erwerbspersonen aus Drittstaaten",
+    url: "https://land-mv.de/sites/default/files/2026-09/Richtlinie_Sprachkurse_AmtsBl._M-V_2026_S._670.pdf#page=1",
+    evidence: "Die Landesrichtlinie von September 2026 fördert arbeitsmarktbezogene Sprachkurse für Erwerbspersonen aus Drittstaaten. Das Land dokumentiert Sprachförderung in Kita und Schule, die Integrationsfachdienste vermitteln in Kurse und Qualifizierung.",
+    status: "partial",
+    reason: "Die Landesrichtlinie von September 2026 fördert arbeitsmarktbezogene Sprachkurse für Erwerbspersonen aus Drittstaaten. Das Land dokumentiert Sprachförderung in Kita und Schule, die Integrationsfachdienste vermitteln in Kurse und Qualifizierung.",
+    open: "Berichte über die tatsächliche Durchführung und nachvollziehbare Übergänge in Ausbildung, Studium und Beruf, einschließlich regionaler Lücken.",
+    relatedSources: [
+      ["Integrationsfachdienste Migration · Angebote und Standorte", "https://ifdm.genres-mv.de/"],
+      ["Bildungsministerium · Landesprogramm zur Kita-Sprachförderung", "https://www.bildung-mv.de/kindertagesfoerderung/kita-sprachfoerderung-in-mecklenburg-vorpommern/"],
+      ["Bildungsministerium · Integration und Sprachförderung in der Schule", "https://land-mv.de/seite/integration-der-schule"]
+    ]
+  }],
+  "MV26-14-023": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV war Mit-Antragsteller des im April 2026 beschlossenen Vorstoßes der Integrationsministerkonferenz. Er verlangt vom Bund bedarfsgerechte und hochwertige Kurse sowie eine verlässliche Finanzierung. Die Landesintegrationsbeauftragte beteiligte sich auch an der Länderresolution zum Kurszugang.",
+    sourceTitle: "Integrationsministerkonferenz · Antragstellende und Beschluss zur Sprachförderung, TOP 5.1",
+    url: "https://www.integrationsministerkonferenz.de/documents/beschlussniederschrift-21.-intmk-in-essen.pdf#page=67",
+    evidence: "MV war Mit-Antragsteller des im April 2026 beschlossenen Vorstoßes der Integrationsministerkonferenz. Er verlangt vom Bund bedarfsgerechte und hochwertige Kurse sowie eine verlässliche Finanzierung. Die Landesintegrationsbeauftragte beteiligte sich auch an der Länderresolution zum Kurszugang.",
+    status: "done",
+    reason: "MV war Mit-Antragsteller des im April 2026 beschlossenen Vorstoßes der Integrationsministerkonferenz. Er verlangt vom Bund bedarfsgerechte und hochwertige Kurse sowie eine verlässliche Finanzierung. Die Landesintegrationsbeauftragte beteiligte sich auch an der Länderresolution zum Kurszugang.",
+    open: "Bei der nächsten Prüfung die Position der aktuellen Landesregierung und die tatsächlichen Entscheidungen des Bundes getrennt erfassen.",
+    relatedSources: [
+      ["Integrationsministerkonferenz · Finanzierung und Qualität der Kurse, TOP 5.1", "https://www.integrationsministerkonferenz.de/documents/beschlussniederschrift-21.-intmk-in-essen.pdf#page=68"],
+      ["Innenministerium MV · Länderresolution zum Zugang zu Integrationskursen", "https://www.presseportal.de/blaulicht/pm/108531/6233362"]
+    ]
+  }],
+  "MV26-14-025-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesportal beschreibt drei Sprachmittlungspools mit Fernangeboten. Die Bildungskonzeption erklärt die Nutzung durch Schulen. Die RAA dokumentiert eine Ausschreibung für Sprachmittlung ab Dezember 2026.",
+    sourceTitle: "Regierung MV · Sprachmittlungsnetzwerk",
+    url: "https://www.regierung-mv.de/Landesregierung/im/Integration/Sprachmittlungsnetzwerk",
+    evidence: "Das Landesportal beschreibt drei Sprachmittlungspools mit Fernangeboten. Die Bildungskonzeption erklärt die Nutzung durch Schulen. Die RAA dokumentiert eine Ausschreibung für Sprachmittlung ab Dezember 2026.",
+    status: "partial",
+    reason: "Das Landesportal beschreibt drei Sprachmittlungspools mit Fernangeboten. Die Bildungskonzeption erklärt die Nutzung durch Schulen. Die RAA dokumentiert eine Ausschreibung für Sprachmittlung ab Dezember 2026.",
+    open: "Aktuelle Förder- und anonymisierte Nutzungsdaten getrennt für Kitas, Schulen und Behörden sowie Nachweis regionaler Erreichbarkeit.",
+    relatedSources: [
+      ["Bildungsministerium · Bildungskonzeption, Abschnitt Sprachmittlung", "https://www.lehrer-mv.de/export/sites/bildungsserver/.galleries/dokumente/schule/Bildungskonzeption-zur-Beschulung-von-Schuelerinnen-Schuljahr-2025-26.pdf#page=32"],
+      ["RAA MV · Ausschreibung für Sprachmittlung ab Dezember 2026", "https://www.raa-mv.de/stellenangebote/ausschreibung-einer-honorartaetigkeit/"]
+    ],
+    checklist: [
+      { title: "Angebote und Fernsprachmittlung über die Vermittlungspools dokumentiert", detail: "Das Landesportal nennt die Vermittlungspools sowie telefonische und videobasierte Sprachmittlung.", source: 0 },
+      { title: "Schulische Zugangswege über die Landesbildungskonzeption nachvollziehbar", detail: "Die Bildungskonzeption erläutert den Vermittlungsweg für Schulen.", source: 1 },
+      { title: "Kita-, Schul- und Behördennutzung anhand getrennt ausgewiesener Daten belegt", detail: "Es fehlen getrennte Angaben zur tatsächlichen Nutzung in Kitas, Schulen und Behörden." }
+    ]
+  }],
+  "MV26-14-025-B": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV hat im April 2026 einen Länderbeschluss zu gesetzlichen Grundlagen und Finanzierung der Sprachmittlung in Sozialleistungen mit beantragt. Die bestehenden Pools bilden die Ausgangslage für die Landesprüfung.",
+    sourceTitle: "Integrationsministerkonferenz · Sprachmittlung in Sozialleistungen, TOP 5.3",
+    url: "https://www.integrationsministerkonferenz.de/documents/beschlussniederschrift-21.-intmk-in-essen.pdf#page=71",
+    evidence: "MV hat im April 2026 einen Länderbeschluss zu gesetzlichen Grundlagen und Finanzierung der Sprachmittlung in Sozialleistungen mit beantragt. Die bestehenden Pools bilden die Ausgangslage für die Landesprüfung.",
+    status: "active",
+    reason: "MV hat im April 2026 einen Länderbeschluss zu gesetzlichen Grundlagen und Finanzierung der Sprachmittlung in Sozialleistungen mit beantragt. Die bestehenden Pools bilden die Ausgangslage für die Landesprüfung.",
+    open: "Ein dokumentiertes Ergebnis zu verschiedenen Modellen, Zuständigkeiten und Kosten für die Sprachmittlung in Kitas, Schulen und Behörden in MV.",
+    relatedSources: [
+      ["Regierung MV · Sprachmittlungsnetzwerk", "https://www.regierung-mv.de/Landesregierung/im/Integration/Sprachmittlungsnetzwerk"],
+      ["Koalitionsvertrag · Sprachförderung und Arbeit", "https://uv-mv.de/wp-content/uploads/2026/11/Koalitionsvertrag_2026-2031.pdf#page=104"]
+    ]
+  }],
+  "MV26-14-026": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "NAF4work und das Welcome Center Vorpommern-Rügen dokumentieren Beratung beim Zugang zu Ausbildung und Qualifizierung. Eine kommunale Leistungsbeschreibung erläutert Studienzuschüsse in finanziellen Notlagen.",
+    sourceTitle: "NAF4work · Beratung für Geflüchtete",
+    url: "https://www.naf-mv.de/angebot/gefl%C3%BCchtete/",
+    evidence: "NAF4work und das Welcome Center Vorpommern-Rügen dokumentieren Beratung beim Zugang zu Ausbildung und Qualifizierung. Eine kommunale Leistungsbeschreibung erläutert Studienzuschüsse in finanziellen Notlagen.",
+    status: "partial",
+    reason: "NAF4work und das Welcome Center Vorpommern-Rügen dokumentieren Beratung beim Zugang zu Ausbildung und Qualifizierung. Eine kommunale Leistungsbeschreibung erläutert Studienzuschüsse in finanziellen Notlagen.",
+    open: "Aktuelle Änderungen bei Zugangsvoraussetzungen und vergleichbare Eintrittszahlen für Ausbildung, Studium und Qualifizierung.",
+    relatedSources: [
+      ["Landkreis Vorpommern-Rügen · Welcome Center", "https://www.lk-vr.de/Kreisverwaltung/Wirtschaftsf%C3%B6rderung/Welcome-Center/"],
+      ["Amt Franzburg-Richtenberg · Hinweise zur Studienförderung", "https://www.amt-franzburg-richtenberg.de/dienstleistung/anzeigen/id/110526157/foerderung-zuschuss-fuer-auslaendische-studierende-an-den-staatlichen-hochschulen-des-landes-mecklenburg-vorpommern-beantragen.html"]
+    ]
+  }],
+  "MV26-14-032": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land stimmte am 6. März 2026 im Bundesrat für die Entschließung 14/26. Diese verlangt verlässlichere Bleibemöglichkeiten und eine stärkere Berücksichtigung von Ausbildung und Arbeit im Aufenthaltsrecht.",
+    sourceTitle: "Regierung MV · Abstimmungsverhalten am 6. März 2026, TOP 11",
+    url: "https://www.regierung-mv.de/static/Regierungsportal/WKM/Downloads/Abstimmungsverhalten%20Bundesrat/Abstimmungsverhalten%20des%20Landes%20Mecklenburg-Vorpommern%20in%20der%201062.%20Sitzung%20des%20Bundesrates%20am%206.%20Ma%CC%88rz%202026.pdf#page=4",
+    evidence: "Das Land stimmte am 6. März 2026 im Bundesrat für die Entschließung 14/26. Diese verlangt verlässlichere Bleibemöglichkeiten und eine stärkere Berücksichtigung von Ausbildung und Arbeit im Aufenthaltsrecht.",
+    status: "done",
+    reason: "Das Land stimmte am 6. März 2026 im Bundesrat für die Entschließung 14/26. Diese verlangt verlässlichere Bleibemöglichkeiten und eine stärkere Berücksichtigung von Ausbildung und Arbeit im Aufenthaltsrecht.",
+    open: "Eine Position oder Folgeinitiative der aktuellen Landesregierung sowie eine tatsächliche Änderung des Bundesrechts werden bei der Folgeprüfung getrennt erfasst.",
+    relatedSources: [
+      ["Landesvertretung Bremen · Ergebnis der Bundesratssitzung vom 6. März, TOP 11", "https://www.diebevollmaechtigte.bremen.de/sixcms/media.php/13/1062.%20BR_Beschl%C3%BCsse%20aus%20der%20BR-Sitzung%20vom%2006.03.2026.pdf#page=3"],
+      ["Bundesrat · Entschließungsantrag zum Bleiberecht, Drs. 14/26", "https://dserver.bundestag.de/brd/2026/0014-26.pdf#page=3"]
+    ]
+  }],
+  "MV26-14-033": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Kommunale Serviceportale erläutern Beschäftigungserlaubnis sowie Ausbildungs- und Beschäftigungsduldung. NAF4work bietet Beratung für geflüchtete Menschen auf dem Weg in Arbeit und Ausbildung.",
+    sourceTitle: "Landkreis Ludwigslust-Parchim · Beschäftigungserlaubnis bei Duldung",
+    url: "https://service.kreis-lup.de/dienstleistungen/-/egov-bis-detail/dienstleistung/858893/show",
+    evidence: "Kommunale Serviceportale erläutern Beschäftigungserlaubnis sowie Ausbildungs- und Beschäftigungsduldung. NAF4work bietet Beratung für geflüchtete Menschen auf dem Weg in Arbeit und Ausbildung.",
+    status: "partial",
+    reason: "Kommunale Serviceportale erläutern Beschäftigungserlaubnis sowie Ausbildungs- und Beschäftigungsduldung. NAF4work bietet Beratung für geflüchtete Menschen auf dem Weg in Arbeit und Ausbildung.",
+    open: "Anwendungszahlen je Rechtsinstrument im Land und Nachweise über Beratung für Beschäftigte, Auszubildende und Betriebe.",
+    relatedSources: [
+      ["MV-Serviceportal · Ausbildungsduldung", "https://web05720.pvm.imv.de/de/verwaltung-politik/verwaltungsleistungen_basis/Ausbildungsduldung-beantragen/"],
+      ["MV-Serviceportal · Beschäftigungsduldung", "https://web05720.pvm.imv.de/de/verwaltung-politik/verwaltungsleistungen_basis/Beschaeftigungsduldung-beantragen/"],
+      ["NAF4work · Beratung für Geflüchtete", "https://www.naf-mv.de/angebot/gefl%C3%BCchtete/"]
+    ]
+  }],
+  "MV26-14-034": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Rostocker Volkshochschule bietet einen MiA-Kurs für Frauen an. Das aus Bundes- und EU-Mitteln geförderte Rostocker Verbundprojekt MY TURN dokumentiert für 2026 Beratung und Unterstützung bei der Suche nach Kitaplätzen sowie Begleitung in Qualifizierung, Ausbildung und Beschäftigung. Das Land unterstützt Integrationsfachdienste bei der beruflichen Beratung.",
+    sourceTitle: "Volkshochschule Rostock · MiA-Kurs für Frauen",
+    url: "https://www.vhs-hro.de/kurse/sprachen/kurs/MIA-Kurs-1/26H9MIA001",
+    evidence: "Die Rostocker Volkshochschule bietet einen MiA-Kurs für Frauen an. Das aus Bundes- und EU-Mitteln geförderte Rostocker Verbundprojekt MY TURN dokumentiert für 2026 Beratung und Unterstützung bei der Suche nach Kitaplätzen sowie Begleitung in Qualifizierung, Ausbildung und Beschäftigung. Das Land unterstützt Integrationsfachdienste bei der beruflichen Beratung.",
+    status: "partial",
+    reason: "Die Rostocker Volkshochschule bietet einen MiA-Kurs für Frauen an. Das aus Bundes- und EU-Mitteln geförderte Rostocker Verbundprojekt MY TURN dokumentiert für 2026 Beratung und Unterstützung bei der Suche nach Kitaplätzen sowie Begleitung in Qualifizierung, Ausbildung und Beschäftigung. Das Land unterstützt Integrationsfachdienste bei der beruflichen Beratung.",
+    open: "Anonymisierte Teilnahme- und Übergangszahlen sowie Nachweise, wie oft angebotene Hilfe bei Kinderbetreuung und passenden Kurszeiten die Teilnahme ermöglicht.",
+    relatedSources: [
+      ["Migra e. V. · My Turn – My Power", "https://www.migra-mv.de/projekte/my-turn-my-power-fuer-und-mit-migrantinnen-in-der-rostocker-region.html"],
+      ["MY TURN · Beratung und Lotsenstelle Kinderbetreuung", "https://www.myturn-mv.de/angebote/beratung/"],
+      ["Landeshauptstadt Schwerin · Landesförderung der Integrationsfachdienste", "https://www.schwerin.de/politik-verwaltung/dienstleistungen/verwaltungsleistungen/Foerderung-Beratung-und-Begleitung-bei-der-beruflichen-Integration-von-Migrantinnen-und-Migranten-erhalten/"]
+    ],
+    checklist: [
+      { title: "Zielgruppenspezifisches Sprach- und Orientierungsangebot für Frauen dokumentiert", detail: "Die Rostocker Volkshochschule dokumentiert einen MiA-Kurs für Frauen.", source: 0 },
+      { title: "Begleitung in Qualifizierung, Ausbildung und Beschäftigung in einem Verbundprojekt dokumentiert", detail: "Das Projekt MY TURN beschreibt die Begleitung auf dem Weg zu Qualifizierung, Ausbildung und Beschäftigung.", source: 1 },
+      { title: "Lotsenstelle zur Unterstützung bei der Suche nach einem Kitaplatz und bei der Anmeldung dokumentiert", detail: "Die Lotsenstelle nennt Unterstützung bei der Suche nach einem Kitaplatz und bei der Anmeldung.", source: 2 },
+      { title: "Tatsächliche Nutzung der Entlastungsangebote und Übergänge in Ausbildung oder Beschäftigung ausgewertet", detail: "Offen sind anonymisierte Teilnahme- und Übergangszahlen sowie Daten zur genutzten Unterstützung." }
+    ]
+  }],
+  "MV26-14-035": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Härtefallkommission dokumentiert individuelle Prüfung in ihrem besonderen Verfahren. Der Landkreis Vorpommern-Rügen weist digitale Anträge und elektronische Aktenführung im Regelverfahren nach.",
+    sourceTitle: "Landtag · Tätigkeit der Härtefallkommission 2021–2025, Drs. 8/6224",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70199#page=1",
+    evidence: "Die Härtefallkommission dokumentiert individuelle Prüfung in ihrem besonderen Verfahren. Der Landkreis Vorpommern-Rügen weist digitale Anträge und elektronische Aktenführung im Regelverfahren nach.",
+    status: "partial",
+    reason: "Die Härtefallkommission dokumentiert individuelle Prüfung in ihrem besonderen Verfahren. Der Landkreis Vorpommern-Rügen weist digitale Anträge und elektronische Aktenführung im Regelverfahren nach.",
+    open: "Gemeinsame Vorgaben zur Begründung und Qualitätssicherung in der normalen ausländerrechtlichen Fallbearbeitung sowie öffentlich auswertbare anonymisierte Nachweise.",
+    relatedSources: [
+      ["Härtefallkommission MV · 20. Tätigkeitsbericht", "https://www.regierung-mv.de/serviceassistent/download?id=1677007#page=8"],
+      ["Landkreis Vorpommern-Rügen · Online-Anträge und E-Akte im Betrieb", "https://www.lk-vr.de/Willkommen/Aktuelles/Antr%C3%A4ge-an-die-Ausl%C3%A4nderbeh%C3%B6rde-des-Landkreises-Vorpommern-R%C3%BCgen-k%C3%B6nnen-online-gestellt-werden.php?FID=3034.20603.1&ModID=255"]
+    ]
+  }],
+  "MV26-14-042": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie dokumentiert spezialisierte Hilfe für Betroffene von Menschenhandel. Der Bundesbericht enthält Daten zu Menschenhandel, und das Hauptzollamt Stralsund hat Verfahren und Kontrollen zu illegaler Beschäftigung veröffentlicht.",
+    sourceTitle: "Landesstrategie · spezialisierte Hilfe bei Menschenhandel",
+    url: "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=29",
+    evidence: "Die Landesstrategie dokumentiert spezialisierte Hilfe für Betroffene von Menschenhandel. Der Bundesbericht enthält Daten zu Menschenhandel, und das Hauptzollamt Stralsund hat Verfahren und Kontrollen zu illegaler Beschäftigung veröffentlicht.",
+    status: "partial",
+    reason: "Die Landesstrategie dokumentiert spezialisierte Hilfe für Betroffene von Menschenhandel. Der Bundesbericht enthält Daten zu Menschenhandel, und das Hauptzollamt Stralsund hat Verfahren und Kontrollen zu illegaler Beschäftigung veröffentlicht.",
+    open: "Öffentliche Landesberichte über koordinierte Tätigkeiten und Ergebnisse getrennt nach Menschenhandel, Schleusung, Ausbeutung und illegaler Beschäftigung.",
+    relatedSources: [
+      ["Bundestag · Angaben zum Menschenhandel nach Ländern, Drs. 21/9491", "https://dserver.bundestag.de/btd/21/094/2109491.pdf#page=16"],
+      ["NDR · Jahresbilanz des Hauptzollamts Stralsund", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/zollbilanz-fast-2300-strafverfahren-wegen-illegaler-beschaeftigung%2Cstralsundzollbilanz-100.html"]
+    ]
+  }],
+  "MV26-14-044": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landtag dokumentiert dezentrale Wohnunterbringung und Erstattungen dafür etwa in der Mecklenburgischen Seenplatte. Die Landesregierung verlangt zugleich Reservekapazitäten in Gemeinschaftsunterkünften.",
+    sourceTitle: "Landtag · Kostenerstattung für dezentrale Unterbringung in der Mecklenburgischen Seenplatte",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70697#page=5",
+    evidence: "Der Landtag dokumentiert dezentrale Wohnunterbringung und Erstattungen dafür etwa in der Mecklenburgischen Seenplatte. Die Landesregierung verlangt zugleich Reservekapazitäten in Gemeinschaftsunterkünften.",
+    status: "partial",
+    reason: "Der Landtag dokumentiert dezentrale Wohnunterbringung und Erstattungen dafür etwa in der Mecklenburgischen Seenplatte. Die Landesregierung verlangt zugleich Reservekapazitäten in Gemeinschaftsunterkünften.",
+    open: "Regionale Belegung nach Unterbringungsform und dokumentierte Entscheidungskriterien, aus denen sich der Vorrang der dezentralen Unterbringung in zulässigen Fällen ergibt.",
+    relatedSources: [
+      ["Landtag · Bestand an Gemeinschaftsunterkünften, Drs. 8/6303", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70463#page=2"],
+      ["Landtag · Vorgaben zu kommunaler Unterbringungskapazität, Drs. 8/6384", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70697#page=6"]
+    ]
+  }],
+  "MV26-14-046": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesamt erläutert das landesweite Verteilverfahren. Die Landesregierung hat monatliche Mitteilungen an Kreise und kreisfreie Städte über Quoten und Zugänge beschrieben. Ein Rundschreiben Ende 2025 behandelt kommunale Aufnahmekapazität.",
+    sourceTitle: "Landesamt für innere Verwaltung · Verteilung auf Kreise und Städte",
+    url: "https://www.laiv-mv.de/Migration/Aufnahme/Verteilung/",
+    evidence: "Das Landesamt erläutert das landesweite Verteilverfahren. Die Landesregierung hat monatliche Mitteilungen an Kreise und kreisfreie Städte über Quoten und Zugänge beschrieben. Ein Rundschreiben Ende 2025 behandelt kommunale Aufnahmekapazität.",
+    status: "partial",
+    reason: "Das Landesamt erläutert das landesweite Verteilverfahren. Die Landesregierung hat monatliche Mitteilungen an Kreise und kreisfreie Städte über Quoten und Zugänge beschrieben. Ein Rundschreiben Ende 2025 behandelt kommunale Aufnahmekapazität.",
+    open: "Aktuelle datierte Vorgänge, aus denen hervorgeht, wann und wie die Kommunen vor konkreten Änderungen bei Aufnahme, Verteilung und Unterbringung eingebunden wurden.",
+    relatedSources: [
+      ["Landtag · Auskunft zur laufenden Information über Zugänge und Quoten", "https://www.cdu-fraktion.de/sites/www.cdu-fraktion.de/files/versorgung_und_unterbringung_gefluechteter_menschen_aus_der_ukraine_0.pdf#page=12"],
+      ["Landtag · Vorgaben zu kommunaler Unterbringungskapazität, Drs. 8/6384", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70697#page=6"]
+    ]
+  }],
+  "MV26-14-047": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Bildungsministerium hat am 7. Dezember einen früheren Zugang zu regulären Schulen ab dem kommenden Schuljahr angekündigt und vorhandene Bildungsangebote an zwei Standorten beschrieben. Der Flüchtlingsrat dokumentiert die Zugangslücken aus seiner Sicht.",
+    sourceTitle: "dpa beim Landtag · Bildungszugang in Erstaufnahmen, 7. Dezember 2026",
+    url: "https://www.landtag-mv.de/dpa-ticker/dpa-mitteilung?cHash=548098457d527948679005ec123ab0ef&tx_w3dpa_dpalist%5Baction%5D=detail&tx_w3dpa_dpalist%5Bcontroller%5D=Dpa&tx_w3dpa_dpalist%5Buid%5D=8714",
+    evidence: "Das Bildungsministerium hat am 7. Dezember einen früheren Zugang zu regulären Schulen ab dem kommenden Schuljahr angekündigt und vorhandene Bildungsangebote an zwei Standorten beschrieben. Der Flüchtlingsrat dokumentiert die Zugangslücken aus seiner Sicht.",
+    status: "active",
+    reason: "Das Bildungsministerium hat am 7. Dezember einen früheren Zugang zu regulären Schulen ab dem kommenden Schuljahr angekündigt und vorhandene Bildungsangebote an zwei Standorten beschrieben. Der Flüchtlingsrat dokumentiert die Zugangslücken aus seiner Sicht.",
+    open: "Ein dokumentiertes Prüfergebnis, das Unterricht, Betreuung und Zugang gemeinsam bewertet. Die rechtliche und praktische Einführung des angekündigten Schulzugangs ist anschließend gesondert nachzuweisen.",
+    relatedSources: [
+      ["Landtag · Auskunft zum Schulzugang in Erstaufnahmen", "https://www.dokumentation.landtag-mv.de/parldok/dokument/62908/schulzugang_fuer_gefluechtete_kinder_in_mecklenburg_vorpommern.pdf#page=1"],
+      ["Flüchtlingsrat MV · Bericht zum Zugang zu regulären Schulen", "https://www.fluechtlingsrat-mv.de/wartelisten-statt-schulbesuch-mecklenburg-vorpommern-missachtet-eu-recht/12060/"]
+    ],
+    checklist: [
+      { title: "Bestehende Bildungsangebote an den Standorten und Ziel eines früheren Schulzugangs benannt", detail: "Das Bildungsministerium beschrieb die Angebote an beiden Standorten und kündigte am 7. Dezember früheren Zugang ab dem kommenden Schuljahr an.", source: 0 },
+      { title: "Prüfergebnis zu Unterricht, Betreuung und Zugang in den Erstaufnahmen veröffentlicht", detail: "Benötigt wird eine gemeinsame Bewertung von Zugang, Unterricht und Betreuung." },
+      { title: "Einführung und tatsächliche Nutzung des früheren Schulzugangs getrennt belegt", detail: "Sobald das Verfahren eingeführt ist, müssen tatsächliche Zugänge und Teilnahme gesondert belegt werden." }
+    ]
+  }],
+  "MV26-14-048": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landtagsantworten dokumentieren nach § 5 FlAG tatsächlich erstattete notwendige Kosten für Unterbringung und weitere Leistungen in zwei Landkreisen. Für unbegleitete Minderjährige besteht ein gesonderter bundesrechtlicher Erstattungsweg nach § 89d SGB VIII.",
+    sourceTitle: "Landtag · Erstattungen an die Mecklenburgische Seenplatte, Drs. 8/6384",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70697#page=1",
+    evidence: "Landtagsantworten dokumentieren nach § 5 FlAG tatsächlich erstattete notwendige Kosten für Unterbringung und weitere Leistungen in zwei Landkreisen. Für unbegleitete Minderjährige besteht ein gesonderter bundesrechtlicher Erstattungsweg nach § 89d SGB VIII.",
+    status: "partial",
+    reason: "Landtagsantworten dokumentieren nach § 5 FlAG tatsächlich erstattete notwendige Kosten für Unterbringung und weitere Leistungen in zwei Landkreisen. Für unbegleitete Minderjährige besteht ein gesonderter bundesrechtlicher Erstattungsweg nach § 89d SGB VIII.",
+    open: "Abrechnungen, die erstattungsfähige Kosten und Zahlung je Gebiet, Zeitraum und Gruppe vollständig abgleichen, einschließlich der Unterbringung unbegleiteter Minderjähriger.",
+    relatedSources: [
+      ["Landtag · Erstattungen an den Landkreis Rostock, Drs. 8/6382", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70695#page=1"],
+      ["§ 89d SGB VIII · Kostenerstattung bei Jugendhilfe nach Einreise", "https://www.gesetze-im-internet.de/sgb_8/__89d.html"]
+    ],
+    checklist: [
+      { title: "Tatsächliche Kostenerstattungen für Asylunterbringung in einzelnen Landkreisen dokumentiert", detail: "Landtagsantworten dokumentieren erstattete notwendige Kosten unter anderem für die Mecklenburgische Seenplatte.", source: 0 },
+      { title: "Vollständige Erstattung der betreffenden Kosten landesweit nachvollziehbar", detail: "Ein landesweiter Abgleich der zu erstattenden Kosten mit den tatsächlichen Zahlungen liegt noch nicht vor." },
+      { title: "Unterbringungskosten unbegleiteter Minderjähriger je Prüfzeitraum mit Erstattung abgeglichen", detail: "Für die Unterbringung unbegleiteter Minderjähriger braucht es einen getrennten Abgleich nach Kommune und Zeitraum." }
+    ]
+  }],
+  "MV26-14-049": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landtagsunterlagen listen Gemeinschaftsunterkünfte mit vorhandenen und fehlenden Gewaltschutzkonzepten. Das Land benennt geschlechtersensiblen Schutzbedarf und fördert psychosoziale Beratungsstellen.",
+    sourceTitle: "Landtag · Gewaltschutzkonzepte in Gemeinschaftsunterkünften, Drs. 8/6303",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70463#page=5",
+    evidence: "Landtagsunterlagen listen Gemeinschaftsunterkünfte mit vorhandenen und fehlenden Gewaltschutzkonzepten. Das Land benennt geschlechtersensiblen Schutzbedarf und fördert psychosoziale Beratungsstellen.",
+    status: "partial",
+    reason: "Landtagsunterlagen listen Gemeinschaftsunterkünfte mit vorhandenen und fehlenden Gewaltschutzkonzepten. Das Land benennt geschlechtersensiblen Schutzbedarf und fördert psychosoziale Beratungsstellen.",
+    open: "Standortbezogene Kapazitäten und zugängliche Angebote für alle genannten Gruppen, auch Familien, kranke, queere und weitere besonders schutzbedürftige Personen.",
+    relatedSources: [
+      ["Landesstrategie · geschlechtersensibler Schutz von Geflüchteten", "https://land-mv.de/sites/default/files/2026-10/2026%20JM_Landesstrategie%20zur%20Umsetzung%20der%20Istanbul-Konvention-1.pdf#page=35"],
+      ["Land · Fachkräftezuwanderungsstrategie, psychosoziale Beratungsstellen", "https://land-mv.de/sites/default/files/2026-10/FKZS_Endversion.pdf#page=52"]
+    ],
+    checklist: [
+      { title: "Gewaltschutzkonzepte für einen Teil der Gemeinschaftsunterkünfte dokumentiert", detail: "Die Landtagsantwort erfasst, welche Gemeinschaftsunterkünfte über ein Gewaltschutzkonzept verfügen.", source: 0 },
+      { title: "Psychosoziale Beratungsstellen in vier Städten dokumentiert", detail: "Die Landesstrategie nennt psychosoziale Beratungsstellen in vier Städten.", source: 2 },
+      { title: "Bedarfsgerechte Unterbringung für alle im Vertrag genannten Schutzgruppen standortbezogen belegt", detail: "Offen bleibt eine standortbezogene Übersicht der Angebote und ihrer Eignung für alle im Vertrag genannten Schutzgruppen." }
+    ]
   }]
 };
