@@ -11042,5 +11042,144 @@ const publishedReviews = {
       { title: "Zahl der Personen, die eine Ersatzfreiheitsstrafe verbüßen, nach Jahren vergleichbar ausgewiesen", detail: "Die gemeldete tägliche Belegung ersetzt keine Jahresstatistik der betroffenen Personen." },
       { title: "Rückgang der Personenzahl im aktuellen Prüfzeitraum belegt", detail: "Vergleichbare Jahreszahlen müssen den Rückgang für die aktuelle Prüfperiode belegen." }
     ]
+  }],
+  "MV26-13-009": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land führt Konsolidierungs-, Sonder- und Ergänzungszuweisungen nach § 27 FAG M-V fort. Für Schwerin ist aus einem Bescheid vom Mai 2026 eine Konsolidierungshilfe von rund neun Millionen Euro für das Haushaltsjahr 2025 dokumentiert. Der Rechnungshof meldet für 2025 landesweit 281 Millionen Euro kommunales Defizit.",
+    sourceTitle: "Regierung MV · Kommunale Haushaltskonsolidierung",
+    url: "https://www.land-mv.de/seite/kommunale-haushaltskonsolidierung",
+    evidence: "Das Land führt Konsolidierungs-, Sonder- und Ergänzungszuweisungen nach § 27 FAG M-V fort. Für Schwerin ist aus einem Bescheid vom Mai 2026 eine Konsolidierungshilfe von rund neun Millionen Euro für das Haushaltsjahr 2025 dokumentiert. Der Rechnungshof meldet für 2025 landesweit 281 Millionen Euro kommunales Defizit.",
+    status: "partial",
+    reason: "Das Land führt Konsolidierungs-, Sonder- und Ergänzungszuweisungen nach § 27 FAG M-V fort. Für Schwerin ist aus einem Bescheid vom Mai 2026 eine Konsolidierungshilfe von rund neun Millionen Euro für das Haushaltsjahr 2025 dokumentiert. Der Rechnungshof meldet für 2025 landesweit 281 Millionen Euro kommunales Defizit.",
+    open: "Eine aktuelle Übersicht über Empfänger, bewilligte und ausgezahlte Hilfen sowie die Entwicklung von Schulden und laufenden Haushalten der unterstützten Kommunen.",
+    relatedSources: [
+      ["schwerin.news · Bericht zum Bewilligungsbescheid vom Mai 2026", "https://schwerin.news/2026/07/01/schwerin-erhalt-1249-millionen-euro-vom-land-doch-die-finanzlage-bleibt-angespannt/"],
+      ["Landesrechnungshof · Kommunalfinanzbericht 2026, Zusammenfassung", "https://www.lrh-mv.de/static/LRH/Dateien/Pressemitteilungen/PM_KFB_2026.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Fortgeführte Landesinstrumente für Entschuldung und Konsolidierung dokumentiert", detail: "Die Landesregierung erläutert die laufenden Hilfen nach § 27 FAG M-V.", source: 0 },
+      { title: "Ein konkreter Bewilligungsfall aus 2026 belegt", detail: "Der Bericht zum Bescheid vom Mai 2026 nennt rund neun Millionen Euro Konsolidierungshilfe für Schwerin.", source: 1 },
+      { title: "Schulden und laufende Haushalte der geförderten Kommunen vergleichbar ausgewertet", detail: "Offen ist ein Vergleich der Schulden und laufenden Haushalte der geförderten Kommunen über mehrere Jahre." }
+    ]
+  }],
+  "MV26-13-005": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Doppelhaushalt und der Auszahlungserlass legen den Finanzausgleich für 2026 beziehungsweise die Haushaltsansätze für 2027 dar. § 4 der Kommunalverfassung regelt den Ausgleich bei Aufgabenübertragung. Der Rechnungshof dokumentiert zugleich ein erhebliches kommunales Defizit für 2025.",
+    sourceTitle: "Finanzministerium · Einnahmen und Ausgaben im Doppelhaushalt 2026/27",
+    url: "https://www.land-mv.de/seite/einnahmen-und-ausgaben",
+    evidence: "Der Doppelhaushalt und der Auszahlungserlass legen den Finanzausgleich für 2026 beziehungsweise die Haushaltsansätze für 2027 dar. § 4 der Kommunalverfassung regelt den Ausgleich bei Aufgabenübertragung. Der Rechnungshof dokumentiert zugleich ein erhebliches kommunales Defizit für 2025.",
+    status: "partial",
+    reason: "Der Doppelhaushalt und der Auszahlungserlass legen den Finanzausgleich für 2026 beziehungsweise die Haushaltsansätze für 2027 dar. § 4 der Kommunalverfassung regelt den Ausgleich bei Aufgabenübertragung. Der Rechnungshof dokumentiert zugleich ein erhebliches kommunales Defizit für 2025.",
+    open: "Für konkrete Aufgaben zeigen, ob Zuständigkeit, Kosten und zugewiesene Mittel zusammenpassen. Für die Zeit nach 2027 fehlen längerfristige Finanzierungsnachweise.",
+    relatedSources: [
+      ["Amtsblatt · Auszahlungserlass zum kommunalen Finanzausgleich 2026", "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/AmtsBl.M-V/Dateien/Amtsblatt%20M-V_20_2026.pdf#page=2"],
+      ["Kommunalverfassung MV · § 4 Finanzierung der Aufgaben und Konnexität", "https://www.landesgesetze.online/MV/KV/4"],
+      ["Landesrechnungshof · Kommunalfinanzbericht 2026, Zusammenfassung", "https://www.lrh-mv.de/static/LRH/Dateien/Pressemitteilungen/PM_KFB_2026.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Kommunaler Finanzausgleich für den aktuellen Haushaltszeitraum dokumentiert", detail: "Der Landeshaushalt weist kommunalen Finanzausgleich für 2026 und 2027 aus.", source: 0 },
+      { title: "Rechtsgrundlage für den Kostenausgleich bei Aufgabenübertragung nachweisbar", detail: "§ 4 der Kommunalverfassung regelt den Kostenausgleich bei der Übertragung von Aufgaben.", source: 2 },
+      { title: "Aufgaben, Kosten und Finanzierung für konkrete Fälle und die Zeit nach 2027 nachvollziehbar abgeglichen", detail: "Offen bleiben der konkrete Abgleich von Aufgaben und Mitteln sowie die Finanzierung nach 2027." }
+    ]
+  }],
+  "MV26-13-003": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Belegt sind das Kommunalgespräch mit den kommunalen Landesverbänden vom 19. November 2025 und die Bürgermeisterkonferenz vom 3. Februar 2026 in Güstrow. Die Hansestadt Wismar bestätigt ein Gespräch ihres Bürgermeisters mit der Sozialministerin am 9. Dezember 2026. Die Dezembermeldung der Landesregierung kündigte außerdem den Austausch mit Ückeritz an.",
+    sourceTitle: "Städte- und Gemeindetag · Bericht über die Bürgermeisterkonferenz vom 3. Februar 2026",
+    url: "https://www.stgt-mv.de/static/STGT/Inhalte/Andere%20Inhalte/Publikationen/Schwerpunktthemen/Verbandsleben/Verwaltungsvereinbarung.pdf#page=1",
+    evidence: "Belegt sind das Kommunalgespräch mit den kommunalen Landesverbänden vom 19. November 2025 und die Bürgermeisterkonferenz vom 3. Februar 2026 in Güstrow. Die Hansestadt Wismar bestätigt ein Gespräch ihres Bürgermeisters mit der Sozialministerin am 9. Dezember 2026. Die Dezembermeldung der Landesregierung kündigte außerdem den Austausch mit Ückeritz an.",
+    status: "partial",
+    reason: "Belegt sind das Kommunalgespräch mit den kommunalen Landesverbänden vom 19. November 2025 und die Bürgermeisterkonferenz vom 3. Februar 2026 in Güstrow. Die Hansestadt Wismar bestätigt ein Gespräch ihres Bürgermeisters mit der Sozialministerin am 9. Dezember 2026. Die Dezembermeldung der Landesregierung kündigte außerdem den Austausch mit Ückeritz an.",
+    open: "Datierte Berichte über durchgeführte Bürgermeisterkonferenzen und Kommunalgespräche mit den Landesverbänden in der laufenden Wahlperiode. Die dokumentierten Einzelkontakte geben darüber noch keinen Aufschluss.",
+    relatedSources: [
+      ["Landtag · Kommunalgespräch 2025 und Bürgermeisterkonferenz 2026, Drucksache 8/6298", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70418#page=2"],
+      ["Hansestadt Wismar · Mitteilungen des Bürgermeisters vom 10. Dezember 2026", "https://www.wismar.de/Aktuelles-Medien/Pressemitteilungen/Mitteilungen-von-B%C3%BCrgermeister-Frank-Junge-zur-B%C3%BCrgerschaftssitzung-am-10-12-2026.php?FID=4176.5415.1&ModID=255"],
+      ["Regierung MV · Aktivitätenmeldung vom 7. bis 13. Dezember 2026", "https://land-mv.de/aktuelles/presse/pressemitteilung/aktivitaetenmeldung-der-landesregierung-fuer-die-woche-vom-4"]
+    ]
+  }],
+  "MV26-13-004": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Am 16. November 2026 fand in Stolpe an der Peene im Auftrag des Landes ein zusätzlicher kommunaler Fachaustausch zur Wärmeplanung statt. Der Bericht dokumentiert Kommunalvertretungen, Beiträge des Ministeriums und behandelte Praxisfragen. Weitere thematische Netzwerktreffen werden für 2026 unter anderem zu Energie und Genehmigungsverfahren dokumentiert.",
+    sourceTitle: "LEKA MV · Rückblick auf das Kommunalnetzwerk in Stolpe",
+    url: "https://www.leka-mv.de/kommunale-waermeplanung-kommunalnetzwerk-in-stolpe/",
+    evidence: "Am 16. November 2026 fand in Stolpe an der Peene im Auftrag des Landes ein zusätzlicher kommunaler Fachaustausch zur Wärmeplanung statt. Der Bericht dokumentiert Kommunalvertretungen, Beiträge des Ministeriums und behandelte Praxisfragen. Weitere thematische Netzwerktreffen werden für 2026 unter anderem zu Energie und Genehmigungsverfahren dokumentiert.",
+    status: "done",
+    reason: "Am 16. November 2026 fand in Stolpe an der Peene im Auftrag des Landes ein zusätzlicher kommunaler Fachaustausch zur Wärmeplanung statt. Der Bericht dokumentiert Kommunalvertretungen, Beiträge des Ministeriums und behandelte Praxisfragen. Weitere thematische Netzwerktreffen werden für 2026 unter anderem zu Energie und Genehmigungsverfahren dokumentiert.",
+    open: "Für den betrachteten Zeitraum ist das Veranstaltungsformat belegt. Bei der Folgeprüfung kommen weitere datierte Dialoge hinzu, soweit sie durchgeführt und dokumentiert sind.",
+    relatedSources: [
+      ["Wirtschaftsministerium · Auftrag für das Kommunalnetzwerk Wärmeplanung", "https://land-mv.de/aktuelles/presse/pressemitteilung/kommunale-waermeplanung-leka-mv-laedt-zum-kommunalnetzwerk-nach"],
+      ["LEKA MV · Rückblick auf die Kommunalnetzwerke 2026", "https://www.leka-mv.de/kommunalnetzwerke-2026/"]
+    ]
+  }],
+  "MV26-13-008": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das LFI-Portal ist seit dem 5. August 2026 für ausgewählte Programme verfügbar, darunter den Fonds für Vorpommern und das östliche Mecklenburg sowie die Radwegeförderung. Unterlagen können online eingereicht werden. Bereits laufende Anträge bleiben laut LFI zunächst im früheren Verfahren.",
+    sourceTitle: "Landesförderinstitut · Startprogramme des neuen Portals",
+    url: "https://www.lfi-mv.de/meldungen/neues-foerderprotal-lfi-mv/",
+    evidence: "Das LFI-Portal ist seit dem 5. August 2026 für ausgewählte Programme verfügbar, darunter den Fonds für Vorpommern und das östliche Mecklenburg sowie die Radwegeförderung. Unterlagen können online eingereicht werden. Bereits laufende Anträge bleiben laut LFI zunächst im früheren Verfahren.",
+    status: "partial",
+    reason: "Das LFI-Portal ist seit dem 5. August 2026 für ausgewählte Programme verfügbar, darunter den Fonds für Vorpommern und das östliche Mecklenburg sowie die Radwegeförderung. Unterlagen können online eingereicht werden. Bereits laufende Anträge bleiben laut LFI zunächst im früheren Verfahren.",
+    open: "Vergleichbare Bearbeitungsdaten zu Aufwand, Dauer und entfallenen Nachweisen sowie Angaben zum Umfang der tatsächlich digital bearbeiteten kommunalen Anträge.",
+    relatedSources: [
+      ["Landesförderinstitut · Verfahrensschritte und Zugänge zum Förderportal", "https://www.lfi-mv.de/faq-foerderportal/"],
+      ["Regierung MV · Start des Förderportals", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/neues-foerderportal-startet"]
+    ],
+    checklist: [
+      { title: "Portal für ausgewählte Programme mit kommunalen Anträgen verfügbar", detail: "Das LFI nennt die Programme, für die das neue Portal seit dem 5. August 2026 verfügbar ist.", source: 0 },
+      { title: "Digitale Einreichung und Kommunikation dokumentiert", detail: "Die Verfahrenshinweise erläutern die digitale Einreichung und Kommunikation.", source: 1 },
+      { title: "Nutzungszahlen, kürzere Bearbeitung oder entfallene Nachweise im Vergleich belegt", detail: "Vergleichsdaten zu Nutzung, Bearbeitungsdauer und entfallenen Nachweisen fehlen." }
+    ]
+  }],
+  "MV26-13-013": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der mit rund 190.000 Euro Landesmitteln unterstützte Dorfladen in Eixen hat im November eröffnet. Der Dezemberfahrplan enthält neue Regionalverbindungen und kündigt die flächendeckende Rufbusverfügbarkeit im Laufe von 2027 an. Das Land hat Vorabquoten zur medizinischen Versorgung gesetzlich geregelt.",
+    sourceTitle: "Regierung MV · Eröffnung des Dorfladens Eixen und Landesförderung",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/ines-jesse-der-neue-dorfladen-schafft-kurze-wege-zum-einkaufen",
+    evidence: "Der mit rund 190.000 Euro Landesmitteln unterstützte Dorfladen in Eixen hat im November eröffnet. Der Dezemberfahrplan enthält neue Regionalverbindungen und kündigt die flächendeckende Rufbusverfügbarkeit im Laufe von 2027 an. Das Land hat Vorabquoten zur medizinischen Versorgung gesetzlich geregelt.",
+    status: "partial",
+    reason: "Der mit rund 190.000 Euro Landesmitteln unterstützte Dorfladen in Eixen hat im November eröffnet. Der Dezemberfahrplan enthält neue Regionalverbindungen und kündigt die flächendeckende Rufbusverfügbarkeit im Laufe von 2027 an. Das Land hat Vorabquoten zur medizinischen Versorgung gesetzlich geregelt.",
+    open: "Regionale Daten darüber, welche Mobilitäts-, Gesundheits- und Sozialangebote langfristig finanziert, erreichbar und tatsächlich genutzt werden, auch von Kindern, Jugendlichen und älteren Menschen.",
+    relatedSources: [
+      ["Regierung MV · Fahrplanwechsel vom 13. Dezember 2026", "https://land-mv.de/aktuelles/presse/pressemitteilung/fahrplanwechsel-am-13122026"],
+      ["Gesetz- und Verordnungsblatt · Gesetz zur medizinischen Versorgung im ländlichen Raum", "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%204%20v.%2016.2.2026.pdf#page=2"]
+    ],
+    checklist: [
+      { title: "Landesfinanzierter Dorfladen als konkretes Versorgungsangebot eröffnet", detail: "Das Land dokumentiert die Eröffnung des mit rund 190.000 Euro unterstützten Dorfladens in Eixen.", source: 0 },
+      { title: "Rechtsgrundlage für die Vorabquoten zur ländlichen Gesundheitsversorgung wirksam", detail: "Das veröffentlichte Gesetz ermöglicht Vorabquoten in Medizin, Zahnmedizin und Pharmazie.", source: 2 },
+      { title: "Landesweite Rufbusabdeckung und langfristige Nutzung relevanter Angebote nachgewiesen", detail: "Landesweite Abdeckung und langfristige Nutzung der Versorgungsangebote bleiben zu belegen." }
+    ]
+  }],
+  "MV26-13-015": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land bietet Sonderbedarfszuweisungen für neue interkommunale Verwaltungskooperationen an und arbeitet bei E-Government mit den kommunalen Verbänden zusammen. Die Vorlage zur gemeinsamen Vergabestelle von Neverin und Altentreptow zeigt eine örtlich begründete Kooperation, ohne eine landesfinanzierte Bewilligung für diesen Einzelfall zu belegen.",
+    sourceTitle: "Innenministerium · Förderaufruf 2027 für kommunale Kooperationen, S. 2",
+    url: "https://land-mv.de/sites/default/files/2026-08/Infoschreiben_Auswahlverfahren_2027.pdf#page=2",
+    evidence: "Das Land bietet Sonderbedarfszuweisungen für neue interkommunale Verwaltungskooperationen an und arbeitet bei E-Government mit den kommunalen Verbänden zusammen. Die Vorlage zur gemeinsamen Vergabestelle von Neverin und Altentreptow zeigt eine örtlich begründete Kooperation, ohne eine landesfinanzierte Bewilligung für diesen Einzelfall zu belegen.",
+    status: "partial",
+    reason: "Das Land bietet Sonderbedarfszuweisungen für neue interkommunale Verwaltungskooperationen an und arbeitet bei E-Government mit den kommunalen Verbänden zusammen. Die Vorlage zur gemeinsamen Vergabestelle von Neverin und Altentreptow zeigt eine örtlich begründete Kooperation, ohne eine landesfinanzierte Bewilligung für diesen Einzelfall zu belegen.",
+    open: "Konkrete Beratungs- oder Förderfälle mit örtlichem Beschluss und Wirtschaftlichkeitsnachweis, insbesondere für die Rückübernahme bisher anderweitig erbrachter Aufgaben.",
+    relatedSources: [
+      ["Regierung MV · Kooperatives E-Government", "https://www.land-mv.de/seite/kooperatives-e-government"],
+      ["Amt Neverin · Beschlussvorlage zur gemeinsamen Vergabestelle mit Altentreptow", "https://amtneverin.sitzung-mv.de/public/vo020?TOLFDNR=47789&VOLFDNR=7791&refresh=false"]
+    ],
+    checklist: [
+      { title: "Landesförderinstrument für neue interkommunale Kooperationen verfügbar", detail: "Der Landesaufruf 2027 enthält Fördermöglichkeiten für neu begründete kommunale Kooperationen.", source: 0 },
+      { title: "Örtliche Zustimmung, Wirtschaftlichkeitsprüfung und Landesunterstützung in konkreten Fällen belegt", detail: "An konkreten Projekten sind örtlicher Beschluss, Wirtschaftlichkeit und Landesunterstützung gemeinsam nachzuweisen." },
+      { title: "Entsprechende Unterstützung bei tatsächlich gewollten Rekommunalisierungen nachgewiesen", detail: "Offen bleibt ein entsprechender Nachweis für Rückübernahmen von Aufgaben durch Kommunen." }
+    ]
   }]
 };
