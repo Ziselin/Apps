@@ -8147,5 +8147,1381 @@ const publishedReviews = {
       { title: "Die Länder haben die Aufstockung beim Bund gemeinsam und einstimmig eingefordert", detail: "Die einstimmige Entschließung fordert eine unverzügliche und ausreichende Erhöhung.", source: 1 },
       { title: "Konkrete Forderungen von MV zu Sockelbetrag, Dynamisierung und auskömmlicher Finanzierung des Deutschlandtickets sind veröffentlicht", detail: "Offen ist die konkrete Landesforderung zu Sockelbetrag, Anpassungsrate und Finanzierung des Deutschlandtickets." }
     ]
+  }],
+  "MV26-10-005": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV und vier weitere ostdeutsche Länder übergaben am 8. Oktober im Bundeskanzleramt einen Forderungskatalog zur künftigen EU-Agrarpolitik. Darin thematisierten sie Folgen für ländliche Räume.",
+    sourceTitle: "Ostdeutsche Agrarminister drängen auf Kurskorrektur bei künftiger EU-Agrarpolitik Regierung MV",
+    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/ostdeutsche-agrarminister-draengen-auf-kurskorrektur-bei",
+    evidence: "MV und vier weitere ostdeutsche Länder übergaben am 8. Oktober im Bundeskanzleramt einen Forderungskatalog zur künftigen EU-Agrarpolitik. Darin thematisierten sie Folgen für ländliche Räume. Noch zu belegen: Eine systematische Prüfung weiterer Bundes- und EU-Programme auf ihre Wirkung im ländlichen Raum.",
+    status: "partial",
+    reason: "MV und vier weitere ostdeutsche Länder übergaben am 8. Oktober im Bundeskanzleramt einen Forderungskatalog zur künftigen EU-Agrarpolitik. Darin thematisierten sie Folgen für ländliche Räume.",
+    open: "Eine systematische Prüfung weiterer Bundes- und EU-Programme auf ihre Wirkung im ländlichen Raum.",
+    relatedSources: [
+      ["Land · ELER-Förderung 2023 bis 2027", "https://land-mv.de/seite/foerderung-2023-2027"]
+    ]
+  }],
+  "MV26-10-008": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land förderte Dorfläden mit Treffpunktfunktion, etwa „Back & Schnack“ in Groß Stieten.",
+    sourceTitle: "Ines Jesse: „Der neue Dorfladen schafft kurze Wege zum Einkaufen und einen Treffpunkt für die …",
+    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/ines-jesse-der-neue-dorfladen-schafft-kurze-wege-zum-einkaufen",
+    evidence: "Das Land förderte Dorfläden mit Treffpunktfunktion, etwa „Back & Schnack“ in Groß Stieten. Noch zu belegen: Weitere Standorte mit angebundenen sozialen Einrichtungen sowie Daten zur Nutzung der Treffpunkte.",
+    status: "partial",
+    reason: "Das Land förderte Dorfläden mit Treffpunktfunktion, etwa „Back & Schnack“ in Groß Stieten.",
+    open: "Weitere Standorte mit angebundenen sozialen Einrichtungen sowie Daten zur Nutzung der Treffpunkte.",
+    relatedSources: [
+      ["Geförderte Projekte - Regierungsportal M-V", "https://www.neue-dorfmitte-mv.de/Standorte/"]
+    ],
+    checklist: [
+      { title: "Ein öffentlich geförderter Dorfladen ist in Betrieb", detail: "Die Standortliste des Landes dokumentiert die Eröffnung in Groß Stieten.", source: 1 },
+      { title: "Die Förderung verbindet Einkaufsmöglichkeit und Treffpunkt", detail: "Der Landesbericht nennt neben dem Einkauf auch die Treffpunktfunktion.", source: 0 },
+      { title: "Weitere Förderfälle koppeln Dorfladen und soziale Einrichtung. Nutzungsdaten sind verfügbar", detail: "Offen bleibt die Reichweite der Kombination aus sozialen Einrichtungen und Nahversorgung." }
+    ]
+  }],
+  "MV26-10-011": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV brachte mit Niedersachsen und dem Saarland im Bundesrat den Entschließungsantrag 533/26 zur Verankerung von Klimaanpassung und Naturschutz in Artikel 91a Grundgesetz ein. Die Vorlage ging zur Beratung in die Ausschüsse.",
+    sourceTitle: "Land · Gemeinsame Bundesratsinitiative vom 25. September",
+    url: "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=223828&processor=processor.sa.pressemitteilung",
+    evidence: "MV brachte mit Niedersachsen und dem Saarland im Bundesrat den Entschließungsantrag 533/26 zur Verankerung von Klimaanpassung und Naturschutz in Artikel 91a Grundgesetz ein. Die Vorlage ging zur Beratung in die Ausschüsse. Noch zu belegen: Das Ergebnis der Bundesratsberatungen und eine mögliche Grundgesetzänderung als gesonderte Schritte.",
+    status: "done",
+    reason: "MV brachte mit Niedersachsen und dem Saarland im Bundesrat den Entschließungsantrag 533/26 zur Verankerung von Klimaanpassung und Naturschutz in Artikel 91a Grundgesetz ein. Die Vorlage ging zur Beratung in die Ausschüsse.",
+    open: "Das Ergebnis der Bundesratsberatungen und eine mögliche Grundgesetzänderung als gesonderte Schritte.",
+    relatedSources: [
+      ["Hessische Staatskanzlei · Bundesratsdrucksache 533/26 · PDF-S. 19", "https://staatskanzlei.hessen.de/sites/staatskanzlei.hessen.de/files/2026-09/abstimmungsverhalten_hessens_in_der_1068-sitzung_des_bundesrates_.pdf#page=19"],
+      ["Bundestag · Abstimmung über den gesonderten Bundestagsantrag", "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-klimafolgen-1211266"]
+    ],
+    checklist: [
+      { title: "MV hat im Bundesrat eine konkrete Grundgesetzänderung mit beantragt", detail: "Der Landesbericht nennt Mecklenburg-Vorpommern, Niedersachsen und das Saarland als Antragsteller.", source: 0 },
+      { title: "Der Antrag ist mit Drucksachennummer und beteiligten Ländern dokumentiert", detail: "Der Antrag 533/26 ist im Abstimmungsbericht dokumentiert.", source: 1 },
+      { title: "Über die Initiative und eine mögliche Grundgesetzänderung ist entschieden", detail: "Die weitere Beratung und eine mögliche Änderung des Grundgesetzes sind gesondert zu verfolgen." }
+    ]
+  }],
+  "MV26-10-012-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "LEADER läuft in MV weiter. Eine Lokale Aktionsgruppe rief 2026 zur Einreichung von Projekten für 2027 auf.",
+    sourceTitle: "LEADER-Förderung in Mecklenburg-Vorpommern – Förderdatenbank",
+    url: "https://foerderdatenbank.d-s-e-e.de/foerderprogramme/leader-foerderung-in-mecklenburg-vorpommern",
+    evidence: "LEADER läuft in MV weiter. Eine Lokale Aktionsgruppe rief 2026 zur Einreichung von Projekten für 2027 auf. Noch zu belegen: Aktuelle Bewilligungs- und Auszahlungsdaten im nächsten Berichtszeitraum.",
+    status: "done",
+    reason: "LEADER läuft in MV weiter. Eine Lokale Aktionsgruppe rief 2026 zur Einreichung von Projekten für 2027 auf.",
+    open: "Aktuelle Bewilligungs- und Auszahlungsdaten im nächsten Berichtszeitraum.",
+    relatedSources: [
+      ["Aufruf zur Einreichung von Projektideen für die LEADER-Förderung 2027 – Noch bis zum 30. Juni … · PDF-S. 1", "https://amtusedomnord.de/wp-content/uploads/2026/04/2026-03-06_LEADER_LAG-VK_PM-Projektaufruf-2026-2.pdf#page=1"]
+    ]
+  }],
+  "MV26-10-012-B": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die LEADER-Akteure in MV vertreten ihre Anliegen für die Zeit ab 2028. Der frühere Umsetzungsbericht dokumentiert Aktivitäten gegenüber der EU.",
+    sourceTitle: "LEADER ab 2028: Gemeinsam für starke ländliche Räume LEADER Rügen",
+    url: "https://www.leader-ruegen.de/news/1/1292181/nachrichten/leader-ab-2028-gemeinsam-f%C3%BCr-starke-l%C3%A4ndliche-r%C3%A4ume.html",
+    evidence: "Die LEADER-Akteure in MV vertreten ihre Anliegen für die Zeit ab 2028. Der frühere Umsetzungsbericht dokumentiert Aktivitäten gegenüber der EU. Noch zu belegen: Eine aktuelle Landesposition mit dem geforderten Finanzrahmen und Adressaten.",
+    status: "partial",
+    reason: "Die LEADER-Akteure in MV vertreten ihre Anliegen für die Zeit ab 2028. Der frühere Umsetzungsbericht dokumentiert Aktivitäten gegenüber der EU.",
+    open: "Eine aktuelle Landesposition mit dem geforderten Finanzrahmen und Adressaten.",
+    relatedSources: [
+      ["Drs08-5486-Anlage 1.xlsx · PDF-S. 60", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68360/8_5486_umsetzung_von_beschluessen_des_landtages_und_geplante_rechtsetzungsvorhaben_der_landesregierung_in_der_8_wahlperiode#page=60"]
+    ]
+  }],
+  "MV26-10-016": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land kündigte am 14. Dezember an, ab Frühjahr 2027 vier Modellkommunen für die Ländlichen GestaltungsRäume auszuwählen. Je Kommune ist ein Bürger-Verfügungsfonds von 100.000 Euro vorgesehen.",
+    sourceTitle: "Land · Schwerpunkte vom 14. Dezember 2026",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr",
+    evidence: "Das Land kündigte am 14. Dezember an, ab Frühjahr 2027 vier Modellkommunen für die Ländlichen GestaltungsRäume auszuwählen. Je Kommune ist ein Bürger-Verfügungsfonds von 100.000 Euro vorgesehen. Noch zu belegen: Auswahl und Bewilligung sowie nachweislich umgesetzte Vorhaben der Daseinsvorsorge.",
+    status: "partial",
+    reason: "Das Land kündigte am 14. Dezember an, ab Frühjahr 2027 vier Modellkommunen für die Ländlichen GestaltungsRäume auszuwählen. Je Kommune ist ein Bürger-Verfügungsfonds von 100.000 Euro vorgesehen.",
+    open: "Auswahl und Bewilligung sowie nachweislich umgesetzte Vorhaben der Daseinsvorsorge.",
+    relatedSources: [
+      ["Haushaltsplan-Entwurf M-V 2026/2027 · PDF-S. 161", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP06-Wirtschaft.pdf#page=161"]
+    ],
+    checklist: [
+      { title: "Die Landesregierung hat ein erweitertes Modell mit vier Kommunen und Bürgerfonds angekündigt", detail: "Vier Modellkommunen sollen ab Frühjahr 2027 ausgewählt werden.", source: 0 },
+      { title: "Modellkommunen sind ausgewählt und Mittel bewilligt", detail: "Das Land sieht 100.000 Euro pro Modellkommune für Bürger-Verfügungsfonds vor." },
+      { title: "Die Kommunen dokumentieren umgesetzte Vorhaben und ihre Wirkung für die Daseinsvorsorge", detail: "Offen sind Projektberichte und Nachweise über die verbesserte Versorgung vor Ort." }
+    ]
+  }],
+  "MV26-10-017": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesprogramm veröffentlicht Förderbedingungen und konkrete geförderte Standorte. In Groß Stieten eröffnete 2026 ein Dorfladen.",
+    sourceTitle: "So fördern wir Ihre Neue Dorfmitte - Regierungsportal M-V",
+    url: "https://www.neue-dorfmitte-mv.de/F%C3%B6rderung/",
+    evidence: "Das Landesprogramm veröffentlicht Förderbedingungen und konkrete geförderte Standorte. In Groß Stieten eröffnete 2026 ein Dorfladen. Noch zu belegen: Eine belegte Weiterentwicklung der Initiative und Angaben zur tatsächlichen Nutzung der Ortskerne.",
+    status: "partial",
+    reason: "Das Landesprogramm veröffentlicht Förderbedingungen und konkrete geförderte Standorte. In Groß Stieten eröffnete 2026 ein Dorfladen.",
+    open: "Eine belegte Weiterentwicklung der Initiative und Angaben zur tatsächlichen Nutzung der Ortskerne.",
+    relatedSources: [
+      ["Geförderte Projekte - Regierungsportal M-V", "https://www.neue-dorfmitte-mv.de/Standorte/"]
+    ]
+  }],
+  "MV26-10-019": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV übergab gemeinsam mit anderen ostdeutschen Ländern der Bundesregierung Forderungen zur künftigen EU-Förderung und warnte im Dezember vor Einbußen ab 2028.",
+    sourceTitle: "Ostdeutsche Agrarminister drängen auf Kurskorrektur bei künftiger EU-Agrarpolitik Regierung MV",
+    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/ostdeutsche-agrarminister-draengen-auf-kurskorrektur-bei",
+    evidence: "MV übergab gemeinsam mit anderen ostdeutschen Ländern der Bundesregierung Forderungen zur künftigen EU-Förderung und warnte im Dezember vor Einbußen ab 2028. Noch zu belegen: Ein aktueller Nachweis der Vertretung gegenüber der EU und konkrete Forderungen zum Erhalt weiterer ländlicher Förderlinien neben der GAP.",
+    status: "partial",
+    reason: "MV übergab gemeinsam mit anderen ostdeutschen Ländern der Bundesregierung Forderungen zur künftigen EU-Förderung und warnte im Dezember vor Einbußen ab 2028.",
+    open: "Ein aktueller Nachweis der Vertretung gegenüber der EU und konkrete Forderungen zum Erhalt weiterer ländlicher Förderlinien neben der GAP.",
+    relatedSources: [
+      ["Land · Schwerpunkte vom 14. Dezember 2026", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr"],
+      ["Land · ELER-Förderung 2023 bis 2027", "https://land-mv.de/seite/foerderung-2023-2027"]
+    ]
+  }],
+  "MV26-10-021": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land betreibt ein digitales Förderportal für ausgewählte Programme. Das Serviceportal bündelt die Antragsunterlagen zur integrierten ländlichen Entwicklung.",
+    sourceTitle: "Neues Förderportal startet Regierung MV",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/neues-foerderportal-startet",
+    evidence: "Das Land betreibt ein digitales Förderportal für ausgewählte Programme. Das Serviceportal bündelt die Antragsunterlagen zur integrierten ländlichen Entwicklung. Noch zu belegen: Der durchgängige digitale Einsatz im ILE-Vollzug und Vergleichszahlen zu Dauer und Aufwand.",
+    status: "partial",
+    reason: "Das Land betreibt ein digitales Förderportal für ausgewählte Programme. Das Serviceportal bündelt die Antragsunterlagen zur integrierten ländlichen Entwicklung.",
+    open: "Der durchgängige digitale Einsatz im ILE-Vollzug und Vergleichszahlen zu Dauer und Aufwand.",
+    relatedSources: [
+      ["Förderung: Zuschuss für die integrierte ländliche Entwicklung beantragen (FöRL ILE M-V) …", "https://www.mv-serviceportal.de/leistung/142724235"]
+    ]
+  }],
+  "MV26-10-022": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Fonds für Vorpommern und das östliche Mecklenburg ist zugänglich. Die Landesregierung hat das Amt für die regionale Begleitung neu besetzt.",
+    sourceTitle: "Fonds für Vorpommern und das östliche Mecklenburg Regierung MV",
+    url: "https://land-mv.de/seite/fonds-fuer-vorpommern-und-das-oestliche-mecklenburg",
+    evidence: "Der Fonds für Vorpommern und das östliche Mecklenburg ist zugänglich. Die Landesregierung hat das Amt für die regionale Begleitung neu besetzt. Noch zu belegen: Ein aktueller Umsetzungsbericht, der Projekte und Ergebnisse den Zielen der Vorpommernstrategie zuordnet.",
+    status: "partial",
+    reason: "Der Fonds für Vorpommern und das östliche Mecklenburg ist zugänglich. Die Landesregierung hat das Amt für die regionale Begleitung neu besetzt.",
+    open: "Ein aktueller Umsetzungsbericht, der Projekte und Ergebnisse den Zielen der Vorpommernstrategie zuordnet.",
+    relatedSources: [
+      ["Schwesig ernennt Staats­sekretä­rinnen und Staats­sekretäre Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/schwesig-ernennt-staatssekretaerinnen-und-staatssekretaere"]
+    ]
+  }],
+  "MV26-10-023": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat das Amt des parlamentarischen Staatssekretärs neu besetzt und führt den Fonds fort.",
+    sourceTitle: "Schwesig ernennt Staats­sekretä­rinnen und Staats­sekretäre Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/schwesig-ernennt-staatssekretaerinnen-und-staatssekretaere",
+    evidence: "Das Land hat das Amt des parlamentarischen Staatssekretärs neu besetzt und führt den Fonds fort. Noch zu belegen: Aktuelle Sitzungs- und Tätigkeitsnachweise für Rat und Lenkungsgruppe nach dem Regierungswechsel.",
+    status: "partial",
+    reason: "Das Land hat das Amt des parlamentarischen Staatssekretärs neu besetzt und führt den Fonds fort.",
+    open: "Aktuelle Sitzungs- und Tätigkeitsnachweise für Rat und Lenkungsgruppe nach dem Regierungswechsel.",
+    relatedSources: [
+      ["Fundstelle vorpommern-fonds.de", "https://www.vorpommern-fonds.de/Kontakt"],
+      ["Fonds für Vorpommern und das östliche Mecklenburg Regierung MV", "https://land-mv.de/seite/fonds-fuer-vorpommern-und-das-oestliche-mecklenburg"]
+    ]
+  }],
+  "MV26-10-028": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV fordert mit den ostdeutschen Ressorts Änderungen der GAP ab 2028. Das Land beziffert drohende Einbußen durch Kappung und Degression.",
+    sourceTitle: "Ostdeutsche Agrarminister drängen auf Kurskorrektur bei künftiger EU-Agrarpolitik Regierung MV",
+    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/ostdeutsche-agrarminister-draengen-auf-kurskorrektur-bei",
+    evidence: "MV fordert mit den ostdeutschen Ressorts Änderungen der GAP ab 2028. Das Land beziffert drohende Einbußen durch Kappung und Degression. Noch zu belegen: Ein zusammenhängender Verhandlungsstand zu Finanzierung, sozialer Ausgestaltung, Umweltwirkung und dem Verzicht auf pauschale Kappung.",
+    status: "partial",
+    reason: "MV fordert mit den ostdeutschen Ressorts Änderungen der GAP ab 2028. Das Land beziffert drohende Einbußen durch Kappung und Degression.",
+    open: "Ein zusammenhängender Verhandlungsstand zu Finanzierung, sozialer Ausgestaltung, Umweltwirkung und dem Verzicht auf pauschale Kappung.",
+    relatedSources: [
+      ["Backhaus: Mehr Möglichkeiten für die Menschen, mehr Wertschöpfung für unser Land Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr"]
+    ],
+    checklist: [
+      { title: "MV hat der Bundesregierung gemeinsam mit anderen Ländern konkrete Forderungen übergeben", detail: "Fünf ostdeutsche Länder übergaben den gemeinsamen Forderungskatalog im Bundeskanzleramt.", source: 0 },
+      { title: "Das Land hat mögliche Folgen von Kappung und Degression für MV berechnet", detail: "Die Landesregierung berechnete mögliche Einbußen anhand der Förderdaten von 2024.", source: 1 },
+      { title: "Die Position zu Finanzierung, sozialer Ausgestaltung und ökologischer Wirkung ist für den weiteren Verhandlungsstand dokumentiert", detail: "Die endgültigen Bedingungen der Förderung ab 2028 werden noch verhandelt." }
+    ]
+  }],
+  "MV26-10-035": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesfachberatung beschreibt konkrete Maßnahmen zum Humuserhalt. Die Klimaanpassungsstrategie greift Bodenfruchtbarkeit und natürliche Wasserspeicherung auf.",
+    sourceTitle: "Grundsätze der Humuswirtschaft · PDF-S. 1",
+    url: "https://www.landwirtschaft-mv.de/serviceassistent/download?id=1633313#page=1",
+    evidence: "Die Landesfachberatung beschreibt konkrete Maßnahmen zum Humuserhalt. Die Klimaanpassungsstrategie greift Bodenfruchtbarkeit und natürliche Wasserspeicherung auf. Noch zu belegen: Belegte Flächen und vergleichbare Messdaten zu Humus, Bodenbedeckung, Verdichtung und Wasserspeicherung.",
+    status: "partial",
+    reason: "Die Landesfachberatung beschreibt konkrete Maßnahmen zum Humuserhalt. Die Klimaanpassungsstrategie greift Bodenfruchtbarkeit und natürliche Wasserspeicherung auf.",
+    open: "Belegte Flächen und vergleichbare Messdaten zu Humus, Bodenbedeckung, Verdichtung und Wasserspeicherung.",
+    relatedSources: [
+      ["Handlungsfeld – **Boden** · PDF-S. 52", "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=52"]
+    ]
+  }],
+  "MV26-10-036": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Wasserstrategie sieht mehr Wasserrückhalt vor. Für Serrahn-Süd ist ein wasserrechtliches Verfahren für die Wiedervernässung dokumentiert.",
+    sourceTitle: "Wasserstrategie für Mecklenburg-Vorpommern · PDF-S. 64",
+    url: "https://land-mv.de/sites/default/files/2026-10/Wasserstrategie_MV.pdf#page=64",
+    evidence: "Die Wasserstrategie sieht mehr Wasserrückhalt vor. Für Serrahn-Süd ist ein wasserrechtliches Verfahren für die Wiedervernässung dokumentiert. Noch zu belegen: Ausgeführte Staumaßnahmen oder umgestellte Entwässerungssysteme mit nachgewiesener Wirkung auf Rückhalt und Grundwasserneubildung.",
+    status: "partial",
+    reason: "Die Wasserstrategie sieht mehr Wasserrückhalt vor. Für Serrahn-Süd ist ein wasserrechtliches Verfahren für die Wiedervernässung dokumentiert.",
+    open: "Ausgeführte Staumaßnahmen oder umgestellte Entwässerungssysteme mit nachgewiesener Wirkung auf Rückhalt und Grundwasserneubildung.",
+    relatedSources: [
+      ["Landtag · Wiedervernässung des Niedermoorgebiets Serrahn-Süd · PDF-S. 1", "https://www.dokumentation.landtag-mv.de/parldok/dokument/71383#page=1"]
+    ],
+    checklist: [
+      { title: "Das Land hat Wasserrückhalt als Ziel der Wasserstrategie festgehalten", detail: "Die Wasserstrategie beschreibt Anpassungen von Stau- und Entwässerungssystemen.", source: 0 },
+      { title: "Für ein konkretes Niedermoor ist ein wasserrechtliches Verfahren dokumentiert", detail: "Die Landtagsantwort dokumentiert das wasserrechtliche Verfahren für das Niedermoor.", source: 1 },
+      { title: "Staumaßnahmen oder Änderungen der Entwässerung sind umgesetzt", detail: "Offen sind die Ausführung und die betroffenen Flächen." },
+      { title: "Messdaten zeigen mehr Wasserrückhalt oder Grundwasserneubildung", detail: "Offen bleiben aussagekräftige hydrologische Vorher-Nachher-Daten." }
+    ]
+  }],
+  "MV26-10-037": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Maßnahmenkatalog setzt Prüfungen zum Wasserrückhalt an. Für ein konkretes Niedermoor liegt eine dokumentierte Projektprüfung vor.",
+    sourceTitle: "MASSNAHMENKATALOG · PDF-S. 18",
+    url: "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Landwirtschaft%20und%20Umwelt/Inhalte/Wasserstrategie_MV_Massnahmenkatalog.pdf#page=18",
+    evidence: "Der Maßnahmenkatalog setzt Prüfungen zum Wasserrückhalt an. Für ein konkretes Niedermoor liegt eine dokumentierte Projektprüfung vor. Noch zu belegen: Eine Auswertung für Moor und Niederung sowie Wald, Acker und Grünland in höheren Lagen.",
+    status: "active",
+    reason: "Der Maßnahmenkatalog setzt Prüfungen zum Wasserrückhalt an. Für ein konkretes Niedermoor liegt eine dokumentierte Projektprüfung vor.",
+    open: "Eine Auswertung für Moor und Niederung sowie Wald, Acker und Grünland in höheren Lagen.",
+    relatedSources: [
+      ["MASSNAHMENKATALOG · PDF-S. 31", "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Landwirtschaft%20und%20Umwelt/Inhalte/Wasserstrategie_MV_Massnahmenkatalog.pdf#page=31"],
+      ["Landtag · Wiedervernässung des Niedermoorgebiets Serrahn-Süd · PDF-S. 1", "https://www.dokumentation.landtag-mv.de/parldok/dokument/71383#page=1"]
+    ]
+  }],
+  "MV26-10-040": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Palu-Richtlinie fördert Wiedervernässung und angepasste Nutzung. Das Verbundvorhaben PaludiMV erprobt Nutzung und Verarbeitung. Einzelne bisherige Fördermaßnahmen sind geschlossen.",
+    sourceTitle: "MoorAgentur MV – Palu",
+    url: "https://www.mooragentur-mv.de/moor-infos/page/palu-richtlinie/",
+    evidence: "Die Palu-Richtlinie fördert Wiedervernässung und angepasste Nutzung. Das Verbundvorhaben PaludiMV erprobt Nutzung und Verarbeitung. Einzelne bisherige Fördermaßnahmen sind geschlossen. Noch zu belegen: Verlässliche neue Förderzugänge für Technik und regionale Verarbeitung samt Bewilligungen und Laufzeiten.",
+    status: "partial",
+    reason: "Die Palu-Richtlinie fördert Wiedervernässung und angepasste Nutzung. Das Verbundvorhaben PaludiMV erprobt Nutzung und Verarbeitung. Einzelne bisherige Fördermaßnahmen sind geschlossen.",
+    open: "Verlässliche neue Förderzugänge für Technik und regionale Verarbeitung samt Bewilligungen und Laufzeiten.",
+    relatedSources: [
+      ["MoorAgentur MV – AUKM", "https://www.mooragentur-mv.de/moor-infos/landesfoerderprogramme-00001/moorschonende-stauhaltung-und-paludikultur/"],
+      ["Landgesellschaft Mecklenburg-Vorpommern – Pilotvorhaben Paludikultur", "https://www.lgmv.de/natur-und-klimaschutz/pilotvorhaben-paludikultur"]
+    ],
+    checklist: [
+      { title: "Ein Landesprogramm unterstützt Wiedervernässung und angepasste Nutzung", detail: "Die Palu-Richtlinie erfasst Wiedervernässung und anschließende Bewirtschaftung.", source: 0 },
+      { title: "Ein regionales Modellvorhaben erprobt Nutzung und Verarbeitung nasser Biomasse", detail: "PaludiMV ist ein Verbundvorhaben von Landgesellschaft und Universität Greifswald.", source: 2 },
+      { title: "Neue Förderzugänge für angepasste Technik und Verarbeitung sind verlässlich geöffnet", detail: "Neue Förderfenster für Technik und Wertschöpfung sind zu belegen." },
+      { title: "Bewilligungen und umgesetzte Vorhaben belegen ihre Reichweite", detail: "Offen sind Bewilligungen, Laufzeiten und realisierte Projekte." }
+    ]
+  }],
+  "MV26-10-042": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landgesellschaft und Universität Greifswald führen ein Paludi-Pilotvorhaben durch. Die Landgesellschaft dokumentiert 2026 den Transfer in die Bauwirtschaft.",
+    sourceTitle: "Landgesellschaft Mecklenburg-Vorpommern – Pilotvorhaben Paludikultur",
+    url: "https://www.lgmv.de/natur-und-klimaschutz/pilotvorhaben-paludikultur",
+    evidence: "Landgesellschaft und Universität Greifswald führen ein Paludi-Pilotvorhaben durch. Die Landgesellschaft dokumentiert 2026 den Transfer in die Bauwirtschaft. Noch zu belegen: Ein dokumentierter Schwerpunktplan der Ressortforschung mit Mitteln, Technik- und Produktprojekten sowie Ergebnissen zur stofflichen Nutzung.",
+    status: "partial",
+    reason: "Landgesellschaft und Universität Greifswald führen ein Paludi-Pilotvorhaben durch. Die Landgesellschaft dokumentiert 2026 den Transfer in die Bauwirtschaft.",
+    open: "Ein dokumentierter Schwerpunktplan der Ressortforschung mit Mitteln, Technik- und Produktprojekten sowie Ergebnissen zur stofflichen Nutzung.",
+    relatedSources: [
+      ["Landgesellschaft Mecklenburg-Vorpommern – Was hat „Paludikultur“ mit der Bauwirtschaft zu tun?", "https://www.lgmv.de/presse/was-hat-paludikultur-mit-der-bauwirtschaft-zu-tun-00001"]
+    ]
+  }],
+  "MV26-10-043": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Forschungsprojekt MoorPower verbindet in MV experimentell Wiedervernässung und Photovoltaik.",
+    sourceTitle: "MoorPower: Institut für Landschafts- und Pflanzenökologie",
+    url: "https://ecology.uni-hohenheim.de/moorpower",
+    evidence: "Das Forschungsprojekt MoorPower verbindet in MV experimentell Wiedervernässung und Photovoltaik. Noch zu belegen: Belegte Landesunterstützung über die Pilotanlage hinaus und nachgewiesene Einnahmeeffekte für landwirtschaftliche Betriebe und Flächeneigentümer.",
+    status: "partial",
+    reason: "Das Forschungsprojekt MoorPower verbindet in MV experimentell Wiedervernässung und Photovoltaik.",
+    open: "Belegte Landesunterstützung über die Pilotanlage hinaus und nachgewiesene Einnahmeeffekte für landwirtschaftliche Betriebe und Flächeneigentümer.",
+    relatedSources: [
+      ["Photovoltaik auf Mooren – FONA", "https://www.fona.de/de/massnahmen/foerdermassnahmen/moor-pv.php"]
+    ]
+  }],
+  "MV26-10-045": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Neue Ökolandbau-Anträge für Verpflichtungen ab 2027 sind dokumentiert, darunter die Beibehaltung.",
+    sourceTitle: "StALU Vorpommern · ELER-Herbstantrag 2027",
+    url: "https://www.stalu-mv.de/vp/Themen/Landwirtschaft/",
+    evidence: "Neue Ökolandbau-Anträge für Verpflichtungen ab 2027 sind dokumentiert, darunter die Beibehaltung. Noch zu belegen: Verbindliche Mittel und Förderbedingungen für Umstellung und Beibehaltung nach Beginn der nächsten EU-Förderperiode ab 2028.",
+    status: "partial",
+    reason: "Neue Ökolandbau-Anträge für Verpflichtungen ab 2027 sind dokumentiert, darunter die Beibehaltung.",
+    open: "Verbindliche Mittel und Förderbedingungen für Umstellung und Beibehaltung nach Beginn der nächsten EU-Förderperiode ab 2028.",
+    relatedSources: [
+      ["Land · ELER-Förderung 2023 bis 2027", "https://land-mv.de/seite/foerderung-2023-2027"]
+    ]
+  }],
+  "MV26-10-046-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Netzwerk „Bioregionale Wertschöpfung in MV“ unterstützt Betriebe bei Vernetzung, Verarbeitung und Vermarktung.",
+    sourceTitle: "Ökologischer Landbau Regierung MV",
+    url: "https://land-mv.de/seite/oekologischer-landbau",
+    evidence: "Das Netzwerk „Bioregionale Wertschöpfung in MV“ unterstützt Betriebe bei Vernetzung, Verarbeitung und Vermarktung. Noch zu belegen: Konkrete Liefer- und Verarbeitungsbeziehungen sowie Daten zur Reichweite und Entwicklung des regionalen Bio-Absatzes.",
+    status: "partial",
+    reason: "Das Netzwerk „Bioregionale Wertschöpfung in MV“ unterstützt Betriebe bei Vernetzung, Verarbeitung und Vermarktung.",
+    open: "Konkrete Liefer- und Verarbeitungsbeziehungen sowie Daten zur Reichweite und Entwicklung des regionalen Bio-Absatzes.",
+    relatedSources: [
+      ["Bio in MV e.V. – Bioregionale Wertschöpfung in Mecklenburg-Vorpommern", "https://www.bioinmv.de/"]
+    ]
+  }],
+  "MV26-10-046-B": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "RegioVers untersuchte Beschaffungswege und regionale Bündelung für öffentliche Küchen. Eine Abschlusskonferenz fand im September 2026 statt.",
+    sourceTitle: "Ökologischer Landbau Regierung MV",
+    url: "https://land-mv.de/seite/oekologischer-landbau",
+    evidence: "RegioVers untersuchte Beschaffungswege und regionale Bündelung für öffentliche Küchen. Eine Abschlusskonferenz fand im September 2026 statt. Noch zu belegen: Eine dokumentierte Auswertung des Landes, welche Unterstützungsmodelle für Küchen es daraus ableitet.",
+    status: "partial",
+    reason: "RegioVers untersuchte Beschaffungswege und regionale Bündelung für öffentliche Küchen. Eine Abschlusskonferenz fand im September 2026 statt.",
+    open: "Eine dokumentierte Auswertung des Landes, welche Unterstützungsmodelle für Küchen es daraus ableitet.",
+    relatedSources: [
+      ["Startseite - Regiovers", "https://regiovers.inter3.de/"]
+    ]
+  }],
+  "MV26-10-048": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Plant3 bearbeitet Wege zur regionalen Verarbeitung pflanzlicher Rohstoffe. Das Land kündigte am 14. Dezember einen Bioökonomie-Wettbewerb bis Ende März 2027 an. Heimische Eiweißpflanzen für Lebensmittel sind als möglicher Schwerpunkt genannt.",
+    sourceTitle: "Land · Schwerpunkte vom 14. Dezember 2026",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr",
+    evidence: "Plant3 bearbeitet Wege zur regionalen Verarbeitung pflanzlicher Rohstoffe. Das Land kündigte am 14. Dezember einen Bioökonomie-Wettbewerb bis Ende März 2027 an. Heimische Eiweißpflanzen für Lebensmittel sind als möglicher Schwerpunkt genannt. Noch zu belegen: Auswahl und Umsetzung konkreter Förderprojekte, belegte Lieferbeziehungen und Absatzmengen in MV.",
+    status: "partial",
+    reason: "Plant3 bearbeitet Wege zur regionalen Verarbeitung pflanzlicher Rohstoffe. Das Land kündigte am 14. Dezember einen Bioökonomie-Wettbewerb bis Ende März 2027 an. Heimische Eiweißpflanzen für Lebensmittel sind als möglicher Schwerpunkt genannt.",
+    open: "Auswahl und Umsetzung konkreter Förderprojekte, belegte Lieferbeziehungen und Absatzmengen in MV.",
+    relatedSources: [
+      ["Handlungsfeld Land – Plant3", "https://biooekonomie.uni-greifswald.de/home/handlungsfeld-land/"],
+      ["Fachinformationen", "https://www.landwirtschaft-mv.de/Fachinformationen/?id=2162&processor=processor.sa.lfaforenbeitrag"]
+    ]
+  }],
+  "MV26-10-N001": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die LFA koordiniert die Eiweißstrategie. Für 2026 gibt es Sorteninformationen und fachlichen Austausch bei einem Leguminosen-Feldtag.",
+    sourceTitle: "Eiweißstrategie Mecklenburg-Vorpommern",
+    url: "https://www.landwirtschaft-mv.de/Fachinformationen/Eiweissstrategie/",
+    evidence: "Die LFA koordiniert die Eiweißstrategie. Für 2026 gibt es Sorteninformationen und fachlichen Austausch bei einem Leguminosen-Feldtag. Noch zu belegen: Ein aktuelles Arbeitsprogramm des landesweiten Netzwerks mit Beteiligten, Terminen und Finanzierung.",
+    status: "partial",
+    reason: "Die LFA koordiniert die Eiweißstrategie. Für 2026 gibt es Sorteninformationen und fachlichen Austausch bei einem Leguminosen-Feldtag.",
+    open: "Ein aktuelles Arbeitsprogramm des landesweiten Netzwerks mit Beteiligten, Terminen und Finanzierung.",
+    relatedSources: [
+      ["Fachinformationen", "https://www.landwirtschaft-mv.de/Fachinformationen/?id=2162&processor=processor.sa.lfaforenbeitrag"],
+      ["Erfolgreicher Legu-Feldtag – bauernverband-mv.de", "https://www.bauernverband-mv.de/erfolgreicher-legu-feldtag/"]
+    ]
+  }],
+  "MV26-10-049": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die aktuelle Förderperiode umfasst Maßnahmen für extensive und naturschutzgerechte Bewirtschaftung von Dauergrünland.",
+    sourceTitle: "Stand 10.04.2024 · PDF-S. 1",
+    url: "https://www.landwirtschaft-mv.de/static/LFA/Dateien/GAP/MBLT_FP525_526.pdf#page=1",
+    evidence: "Die aktuelle Förderperiode umfasst Maßnahmen für extensive und naturschutzgerechte Bewirtschaftung von Dauergrünland. Noch zu belegen: Bewilligte Flächen und Betriebe mit Weidetieren sowie Vergleichsdaten zum Erhalt der Grünlandfläche.",
+    status: "partial",
+    reason: "Die aktuelle Förderperiode umfasst Maßnahmen für extensive und naturschutzgerechte Bewirtschaftung von Dauergrünland.",
+    open: "Bewilligte Flächen und Betriebe mit Weidetieren sowie Vergleichsdaten zum Erhalt der Grünlandfläche.",
+    relatedSources: [
+      ["Land · ELER-Förderung 2023 bis 2027", "https://land-mv.de/seite/foerderung-2023-2027"]
+    ]
+  }],
+  "MV26-10-051": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Es gibt Fördermöglichkeiten für Agroforst und einzelne Landschaftselemente. Die Förderübersicht nennt auch begrenzte Zugänge für Streuobst.",
+    sourceTitle: "Agroforst Jetzt!",
+    url: "https://agroforst.jetzt/foerderlandschaft/",
+    evidence: "Es gibt Fördermöglichkeiten für Agroforst und einzelne Landschaftselemente. Die Förderübersicht nennt auch begrenzte Zugänge für Streuobst. Noch zu belegen: Aktuelle landesspezifische Förderfenster und Bewilligungen für Agroforst, Hecken und Streuobst im nächsten Zeitraum.",
+    status: "partial",
+    reason: "Es gibt Fördermöglichkeiten für Agroforst und einzelne Landschaftselemente. Die Förderübersicht nennt auch begrenzte Zugänge für Streuobst.",
+    open: "Aktuelle landesspezifische Förderfenster und Bewilligungen für Agroforst, Hecken und Streuobst im nächsten Zeitraum.",
+    relatedSources: [
+      ["Fördermöglichkeiten für Agroforstsysteme in Mecklenburg- · PDF-S. 1", "https://www.integra.uni-freiburg.de/wp-content/uploads/2024/10/MecklenburgVorpommern_Foerderung_FINAL.pdf#page=1"]
+    ]
+  }],
+  "MV26-10-054": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Agrarinvestitionsförderprogramm steht für landwirtschaftliche Investitionen zur Verfügung. Das Land veröffentlicht Auswahltermine und Budgets.",
+    sourceTitle: "Förderung: Zuschuss für Investitionen in der landwirtschaftlichen Produktion nach dem …",
+    url: "https://www.mv-serviceportal.de/leistung/?leistungId=110526170",
+    evidence: "Das Agrarinvestitionsförderprogramm steht für landwirtschaftliche Investitionen zur Verfügung. Das Land veröffentlicht Auswahltermine und Budgets. Noch zu belegen: Erleichterungen für tiergerechte Stallumbauten im Vollzug und Vergleichsdaten zu Genehmigungszeit und Nachweisen.",
+    status: "partial",
+    reason: "Das Agrarinvestitionsförderprogramm steht für landwirtschaftliche Investitionen zur Verfügung. Das Land veröffentlicht Auswahltermine und Budgets.",
+    open: "Erleichterungen für tiergerechte Stallumbauten im Vollzug und Vergleichsdaten zu Genehmigungszeit und Nachweisen.",
+    relatedSources: [
+      ["Aktuelle Stichtage und Budgets für Auswahlverfahren 2026 · PDF-S. 1", "https://land-mv.de/sites/default/files/2026-10/2026-10-07_Aktuelle%20Stichtage%20und%20Budgets%20fu%CC%88r%20Auswahlverfahren%202026%20%28Fo%CC%88rderperiode%202023-2027%29.pdf#page=1"]
+    ]
+  }],
+  "MV26-10-056": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Agrarministerkonferenz befasste sich unter Beteiligung von MV mit der Tierhaltungskennzeichnung. Das Abstimmungsverhalten ist im Bundesratsregister dokumentiert.",
+    sourceTitle: "Agrarministerkonferenz · PDF-S. 65",
+    url: "https://www.agrarministerkonferenz.de/documents/endgueltiges-ergebnisprotokoll-amk-heidelberg-2025_1760207859.pdf#page=65",
+    evidence: "Die Agrarministerkonferenz befasste sich unter Beteiligung von MV mit der Tierhaltungskennzeichnung. Das Abstimmungsverhalten ist im Bundesratsregister dokumentiert. Noch zu belegen: Ein konkreter Vorstoß des Landes, der eine verbindliche Regelung auch für die Gastronomie einschließt.",
+    status: "partial",
+    reason: "Die Agrarministerkonferenz befasste sich unter Beteiligung von MV mit der Tierhaltungskennzeichnung. Das Abstimmungsverhalten ist im Bundesratsregister dokumentiert.",
+    open: "Ein konkreter Vorstoß des Landes, der eine verbindliche Regelung auch für die Gastronomie einschließt.",
+    relatedSources: [
+      ["Land · Abstimmungsverhalten am 30. Januar 2026 · PDF-S. 1", "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Wissenschaft%2C%20Kultur%2C%20Bundes-%20und%20Europaangelegenheiten/Dateien%20s.%20WKM/Abstimmungsverhalten%20des%20Landes%20M-V%20in%20der%201061.%20Sitzung%20des%20Bundesrates%20am%2030.%20Januar%202026.pdf#page=1"]
+    ]
+  }],
+  "MV26-10-058": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das LALLF führt die Förderung zur Erhaltung tiergenetischer Ressourcen mit landesspezifischer Richtlinie.",
+    sourceTitle: "Richtlinie zur Förderung der Erhaltung tiergenetischer…",
+    url: "https://recht.nulegal.eu/verwaltungsvorschriften/richtlinie-zur-foerderung-der-erhaltung-tiergenetischer-2022",
+    evidence: "Das LALLF führt die Förderung zur Erhaltung tiergenetischer Ressourcen mit landesspezifischer Richtlinie. Noch zu belegen: Ausgezahlte Mittel, berücksichtigte Rassen und die Entwicklung ihrer Bestände im Berichtszeitraum.",
+    status: "partial",
+    reason: "Das LALLF führt die Förderung zur Erhaltung tiergenetischer Ressourcen mit landesspezifischer Richtlinie.",
+    open: "Ausgezahlte Mittel, berücksichtigte Rassen und die Entwicklung ihrer Bestände im Berichtszeitraum.",
+    relatedSources: [
+      ["LALLF M-V: Tiergenetische Ressourcen", "https://www.lallf.de/markt/foerderung/tiergenetische-ressourcen/?L=0"]
+    ]
+  }],
+  "MV26-10-060": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Schafbeweidung von Deichen ist in einer Landtagsantwort nachgewiesen. Das geltende Küstenschutzrecht verlangt die Pflege der Grasnarbe.",
+    sourceTitle: "LANDTAG MECKLENBURG-VORPOMMERN · PDF-S. 2",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/40390/deichpflege.pdf#page=2",
+    evidence: "Schafbeweidung von Deichen ist in einer Landtagsantwort nachgewiesen. Das geltende Küstenschutzrecht verlangt die Pflege der Grasnarbe. Noch zu belegen: Aktuelle Verträge oder Berichte zu beweideten Deichkilometern und Umfang der Schafhaltung.",
+    status: "partial",
+    reason: "Schafbeweidung von Deichen ist in einer Landtagsantwort nachgewiesen. Das geltende Küstenschutzrecht verlangt die Pflege der Grasnarbe.",
+    open: "Aktuelle Verträge oder Berichte zu beweideten Deichkilometern und Umfang der Schafhaltung.",
+    relatedSources: [
+      ["umwelt-online: LWaKüG M-V - Landeswasser- und Küstenschutzgesetz - Wasser- und Küstenschutzgesetz …", "https://www.umwelt-online.de/regelwerk/wasser/laender/mv/lwg26.htm"]
+    ]
+  }],
+  "MV26-10-061": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das FBN hat 2026 Solarbeweidung als Forschungsthema vorgestellt. Für eine Anlage in MV wurde Schafbeweidung ausgeschrieben.",
+    sourceTitle: "Schafbeweidung einer Photovoltaikanlage VergabeHero",
+    url: "https://vergabehero.eu/ausschreibungen/schafbeweidung-einer-photovoltaikanlage--cmvv8t3hr00c7bd8fxohar1zz",
+    evidence: "Das FBN hat 2026 Solarbeweidung als Forschungsthema vorgestellt. Für eine Anlage in MV wurde Schafbeweidung ausgeschrieben. Noch zu belegen: Eine dokumentierte landesweite Prüfung mit geeigneten Standorten, Anforderungen und Ergebnis.",
+    status: "active",
+    reason: "Das FBN hat 2026 Solarbeweidung als Forschungsthema vorgestellt. Für eine Anlage in MV wurde Schafbeweidung ausgeschrieben.",
+    open: "Eine dokumentierte landesweite Prüfung mit geeigneten Standorten, Anforderungen und Ergebnis.",
+    relatedSources: [
+      ["FBN auf der MeLa 2026: Schafe, Solarbeweidung und Wissenschaft zum Anfassen", "https://www.fbn-dummerstorf.de/aktuelles/news/meldungen/news/fbn-auf-der-mela-2026-schafe-solarbeweidung-und-wissenschaft-zum-anfassen/"]
+    ]
+  }],
+  "MV26-10-062": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land stellt Investitionsförderung bereit und veröffentlicht Auswahltermine und Budgets für 2026.",
+    sourceTitle: "Aktuelle Stichtage und Budgets für Auswahlverfahren 2026 · PDF-S. 1",
+    url: "https://land-mv.de/sites/default/files/2026-10/2026-10-07_Aktuelle%20Stichtage%20und%20Budgets%20fu%CC%88r%20Auswahlverfahren%202026%20%28Fo%CC%88rderperiode%202023-2027%29.pdf#page=1",
+    evidence: "Das Land stellt Investitionsförderung bereit und veröffentlicht Auswahltermine und Budgets für 2026. Noch zu belegen: Bewilligte Vorhaben zu Robotik, Digitalisierung oder Ressourceneinsparung und gemessene Auswirkungen auf Betriebe und Tierwohl.",
+    status: "partial",
+    reason: "Das Land stellt Investitionsförderung bereit und veröffentlicht Auswahltermine und Budgets für 2026.",
+    open: "Bewilligte Vorhaben zu Robotik, Digitalisierung oder Ressourceneinsparung und gemessene Auswirkungen auf Betriebe und Tierwohl.",
+    relatedSources: [
+      ["Förderung: Zuschuss für Investitionen in der landwirtschaftlichen Produktion nach dem …", "https://www.mv-serviceportal.de/leistung/?leistungId=110526170"]
+    ]
+  }],
+  "MV26-10-063": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert agrarische Fortbildungsangebote. LFA und LMS sind in der Praxisberatung ausgewiesen.",
+    sourceTitle: "Fortbildung Landwirtschaft und Agrar Regierung MV",
+    url: "https://www.land-mv.de/seite/fortbildung",
+    evidence: "Das Land dokumentiert agrarische Fortbildungsangebote. LFA und LMS sind in der Praxisberatung ausgewiesen. Noch zu belegen: Konkrete Qualifizierungen für regionale Landtechnikbetriebe und Daten zur Reichweite unabhängiger Beratung.",
+    status: "partial",
+    reason: "Das Land dokumentiert agrarische Fortbildungsangebote. LFA und LMS sind in der Praxisberatung ausgewiesen.",
+    open: "Konkrete Qualifizierungen für regionale Landtechnikbetriebe und Daten zur Reichweite unabhängiger Beratung.",
+    relatedSources: [
+      ["Ansprechpartner", "https://www.wrrl-mv-landwirtschaft.de/de/ueber-uns/ansprechpartner/"]
+    ]
+  }],
+  "MV26-10-064": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Amtschefkonferenz behandelte 2026 einen 20-jährigen Bestandsschutz für Tierwohlställe. Die Agrarminister befassten sich mit den Voraussetzungen für den Umbau.",
+    sourceTitle: "Amtschefkonferenz · Tierwohlställe und Bestandsschutz · PDF-S. 35",
+    url: "https://www.agrarministerkonferenz.de/documents/endgueltiges-ergebnisprotokoll-ack-berlin.pdf#page=35",
+    evidence: "Die Amtschefkonferenz behandelte 2026 einen 20-jährigen Bestandsschutz für Tierwohlställe. Die Agrarminister befassten sich mit den Voraussetzungen für den Umbau. Noch zu belegen: Eine eindeutig MV zurechenbare Forderung an den Bund mit mindestens 20 Jahren Schutz für neu- und umgebaute Ställe.",
+    status: "partial",
+    reason: "Die Amtschefkonferenz behandelte 2026 einen 20-jährigen Bestandsschutz für Tierwohlställe. Die Agrarminister befassten sich mit den Voraussetzungen für den Umbau.",
+    open: "Eine eindeutig MV zurechenbare Forderung an den Bund mit mindestens 20 Jahren Schutz für neu- und umgebaute Ställe.",
+    relatedSources: [
+      ["Agrarministerkonferenz · PDF-S. 58", "https://www.agrarministerkonferenz.de/documents/endgueltiges-ergebnisprotokoll-amk-bad-reichenhall-2026.pdf#page=58"]
+    ]
+  }],
+  "MV26-10-066": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Dummerstorfer Institut erprobt virtuelle Weidezäune, unter anderem mit Wasserbüffeln auf Usedom.",
+    sourceTitle: "Dummerstorfer Forscher testen unsichtbare Weidezäune",
+    url: "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/dummerstorfer-forscher-testen-unsichtbare-weidezaeune%2Cmvregiorostock-5568.html",
+    evidence: "Das Dummerstorfer Institut erprobt virtuelle Weidezäune, unter anderem mit Wasserbüffeln auf Usedom. Noch zu belegen: Auswertung der Erprobung und eine dokumentierte rechtssichere Anwendungsmöglichkeit für Betriebe.",
+    status: "active",
+    reason: "Das Dummerstorfer Institut erprobt virtuelle Weidezäune, unter anderem mit Wasserbüffeln auf Usedom.",
+    open: "Auswertung der Erprobung und eine dokumentierte rechtssichere Anwendungsmöglichkeit für Betriebe.",
+    relatedSources: [
+      ["Dummerstorfer Forscher testen unsichtbare Weidezäune", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/dummerstorfer-forscher-testen-unsichtbare-weidezaeune%2Cmvregiorostock-5568.html"]
+    ],
+    checklist: [
+      { title: "Ein Forschungsprojekt in MV erprobt virtuelle Weidezäune praktisch", detail: "Das Dummerstorfer Institut erprobt die Technik unter anderem mit Wasserbüffeln auf Usedom.", source: 0 },
+      { title: "Es liegen ausgewertete Ergebnisse zum Tierwohl und zu Auswirkungen auf die Flächen vor", detail: "Offen bleiben die veröffentlichten Ergebnisse zur praktischen Anwendung." },
+      { title: "Betriebe haben eine dokumentierte rechtssichere Anwendungsmöglichkeit", detail: "Benötigt werden geklärte rechtliche Voraussetzungen für Landwirtschaftsbetriebe." }
+    ]
+  }],
+  "MV26-10-068": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Verwaltung hat den Agrarantrag 2026 erläutert. Im Bund liegt ein Gesetzesvorhaben zum Bürokratierückbau vor.",
+    sourceTitle: "Staatliches Amt für Landwirtschaft und Umwelt Vorpommern · PDF-S. 3",
+    url: "https://www.stalu-mv.de/static/STALU/STALU%20VP/Dateien/Landwirtschaft/StALU%20VP%20Agrarantrag%202026%20Fragen%20und%20Antworten.pdf#page=3",
+    evidence: "Die Verwaltung hat den Agrarantrag 2026 erläutert. Im Bund liegt ein Gesetzesvorhaben zum Bürokratierückbau vor. Noch zu belegen: Konkrete in MV entfallene Pflichten sowie Vergleichsdaten zu Kontrollen, Nachweisen und Aufwand bei fortgeltenden Standards.",
+    status: "partial",
+    reason: "Die Verwaltung hat den Agrarantrag 2026 erläutert. Im Bund liegt ein Gesetzesvorhaben zum Bürokratierückbau vor.",
+    open: "Konkrete in MV entfallene Pflichten sowie Vergleichsdaten zu Kontrollen, Nachweisen und Aufwand bei fortgeltenden Standards.",
+    relatedSources: [
+      ["Abgesetzt: Abstimmung über Bürokratierückbau in der Landwirtschaft - Deutscher Bundestag", "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-buerokratieabbau-agrar-1231526"]
+    ]
+  }],
+  "MV26-10-069": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Agrarfachschule in Güstrow bietet weiter Kurse an. Für 2026 sind Anmeldungen zur Meisterfortbildung dokumentiert.",
+    sourceTitle: "Fortbildung Landwirtschaft und Agrar Regierung MV",
+    url: "https://www.land-mv.de/seite/fortbildung",
+    evidence: "Die Agrarfachschule in Güstrow bietet weiter Kurse an. Für 2026 sind Anmeldungen zur Meisterfortbildung dokumentiert. Noch zu belegen: Neue oder erweiterte Angebote mit Teilnehmenden, Ressourcen und Reichweite über Mecklenburg-Vorpommern hinaus.",
+    status: "partial",
+    reason: "Die Agrarfachschule in Güstrow bietet weiter Kurse an. Für 2026 sind Anmeldungen zur Meisterfortbildung dokumentiert.",
+    open: "Neue oder erweiterte Angebote mit Teilnehmenden, Ressourcen und Reichweite über Mecklenburg-Vorpommern hinaus.",
+    relatedSources: [
+      ["Agrarfachschule · Anmeldeunterlagen 2026 · PDF-S. 1", "https://www.agrarfachschule-mv.de/static/BOCK/Dateien/Formulare/Anmbog%20Meisterkurse.pdf#page=1"]
+    ]
+  }],
+  "MV26-10-071": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Grundstücksverkehrsrecht und Verpachtung landeseigener Agrarflächen sind vorhandene Instrumente der Bodenpolitik.",
+    sourceTitle: "GrdstVG - Gesetz über Maßnahmen zur Verbesserung der Agrarstruktur und zur Sicherung land- und …",
+    url: "https://www.gesetze-im-internet.juris.de/grdstvg/BJNR010910961.html",
+    evidence: "Grundstücksverkehrsrecht und Verpachtung landeseigener Agrarflächen sind vorhandene Instrumente der Bodenpolitik. Noch zu belegen: Aktuelle Flächendaten und Entscheidungen, die zeigen, ob Eigentum im Berichtszeitraum tatsächlich breit gestreut bleibt.",
+    status: "partial",
+    reason: "Grundstücksverkehrsrecht und Verpachtung landeseigener Agrarflächen sind vorhandene Instrumente der Bodenpolitik.",
+    open: "Aktuelle Flächendaten und Entscheidungen, die zeigen, ob Eigentum im Berichtszeitraum tatsächlich breit gestreut bleibt.",
+    relatedSources: [
+      ["LANDTAG MECKLENBURG-VORPOMMERN · PDF-S. 4", "https://www.dokumentation.landtag-mv.de/parldok/dokument/54252/verpachtung_von_landeseigenen_landwirtschaftlichen_nutzflaechen.pdf#page=4"]
+    ]
+  }],
+  "MV26-10-074": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bund und ostdeutsche Länder vereinbarten 2024 BVVG-Verpachtungsgrundsätze mit Gemeinwohlkriterien. Der Bund führt das Verfahren fort und überprüft die Regeln.",
+    sourceTitle: "Bund · BVVG-Flächenmanagementgrundsätze · PDF-S. 7",
+    url: "https://dserver.bundestag.de/btd/21/036/2103685.pdf#page=7",
+    evidence: "Bund und ostdeutsche Länder vereinbarten 2024 BVVG-Verpachtungsgrundsätze mit Gemeinwohlkriterien. Der Bund führt das Verfahren fort und überprüft die Regeln. Noch zu belegen: Ein aktueller Vorstoß von MV, der die Beibehaltung der Kriterien ausdrücklich verlangt.",
+    status: "partial",
+    reason: "Bund und ostdeutsche Länder vereinbarten 2024 BVVG-Verpachtungsgrundsätze mit Gemeinwohlkriterien. Der Bund führt das Verfahren fort und überprüft die Regeln.",
+    open: "Ein aktueller Vorstoß von MV, der die Beibehaltung der Kriterien ausdrücklich verlangt.",
+    relatedSources: [
+      ["Unternehmen – BVVG", "https://www.bvvg.de/unternehmen/"]
+    ]
+  }],
+  "MV26-10-075": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung hat ihre Forderung an den Bund zur Übertragung früher gegenüber dem Landtag dokumentiert.",
+    sourceTitle: "Drucksache 8/3599 · PDF-S. 5",
+    url: "https://www.cdu-fraktion.de/sites/www.cdu-fraktion.de/files/kleine_anfragen_2024/genius_mfp_document.pdf#page=5",
+    evidence: "Die Landesregierung hat ihre Forderung an den Bund zur Übertragung früher gegenüber dem Landtag dokumentiert. Noch zu belegen: Eine erneute Forderung in der laufenden Wahlperiode und die Antwort des Bundes.",
+    status: "partial",
+    reason: "Die Landesregierung hat ihre Forderung an den Bund zur Übertragung früher gegenüber dem Landtag dokumentiert.",
+    open: "Eine erneute Forderung in der laufenden Wahlperiode und die Antwort des Bundes.",
+    relatedSources: [
+      ["LANDTAG MECKLENBURG-VORPOMMERN · PDF-S. 1", "https://www.dokumentation.landtag-mv.de/parldok/dokument/63864/veraeusserung_von_flaechen_der_bvvg_in_mecklenburg_vorpommern.pdf#page=1"]
+    ]
+  }],
+  "MV26-10-076": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land bewirtschaftet seinen Agrarflächenbestand grundsätzlich über Verpachtung. Der Haushalt regelt Ausnahmen bei Grundstücksgeschäften.",
+    sourceTitle: "LANDTAG MECKLENBURG-VORPOMMERN · PDF-S. 4",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/54252/verpachtung_von_landeseigenen_landwirtschaftlichen_nutzflaechen.pdf#page=4",
+    evidence: "Das Land bewirtschaftet seinen Agrarflächenbestand grundsätzlich über Verpachtung. Der Haushalt regelt Ausnahmen bei Grundstücksgeschäften. Noch zu belegen: Eine aktuelle Flächenbilanz mit Käufen, Verkäufen und Begründungen für Ausnahmen.",
+    status: "partial",
+    reason: "Das Land bewirtschaftet seinen Agrarflächenbestand grundsätzlich über Verpachtung. Der Haushalt regelt Ausnahmen bei Grundstücksgeschäften.",
+    open: "Eine aktuelle Flächenbilanz mit Käufen, Verkäufen und Begründungen für Ausnahmen.",
+    relatedSources: [
+      ["Haushaltsplan M-V 2026/2027 · PDF-S. 21", "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=21"]
+    ]
+  }],
+  "MV26-10-079": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Wasserstrategie bilanziert Nitrat- und Phosphorbelastungen und benennt die Landwirtschaft als wesentlichen Eintragspfad. Das Land dokumentiert Änderungen am Düngerechtsvollzug.",
+    sourceTitle: "Wasserstrategie für Mecklenburg-Vorpommern · PDF-S. 20",
+    url: "https://land-mv.de/sites/default/files/2026-10/Wasserstrategie_MV.pdf#page=20",
+    evidence: "Die Wasserstrategie bilanziert Nitrat- und Phosphorbelastungen und benennt die Landwirtschaft als wesentlichen Eintragspfad. Das Land dokumentiert Änderungen am Düngerechtsvollzug. Noch zu belegen: Aktuelle, getrennte Messreihen zu Grundwasser, Oberflächengewässern und Ostsee, die eine Reduktion der Einträge belegen.",
+    status: "partial",
+    reason: "Die Wasserstrategie bilanziert Nitrat- und Phosphorbelastungen und benennt die Landwirtschaft als wesentlichen Eintragspfad. Das Land dokumentiert Änderungen am Düngerechtsvollzug.",
+    open: "Aktuelle, getrennte Messreihen zu Grundwasser, Oberflächengewässern und Ostsee, die eine Reduktion der Einträge belegen.",
+    relatedSources: [
+      ["Wasserstrategie für Mecklenburg-Vorpommern · PDF-S. 21", "https://land-mv.de/sites/default/files/2026-10/Wasserstrategie_MV.pdf#page=21"],
+      ["Land · Anpassung des Düngerechtsvollzugs · PDF-S. 1", "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1686081#page=1"]
+    ]
+  }],
+  "MV26-10-080": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Agrarministerkonferenz fordert Rechtssicherheit und Verursachergerechtigkeit. MV dokumentiert die Folgen des Gerichtsurteils für seine Landesregelung.",
+    sourceTitle: "Agrarministerkonferenz · Verursachergerechtes Düngerecht · PDF-S. 39",
+    url: "https://www.agrarministerkonferenz.de/documents/endgueltiges-ergebnisprotokoll-amk-bad-reichenhall-2026.pdf#page=39",
+    evidence: "Die Agrarministerkonferenz fordert Rechtssicherheit und Verursachergerechtigkeit. MV dokumentiert die Folgen des Gerichtsurteils für seine Landesregelung. Noch zu belegen: Eine konkrete Landesposition zum EU-konformen Bundesrecht mit dem Verfahren zur Zuordnung der Nährstoffeinträge.",
+    status: "partial",
+    reason: "Die Agrarministerkonferenz fordert Rechtssicherheit und Verursachergerechtigkeit. MV dokumentiert die Folgen des Gerichtsurteils für seine Landesregelung.",
+    open: "Eine konkrete Landesposition zum EU-konformen Bundesrecht mit dem Verfahren zur Zuordnung der Nährstoffeinträge.",
+    relatedSources: [
+      ["Agrarministerkonferenz · PDF-S. 1", "https://www.agrarministerkonferenz.de/documents/beschluss-01-2026-rechtssicherheit-duengung.pdf#page=1"],
+      ["Land · Anpassung des Düngerechtsvollzugs · PDF-S. 1", "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1686081#page=1"]
+    ]
+  }],
+  "MV26-10-081": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Pflanzenschutzdienst bietet Betrieben Beratung und Hinweise zum integrierten Pflanzenschutz an.",
+    sourceTitle: "LALLF M-V: Pflanzenschutzdienst",
+    url: "https://www.lallf.de/ueber-uns/lallf-das-landesamt/pflanzenschutzdienst/?L=0",
+    evidence: "Der Pflanzenschutzdienst bietet Betrieben Beratung und Hinweise zum integrierten Pflanzenschutz an. Noch zu belegen: Auswertungen zu beratenen Betrieben und vergleichbare Einsatzdaten, die einen geringeren Mittelverbrauch zeigen.",
+    status: "partial",
+    reason: "Der Pflanzenschutzdienst bietet Betrieben Beratung und Hinweise zum integrierten Pflanzenschutz an.",
+    open: "Auswertungen zu beratenen Betrieben und vergleichbare Einsatzdaten, die einen geringeren Mittelverbrauch zeigen.",
+    relatedSources: [
+      ["Landesamt für Landwirtschaft, Lebensmittelsicherheit · PDF-S. 1", "https://www.isip.de/resource/blob/506594/46d6da8f03d721c62a7d5f819a4b3a25/antrag-warndienstabonnement-data.pdf#page=1"]
+    ]
+  }],
+  "MV26-10-082": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die LFA veröffentlicht Sortenempfehlungen, veranstaltet Feldtage und das Bio-Netzwerk begleitet die regionale Vermarktung.",
+    sourceTitle: "Sortenempfehlungen",
+    url: "https://www.landwirtschaft-mv.de/Fachinformationen/Sorten/Sortenempfehlungen/",
+    evidence: "Die LFA veröffentlicht Sortenempfehlungen, veranstaltet Feldtage und das Bio-Netzwerk begleitet die regionale Vermarktung. Noch zu belegen: Praxisnachweise über veränderte Fruchtfolgen, neue Kulturen und gemeinsame Verarbeitungs- oder Vermarktungswege.",
+    status: "partial",
+    reason: "Die LFA veröffentlicht Sortenempfehlungen, veranstaltet Feldtage und das Bio-Netzwerk begleitet die regionale Vermarktung.",
+    open: "Praxisnachweise über veränderte Fruchtfolgen, neue Kulturen und gemeinsame Verarbeitungs- oder Vermarktungswege.",
+    relatedSources: [
+      ["2. Branchentreff und Feldtag Gemüsebau", "https://www.landwirtschaft-mv.de/Landesforschungsanstalt/Institute/GKZ/Branchentreff-und-Feldtag-Gemuesebau-2026/"],
+      ["Bio in MV e.V. – Bioregionale Wertschöpfung in Mecklenburg-Vorpommern", "https://www.bioinmv.de/"]
+    ]
+  }],
+  "MV26-10-083": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesunterlagen 2026 erläutern die Voraussetzungen zulässiger Pflanzenschutzmaßnahmen. Der Warndienst unterstützt Betriebe bei deren Anwendung.",
+    sourceTitle: "Landesamt für Landwirtschaft, Lebensmittelsicherheit · PDF-S. 1",
+    url: "https://www.isip.de/resource/blob/506594/46d6da8f03d721c62a7d5f819a4b3a25/antrag-warndienstabonnement-data.pdf#page=1",
+    evidence: "Die Landesunterlagen 2026 erläutern die Voraussetzungen zulässiger Pflanzenschutzmaßnahmen. Der Warndienst unterstützt Betriebe bei deren Anwendung. Noch zu belegen: Weiterer Praxenachweis im nächsten Berichtszeitraum, insbesondere bei Änderungen von Zulassungen oder Auflagen.",
+    status: "done",
+    reason: "Die Landesunterlagen 2026 erläutern die Voraussetzungen zulässiger Pflanzenschutzmaßnahmen. Der Warndienst unterstützt Betriebe bei deren Anwendung.",
+    open: "Weiterer Praxenachweis im nächsten Berichtszeitraum, insbesondere bei Änderungen von Zulassungen oder Auflagen.",
+    relatedSources: [
+      ["Aus dem Pflanzenschutzgesetz ergeben sich weitere Anforderungen: · PDF-S. 67", "https://land-mv.de/sites/default/files/2026-10/Endversion%20Konditionalita%CC%88t%20Infobroschu%CC%88re%202026.pdf#page=67"]
+    ]
+  }],
+  "MV26-10-086": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Agrarministerkonferenz befasste sich 2026 mit der Koexistenz von neuen genomischen Techniken und NGT-freiem Anbau sowie mit Fragen für konventionelle und ökologische Betriebe.",
+    sourceTitle: "Agrarministerkonferenz · PDF-S. 46",
+    url: "https://www.agrarministerkonferenz.de/documents/endgueltiges-ergebnisprotokoll-amk-bad-reichenhall-2026.pdf#page=46",
+    evidence: "Die Agrarministerkonferenz befasste sich 2026 mit der Koexistenz von neuen genomischen Techniken und NGT-freiem Anbau sowie mit Fragen für konventionelle und ökologische Betriebe. Noch zu belegen: Eine MV-spezifische Position oder Verhandlung zu beiden Anbauformen sowie die späteren Vollzugsregeln.",
+    status: "partial",
+    reason: "Die Agrarministerkonferenz befasste sich 2026 mit der Koexistenz von neuen genomischen Techniken und NGT-freiem Anbau sowie mit Fragen für konventionelle und ökologische Betriebe.",
+    open: "Eine MV-spezifische Position oder Verhandlung zu beiden Anbauformen sowie die späteren Vollzugsregeln.",
+    relatedSources: [
+      ["Agrarministerkonferenz · PDF-S. 47", "https://www.agrarministerkonferenz.de/documents/endgueltiges-ergebnisprotokoll-amk-bad-reichenhall-2026.pdf#page=47"]
+    ]
+  }],
+  "MV26-10-094": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land beschreibt die Unterstützung von Produkt- und Wertschöpfungsprojekten. Die 2026 veröffentlichte Marktstrukturförderung eröffnet Investitionsmöglichkeiten in Verarbeitung und Vermarktung.",
+    sourceTitle: "Backhaus: Mehr Möglichkeiten für die Menschen, mehr Wertschöpfung für unser Land Regierung MV",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr",
+    evidence: "Das Land beschreibt die Unterstützung von Produkt- und Wertschöpfungsprojekten. Die 2026 veröffentlichte Marktstrukturförderung eröffnet Investitionsmöglichkeiten in Verarbeitung und Vermarktung. Noch zu belegen: Bewilligte Projekte, die im aktuellen Zeitraum Ressourcen einsparen oder Automatisierung in der Ernährungswirtschaft umsetzen.",
+    status: "partial",
+    reason: "Das Land beschreibt die Unterstützung von Produkt- und Wertschöpfungsprojekten. Die 2026 veröffentlichte Marktstrukturförderung eröffnet Investitionsmöglichkeiten in Verarbeitung und Vermarktung.",
+    open: "Bewilligte Projekte, die im aktuellen Zeitraum Ressourcen einsparen oder Automatisierung in der Ernährungswirtschaft umsetzen.",
+    relatedSources: [
+      ["Marktstrukturverbesserungsrichtlinie - MaStrVerbFÖRL M-V", "https://recht.nulegal.eu/verwaltungsvorschriften/richtlinie-zur-gewaehrung-von-zuwendungen-zur-foerderung-2026-mv"]
+    ]
+  }],
+  "MV26-10-095": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "In Zinnowitz wurde 2026 ein Projekt zur Rettung von Lebensmitteln dokumentiert. Die Tafeln im Land verteilen genießbare Überschüsse.",
+    sourceTitle: "Zinnowitz: Auszubildende der Theaterakademie retten Lebensmittel",
+    url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/zinnowitz-auszubildende-der-theaterakademie-retten-lebensmittel%2Cmvregiogreifswald-6342.html",
+    evidence: "In Zinnowitz wurde 2026 ein Projekt zur Rettung von Lebensmitteln dokumentiert. Die Tafeln im Land verteilen genießbare Überschüsse. Noch zu belegen: Eine landesweit dokumentierte Zusammenarbeit aller genannten Gruppen und vergleichbare Mengen vermeidbarer Lebensmittelabfälle.",
+    status: "partial",
+    reason: "In Zinnowitz wurde 2026 ein Projekt zur Rettung von Lebensmitteln dokumentiert. Die Tafeln im Land verteilen genießbare Überschüsse.",
+    open: "Eine landesweit dokumentierte Zusammenarbeit aller genannten Gruppen und vergleichbare Mengen vermeidbarer Lebensmittelabfälle.",
+    relatedSources: [
+      ["Die Tafeln in Mecklenburg-Vorpommern - Diakonie MV", "https://www.diakonie-mv.de/selber-helfen/spenden/die-tafeln-in-mecklenburg-vorpommern"]
+    ]
+  }],
+  "MV26-10-096": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Marktstrukturförderung unterstützt regionale Verarbeitung und Vermarktung. Das Land dokumentiert Branchenaktivitäten und die Vorbereitung gemeinsamer Messeauftritte.",
+    sourceTitle: "Marktstrukturverbesserungsrichtlinie - MaStrVerbFÖRL M-V",
+    url: "https://recht.nulegal.eu/verwaltungsvorschriften/richtlinie-zur-gewaehrung-von-zuwendungen-zur-foerderung-2026-mv",
+    evidence: "Die Marktstrukturförderung unterstützt regionale Verarbeitung und Vermarktung. Das Land dokumentiert Branchenaktivitäten und die Vorbereitung gemeinsamer Messeauftritte. Noch zu belegen: Vergleichbare Verarbeitungsmengen im Land und tatsächlich neu erschlossene Liefer- oder Absatzwege.",
+    status: "partial",
+    reason: "Die Marktstrukturförderung unterstützt regionale Verarbeitung und Vermarktung. Das Land dokumentiert Branchenaktivitäten und die Vorbereitung gemeinsamer Messeauftritte.",
+    open: "Vergleichbare Verarbeitungsmengen im Land und tatsächlich neu erschlossene Liefer- oder Absatzwege.",
+    relatedSources: [
+      ["Ernährungswirtschaft Regierung MV", "https://www.land-mv.de/seite/ernaehrungswirtschaft"],
+      ["Backhaus: Mehr Möglichkeiten für die Menschen, mehr Wertschöpfung für unser Land Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr"]
+    ]
+  }],
+  "MV26-10-097": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Marktstrukturförderung unterstützt Vermarktungsinvestitionen. Das Land benennt Unterstützung für neue Produkte und regionale Wertschöpfung.",
+    sourceTitle: "Förderprogramme - Marktstrukturverbesserungsrichtlinie",
+    url: "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/mv-marktstrukturverbesserungsrichtlinie.html",
+    evidence: "Die Marktstrukturförderung unterstützt Vermarktungsinvestitionen. Das Land benennt Unterstützung für neue Produkte und regionale Wertschöpfung. Noch zu belegen: Bewilligte Einzelvorhaben mit den entwickelten Produkten, realisierten Investitionen und Ergebnissen der Absatzförderung.",
+    status: "partial",
+    reason: "Die Marktstrukturförderung unterstützt Vermarktungsinvestitionen. Das Land benennt Unterstützung für neue Produkte und regionale Wertschöpfung.",
+    open: "Bewilligte Einzelvorhaben mit den entwickelten Produkten, realisierten Investitionen und Ergebnissen der Absatzförderung.",
+    relatedSources: [
+      ["Backhaus: Mehr Möglichkeiten für die Menschen, mehr Wertschöpfung für unser Land Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr"]
+    ]
+  }],
+  "MV26-10-098": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das ZELT ist in Betrieb und wird in Kooperationen mit der Hochschule Neubrandenburg eingebunden.",
+    sourceTitle: "Herzlich Willkommen - zelt-nbs Webseite!",
+    url: "https://www.zelt-nb.de/",
+    evidence: "Das ZELT ist in Betrieb und wird in Kooperationen mit der Hochschule Neubrandenburg eingebunden. Noch zu belegen: Eine konkret belegte zusätzliche Landesunterstützung sowie neue Transferprojekte und beteiligte Betriebe.",
+    status: "partial",
+    reason: "Das ZELT ist in Betrieb und wird in Kooperationen mit der Hochschule Neubrandenburg eingebunden.",
+    open: "Eine konkret belegte zusätzliche Landesunterstützung sowie neue Transferprojekte und beteiligte Betriebe.",
+    relatedSources: [
+      ["Zentrum für Ernährung und Lebensmitteltechnologie (ZELT) gGmbH / Stadt Neubrandenburg", "https://www.neubrandenburg.de/Wirtschaft-Stadtentwicklung/Wirtschaftsnahe-Infrastruktur/ZELT-gGmbH/"],
+      ["Unsere Forschung - Hochschule Neubrandenburg", "https://www.hs-nb.de/studiengaenge/bachelor/lebensmitteltechnologie-dual-bsc/aktuelles/unsere-forschung/"]
+    ]
+  }],
+  "MV26-10-099": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die AMV organisierte 2026 einen Gemeinschaftsauftritt auf der Grünen Woche. Das Land kündigte auch für 2027 eine gemeinsame Präsenz der Branche an.",
+    sourceTitle: "Verbrauchermessen - Marketinggesellschaft der Agrar- und Ernährungswirtschaft …",
+    url: "https://www.mv-ernaehrung.de/veranstaltungen/messen/verbrauchermessen.html",
+    evidence: "Die AMV organisierte 2026 einen Gemeinschaftsauftritt auf der Grünen Woche. Das Land kündigte auch für 2027 eine gemeinsame Präsenz der Branche an. Noch zu belegen: Aktuelle Belege für Höhe, Laufzeit und Zweck der Unterstützung der AMV aus Landesmitteln.",
+    status: "partial",
+    reason: "Die AMV organisierte 2026 einen Gemeinschaftsauftritt auf der Grünen Woche. Das Land kündigte auch für 2027 eine gemeinsame Präsenz der Branche an.",
+    open: "Aktuelle Belege für Höhe, Laufzeit und Zweck der Unterstützung der AMV aus Landesmitteln.",
+    relatedSources: [
+      ["Backhaus: Mehr Möglichkeiten für die Menschen, mehr Wertschöpfung für unser Land Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr"]
+    ]
+  }],
+  "MV26-10-104": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landgesellschaft und Universität Greifswald arbeiten bei PaludiMV zusammen. Die Hochschule Neubrandenburg bindet das ZELT in Forschung ein. Die LFA stellt Praxiswissen bereit.",
+    sourceTitle: "Landgesellschaft Mecklenburg-Vorpommern – Pilotvorhaben Paludikultur",
+    url: "https://www.lgmv.de/natur-und-klimaschutz/pilotvorhaben-paludikultur",
+    evidence: "Landgesellschaft und Universität Greifswald arbeiten bei PaludiMV zusammen. Die Hochschule Neubrandenburg bindet das ZELT in Forschung ein. Die LFA stellt Praxiswissen bereit. Noch zu belegen: Zusätzliche gemeinsame Projekte, die Agrar-, Ernährungs-, Veterinär- und Umweltforschung verknüpfen, und dokumentierte Nutzung ihrer Ergebnisse.",
+    status: "partial",
+    reason: "Landgesellschaft und Universität Greifswald arbeiten bei PaludiMV zusammen. Die Hochschule Neubrandenburg bindet das ZELT in Forschung ein. Die LFA stellt Praxiswissen bereit.",
+    open: "Zusätzliche gemeinsame Projekte, die Agrar-, Ernährungs-, Veterinär- und Umweltforschung verknüpfen, und dokumentierte Nutzung ihrer Ergebnisse.",
+    relatedSources: [
+      ["Unsere Forschung - Hochschule Neubrandenburg", "https://www.hs-nb.de/studiengaenge/bachelor/lebensmitteltechnologie-dual-bsc/aktuelles/unsere-forschung/"],
+      ["Über uns", "https://www.landwirtschaft-mv.de/Landesforschungsanstalt/ueberuns/"]
+    ]
+  }],
+  "MV26-10-105": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "LFA, FBN und der Greifswalder One-Health-Schwerpunkt sind dokumentierte Bestandteile der Forschungslandschaft.",
+    sourceTitle: "Landtag · Forschungsinstitut Dummerstorf · PDF-S. 2",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/64615/forschungsinstitut_fuer_nutztierbiologie_dummerstorf.pdf#page=2",
+    evidence: "LFA, FBN und der Greifswalder One-Health-Schwerpunkt sind dokumentierte Bestandteile der Forschungslandschaft. Noch zu belegen: Verbindliche Finanzierungs- und Standortnachweise für alle genannten Einrichtungen im laufenden Zeitraum und danach.",
+    status: "partial",
+    reason: "LFA, FBN und der Greifswalder One-Health-Schwerpunkt sind dokumentierte Bestandteile der Forschungslandschaft.",
+    open: "Verbindliche Finanzierungs- und Standortnachweise für alle genannten Einrichtungen im laufenden Zeitraum und danach.",
+    relatedSources: [
+      ["Über uns", "https://www.landwirtschaft-mv.de/Landesforschungsanstalt/ueberuns/"],
+      ["Pressemitteilung 28.10.2026 - Universität im Rathaus: Mensch, Tier und Umwelt gemeinsam gesund – …", "https://www.greifswald.de/de/verwaltung-politik/rathaus/pressemitteilungen/Universitaet-im-Rathaus-Mensch-Tier-und-Umwelt-gemeinsam-gesund-One-Health-Region-Vorpommern-im-Fokus/"]
+    ]
+  }],
+  "MV26-10-106": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der verabschiedete Landeshaushalt führt das Landgestüt als eigenen Betriebstitel. Das Gestüt bietet bis Ende 2026 und darüber hinaus öffentliche Leistungen an.",
+    sourceTitle: "Landeshaushalt 2026/2027 · Landgestüt Redefin · PDF-S. 105",
+    url: "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=105",
+    evidence: "Der verabschiedete Landeshaushalt führt das Landgestüt als eigenen Betriebstitel. Das Gestüt bietet bis Ende 2026 und darüber hinaus öffentliche Leistungen an. Noch zu belegen: Fortbestand der öffentlichen Trägerschaft bei künftigen Entscheidungen zur Betriebsorganisation.",
+    status: "done",
+    reason: "Der verabschiedete Landeshaushalt führt das Landgestüt als eigenen Betriebstitel. Das Gestüt bietet bis Ende 2026 und darüber hinaus öffentliche Leistungen an.",
+    open: "Fortbestand der öffentlichen Trägerschaft bei künftigen Entscheidungen zur Betriebsorganisation.",
+    relatedSources: [
+      ["Veranstaltungen & Termine - Landgestüt Redefin", "https://www.landgestuet-redefin.de/termine"]
+    ]
+  }],
+  "MV26-10-107": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Gestüt dokumentiert 2026 Veranstaltungen und Angebote. Das Land hat ein wirtschaftlich tragfähigeres Betreibermodell ausgeschrieben.",
+    sourceTitle: "Aktuell - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Landesregierung/lm/Aktuell/?id=222974&processor=processor.sa.pressemitteilung",
+    evidence: "Das Gestüt dokumentiert 2026 Veranstaltungen und Angebote. Das Land hat ein wirtschaftlich tragfähigeres Betreibermodell ausgeschrieben. Noch zu belegen: Konkrete neue Erlösquellen und Geschäftszahlen, die ihren Beitrag zu Zucht, Ausbildung und anderen öffentlichen Aufgaben zeigen.",
+    status: "partial",
+    reason: "Das Gestüt dokumentiert 2026 Veranstaltungen und Angebote. Das Land hat ein wirtschaftlich tragfähigeres Betreibermodell ausgeschrieben.",
+    open: "Konkrete neue Erlösquellen und Geschäftszahlen, die ihren Beitrag zu Zucht, Ausbildung und anderen öffentlichen Aufgaben zeigen.",
+    relatedSources: [
+      ["LGR_Eventflyer-198x210_RZ.indd · PDF-S. 2", "https://www.landgestuet-redefin.de/wp-content/uploads/LGR_Eventflyer_2026.pdf#page=2"],
+      ["Ausschreibung neuer Betreiber für das Landgestüt Redefin - Landgestüt Redefin", "https://www.landgestuet-redefin.de/allgemein/ausschreibung-neuer-betreiber-fuer-das-landgestuet-redefin"]
+    ]
+  }],
+  "MV26-10-108": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Bienenzuchtzentrum Bantin dokumentiert institutionelle Landesförderung, Zucht- und Weiterbildungsangebote sowie Ausbildung im Jahr 2026.",
+    sourceTitle: "apineum.de – Bienenzuchtzentrum Bantin",
+    url: "https://www.apineum.de/",
+    evidence: "Das Bienenzuchtzentrum Bantin dokumentiert institutionelle Landesförderung, Zucht- und Weiterbildungsangebote sowie Ausbildung im Jahr 2026. Noch zu belegen: Ein dokumentierter Ausbau mit neuen Aufgaben, Angeboten und Ressourcen eines Kompetenzzentrums.",
+    status: "partial",
+    reason: "Das Bienenzuchtzentrum Bantin dokumentiert institutionelle Landesförderung, Zucht- und Weiterbildungsangebote sowie Ausbildung im Jahr 2026.",
+    open: "Ein dokumentierter Ausbau mit neuen Aufgaben, Angeboten und Ressourcen eines Kompetenzzentrums.",
+    relatedSources: [
+      ["Landtag Mecklenburg-Vorpommern - 8. Wahlperiode Drucksache 8/5200 · PDF-S. 97", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=97"]
+    ]
+  }],
+  "MV26-10-109": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für Waldumbau stehen bei der Landesforst Förderangebote bereit. Das LFI beschreibt zusätzlich eine Finanzierung für Maßnahmen der Landesforstanstalt.",
+    sourceTitle: "Waldumbau - Wald-MV",
+    url: "https://www.wald-mv.de/waldbesitz/finanzielle-foerderung/umbau/",
+    evidence: "Für Waldumbau stehen bei der Landesforst Förderangebote bereit. Das LFI beschreibt zusätzlich eine Finanzierung für Maßnahmen der Landesforstanstalt. Noch zu belegen: Bewilligte Maßnahmen und Flächen nach Eigentumsform sowie Nachweise zur erreichten Anpassung der Bestände.",
+    status: "partial",
+    reason: "Für Waldumbau stehen bei der Landesforst Förderangebote bereit. Das LFI beschreibt zusätzlich eine Finanzierung für Maßnahmen der Landesforstanstalt.",
+    open: "Bewilligte Maßnahmen und Flächen nach Eigentumsform sowie Nachweise zur erreichten Anpassung der Bestände.",
+    relatedSources: [
+      ["Waldumbau", "https://www.lfi-mv.de/foerderfinder/waldumbau/"]
+    ]
+  }],
+  "MV26-10-110": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landeswaldgesetz wurde im Juli 2026 im Rahmen der Bürokratieentlastung geändert. Der Forstbericht beschreibt weitere fachliche Handlungsfelder.",
+    sourceTitle: "Gesetz- und Verordnungsblatt · Änderung des Landeswaldgesetzes · PDF-S. 57",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=57",
+    evidence: "Das Landeswaldgesetz wurde im Juli 2026 im Rahmen der Bürokratieentlastung geändert. Der Forstbericht beschreibt weitere fachliche Handlungsfelder. Noch zu belegen: Ein Prüfauftrag und eine Auswertung für die in der neuen Wahlperiode vorgesehene weitergehende Novellierung.",
+    status: "partial",
+    reason: "Das Landeswaldgesetz wurde im Juli 2026 im Rahmen der Bürokratieentlastung geändert. Der Forstbericht beschreibt weitere fachliche Handlungsfelder.",
+    open: "Ein Prüfauftrag und eine Auswertung für die in der neuen Wahlperiode vorgesehene weitergehende Novellierung.",
+    relatedSources: [
+      ["Land · Achter Forstbericht · PDF-S. 92", "https://land-mv.de/sites/default/files/documents/AchterForstbericht_MV_online.pdf#page=92"]
+    ]
+  }],
+  "MV26-10-111-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Aufforstungsprogramm ist zugänglich. Die Landesforst veröffentlicht ab 2026 geltende Hinweise und der Landtag weist die Entwicklung der Waldfläche aus.",
+    sourceTitle: "Erstaufforstung - Wald-MV",
+    url: "https://www.wald-mv.de/waldbesitz/finanzielle-foerderung/neuwaldbildung/",
+    evidence: "Das Aufforstungsprogramm ist zugänglich. Die Landesforst veröffentlicht ab 2026 geltende Hinweise und der Landtag weist die Entwicklung der Waldfläche aus. Noch zu belegen: Die Vollzugsbilanz mit geförderten und tatsächlich aufgeforsteten Hektar im nächsten Berichtszeitraum.",
+    status: "done",
+    reason: "Das Aufforstungsprogramm ist zugänglich. Die Landesforst veröffentlicht ab 2026 geltende Hinweise und der Landtag weist die Entwicklung der Waldfläche aus.",
+    open: "Die Vollzugsbilanz mit geförderten und tatsächlich aufgeforsteten Hektar im nächsten Berichtszeitraum.",
+    relatedSources: [
+      ["Microsoft Word - Merkblatt-Erstaufforstung-01-01-2026.docx · PDF-S. 2", "https://www.wald-mv.de/serviceassistent/download?id=1686621#page=2"],
+      ["Landtag · Entwicklung der Waldfläche · PDF-S. 2", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72395#page=2"]
+    ]
+  }],
+  "MV26-10-111-B": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Forstbericht beschreibt den klimaangepassten Dauerwald als Ziel der Landesforst. Das LFI dokumentiert eine Förderung des Umbaus auf Landesflächen.",
+    sourceTitle: "Land · Achter Forstbericht · PDF-S. 92",
+    url: "https://land-mv.de/sites/default/files/documents/AchterForstbericht_MV_online.pdf#page=92",
+    evidence: "Der Forstbericht beschreibt den klimaangepassten Dauerwald als Ziel der Landesforst. Das LFI dokumentiert eine Förderung des Umbaus auf Landesflächen. Noch zu belegen: Jährlich vergleichbare umgebaute Flächen und Bestandsdaten, die eine Beschleunigung gegenüber dem Ausgangsstand zeigen.",
+    status: "partial",
+    reason: "Der Forstbericht beschreibt den klimaangepassten Dauerwald als Ziel der Landesforst. Das LFI dokumentiert eine Förderung des Umbaus auf Landesflächen.",
+    open: "Jährlich vergleichbare umgebaute Flächen und Bestandsdaten, die eine Beschleunigung gegenüber dem Ausgangsstand zeigen.",
+    relatedSources: [
+      ["Waldumbau", "https://www.lfi-mv.de/foerderfinder/waldumbau/"]
+    ]
+  }],
+  "MV26-10-112": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat über ESF Plus die Wismarer Allianz für nachhaltiges Bauen unterstützt. Die Fachagentur Nachwachsende Rohstoffe führt das Holz-Cluster in MV.",
+    sourceTitle: "Allianz für nachhaltiges Bauen Mecklenburg Vorpommern - Hochschule Wismar",
+    url: "https://www.hs-wismar.de/vernetzung/institutionen-hochschulunternehmen/kbaumv/allianz-fuer-nachhaltiges-bauen/",
+    evidence: "Das Land hat über ESF Plus die Wismarer Allianz für nachhaltiges Bauen unterstützt. Die Fachagentur Nachwachsende Rohstoffe führt das Holz-Cluster in MV. Noch zu belegen: Nach der dokumentierten Förderlaufzeit gesicherte Unterstützung und konkrete Wertschöpfungsprojekte von regionaler Verarbeitung bis Vermarktung.",
+    status: "partial",
+    reason: "Das Land hat über ESF Plus die Wismarer Allianz für nachhaltiges Bauen unterstützt. Die Fachagentur Nachwachsende Rohstoffe führt das Holz-Cluster in MV.",
+    open: "Nach der dokumentierten Förderlaufzeit gesicherte Unterstützung und konkrete Wertschöpfungsprojekte von regionaler Verarbeitung bis Vermarktung.",
+    relatedSources: [
+      ["Allianz für nachhaltiges Bauen MV - Hochschule Wismar", "https://www.hs-wismar.de/forschung/aus-der-forschung/fdb/detail/n/anbmv/"],
+      ["Übersicht der Initiativen · PDF-S. 1", "https://holzbauinitiative.fnr.de/fileadmin/Projekte/2025/holzbauinitiative/%C3%9Cbersicht-der-Initiativen.pdf#page=1"]
+    ]
+  }],
+  "MV26-10-113": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land und seine Partner haben eine gezielte Sondierung und Beräumung munitionsbelasteter Waldflächen erprobt. Förderunterlagen erfassen Löschwasseranlagen, und die Waldbrandeinsatzkarte verzeichnet Zufahrten und Schutzstreifen.",
+    sourceTitle: "Land · Erprobte Waldbrandvorsorge auf munitionsbelasteten Flächen",
+    url: "https://www.regierung-mv.de/Aktuell/?id=222873&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land und seine Partner haben eine gezielte Sondierung und Beräumung munitionsbelasteter Waldflächen erprobt. Förderunterlagen erfassen Löschwasseranlagen, und die Waldbrandeinsatzkarte verzeichnet Zufahrten und Schutzstreifen. Noch zu belegen: Zusätzliche betriebsbereite Entnahmestellen, verbesserte Zufahrten und Ausrüstung sowie Angaben zu EU- und Bundesmitteln und geräumten Flächen.",
+    status: "partial",
+    reason: "Das Land und seine Partner haben eine gezielte Sondierung und Beräumung munitionsbelasteter Waldflächen erprobt. Förderunterlagen erfassen Löschwasseranlagen, und die Waldbrandeinsatzkarte verzeichnet Zufahrten und Schutzstreifen.",
+    open: "Zusätzliche betriebsbereite Entnahmestellen, verbesserte Zufahrten und Ausrüstung sowie Angaben zu EU- und Bundesmitteln und geräumten Flächen.",
+    relatedSources: [
+      ["Merkblatt Waldbrandvorsorge ForstELERIIIZuwEr · PDF-S. 1", "https://www.lfi-mv.de/export/sites/lfi/.galleries/forst-eler-3/merkblatt-waldbrandvorsorge.pdf#page=1"],
+      ["Details zum Dienst - GeoPortal Mecklenburg-Vorpommern", "https://www.geoportal-mv.de/portal/Geowebdienste/Dienstinformationen?product=252"]
+    ],
+    checklist: [
+      { title: "Förderunterlagen erfassen Maßnahmen zur Löschwasserversorgung", detail: "Das LFI beschreibt unter anderem die Förderung von Zisternen und Löschwasserbrunnen.", source: 1 },
+      { title: "Ein Verfahren zur gezielten Sondierung und Beräumung wurde erprobt", detail: "Das Land dokumentiert einen flächenreduzierten Ansatz für belastete Wälder.", source: 0 },
+      { title: "Neue Entnahmestellen, Ausrüstung und verbesserte Zufahrten sind im Betrieb nachgewiesen", detail: "Benötigt werden Abnahme- und Betriebsnachweise für die konkrete Infrastruktur." },
+      { title: "Bewilligte EU- und Bundesmittel sowie geräumte Flächen sind dokumentiert", detail: "Offen bleiben Mittelherkunft, Umfang und dokumentiertes Ergebnis der Räumung." }
+    ]
+  }],
+  "MV26-10-115": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Jagdrecht regelt die Bewirtschaftung der Bestände. Die Landesforstanstalt erfasst 2026 den Wildeinfluss auf die Verjüngung.",
+    sourceTitle: "GVOBL_Mecklenburg-Vorpommern_21_2026_v3.indd · PDF-S. 58",
+    url: "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=58",
+    evidence: "Das Jagdrecht regelt die Bewirtschaftung der Bestände. Die Landesforstanstalt erfasst 2026 den Wildeinfluss auf die Verjüngung. Noch zu belegen: Vergleichbare Ergebnisse zu Bestandsentwicklung, Artenzusammensetzung und erheblichen Schäden nach Naturraum.",
+    status: "partial",
+    reason: "Das Jagdrecht regelt die Bewirtschaftung der Bestände. Die Landesforstanstalt erfasst 2026 den Wildeinfluss auf die Verjüngung.",
+    open: "Vergleichbare Ergebnisse zu Bestandsentwicklung, Artenzusammensetzung und erheblichen Schäden nach Naturraum.",
+    relatedSources: [
+      ["Wildwirkungsmonitoring - Wald-MV", "https://www.wald-mv.de/waldbesitz/wildwirkungsmonitoring/"],
+      ["Landesforstanstalt Mecklenburg-Vorpommern · PDF-S. 1", "https://amt-anklam-land.de/wp-content/uploads/2026/02/Landesforstanstalt-Wildwirkungsmonitoring-in-den-Waeldern-M-V.pdf#page=1"]
+    ]
+  }],
+  "MV26-10-117": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesforstanstalt kündigte 2026 die vierte Durchführung im Gesamtwald an und veröffentlicht das Verfahren. Der Stadtforst Rostock dokumentiert ebenfalls die Fortführung der Erhebungen 2026.",
+    sourceTitle: "Wildwirkungsmonitoring - Wald-MV",
+    url: "https://www.wald-mv.de/waldbesitz/wildwirkungsmonitoring/",
+    evidence: "Die Landesforstanstalt kündigte 2026 die vierte Durchführung im Gesamtwald an und veröffentlicht das Verfahren. Der Stadtforst Rostock dokumentiert ebenfalls die Fortführung der Erhebungen 2026. Noch zu belegen: Auswertung der Erhebung und fortlaufender Vollzugsnachweis im nächsten Zyklus.",
+    status: "done",
+    reason: "Die Landesforstanstalt kündigte 2026 die vierte Durchführung im Gesamtwald an und veröffentlicht das Verfahren. Der Stadtforst Rostock dokumentiert ebenfalls die Fortführung der Erhebungen 2026.",
+    open: "Auswertung der Erhebung und fortlaufender Vollzugsnachweis im nächsten Zyklus.",
+    relatedSources: [
+      ["Landesforstanstalt Mecklenburg-Vorpommern · PDF-S. 1", "https://amt-anklam-land.de/wp-content/uploads/2026/02/Landesforstanstalt-Wildwirkungsmonitoring-in-den-Waeldern-M-V.pdf#page=1"],
+      ["Stadtforst Rostock · Fortführung der Erhebungen, PDF-S. 21", "https://rathaus.rostock.de/media/rostock_01.a.4984.de/datei/fb_2025.pdf#page=21"]
+    ]
+  }],
+  "MV26-10-119": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land führt Förderung und Ausgleich bei Wolfschäden fort. Im November dokumentierte es eine rechtliche Auseinandersetzung um die Landesregelung zur Entnahme.",
+    sourceTitle: "Downloads und Dokumente · Wolf in Mecklenburg-Vorpommern",
+    url: "https://wolf-mv.de/service/downloads.html",
+    evidence: "Das Land führt Förderung und Ausgleich bei Wolfschäden fort. Im November dokumentierte es eine rechtliche Auseinandersetzung um die Landesregelung zur Entnahme. Noch zu belegen: Vergleichbare Antrags- und Bearbeitungsdaten sowie dauerhaft rechtssichere und nachvollziehbare Entnahmeentscheidungen.",
+    status: "partial",
+    reason: "Das Land führt Förderung und Ausgleich bei Wolfschäden fort. Im November dokumentierte es eine rechtliche Auseinandersetzung um die Landesregelung zur Entnahme.",
+    open: "Vergleichbare Antrags- und Bearbeitungsdaten sowie dauerhaft rechtssichere und nachvollziehbare Entnahmeentscheidungen.",
+    relatedSources: [
+      ["Backhaus: Kein Flickenteppich bei der Wolfsentnahme Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/backhaus-kein-flickenteppich-bei-der-wolfsentnahme"],
+      ["Verwaltungsgericht Schwerin · Verfahren zur Landesregelung", "https://www.mv-justiz.de/gerichte-und-staatsanwaltschaften/fachgerichte/verwaltungsgerichte/verwaltungsgericht-schwerin/Aktuelles/?id=224750&processor=processor.sa.pressemitteilung"]
+    ],
+    checklist: [
+      { title: "Förderung und Ausgleich bei Wolfschäden sind im Landesportal dokumentiert", detail: "Das Landesportal verlinkt Unterlagen zu Herdenschutz und Schadensausgleich.", source: 0 },
+      { title: "Vergleichbare Daten zeigen einen einfacheren und schnelleren Vollzug für Betroffene", detail: "Vergleichsdaten zu Aufwand und Bearbeitungszeit sind offen." },
+      { title: "Entscheidungen über Entnahmen sind rechtssicher und ihr Vollzug ist belegt", detail: "Rechtliche Klärung und belastbare Vollzugsdaten sind weiter zu prüfen." }
+    ]
+  }],
+  "MV26-10-120": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Seit September 2026 bietet das neue Landesportal einen direkteren Zugang zu Wolfsdatenbank und Beobachtungsmeldungen. Aktuelle Bestandsdaten sind öffentlich abrufbar.",
+    sourceTitle: "Der Wolf in Mecklenburg-Vorpommern · wolf-mv.de",
+    url: "https://wolf-mv.de/",
+    evidence: "Seit September 2026 bietet das neue Landesportal einen direkteren Zugang zu Wolfsdatenbank und Beobachtungsmeldungen. Aktuelle Bestandsdaten sind öffentlich abrufbar. Noch zu belegen: Veröffentlichte Angaben zur Nutzung des digitalen Meldewegs und zu Verbesserungen bei Erfassung, Weitergabe und Bearbeitung.",
+    status: "partial",
+    reason: "Seit September 2026 bietet das neue Landesportal einen direkteren Zugang zu Wolfsdatenbank und Beobachtungsmeldungen. Aktuelle Bestandsdaten sind öffentlich abrufbar.",
+    open: "Veröffentlichte Angaben zur Nutzung des digitalen Meldewegs und zu Verbesserungen bei Erfassung, Weitergabe und Bearbeitung.",
+    relatedSources: [
+      ["Monitoring und Daten · Wolf in Mecklenburg-Vorpommern", "https://wolf-mv.de/monitoring-und-daten/"],
+      ["Amtliche Monitoringdaten - DBBW", "https://dbb-wolf.de/Wolfsvorkommen/amtliche-monitoringdaten"]
+    ]
+  }],
+  "MV26-10-125": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Zukunftskommission hat Empfehlungen vorgelegt. Die Agrarministerkonferenz befasste sich mit ihrer Umsetzung. MV bietet eine EMFAF-Förderung für die Branche an.",
+    sourceTitle: "Hochsee- und Küstenfischerei Regierung MV",
+    url: "https://www.land-mv.de/seite/hochsee-und-kuestenfischerei",
+    evidence: "Die Zukunftskommission hat Empfehlungen vorgelegt. Die Agrarministerkonferenz befasste sich mit ihrer Umsetzung. MV bietet eine EMFAF-Förderung für die Branche an. Noch zu belegen: Eine Matrix, die Empfehlungen konkreten Landesmaßnahmen, Zuständigkeiten und messbaren Ergebnissen zuordnet.",
+    status: "partial",
+    reason: "Die Zukunftskommission hat Empfehlungen vorgelegt. Die Agrarministerkonferenz befasste sich mit ihrer Umsetzung. MV bietet eine EMFAF-Förderung für die Branche an.",
+    open: "Eine Matrix, die Empfehlungen konkreten Landesmaßnahmen, Zuständigkeiten und messbaren Ergebnissen zuordnet.",
+    relatedSources: [
+      ["Abschlussbericht Zukunftskommission Fischerei · PDF-S. 28", "https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/2025-04_abschlussbericht-zukunftskommission-fischerei.pdf#page=28"],
+      ["EMFAF Regierung MV", "https://www.mecklenburg-vorpommern.de/seite/emfaf"],
+      ["Agrarministerkonferenz · PDF-S. 78", "https://www.agrarministerkonferenz.de/documents/endgueltiges-ergebnisprotokoll-amk-heidelberg-2025_1760207859.pdf#page=78"]
+    ],
+    checklist: [
+      { title: "Die Zukunftskommission hat Empfehlungen vorgelegt", detail: "Der Abschlussbericht enthält Empfehlungen unter anderem zur Diversifizierung.", source: 1 },
+      { title: "Ein Landesprogramm unterstützt Fischerei, Aquakultur und Fischwirtschaft", detail: "Das Land setzt den Europäischen Meeres-, Fischerei- und Aquakulturfonds mit einer Förderrichtlinie um.", source: 2 },
+      { title: "Ein Umsetzungsbericht ordnet Maßnahmen und Ergebnisse den einzelnen Empfehlungen zu", detail: "Offen ist die Zuordnung von Projekten und Ergebnissen zu den jeweiligen Empfehlungen." }
+    ]
+  }],
+  "MV26-10-127": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das LALLF dokumentiert Ausbildungswege für Fischwirtinnen und Fischwirte. Das EMFAF-Programm stellt Fördermöglichkeiten für die Fischerei bereit.",
+    sourceTitle: "LALLF M-V: Fischwirt/-in",
+    url: "https://www.lallf.de/zustaendige-stelle-berufsbildung-land-und-hauswirtschaft/berufsausbildung/fischwirt-in/",
+    evidence: "Das LALLF dokumentiert Ausbildungswege für Fischwirtinnen und Fischwirte. Das EMFAF-Programm stellt Fördermöglichkeiten für die Fischerei bereit. Noch zu belegen: Bewilligte Vorhaben und tatsächliche Nutzung beifangarmer Fanggeräte durch Küstenbetriebe in MV sowie aktuelle Ausbildungszahlen.",
+    status: "partial",
+    reason: "Das LALLF dokumentiert Ausbildungswege für Fischwirtinnen und Fischwirte. Das EMFAF-Programm stellt Fördermöglichkeiten für die Fischerei bereit.",
+    open: "Bewilligte Vorhaben und tatsächliche Nutzung beifangarmer Fanggeräte durch Küstenbetriebe in MV sowie aktuelle Ausbildungszahlen.",
+    relatedSources: [
+      ["LALLF M-V: Berufsausbildung", "https://www.lallf.de/fischerei/kuestenfischerei-erwerbsfischerei/berufsausbildung/"],
+      ["EMFAF Regierung MV", "https://www.mecklenburg-vorpommern.de/seite/emfaf"]
+    ]
+  }],
+  "MV26-10-128": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landesminister hat 2026 Perspektiven jenseits dauerhafter Hilfen gefordert. Empfehlungen zur Diversifizierung und der politische Austausch auf Agrarministerebene sind dokumentiert.",
+    sourceTitle: "Aktuelle Pressemitteilungen - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Aktuell/?id=222159&processor=processor.sa.pressemitteilung",
+    evidence: "Der Landesminister hat 2026 Perspektiven jenseits dauerhafter Hilfen gefordert. Empfehlungen zur Diversifizierung und der politische Austausch auf Agrarministerebene sind dokumentiert. Noch zu belegen: Eine gemeinsame Vereinbarung oder ein Arbeitsplan mit dem Bund zum konkreten Übergang von der Stilllegeprämie zu einem tragfähigen Wirtschaftsmodell.",
+    status: "partial",
+    reason: "Der Landesminister hat 2026 Perspektiven jenseits dauerhafter Hilfen gefordert. Empfehlungen zur Diversifizierung und der politische Austausch auf Agrarministerebene sind dokumentiert.",
+    open: "Eine gemeinsame Vereinbarung oder ein Arbeitsplan mit dem Bund zum konkreten Übergang von der Stilllegeprämie zu einem tragfähigen Wirtschaftsmodell.",
+    relatedSources: [
+      ["Abschlussbericht Zukunftskommission Fischerei · PDF-S. 28", "https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/2025-04_abschlussbericht-zukunftskommission-fischerei.pdf#page=28"],
+      ["Agrarministerkonferenz · PDF-S. 78", "https://www.agrarministerkonferenz.de/documents/endgueltiges-ergebnisprotokoll-amk-heidelberg-2025_1760207859.pdf#page=78"]
+    ]
+  }],
+  "MV26-10-129": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für durch Robben verursachte Schäden und Fangausfälle gibt es einen Antragsweg. Die Küstenfischereiverordnung enthält Vorgaben zu Fanggeräten.",
+    sourceTitle: "Förderung: Ausgleichszahlungen bei Fangausfällen durch Kegelrobben und Seehunde beantragen",
+    url: "https://web05720.pvm.imv.de/de/verwaltung-politik/verwaltungsleistungen_basis/Foerderung-Ausgleichszahlungen-bei-Fangausfaellen-durch-Kegelrobben-und-Seehunde-beantragen/",
+    evidence: "Für durch Robben verursachte Schäden und Fangausfälle gibt es einen Antragsweg. Die Küstenfischereiverordnung enthält Vorgaben zu Fanggeräten. Noch zu belegen: Belegte Zahlungen und erprobte alternative Fangmethoden sowie eine gesonderte Regelung oder dokumentierte Entscheidung zu Kormoranschäden.",
+    status: "partial",
+    reason: "Für durch Robben verursachte Schäden und Fangausfälle gibt es einen Antragsweg. Die Küstenfischereiverordnung enthält Vorgaben zu Fanggeräten.",
+    open: "Belegte Zahlungen und erprobte alternative Fangmethoden sowie eine gesonderte Regelung oder dokumentierte Entscheidung zu Kormoranschäden.",
+    relatedSources: [
+      ["Stand 16 · PDF-S. 5", "https://www.lallf.de/fileadmin/media/PDF/fischer/3_Gesetze/MV_2006_KueFVO_2026.pdf#page=5"],
+      ["Ostsee: Langer Winter und Robben sorgen für schlechte Heringssaison", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/schlechte-heringssaison-langer-winter-und-robben%2Ckuestenfischer-100.html"]
+    ]
+  }],
+  "MV26-10-131": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Kormoranmanagement wurde in der Umweltministerkonferenz behandelt. Mehrere Länder forderten im September 2026 einen Vorstoß des Bundes auf EU-Ebene.",
+    sourceTitle: "77. Amtschefkonferenz · PDF-S. 41",
+    url: "https://www.umweltministerkonferenz.de/media/ack_protokoll.pdf#page=41",
+    evidence: "Kormoranmanagement wurde in der Umweltministerkonferenz behandelt. Mehrere Länder forderten im September 2026 einen Vorstoß des Bundes auf EU-Ebene. Noch zu belegen: Eine konkrete Landesmaßnahme oder ein MV eindeutig zurechenbarer Beitrag für ein europaweit abgestimmtes Management.",
+    status: "partial",
+    reason: "Kormoranmanagement wurde in der Umweltministerkonferenz behandelt. Mehrere Länder forderten im September 2026 einen Vorstoß des Bundes auf EU-Ebene.",
+    open: "Eine konkrete Landesmaßnahme oder ein MV eindeutig zurechenbarer Beitrag für ein europaweit abgestimmtes Management.",
+    relatedSources: [
+      ["Momentum für europäisches Kormoranmanagement wächst", "https://www.dafv.de/projekte/kormoran/kormoran-momentum-europaeisches-management"]
+    ]
+  }],
+  "MV26-10-132": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das LALLF erfasst die Küstenfänge, das Land dokumentiert Entscheidungen zur Fangsteuerung und die Landesverordnung regelt Fangmethoden.",
+    sourceTitle: "LALLF M-V: Fangstatistik Küstengewässer",
+    url: "https://www.lallf.de/fischerei/statistik/fangstatistik-kuestengewaesser/?L=0",
+    evidence: "Das LALLF erfasst die Küstenfänge, das Land dokumentiert Entscheidungen zur Fangsteuerung und die Landesverordnung regelt Fangmethoden. Noch zu belegen: Eine laufende Bestands- und Maßnahmendokumentation auch für Wanderfische mit messbaren Folgen für Bestände und Bewirtschaftung.",
+    status: "partial",
+    reason: "Das LALLF erfasst die Küstenfänge, das Land dokumentiert Entscheidungen zur Fangsteuerung und die Landesverordnung regelt Fangmethoden.",
+    open: "Eine laufende Bestands- und Maßnahmendokumentation auch für Wanderfische mit messbaren Folgen für Bestände und Bewirtschaftung.",
+    relatedSources: [
+      ["Backhaus: Es ist uns gelungen, größere Einschnitte abzuwenden Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/backhaus-es-ist-uns-gelungen-groessere-einschnitte-abzuwenden"],
+      ["Stand 16 · PDF-S. 5", "https://www.lallf.de/fileadmin/media/PDF/fischer/3_Gesetze/MV_2006_KueFVO_2026.pdf#page=5"]
+    ]
+  }],
+  "MV26-10-134": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landesanglerverband führt sein Schulprojekt und begleitet ehrenamtliche Fischereiaufseher. Ein früherer Landeszuschuss zum Schulprojekt ist konkret dokumentiert.",
+    sourceTitle: "ANGELNmachtSCHULE LAV MV e.V.",
+    url: "https://www.lav-mv.de/angelnmachtschule/",
+    evidence: "Der Landesanglerverband führt sein Schulprojekt und begleitet ehrenamtliche Fischereiaufseher. Ein früherer Landeszuschuss zum Schulprojekt ist konkret dokumentiert. Noch zu belegen: Laufende Landesunterstützung in allen drei Bereichen einschließlich Besatzmaßnahmen sowie Aufwands- und Tätigkeitsdaten für 2026.",
+    status: "partial",
+    reason: "Der Landesanglerverband führt sein Schulprojekt und begleitet ehrenamtliche Fischereiaufseher. Ein früherer Landeszuschuss zum Schulprojekt ist konkret dokumentiert.",
+    open: "Laufende Landesunterstützung in allen drei Bereichen einschließlich Besatzmaßnahmen sowie Aufwands- und Tätigkeitsdaten für 2026.",
+    relatedSources: [
+      ["32. LDK in Linstow – Übergabe Förderung für Projekt ANGELNmachtSCHULE durch Minister Backhaus LAV …", "https://www.lav-mv.de/32-ldk-in-linstow-uebergabe-foerderung-fuer-projekt-angeln-macht-schule-duch-minister-backhaus/"],
+      ["Aus den Landesverbänden · PDF-S. 34", "https://www.dafv.de/images/dafv/AFZ-Fischwaid/afz-fischwaid_-_2026_2.pdf#page=34"],
+      ["Landesanglerverband · Ehrenamtliche Fischereiaufsicht", "https://www.lav-mv.de/fischereiaufsicht/"]
+    ]
+  }],
+  "MV26-10-135": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "In Greifswald läuft eine regionale One-Health-Kooperation. Die Stadt berichtet 2026 über die Zusammenarbeit für die Gesundheit von Menschen, Tieren und Umwelt.",
+    sourceTitle: "Drucksache 8/5200 · PDF-S. 98",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=98",
+    evidence: "In Greifswald läuft eine regionale One-Health-Kooperation. Die Stadt berichtet 2026 über die Zusammenarbeit für die Gesundheit von Menschen, Tieren und Umwelt. Noch zu belegen: Eine ressortübergreifende Landesumsetzung mit gemeinsamen Aufgaben, Zuständigkeiten und Berichten über die Region Vorpommern hinaus.",
+    status: "partial",
+    reason: "In Greifswald läuft eine regionale One-Health-Kooperation. Die Stadt berichtet 2026 über die Zusammenarbeit für die Gesundheit von Menschen, Tieren und Umwelt.",
+    open: "Eine ressortübergreifende Landesumsetzung mit gemeinsamen Aufgaben, Zuständigkeiten und Berichten über die Region Vorpommern hinaus.",
+    relatedSources: [
+      ["Pressemitteilung 28.10.2026 - Universität im Rathaus: Mensch, Tier und Umwelt gemeinsam gesund – …", "https://www.greifswald.de/de/verwaltung-politik/rathaus/pressemitteilungen/Universitaet-im-Rathaus-Mensch-Tier-und-Umwelt-gemeinsam-gesund-One-Health-Region-Vorpommern-im-Fokus/"]
+    ]
+  }],
+  "MV26-10-138": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert 2026 Präventionshinweise und behördliche Maßnahmen, unter anderem zur Geflügelpest und zur Arbeit der Tierseuchenkasse.",
+    sourceTitle: "Tierseuchen",
+    url: "https://www.lk-mecklenburgische-seenplatte.de/Tierseuchen/",
+    evidence: "Das Land dokumentiert 2026 Präventionshinweise und behördliche Maßnahmen, unter anderem zur Geflügelpest und zur Arbeit der Tierseuchenkasse. Noch zu belegen: Vergleichbare Daten zur Beteiligung der Betriebe, zum Vollzug und zur Wirksamkeit der zusätzlichen Vorkehrungen.",
+    status: "partial",
+    reason: "Das Land dokumentiert 2026 Präventionshinweise und behördliche Maßnahmen, unter anderem zur Geflügelpest und zur Arbeit der Tierseuchenkasse.",
+    open: "Vergleichbare Daten zur Beteiligung der Betriebe, zum Vollzug und zur Wirksamkeit der zusätzlichen Vorkehrungen.",
+    relatedSources: [
+      ["GVOBL_Mecklenburg-Vorpommern_21_2026_v3.indd · PDF-S. 61", "https://land-mv.de/sites/default/files/2026-07/GVOBl.%20Nr.%2021%20v.%2021.7.2026.pdf#page=61"],
+      ["Land · Lage und Prävention bei Vogelgrippe", "https://land-mv.de/aktuelles/presse/pressemitteilung/backhaus-vogelgrippe-steht-den-startloechern"]
+    ]
+  }],
+  "MV26-10-142": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert 2026 Unterstützung für ein Tierheim in Güstrow. Die Ehrenamtsstiftung führt allgemeine Förderangebote für 2026 und 2027.",
+    sourceTitle: "Land · Unterstützung für das Tierheim Güstrow",
+    url: "https://www.regierung-mv.de/Landesregierung/lm/Aktuell/?id=221044&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land dokumentiert 2026 Unterstützung für ein Tierheim in Güstrow. Die Ehrenamtsstiftung führt allgemeine Förderangebote für 2026 und 2027. Noch zu belegen: Eine Förderbilanz zu weiteren Tierheimen und konkret für ehrenamtliche Tierschutzarbeit gewährten Mitteln.",
+    status: "partial",
+    reason: "Das Land dokumentiert 2026 Unterstützung für ein Tierheim in Güstrow. Die Ehrenamtsstiftung führt allgemeine Förderangebote für 2026 und 2027.",
+    open: "Eine Förderbilanz zu weiteren Tierheimen und konkret für ehrenamtliche Tierschutzarbeit gewährten Mitteln.",
+    relatedSources: [
+      ["Fundstelle ehrenamtsstiftung-mv.de", "https://www.ehrenamtsstiftung-mv.de/gutes-tun-in-mv/foerdern/"]
+    ]
+  }],
+  "MV26-10-143": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landkreis führt den Landeszuschuss für die Kastration freilebender Katzen als Antragsleistung. Ein Tierheim in MV dokumentiert entsprechende Aktionen.",
+    sourceTitle: "Förderung: Zuwendung für die Kastration oder Sterilisation freilebender herrenloser Katzen …",
+    url: "https://www.kreis-vg.de/B%C3%BCrgerservice/Dienstleistungen/F%C3%B6rderung-Zuwendung-f%C3%BCr-die-Kastration-oder-Sterilisation-freilebender-herrenloser-Katzen-beantragen.php?FID=3079.1484.1&ModID=10&NavID=3079.3.1&object=tx%2C3079.2.1",
+    evidence: "Der Landkreis führt den Landeszuschuss für die Kastration freilebender Katzen als Antragsleistung. Ein Tierheim in MV dokumentiert entsprechende Aktionen. Noch zu belegen: Bewilligte und ausgezahlte Landesmittel sowie die landesweite Zahl der finanzierten Eingriffe für 2026.",
+    status: "partial",
+    reason: "Der Landkreis führt den Landeszuschuss für die Kastration freilebender Katzen als Antragsleistung. Ein Tierheim in MV dokumentiert entsprechende Aktionen.",
+    open: "Bewilligte und ausgezahlte Landesmittel sowie die landesweite Zahl der finanzierten Eingriffe für 2026.",
+    relatedSources: [
+      ["Land · Mittelfristige Finanzplanung · PDF-S. 67", "https://www.dokumentation.landtag-mv.de/parldok/dokument/66114/8_5198_mittelfristige_finanzplanung_2025_bis_2030_des_landes_mecklenburg_vorpommern_einschliesslich_investitionsplanung#page=67"],
+      ["Katzenkastrationsaktionen - Tierheim Dorf Mecklenburg", "https://www.tierheim-dorf-mecklenburg.de/helfen-mitmachen/katzenkastrationsaktionen"]
+    ]
+  }],
+  "MV26-10-144": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land bewilligte 2026 Mittel für den Masterplan des Rostocker Zoos. Die Stadt hat eine Projektliste für den MV-Plan 2035 beraten.",
+    sourceTitle: "Presse - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Landesregierung/wm/Presse/?id=223689&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land bewilligte 2026 Mittel für den Masterplan des Rostocker Zoos. Die Stadt hat eine Projektliste für den MV-Plan 2035 beraten. Noch zu belegen: Ein konkreter Nachweis, welche Zoo-Umbauten aus dem MV-Plan 2035 bewilligt und tiergerecht umgesetzt werden.",
+    status: "partial",
+    reason: "Das Land bewilligte 2026 Mittel für den Masterplan des Rostocker Zoos. Die Stadt hat eine Projektliste für den MV-Plan 2035 beraten.",
+    open: "Ein konkreter Nachweis, welche Zoo-Umbauten aus dem MV-Plan 2035 bewilligt und tiergerecht umgesetzt werden.",
+    relatedSources: [
+      ["ALLRIS - Vorlage", "https://ksd.rostock.de/bi/vo020?0-1.0-teildocuments-5-showHideLink=&VOLFDNR=1030158&refresh=false"]
+    ]
+  }],
+  "MV26-10-147": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Verbraucherzentrale berät zu Finanzen, Verträgen und digitalen Angeboten. Das Land berichtet seit 2026 über eine höhere jährliche Förderung.",
+    sourceTitle: "Beratungsangebote Verbraucherzentrale Mecklenburg-Vorpommern",
+    url: "https://www.verbraucherzentrale-mv.eu/beratungsangebote-121782",
+    evidence: "Die Verbraucherzentrale berät zu Finanzen, Verträgen und digitalen Angeboten. Das Land berichtet seit 2026 über eine höhere jährliche Förderung. Noch zu belegen: Teilnahme- und Reichweitendaten zur Verbraucherbildung und Rechtsdurchsetzung, getrennt nach Städten und ländlichen Räumen.",
+    status: "partial",
+    reason: "Die Verbraucherzentrale berät zu Finanzen, Verträgen und digitalen Angeboten. Das Land berichtet seit 2026 über eine höhere jährliche Förderung.",
+    open: "Teilnahme- und Reichweitendaten zur Verbraucherbildung und Rechtsdurchsetzung, getrennt nach Städten und ländlichen Räumen.",
+    relatedSources: [
+      ["Land · Finanzierung der Verbraucherzentrale", "https://land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr"],
+      ["Falsche Versprechen, irreführende Angabe - Es kann Schadensersatz geben! Verbraucherzentrale …", "https://www.verbraucherzentrale-mv.eu/falsche-versprechen-irrefuehrende-angabe-es-kann-schadensersatz-geben-83819"]
+    ]
+  }],
+  "MV26-10-151": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land stellt nach eigener Auskunft seit 2026 rund eine Million Euro jährlich bereit. Beratungsstellen und Energieberatungsstützpunkte werden veröffentlicht.",
+    sourceTitle: "Land · Finanzierung der Verbraucherzentrale",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr",
+    evidence: "Das Land stellt nach eigener Auskunft seit 2026 rund eine Million Euro jährlich bereit. Beratungsstellen und Energieberatungsstützpunkte werden veröffentlicht. Noch zu belegen: Nachweise zur flächendeckenden und barrierefreien Erreichbarkeit aller drei Beratungsbereiche.",
+    status: "partial",
+    reason: "Das Land stellt nach eigener Auskunft seit 2026 rund eine Million Euro jährlich bereit. Beratungsstellen und Energieberatungsstützpunkte werden veröffentlicht.",
+    open: "Nachweise zur flächendeckenden und barrierefreien Erreichbarkeit aller drei Beratungsbereiche.",
+    relatedSources: [
+      ["Beratungsangebote Verbraucherzentrale Mecklenburg-Vorpommern", "https://www.verbraucherzentrale-mv.eu/beratungsangebote-121782"],
+      ["Beratungsstellen Verbraucherzentrale Mecklenburg-Vorpommern", "https://www.verbraucherzentrale-mv.eu/beratung-mv/beratungsstellen"]
+    ],
+    checklist: [
+      { title: "Die jährliche Landesfinanzierung ist ab 2026 ausdrücklich belegt", detail: "Das Land nennt seit 2026 rund eine Million Euro jährlich.", source: 0 },
+      { title: "Die Verbraucherzentrale bietet Beratung zu digitalen Themen, Finanzen und Energie an", detail: "Die Angebote decken unter anderem die digitale Welt, Finanzen und Energie ab.", source: 1 },
+      { title: "Für alle drei Bereiche ist der flächendeckende barrierefreie Zugang nachgewiesen", detail: "Offen ist der Nachweis für ländliche Regionen und Zugänglichkeit bei unterschiedlichen Einschränkungen." }
+    ]
+  }],
+  "MV26-10-152": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Verbraucherzentrale bietet digitale Beratung und Beratung an regionalen Standorten an. Das Land hat die Finanzierung erhöht.",
+    sourceTitle: "Beratungsangebote Verbraucherzentrale Mecklenburg-Vorpommern",
+    url: "https://www.verbraucherzentrale-mv.eu/beratungsangebote-121782",
+    evidence: "Die Verbraucherzentrale bietet digitale Beratung und Beratung an regionalen Standorten an. Das Land hat die Finanzierung erhöht. Noch zu belegen: Ein dokumentierter Tourplan oder ein vergleichbares mobiles Angebot für ländliche Regionen in MV mit Nutzungsdaten.",
+    status: "partial",
+    reason: "Die Verbraucherzentrale bietet digitale Beratung und Beratung an regionalen Standorten an. Das Land hat die Finanzierung erhöht.",
+    open: "Ein dokumentierter Tourplan oder ein vergleichbares mobiles Angebot für ländliche Regionen in MV mit Nutzungsdaten.",
+    relatedSources: [
+      ["Beratungsstellen Verbraucherzentrale Mecklenburg-Vorpommern", "https://www.verbraucherzentrale-mv.eu/beratung-mv/beratungsstellen"],
+      ["Land · Finanzierung der Verbraucherzentrale", "https://land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr"]
+    ]
+  }],
+  "MV26-10-153": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die amtliche Überwachung läuft. Das Land nennt für 2026 bis Ende November rund 7.500 Lebensmittel- und 1.350 Hygieneproben. Das Gesetzblatt dokumentiert aktualisierte Zuständigkeitsregelungen für die Marktüberwachung.",
+    sourceTitle: "LALLF M-V: Amtliche Überwachung",
+    url: "https://www.lallf.de/lebensmittel/lebensmittel-bedarfsgegenstaende-kosmetik/lebensmittelueberwachung-m-v/amtliche-ueberwachung/",
+    evidence: "Die amtliche Überwachung läuft. Das Land nennt für 2026 bis Ende November rund 7.500 Lebensmittel- und 1.350 Hygieneproben. Das Gesetzblatt dokumentiert aktualisierte Zuständigkeitsregelungen für die Marktüberwachung. Noch zu belegen: Ein belegter Ausbau der Kontrolle gegen Täuschung und unfaire Geschäftspraktiken mit Fallzahlen, Mitteln und Vollzugsfolgen.",
+    status: "partial",
+    reason: "Die amtliche Überwachung läuft. Das Land nennt für 2026 bis Ende November rund 7.500 Lebensmittel- und 1.350 Hygieneproben. Das Gesetzblatt dokumentiert aktualisierte Zuständigkeitsregelungen für die Marktüberwachung.",
+    open: "Ein belegter Ausbau der Kontrolle gegen Täuschung und unfaire Geschäftspraktiken mit Fallzahlen, Mitteln und Vollzugsfolgen.",
+    relatedSources: [
+      ["Aktuelle Pressemitteilungen - Regierungsportal M-V", "https://www.regierung-mv.de/Aktuell/?id=221419&processor=processor.sa.pressemitteilung"],
+      ["Gesetz- und Verordnungsblatt · Marktüberwachung · PDF-S. 30", "https://mecklenburg-vorpommern.de/sites/default/files/2026-10/GVOBl.%20Nr.%2030%20v.%2030.10.2026.pdf#page=30"],
+      ["Land · Schwerpunkte vom 14. Dezember 2026", "https://land-mv.de/aktuelles/presse/pressemitteilung/backhaus-mehr-moeglichkeiten-fuer-die-menschen-mehr"]
+    ]
+  }],
+  "MV26-10-155": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land kontrolliert Rückstände in Lebensmitteln und überwacht Futtermittel. Die Jahresstatistik legt Art und Ergebnisse der Proben offen.",
+    sourceTitle: "LALLF M-V: 2025",
+    url: "https://www.lallf.de/lebensmittel/rueckstandsuntersuchungen/ergebnisstatistik/2025/",
+    evidence: "Das Land kontrolliert Rückstände in Lebensmitteln und überwacht Futtermittel. Die Jahresstatistik legt Art und Ergebnisse der Proben offen. Noch zu belegen: Konkrete Präventionsmaßnahmen an Belastungsquellen und Messreihen, die ihre Wirkung im Zeitvergleich zeigen.",
+    status: "partial",
+    reason: "Das Land kontrolliert Rückstände in Lebensmitteln und überwacht Futtermittel. Die Jahresstatistik legt Art und Ergebnisse der Proben offen.",
+    open: "Konkrete Präventionsmaßnahmen an Belastungsquellen und Messreihen, die ihre Wirkung im Zeitvergleich zeigen.",
+    relatedSources: [
+      ["LALLF M-V: Amtliche Überwachung", "https://www.lallf.de/lebensmittel/lebensmittel-bedarfsgegenstaende-kosmetik/lebensmittelueberwachung-m-v/amtliche-ueberwachung/"],
+      ["Futtermittelüberwachung Regierung MV", "https://land-mv.de/seite/futtermittelueberwachung"]
+    ]
+  }],
+  "MV26-10-156": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV, Sachsen und Berlin legten bei der Verbraucherschutzministerkonferenz im Juni 2026 einen gemeinsamen Antrag vor. Er fordert den Bund auf, für telefonisch geschlossene Verbraucherverträge eine nachträgliche Bestätigung in Textform vorzusehen.",
+    sourceTitle: "MV-Verbraucherschutzministerium · Bestätigungslösung",
+    url: "https://www.regierung-mv.de/Landesregierung/jm/Aktuell/?id=221274&processor=processor.sa.pressemitteilung",
+    evidence: "MV, Sachsen und Berlin legten bei der Verbraucherschutzministerkonferenz im Juni 2026 einen gemeinsamen Antrag vor. Er fordert den Bund auf, für telefonisch geschlossene Verbraucherverträge eine nachträgliche Bestätigung in Textform vorzusehen. Noch zu belegen: Die Umsetzung durch den Bund ist eine eigene Entscheidung. Weitere Landesbeiträge können in späteren Prüfungen ergänzt werden.",
+    status: "done",
+    reason: "MV, Sachsen und Berlin legten bei der Verbraucherschutzministerkonferenz im Juni 2026 einen gemeinsamen Antrag vor. Er fordert den Bund auf, für telefonisch geschlossene Verbraucherverträge eine nachträgliche Bestätigung in Textform vorzusehen.",
+    open: "Die Umsetzung durch den Bund ist eine eigene Entscheidung. Weitere Landesbeiträge können in späteren Prüfungen ergänzt werden.",
+    relatedSources: [
+      ["Sächsische Landesregierung · Gemeinsamer Antrag mit MV und Berlin", "https://www.medienservice.sachsen.de/medien/news/1098049"],
+      ["Wichtige Kundenrechte für Telefon-, Handy- und Internetverträge Verbraucherzentrale …", "https://www.verbraucherzentrale-mv.eu/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879"]
+    ],
+    checklist: [
+      { title: "MV hat eine nachträgliche Bestätigung in Textform gemeinsam mit anderen Ländern beim Bund gefordert", detail: "MV, Sachsen und Berlin forderten die Bundesregierung zur Einführung einer Bestätigung in Textform auf.", source: 1 },
+      { title: "Der Bund hat über das Anliegen entschieden", detail: "Die Reaktion des Bundes und die tatsächliche Rechtsänderung sind gesondert zu verfolgen." }
+    ]
   }]
 };
