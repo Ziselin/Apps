@@ -12173,5 +12173,259 @@ const publishedReviews = {
       ["Rebus · Bücherbus, Touren und Haltestellen", "https://www.rebus.de/buecherbus-touren-haltestellen/"],
       ["Noch Plätze frei: Zweite Aller.Land-Theaterresidenz startet in Anklam. Landkreis lädt Jugendliche vom 7. bis 10. September zum Mitmachen und Mitgestalten ein / LK Vorpommern-Greifswald", "https://www.kreis-vg.de/Landkreis/PM-Archiv/Noch-Pl%C3%A4tze-frei-Zweite-Aller-Land-Theaterresidenz-startet-in-Anklam-Landkreis-l%C3%A4dt-Jugendliche-vom-7-bis-10-September-zum-Mitmachen-und-Mitgestalten-ein.php?FID=3079.46492.1&ModID=255"]
     ]
+  }],
+  "MV26-16-002": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der 2025 ratifizierte Reformstaatsvertrag und die NDR-Regeln bilden die Grundlage für die öffentlich-rechtliche Säule. Für die private Säule hat der Medienausschuss 2026 sieben Lokalfernsehprogramme mit regionaler Berichterstattung betraut und Landeszuwendungen beschlossen.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Zustimmung zum Reformstaatsvertrag",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/66000#page=16",
+    evidence: "Der 2025 ratifizierte Reformstaatsvertrag und die NDR-Regeln bilden die Grundlage für die öffentlich-rechtliche Säule. Für die private Säule hat der Medienausschuss 2026 sieben Lokalfernsehprogramme mit regionaler Berichterstattung betraut und Landeszuwendungen beschlossen.",
+    status: "partial",
+    reason: "Der 2025 ratifizierte Reformstaatsvertrag und die NDR-Regeln bilden die Grundlage für die öffentlich-rechtliche Säule. Für die private Säule hat der Medienausschuss 2026 sieben Lokalfernsehprogramme mit regionaler Berichterstattung betraut und Landeszuwendungen beschlossen.",
+    open: "Für den laufenden Prüfzeitraum dokumentieren, welche weiteren Länderentscheidungen beide Säulen stärken und welche regionalen Angebote dadurch bestehen bleiben.",
+    relatedSources: [
+      ["Medienausschuss M-V · Förderbeschlüsse für sieben Lokal-TV-Programme, TOP 3 a–g", "https://medienanstalt-mv.de/download/file/?context=news&file=attachment-1788497990.pdf&id=7723#page=4"],
+      ["NDR · Staatsvertrag, regionale Gliederung und Landesfunkhäuser", "https://www.ndr.de/der_ndr/zahlen_und_daten/staatsvertrag202.pdf#page=3"]
+    ]
+  }],
+  "MV26-16-003": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Mecklenburg-Vorpommern hat den gemeinsamen Reformstaatsvertrag unterzeichnet und ratifiziert. Die Staatskanzlei berichtet zudem, dass das Land in den Verhandlungen mehr Regionalisierung und Zusammenarbeit mit privaten Anbietern vertreten hat. Das dokumentiert die Praxis vor der aktuellen Wahlperiode.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Zustimmung zum Reformstaatsvertrag",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/66000#page=16",
+    evidence: "Mecklenburg-Vorpommern hat den gemeinsamen Reformstaatsvertrag unterzeichnet und ratifiziert. Die Staatskanzlei berichtet zudem, dass das Land in den Verhandlungen mehr Regionalisierung und Zusammenarbeit mit privaten Anbietern vertreten hat. Das dokumentiert die Praxis vor der aktuellen Wahlperiode.",
+    status: "partial",
+    reason: "Mecklenburg-Vorpommern hat den gemeinsamen Reformstaatsvertrag unterzeichnet und ratifiziert. Die Staatskanzlei berichtet zudem, dass das Land in den Verhandlungen mehr Regionalisierung und Zusammenarbeit mit privaten Anbietern vertreten hat. Das dokumentiert die Praxis vor der aktuellen Wahlperiode.",
+    open: "Aktuelle Stellungnahmen, Länderabstimmungen oder von Mecklenburg-Vorpommern mitgetragene Beschlüsse zur gemeinsamen Medienregulierung.",
+    relatedSources: [
+      ["Landesregierung · Bericht zur Umsetzung von Landtagsbeschlüssen, Drucksache 8/5486", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68360/8_5486_umsetzung_von_beschluessen_des_landtages_und_geplante_rechtsetzungsvorhaben_der_landesregierung_in_der_8_wahlperiode#page=46"],
+      ["Staatskanzlei · Rundfunk, Film und Medien", "https://www.regierung-mv.de/Landesregierung/stk/Themen/Rundfunk-und-Medien/"]
+    ]
+  }],
+  "MV26-16-004": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die im November 2026 aktualisierten Public-Value-Listen benennen Angebote, die auf geeigneten Benutzeroberflächen leicht auffindbar sein sollen. Die Landesmedienanstalt erläutert ihre Aufsicht über Auswahl und Sortierung. Sieben beschlossene Landeszuwendungen stützen regionale TV-Angebote.",
+    sourceTitle: "Landesmedienanstalten · Public-Value-Listen vom 27. November 2026",
+    url: "https://www.die-medienanstalten.de/aufgaben/vielfaltssicherung/public-value/",
+    evidence: "Die im November 2026 aktualisierten Public-Value-Listen benennen Angebote, die auf geeigneten Benutzeroberflächen leicht auffindbar sein sollen. Die Landesmedienanstalt erläutert ihre Aufsicht über Auswahl und Sortierung. Sieben beschlossene Landeszuwendungen stützen regionale TV-Angebote.",
+    status: "partial",
+    reason: "Die im November 2026 aktualisierten Public-Value-Listen benennen Angebote, die auf geeigneten Benutzeroberflächen leicht auffindbar sein sollen. Die Landesmedienanstalt erläutert ihre Aufsicht über Auswahl und Sortierung. Sieben beschlossene Landeszuwendungen stützen regionale TV-Angebote.",
+    open: "Beispiele aus MV, bei denen sich die Platzierung regionaler Nachrichten auf konkreten Geräten, Suchdiensten oder Plattformen nachweisbar verbessert hat, möglichst mit Reichweitenvergleich.",
+    relatedSources: [
+      ["Medienanstalt M-V · Aufsicht über Auffindbarkeit und Auswahl von Medienangeboten", "https://medienanstalt-mv.de/medienaufsicht/medienplattformen-und-intermediaere/"],
+      ["Medienausschuss M-V · Förderbeschlüsse für sieben Lokal-TV-Programme, TOP 3 a–g", "https://medienanstalt-mv.de/download/file/?context=news&file=attachment-1788497990.pdf&id=7723#page=4"]
+    ],
+    checklist: [
+      { title: "Regeln für die leichte Auffindbarkeit und aktualisierte Angebotslisten dokumentiert", detail: "Die Landesmedienanstalten veröffentlichten im November 2026 aktualisierte Listen leicht auffindbarer Angebote.", source: 0 },
+      { title: "Förderentscheidungen für regionale Fernsehnachrichten dokumentiert", detail: "Der Medienausschuss dokumentiert Förderentscheidungen für sieben lokale und regionale Fernsehprogramme.", source: 2 },
+      { title: "Konkrete Verbesserung der Auffindbarkeit regionaler Nachrichten aus MV belegt", detail: "Ein Vergleich der Platzierung oder Reichweite für Angebote aus Mecklenburg-Vorpommern steht aus." }
+    ]
+  }],
+  "MV26-16-007": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der NDR-Staatsvertrag sieht ein Landesfunkhaus für Mecklenburg-Vorpommern vor. Der NDR dokumentiert die Organisation und regionale Sendungen wie das Nordmagazin. Die Staatskanzlei hat früheren Einsatz für Regionalisierung in den gemeinsamen Medienregeln dokumentiert.",
+    sourceTitle: "NDR · Staatsvertrag, regionale Gliederung und Landesfunkhäuser",
+    url: "https://www.ndr.de/der_ndr/zahlen_und_daten/staatsvertrag202.pdf#page=3",
+    evidence: "Der NDR-Staatsvertrag sieht ein Landesfunkhaus für Mecklenburg-Vorpommern vor. Der NDR dokumentiert die Organisation und regionale Sendungen wie das Nordmagazin. Die Staatskanzlei hat früheren Einsatz für Regionalisierung in den gemeinsamen Medienregeln dokumentiert.",
+    status: "partial",
+    reason: "Der NDR-Staatsvertrag sieht ein Landesfunkhaus für Mecklenburg-Vorpommern vor. Der NDR dokumentiert die Organisation und regionale Sendungen wie das Nordmagazin. Die Staatskanzlei hat früheren Einsatz für Regionalisierung in den gemeinsamen Medienregeln dokumentiert.",
+    open: "Eine aktuelle Landesposition oder Abstimmung, die konkret die NDR-Standorte im Land stützt. Die tatsächliche Entwicklung von Standorten und Regionalprogrammen weiterhin gesondert beobachten.",
+    relatedSources: [
+      ["NDR · Organisationsübersicht mit Landesfunkhaus Mecklenburg-Vorpommern", "https://www.ndr.de/der_ndr/unternehmen/organisation"],
+      ["NDR · Nordmagazin", "https://www.ndr.de/fernsehen/sendungen/nordmagazin/nordmagazin%2Csendung-5115340.html"],
+      ["Landesregierung · Bericht zur Umsetzung von Landtagsbeschlüssen, Drucksache 8/5486", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68360/8_5486_umsetzung_von_beschluessen_des_landtages_und_geplante_rechtsetzungsvorhaben_der_landesregierung_in_der_8_wahlperiode#page=46"]
+    ]
+  }],
+  "MV26-16-008": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Mecklenburg-Vorpommern hat der gemeinsamen Rundfunkreform zugestimmt. Bundesweite Befragungen dokumentieren Nutzung und Vertrauen. Die KEF hat eine Beitragsempfehlung vorgelegt, zur Rundfunkfinanzierung läuft ein gesondertes Verfassungsverfahren.",
+    sourceTitle: "Gesetz- und Verordnungsblatt M-V · Zustimmung zum Reformstaatsvertrag",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/66000#page=16",
+    evidence: "Mecklenburg-Vorpommern hat der gemeinsamen Rundfunkreform zugestimmt. Bundesweite Befragungen dokumentieren Nutzung und Vertrauen. Die KEF hat eine Beitragsempfehlung vorgelegt, zur Rundfunkfinanzierung läuft ein gesondertes Verfassungsverfahren.",
+    status: "partial",
+    reason: "Mecklenburg-Vorpommern hat der gemeinsamen Rundfunkreform zugestimmt. Bundesweite Befragungen dokumentieren Nutzung und Vertrauen. Die KEF hat eine Beitragsempfehlung vorgelegt, zur Rundfunkfinanzierung läuft ein gesondertes Verfassungsverfahren.",
+    open: "Ein Zeitvergleich zur Akzeptanz in Mecklenburg-Vorpommern, eine wirksame Beitragsentscheidung sowie Finanzierungsberichte, die zeigen, welche Angebote mit den Mitteln dauerhaft getragen werden können.",
+    relatedSources: [
+      ["Landesmedienanstalten · Info-Monitor 2026", "https://www.die-medienanstalten.de/forschung/info-monitor-2026/"],
+      ["KEF · Beitragsempfehlung 2026", "https://kef-online.de/presse/detail/kef-empfiehlt-deutlich-geringere-anhebung-des-rundfunkbeitrags"],
+      ["Bundesverfassungsgericht · Verfahren Rundfunkfinanzierung II", "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-029.html"]
+    ],
+    checklist: [
+      { title: "Mecklenburg-Vorpommerns Zustimmung zur gemeinsamen Rundfunkreform dokumentiert", detail: "Mecklenburg-Vorpommern hat den gemeinsamen Reformstaatsvertrag unterzeichnet und ratifiziert.", source: 0 },
+      { title: "Bundesweite Daten zur Nutzung und zum Vertrauen liegen vor", detail: "Der Info-Monitor der Landesmedienanstalten untersucht Informationsnutzung und Vertrauen bundesweit.", source: 1 },
+      { title: "Akzeptanzentwicklung separat für Mecklenburg-Vorpommern nachgewiesen", detail: "Benötigt werden vergleichbare Befragungs- und Nutzungsdaten für Mecklenburg-Vorpommern." },
+      { title: "Beitragsentscheidung und ausreichende Finanzierung für den Prüfzeitraum belegt", detail: "Eine Beitragsempfehlung und ein laufendes Gerichtsverfahren belegen den Verfahrensstand. Die verbindliche Entscheidung und Finanzierungswirkung werden separat geprüft." }
+    ]
+  }],
+  "MV26-16-009": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Medienanstalt wendet die neuen Regeln bereits an. Der Medienausschuss beschloss im August Zuwendungen nach § 62. Das Gesetz verlangt zum 30. Juni 2027 erstmals einen Bericht über die Entwicklung des privaten Regionalfernsehens und die Wirkung seiner Förderung.",
+    sourceTitle: "Mediengesetz M-V · Berichtspflicht zur Lokalfernsehförderung nach § 62 Abs. 7",
+    url: "https://medienanstalt-mv.de/download/rechtsgrundlagen/MedienG-M-V#page=43",
+    evidence: "Die Medienanstalt wendet die neuen Regeln bereits an. Der Medienausschuss beschloss im August Zuwendungen nach § 62. Das Gesetz verlangt zum 30. Juni 2027 erstmals einen Bericht über die Entwicklung des privaten Regionalfernsehens und die Wirkung seiner Förderung.",
+    status: "active",
+    reason: "Die Medienanstalt wendet die neuen Regeln bereits an. Der Medienausschuss beschloss im August Zuwendungen nach § 62. Das Gesetz verlangt zum 30. Juni 2027 erstmals einen Bericht über die Entwicklung des privaten Regionalfernsehens und die Wirkung seiner Förderung.",
+    open: "Der Bericht zu § 62 und eine darüber hinausgehende dokumentierte Bewertung von Medienanstalt und Medienausschuss. Wenn Änderungsbedarf festgestellt wird, sind anschließend beschlossene und wirksame Änderungen zu belegen.",
+    relatedSources: [
+      ["Medienausschuss M-V · Förderbeschlüsse für sieben Lokal-TV-Programme, TOP 3 a–g", "https://medienanstalt-mv.de/download/file/?context=news&file=attachment-1788497990.pdf&id=7723#page=4"],
+      ["Medienanstalt M-V · Sitzung des Medienausschusses vom 9. Dezember 2026", "https://medienanstalt-mv.de/aktuelles/meeting/7762-361-sitzung-des-medienausschusses-mecklenburg-vorpommern.html"]
+    ],
+    checklist: [
+      { title: "Förderentscheidungen nach dem reformierten Landesmediengesetz nachgewiesen", detail: "Der Medienausschuss hat im August 2026 Zuwendungen für das Lokalfernsehen nach § 62 beschlossen.", source: 1 },
+      { title: "Bericht zur Entwicklung und Förderung des Regionalfernsehens liegt vor", detail: "Der erste gesetzlich vorgesehene Bericht zur Entwicklung des privaten Regionalfernsehens ist zum 30. Juni 2027 vorgesehen." },
+      { title: "Eigenständige Prüfung der Strukturen von Landesmedienanstalt und Medienausschuss abgeschlossen", detail: "Für die umfassendere Prüfung fehlen Ergebnisse zu Wirkung und möglichen Änderungen der Organisationsstrukturen." }
+    ]
+  }],
+  "MV26-16-010": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für Radio LOHRO in Rostock ist ein Förderbescheid über 124.000 Euro für 2026 dokumentiert. Das Landesgesetz sieht Förderungen privater Bürgermedien vor. Die Medienanstalt weist weitere offene Radio- und Fernsehstandorte aus.",
+    sourceTitle: "Kulturministerium · Förderbescheid für das Bürgerradio LOHRO 2026",
+    url: "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1687201#page=1",
+    evidence: "Für Radio LOHRO in Rostock ist ein Förderbescheid über 124.000 Euro für 2026 dokumentiert. Das Landesgesetz sieht Förderungen privater Bürgermedien vor. Die Medienanstalt weist weitere offene Radio- und Fernsehstandorte aus.",
+    status: "partial",
+    reason: "Für Radio LOHRO in Rostock ist ein Förderbescheid über 124.000 Euro für 2026 dokumentiert. Das Landesgesetz sieht Förderungen privater Bürgermedien vor. Die Medienanstalt weist weitere offene Radio- und Fernsehstandorte aus.",
+    open: "Eine nach Angeboten und Regionen aufgeschlüsselte Übersicht weiterer Bewilligungen und Tätigkeiten im Prüfzeitraum. Für die Fortführung 2027 braucht es eigene Nachweise.",
+    relatedSources: [
+      ["Mediengesetz M-V · Förderung privater Bürgermedien", "https://medienanstalt-mv.de/download/rechtsgrundlagen/MedienG-M-V#page=25"],
+      ["Medienanstalt M-V · Mediatope, lokale Radio- und Fernsehstandorte", "https://medienanstalt-mv.de/mediatop/"]
+    ]
+  }],
+  "MV26-16-011": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landtag hat sich 2024 für eine flächendeckende Presseversorgung ausgesprochen. Die Staatskanzlei dokumentiert frühere Vorstöße über Rundfunkkommission und MPK-Ost. Der Koalitionsvertrag greift die Zustellung gedruckter Zeitungen im ländlichen Raum auf.",
+    sourceTitle: "Landesregierung · bisherige Länderinitiativen zur Pressezustellung, Drucksache 8/5486",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/68360/8_5486_umsetzung_von_beschluessen_des_landtages_und_geplante_rechtsetzungsvorhaben_der_landesregierung_in_der_8_wahlperiode#page=45",
+    evidence: "Der Landtag hat sich 2024 für eine flächendeckende Presseversorgung ausgesprochen. Die Staatskanzlei dokumentiert frühere Vorstöße über Rundfunkkommission und MPK-Ost. Der Koalitionsvertrag greift die Zustellung gedruckter Zeitungen im ländlichen Raum auf.",
+    status: "partial",
+    reason: "Der Landtag hat sich 2024 für eine flächendeckende Presseversorgung ausgesprochen. Die Staatskanzlei dokumentiert frühere Vorstöße über Rundfunkkommission und MPK-Ost. Der Koalitionsvertrag greift die Zustellung gedruckter Zeitungen im ländlichen Raum auf.",
+    open: "Ein konkreter, aktueller Landesbeitrag gegenüber dem Bund zur Zustellförderung gedruckter Zeitungen. Ein Bundesprogramm wird separat erfasst.",
+    relatedSources: [
+      ["Landtag M-V · Antrag zur flächendeckenden Presseversorgung (8/4102)", "https://www.dokumentation.landtag-mv.de/Parldok/dokument/08/art/Drs/num/4102/jahr/2024#page=3"],
+      ["Koalitionsvertrag · Private Medien, Bürgermedien und Jugendmedienschutz", "https://uv-mv.de/wp-content/uploads/2026/11/Koalitionsvertrag_2026-2031.pdf#page=110"]
+    ]
+  }],
+  "MV26-16-016": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Mecklenburg-Vorpommern hat im März eine Bundesratsinitiative zum Schutz vor digitaler Gewalt eingebracht. Der spätere Bundesentwurf erfasst unter anderem sexualisierte Deepfakes, Löschungsansprüche und befristete Kontosperren. Bei der Ministerpräsidentenkonferenz hat das Land zudem auf Gefahren für Minderjährige hingewiesen.",
+    sourceTitle: "Bundesrat · Antrag Mecklenburg-Vorpommerns zum Schutz vor digitaler Gewalt (170/26)",
+    url: "https://dserver.bundestag.de/brd/2026/0170-26.pdf#page=1",
+    evidence: "Mecklenburg-Vorpommern hat im März eine Bundesratsinitiative zum Schutz vor digitaler Gewalt eingebracht. Der spätere Bundesentwurf erfasst unter anderem sexualisierte Deepfakes, Löschungsansprüche und befristete Kontosperren. Bei der Ministerpräsidentenkonferenz hat das Land zudem auf Gefahren für Minderjährige hingewiesen.",
+    status: "partial",
+    reason: "Mecklenburg-Vorpommern hat im März eine Bundesratsinitiative zum Schutz vor digitaler Gewalt eingebracht. Der spätere Bundesentwurf erfasst unter anderem sexualisierte Deepfakes, Löschungsansprüche und befristete Kontosperren. Bei der Ministerpräsidentenkonferenz hat das Land zudem auf Gefahren für Minderjährige hingewiesen.",
+    open: "Eine aktuelle Landesposition, die auch extremistische und weitere ausbeuterische Inhalte, konkrete Pflichten der Plattformen und die Durchsetzung gemeinsam abdeckt. Beschlossene Regeln und ihre Anwendung gesondert prüfen.",
+    relatedSources: [
+      ["Justizministerium M-V · Bundesentwurf zum Schutz vor digitaler Gewalt vom Oktober 2026", "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/mv-wirkt-gesetzentwurf-gegen-digitale-gewalt-vorgelegt"],
+      ["Staatskanzlei MV · Beitrag zu Kinderschutz auf der Ministerpräsidentenkonferenz", "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1686961#page=1"]
+    ],
+    checklist: [
+      { title: "Offizieller Landesantrag zum Schutz vor digitaler Gewalt eingebracht", detail: "Der im März 2026 eingebrachte Bundesratsantrag weist Mecklenburg-Vorpommern als Initiator aus.", source: 0 },
+      { title: "Bundesentwurf zu Löschungsansprüchen und Kontosperren liegt vor", detail: "Das Justizministerium erläutert im Oktober 2026 den Bundesentwurf und die vorgesehenen Instrumente gegen digitale Gewalt.", source: 1 },
+      { title: "Landesposition deckt auch extremistische und weitere ausbeuterische Inhalte sowie Anforderungen an die Durchsetzung ab", detail: "Ausstehend ist eine zurechenbare Landesposition, die weitere betroffene Inhaltsgruppen und Plattformpflichten konkret einbezieht." }
+    ]
+  }],
+  "MV26-16-019": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Mecklenburg-Vorpommern ist in der gemeinsamen Protokollerklärung der Ministerpräsidentenkonferenz für strengere Altersvorgaben genannt. Die Staatskanzlei dokumentiert den Einsatz für altersgerechte Plattformgestaltung. Die spätere Stellungnahme des Bundesrats enthält Anforderungen zu Voreinstellungen und Privatsphäre.",
+    sourceTitle: "Ministerpräsidentenkonferenz · Beschluss und Protokollerklärung vom 5. März 2026",
+    url: "https://www.rlp.de/fileadmin/02_MPK_Vorsitz/Beschluesse_MPK_5._Maerz_Berlin/MPK_05.03.2026_Beschluss_TOP_20_mit_PE.pdf#page=2",
+    evidence: "Mecklenburg-Vorpommern ist in der gemeinsamen Protokollerklärung der Ministerpräsidentenkonferenz für strengere Altersvorgaben genannt. Die Staatskanzlei dokumentiert den Einsatz für altersgerechte Plattformgestaltung. Die spätere Stellungnahme des Bundesrats enthält Anforderungen zu Voreinstellungen und Privatsphäre.",
+    status: "partial",
+    reason: "Mecklenburg-Vorpommern ist in der gemeinsamen Protokollerklärung der Ministerpräsidentenkonferenz für strengere Altersvorgaben genannt. Die Staatskanzlei dokumentiert den Einsatz für altersgerechte Plattformgestaltung. Die spätere Stellungnahme des Bundesrats enthält Anforderungen zu Voreinstellungen und Privatsphäre.",
+    open: "Eine dem Land zurechenbare Position, die auch Empfehlungssysteme, schädliche Inhalte, Privatsphäre und Schutz vor Belästigung konkret abdeckt. Wirksame Regeln und Vollzug separat erfassen.",
+    relatedSources: [
+      ["Staatskanzlei MV · Beitrag zu Kinderschutz auf der Ministerpräsidentenkonferenz", "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1686961#page=1"],
+      ["Bundesrat · Stellungnahme zum EU KIDS ACT vom 20. November 2026 (567/26)", "https://dserver.bundestag.de/brd/2026/0567-26B.pdf"]
+    ]
+  }],
+  "MV26-16-021": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Bildungsministerium dokumentiert das Pflichtfach Informatik und Medienbildung ab Klasse 5. Die Mediatope bieten praktische Medienarbeit an mehreren Orten. Das Archiv dokumentiert Angebote für Familien, Jugendliche und zum Umgang mit Desinformation.",
+    sourceTitle: "Bildungsministerium · Pflichtfach, Beratungen und Fortbildungen zur Medienbildung",
+    url: "https://www.regierung-mv.de/Landesregierung/bm/Aktuell/?id=223117&processor=processor.sa.pressemitteilung",
+    evidence: "Das Bildungsministerium dokumentiert das Pflichtfach Informatik und Medienbildung ab Klasse 5. Die Mediatope bieten praktische Medienarbeit an mehreren Orten. Das Archiv dokumentiert Angebote für Familien, Jugendliche und zum Umgang mit Desinformation.",
+    status: "partial",
+    reason: "Das Bildungsministerium dokumentiert das Pflichtfach Informatik und Medienbildung ab Klasse 5. Die Mediatope bieten praktische Medienarbeit an mehreren Orten. Das Archiv dokumentiert Angebote für Familien, Jugendliche und zum Umgang mit Desinformation.",
+    open: "Regionale Teilnahmezahlen auch für Erwachsene außerhalb der Schule und Menschen mit erschwertem Zugang. Befragungen oder Lernergebnisse können zeigen, welche Fähigkeiten die Angebote verbessern.",
+    relatedSources: [
+      ["Medienanstalt M-V · Mediatope, lokale Radio- und Fernsehstandorte", "https://medienanstalt-mv.de/mediatop/"],
+      ["Medienanstalt M-V · Veranstaltungs- und Projektarchiv, September 2026", "https://medienanstalt-mv.de/medienanstalt/archiv/?jahr=2026&mediatop_id=6&monat=09"],
+      ["Medienanstalt M-V · Aufruf für Medienbildungskooperationen 2027", "https://medienanstalt-mv.de/aktuelles/medieninformation/7737-medienkompetenz-in-mecklenburg-vorpommern-staerken.html"]
+    ]
+  }],
+  "MV26-16-022": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Universitäre Angebote und die Beratungs- und Qualifizierungsangebote des Landes sind dokumentiert. Das Rostocker Mediatop bietet Medienbildung für Kita-Fachkräfte an. Die Landeszentrale stellt digitale Fortbildungsformate bereit.",
+    sourceTitle: "Universität Rostock · Digitalisierung der Lehrkräftebildung",
+    url: "https://www.iasp.uni-rostock.de/projekte/digitale-lehre/digitalisierung-der-lehrkraeftebildung/",
+    evidence: "Universitäre Angebote und die Beratungs- und Qualifizierungsangebote des Landes sind dokumentiert. Das Rostocker Mediatop bietet Medienbildung für Kita-Fachkräfte an. Die Landeszentrale stellt digitale Fortbildungsformate bereit.",
+    status: "partial",
+    reason: "Universitäre Angebote und die Beratungs- und Qualifizierungsangebote des Landes sind dokumentiert. Das Rostocker Mediatop bietet Medienbildung für Kita-Fachkräfte an. Die Landeszentrale stellt digitale Fortbildungsformate bereit.",
+    open: "Abschlüsse oder Teilnahmeberichte für die verschiedenen Qualifizierungswege sowie Nachweise, welche Kitas, Schulen und außerschulischen Träger die Unterstützung tatsächlich nutzen.",
+    relatedSources: [
+      ["Bildungsministerium · Pflichtfach, Beratungen und Fortbildungen zur Medienbildung", "https://www.regierung-mv.de/Landesregierung/bm/Aktuell/?id=223117&processor=processor.sa.pressemitteilung"],
+      ["Mediatop Rostock · Medienbildung für Kita-Fachkräfte", "https://medienanstalt-mv.de/mediatop/rostock/angebote/42-medienbildung-in-der-kita.html"],
+      ["Landeszentrale für politische Bildung · Digitale Fortbildungen mit Videos und Podcasts", "https://www.lpb-mv.de/projekte/digitalelehrerfortbildung/"]
+    ]
+  }],
+  "MV26-16-026": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landeszentrale verbindet politische Bildung im Netz und vor Ort. Für die Landtagswahl beschreibt sie den digitalen Wahl-O-Mat und eine analoge Tour mit 35 Stopps in 23 Orten. Sie veröffentlicht auch Videos und Podcasts für Fortbildungen.",
+    sourceTitle: "Landeszentrale für politische Bildung · Wahlangebote online und vor Ort",
+    url: "https://politik-mv.de/2026/09/16/die-lpb-angebote-zur-landtagswahl/",
+    evidence: "Die Landeszentrale verbindet politische Bildung im Netz und vor Ort. Für die Landtagswahl beschreibt sie den digitalen Wahl-O-Mat und eine analoge Tour mit 35 Stopps in 23 Orten. Sie veröffentlicht auch Videos und Podcasts für Fortbildungen.",
+    status: "partial",
+    reason: "Die Landeszentrale verbindet politische Bildung im Netz und vor Ort. Für die Landtagswahl beschreibt sie den digitalen Wahl-O-Mat und eine analoge Tour mit 35 Stopps in 23 Orten. Sie veröffentlicht auch Videos und Podcasts für Fortbildungen.",
+    open: "Tatsächliche Besuche und Nutzungszahlen nach Format und Zielgruppe sowie Nachweise, wie verständliche und barrierearme Angebote Menschen mit unterschiedlichen Zugangsbedarfen erreichen.",
+    relatedSources: [
+      ["Landeszentrale für politische Bildung · Digitale Fortbildungen mit Videos und Podcasts", "https://www.lpb-mv.de/projekte/digitalelehrerfortbildung/"]
+    ]
+  }],
+  "MV26-16-027": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landeszentrale und Medienanstalt organisierten im November einen Runden Tisch mit rund 70 Beteiligten. Der Medienausschuss befürwortete im August eine geförderte Kooperation mit Latücht in Neubrandenburg. Das Partnernetzwerk und die Mediatope dokumentieren weitere gemeinsame Formate.",
+    sourceTitle: "Medienanstalt und Landeszentrale für politische Bildung · Ergebnisse des Runden Tischs vom 10. November 2026",
+    url: "https://medienanstalt-mv.de/aktuelles/medieninformation/7750-mehr-kinder-und-jugendmedienschutz-in-der-digitalen-welt-noetig.html",
+    evidence: "Die Landeszentrale und Medienanstalt organisierten im November einen Runden Tisch mit rund 70 Beteiligten. Der Medienausschuss befürwortete im August eine geförderte Kooperation mit Latücht in Neubrandenburg. Das Partnernetzwerk und die Mediatope dokumentieren weitere gemeinsame Formate.",
+    status: "partial",
+    reason: "Die Landeszentrale und Medienanstalt organisierten im November einen Runden Tisch mit rund 70 Beteiligten. Der Medienausschuss befürwortete im August eine geförderte Kooperation mit Latücht in Neubrandenburg. Das Partnernetzwerk und die Mediatope dokumentieren weitere gemeinsame Formate.",
+    open: "Unterzeichnete Vereinbarungen und Berichte über tatsächlich durchgeführte Angebote, einschließlich der beteiligten Bürgermedien, Bildungseinrichtungen und lokalen Partner sowie Teilnahmezahlen nach Region.",
+    relatedSources: [
+      ["Medienausschuss M-V · Beschluss 7/143 zur Kooperation mit Latücht in Neubrandenburg", "https://medienanstalt-mv.de/download/file/?context=news&file=attachment-1788497990.pdf&id=7723#page=13"],
+      ["Medienaktiv M-V · Partnernetzwerk", "https://www.medienaktiv-mv.de/"],
+      ["Medienanstalt M-V · Veranstaltungs- und Projektarchiv, September 2026", "https://medienanstalt-mv.de/medienanstalt/archiv/?jahr=2026&mediatop_id=6&monat=09"]
+    ],
+    checklist: [
+      { title: "Gemeinsamer Runder Tisch mit rund 70 Beteiligten dokumentiert", detail: "Die Medienanstalt dokumentiert die gemeinsame Veranstaltung mit der Landeszentrale und rund 70 Beteiligte am 10. November 2026.", source: 0 },
+      { title: "Beschluss zur Kooperation für das Medienbildungsprojekt in Neubrandenburg dokumentiert", detail: "Das Sitzungsprotokoll belegt die Zustimmung zum Entwurf des Kooperationsvertrags für die Medienbildung in Neubrandenburg.", source: 1 },
+      { title: "Durchgeführte gemeinsame Formate und regionale Teilnahmezahlen für die verschiedenen Partner nachgewiesen", detail: "Offen bleiben Berichte zu durchgeführten Veranstaltungen sowie zu den erreichten Gruppen und Regionen." }
+    ]
   }]
 };
