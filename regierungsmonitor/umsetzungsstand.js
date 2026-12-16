@@ -12427,5 +12427,63 @@ const publishedReviews = {
       { title: "Beschluss zur Kooperation für das Medienbildungsprojekt in Neubrandenburg dokumentiert", detail: "Das Sitzungsprotokoll belegt die Zustimmung zum Entwurf des Kooperationsvertrags für die Medienbildung in Neubrandenburg.", source: 1 },
       { title: "Durchgeführte gemeinsame Formate und regionale Teilnahmezahlen für die verschiedenen Partner nachgewiesen", detail: "Offen bleiben Berichte zu durchgeführten Veranstaltungen sowie zu den erreichten Gruppen und Regionen." }
     ]
+  }],
+  "MV26-17-001": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landesregierung und Nordkirche kamen am 24. März 2026 zu einem Arbeitsgespräch über Demokratie, Zusammenhalt, Klimaschutz und ländliche Räume zusammen. Das Erzbistum Hamburg dokumentiert als jüngstes gefundenes katholisches Spitzengespräch den 14. Oktober 2025 zu Demokratie, Bildung und karitativer Arbeit. Im November 2026 bekräftigten die katholischen Erzbischöfe in ihrem Schreiben zur Wiederwahl der Ministerpräsidentin ihr Interesse an der weiteren Zusammenarbeit.",
+    sourceTitle: "Nordkirche · Bericht zum Jahresgespräch im März 2026",
+    url: "https://www.nordkirche.de/nachrichten/nachrichten-detail/nachricht/kirchenleitung-und-landesregierung-mv-staerken-dialog-in-schwerin",
+    evidence: "Landesregierung und Nordkirche kamen am 24. März 2026 zu einem Arbeitsgespräch über Demokratie, Zusammenhalt, Klimaschutz und ländliche Räume zusammen. Das Erzbistum Hamburg dokumentiert als jüngstes gefundenes katholisches Spitzengespräch den 14. Oktober 2025 zu Demokratie, Bildung und karitativer Arbeit. Im November 2026 bekräftigten die katholischen Erzbischöfe in ihrem Schreiben zur Wiederwahl der Ministerpräsidentin ihr Interesse an der weiteren Zusammenarbeit.",
+    status: "partial",
+    reason: "Landesregierung und Nordkirche kamen am 24. März 2026 zu einem Arbeitsgespräch über Demokratie, Zusammenhalt, Klimaschutz und ländliche Räume zusammen. Das Erzbistum Hamburg dokumentiert als jüngstes gefundenes katholisches Spitzengespräch den 14. Oktober 2025 zu Demokratie, Bildung und karitativer Arbeit. Im November 2026 bekräftigten die katholischen Erzbischöfe in ihrem Schreiben zur Wiederwahl der Ministerpräsidentin ihr Interesse an der weiteren Zusammenarbeit.",
+    open: "Datierte Arbeitsgespräche, gemeinsame Erklärungen oder Vorhaben mit den Kirchen in der neuen Wahlperiode. Das Schreiben aus dem November dokumentiert die Kontaktaufnahme. Inhalte eines gemeinsamen Arbeitsgesprächs stehen für diesen Zeitraum noch aus.",
+    relatedSources: [
+      ["Erzbistum Hamburg · Pressechronik mit Bericht vom 14. Oktober 2025", "https://erzbistum-hamburg.de/Presse-und-Informationsstelle-256"],
+      ["Erzbistum Hamburg · Schreiben an die Ministerpräsidentin im November 2026", "https://erzbistum-hamburg.de/Erzbischoefe-gratulieren-Ministerpraesidentin-Schwesig-zur-Wiede-6052"]
+    ]
+  }],
+  "MV26-17-002": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Am 23. Juni 2026 traf die Landesregierung den Landesverband der Jüdischen Gemeinden und unterzeichnete eine gemeinsame Erklärung zur Finanzierung ab 2027. Der Tätigkeitsbericht der Landesintegrationsbeauftragten dokumentiert die fortgeführte Zusammenarbeit mit dem Verband der muslimischen Vereine und die Fachtagung zum muslimischen Leben am 27. August 2026.",
+    sourceTitle: "Bildungsministerium · Treffen mit der Vertretung jüdischer Gemeinden am 23. Juni 2026",
+    url: "https://www.regierung-mv.de/Landesregierung/bm/Presse/Aktuelle-Pressemitteilungen/?id=221235&processor=processor.sa.pressemitteilung",
+    evidence: "Am 23. Juni 2026 traf die Landesregierung den Landesverband der Jüdischen Gemeinden und unterzeichnete eine gemeinsame Erklärung zur Finanzierung ab 2027. Der Tätigkeitsbericht der Landesintegrationsbeauftragten dokumentiert die fortgeführte Zusammenarbeit mit dem Verband der muslimischen Vereine und die Fachtagung zum muslimischen Leben am 27. August 2026.",
+    status: "partial",
+    reason: "Am 23. Juni 2026 traf die Landesregierung den Landesverband der Jüdischen Gemeinden und unterzeichnete eine gemeinsame Erklärung zur Finanzierung ab 2027. Der Tätigkeitsbericht der Landesintegrationsbeauftragten dokumentiert die fortgeführte Zusammenarbeit mit dem Verband der muslimischen Vereine und die Fachtagung zum muslimischen Leben am 27. August 2026.",
+    open: "Datierte Berichte über die Fortsetzung der Gespräche in der neuen Wahlperiode mit Teilnehmenden, Themen und gegebenenfalls Folgeschritten. Weitere beteiligte Glaubensgemeinschaften werden jeweils mit ihrem konkreten Beitrag erfasst.",
+    relatedSources: [
+      ["Landesintegrationsbeauftragte · Zusammenarbeit und Fachtagung, Drucksache 8/6899", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72354#page=23"],
+      ["Kulturportal · Gemeinsame Erklärung zur Finanzierung vom 23. Juni 2026", "https://www.kultur-mv.de/kultur-politik/landespolitik.html"]
+    ],
+    checklist: [
+      { title: "Treffen der Landesregierung mit der Vertretung jüdischer Gemeinden im Juni 2026 dokumentiert", detail: "Das Bildungsministerium dokumentiert das Gespräch mit der Vertretung jüdischer Gemeinden am 23. Juni 2026. Am selben Tag unterzeichnete das Land die gemeinsame Erklärung zur Finanzierung ab 2027.", source: 0 },
+      { title: "Austausch des Landes mit muslimischen Vereinen im Jahr 2026 dokumentiert", detail: "Die Landesintegrationsbeauftragte berichtet über die Zusammenarbeit mit dem Verband der muslimischen Vereine und über die Fachtagung vom 27. August 2026.", source: 1 },
+      { title: "Fortsetzung in der neuen Wahlperiode mit Themen, Beteiligten und Folgeschritten dokumentiert", detail: "Für die neue Wahlperiode fehlen datierte Gesprächsberichte mit Teilnehmenden, Themen und gegebenenfalls Folgeschritten." }
+    ]
+  }],
+  "MV26-17-004": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung hat dem Landtag den Stand einzelner Maßnahmen berichtet. Der Tätigkeitsbericht des Beauftragten für 2024 und 2025 bestätigt öffentlich, dass Schutzmaßnahmen beide Gemeinden betreffen. Er nennt abgeschlossene Arbeiten in Rostock und begonnene Arbeiten in Schwerin. Die Landesregierung dokumentiert für Ende November 2026 eine Exkursion des landesweiten Netzwerks „Jüdisches Leben in MV“. Damit ist eine aktuelle Aktivität aus dem Bereich Vernetzung und Erinnerung belegt.",
+    sourceTitle: "Landesregierung · Einzelmaßnahmen des Aktionsplans, Drucksache 8/5294",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/66315/8_5294_umsetzung_von_massnahmen_gegen_antisemitismus#page=2",
+    evidence: "Die Landesregierung hat dem Landtag den Stand einzelner Maßnahmen berichtet. Der Tätigkeitsbericht des Beauftragten für 2024 und 2025 bestätigt öffentlich, dass Schutzmaßnahmen beide Gemeinden betreffen. Er nennt abgeschlossene Arbeiten in Rostock und begonnene Arbeiten in Schwerin. Die Landesregierung dokumentiert für Ende November 2026 eine Exkursion des landesweiten Netzwerks „Jüdisches Leben in MV“. Damit ist eine aktuelle Aktivität aus dem Bereich Vernetzung und Erinnerung belegt.",
+    status: "partial",
+    reason: "Die Landesregierung hat dem Landtag den Stand einzelner Maßnahmen berichtet. Der Tätigkeitsbericht des Beauftragten für 2024 und 2025 bestätigt öffentlich, dass Schutzmaßnahmen beide Gemeinden betreffen. Er nennt abgeschlossene Arbeiten in Rostock und begonnene Arbeiten in Schwerin. Die Landesregierung dokumentiert für Ende November 2026 eine Exkursion des landesweiten Netzwerks „Jüdisches Leben in MV“. Damit ist eine aktuelle Aktivität aus dem Bereich Vernetzung und Erinnerung belegt.",
+    open: "Ein aktueller Bericht zu den einzelnen Maßnahmen des Aktionsplans und eine öffentliche Bestätigung zum Fortgang der Schutzmaßnahmen in beiden Gemeinden. Für Schwerin steht insbesondere die Bestätigung über den Abschluss der begonnenen Arbeiten aus. Für die Prüfung genügen öffentliche Bestätigungen zum Verfahrensstand.",
+    relatedSources: [
+      ["Landesbeauftragter · Tätigkeitsbericht 2024/25, Abschnitt 2.1", "https://land-mv.de/sites/default/files/documents/T%25C3%25A4tigkeitsbericht%2520des%2520BjL%25202024-2025.pdf#page=7"],
+      ["Landesregierung · Netzwerkexkursion vom 27. bis 29. November 2026", "https://land-mv.de/aktuelles/presse/pressemitteilung/spurensuche-juedischen-lebens"]
+    ],
+    checklist: [
+      { title: "Stand einzelner Maßnahmen des Aktionsplans an den Landtag berichtet", detail: "Die Antwort der Landesregierung auf Drucksache 8/5294 ordnet den Maßnahmen des Aktionsplans konkrete Schritte zu.", source: 0 },
+      { title: "Schutzmaßnahmen für beide Gemeinden amtlich dokumentiert", detail: "Der Tätigkeitsbericht 2024/25 bestätigt öffentlich, dass Schutzmaßnahmen beide Gemeinden betreffen.", source: 1 },
+      { title: "Aktueller Bericht zu den Einzelmaßnahmen und öffentlicher Nachweis zum Fortgang der Schutzmaßnahmen für beide Gemeinden vorhanden", detail: "Für die neue Wahlperiode fehlen ein aktualisierter Maßnahmenbericht und öffentliche Bestätigungen zum Fortgang. Für Schwerin steht eine Bestätigung zum Abschluss der begonnenen Arbeiten aus." }
+    ]
   }]
 };
