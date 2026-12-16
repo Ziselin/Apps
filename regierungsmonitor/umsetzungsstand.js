@@ -7711,5 +7711,441 @@ const publishedReviews = {
       { title: "Der konkrete Einsatz des Landes für den zügigen Ausbau Hagenow Land–Rostock ist dokumentiert", detail: "Offen bleibt ein konkreter Vorstoß für Hagenow Land–Rostock." },
       { title: "Der konkrete Einsatz des Landes für den zügigen Ausbau Lübeck–Schwerin ist dokumentiert", detail: "Offen bleibt ein konkreter Vorstoß für Lübeck–Schwerin." }
     ]
+  }],
+  "MV26-09-034": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Schwerin baut am Hauptbahnhof ein Fahrradparkhaus mit gesicherten Stellplätzen, Verleih und Lademöglichkeiten für E-Bikes. In Rövershagen nahm die DB im Dezember einen neuen Bahnsteig in Betrieb.",
+    sourceTitle: "Stadt Schwerin · Mobilitätsstation",
+    url: "https://wirtschaft.schwerin.de/news/richtfest-mobilitaetsstation/",
+    evidence: "Schwerin baut am Hauptbahnhof ein Fahrradparkhaus mit gesicherten Stellplätzen, Verleih und Lademöglichkeiten für E-Bikes. In Rövershagen nahm die DB im Dezember einen neuen Bahnsteig in Betrieb. Offen sind die vollständige Ausstattung an weiteren Standorten sowie belegte Bus- und Rufbusanschlüsse, Park-and-Ride und barrierefreie Wege beim Umstieg.",
+    status: "partial",
+    reason: "Schwerin baut am Hauptbahnhof ein Fahrradparkhaus mit gesicherten Stellplätzen, Verleih und Lademöglichkeiten für E-Bikes. In Rövershagen nahm die DB im Dezember einen neuen Bahnsteig in Betrieb.",
+    open: "Die vollständige Ausstattung an weiteren Standorten sowie belegte Bus- und Rufbusanschlüsse, Park-and-Ride und barrierefreie Wege beim Umstieg.",
+    relatedSources: [
+      ["DB InfraGO · Inbetriebnahme in Rövershagen", "https://bauprojekte.deutschebahn.com/p/roevershagen-bf/fahrplanaenderungen"],
+      ["DB · Ausstattung in Güstrow", "https://www.bahnhof.de/guestrow/ausstattung-barrierefreiheit"]
+    ],
+    checklist: [
+      { title: "Eine Mobilitätsstation mit sicheren Fahrradstellplätzen und Ladeangeboten für E-Bikes befindet sich in Schwerin im Bau", detail: "Der Schweriner Rohbau stand im September. Gesicherte Fahrradstellplätze und E-Bike-Lademöglichkeiten sind Teil des Vorhabens.", source: 0 },
+      { title: "Ein neuer Bahnsteig in Rövershagen ist in Betrieb", detail: "Die DB nennt den Fahrplanwechsel vom 13. Dezember 2026 als Inbetriebnahmetermin.", source: 1 },
+      { title: "Weitere Standorte verbinden barrierefreie Umstiege mit Bus, Rufbus, Fahrradparken, Park-and-Ride und Lademöglichkeiten nach Standortbedarf", detail: "Offen sind weitere Standorte mit belegten barrierefreien Wegen und passenden Anschlüssen und Umsteigeangeboten." }
+    ]
+  }],
+  "MV26-09-036": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die RSAG dokumentiert batteriebetriebene Linienbusse in Rostock. Die VVR nahm 2026 auf Rügen einen weiteren E-Bus in Betrieb. Für Westmecklenburg II sind Akkuzüge vorgesehen. Im Teilnetz Warnow II fahren Dieseltriebwagen wegen Lieferverzögerungen länger als geplant.",
+    sourceTitle: "RSAG · E-Busse im Betrieb",
+    url: "https://www.rsag-online.de/aktuell/nachhaltigkeit/e-busse",
+    evidence: "Die RSAG dokumentiert batteriebetriebene Linienbusse in Rostock. Die VVR nahm 2026 auf Rügen einen weiteren E-Bus in Betrieb. Für Westmecklenburg II sind Akkuzüge vorgesehen. Im Teilnetz Warnow II fahren Dieseltriebwagen wegen Lieferverzögerungen länger als geplant. Offen sind die tatsächlichen Einsatztermine der Akkuzüge und vergleichbare Flotten-, Betriebs- und Emissionsdaten für Bus und Bahn im Land.",
+    status: "partial",
+    reason: "Die RSAG dokumentiert batteriebetriebene Linienbusse in Rostock. Die VVR nahm 2026 auf Rügen einen weiteren E-Bus in Betrieb. Für Westmecklenburg II sind Akkuzüge vorgesehen. Im Teilnetz Warnow II fahren Dieseltriebwagen wegen Lieferverzögerungen länger als geplant.",
+    open: "Die tatsächlichen Einsatztermine der Akkuzüge und vergleichbare Flotten-, Betriebs- und Emissionsdaten für Bus und Bahn im Land.",
+    relatedSources: [
+      ["Omnibusrevue · E-Bus auf Rügen", "https://www.omnibusrevue.de/nachrichten/technik/elektromobilitaet-vvr-nimmt-weiteren-e-bus-auf-ruegen-in-betrieb-3823925"],
+      ["ODEG · Westmecklenburg II", "https://www.odeg.de/ihre-odeg/westmecklenburg"],
+      ["Land · Fahrplanwechsel und Warnow II", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/fahrplanwechsel-am-13122026"]
+    ],
+    checklist: [
+      { title: "Elektrobusse sind im Linienverkehr in Rostock dokumentiert", detail: "Die RSAG dokumentiert batteriebetriebene Busse und ihre Ladeinfrastruktur.", source: 0 },
+      { title: "Akkuzüge sind für Westmecklenburg II vorgesehen", detail: "Die ODEG beschreibt die vorgesehenen Akkutriebzüge auf dem Teilnetz.", source: 2 },
+      { title: "Für die betroffenen Zugnetze ist der Umstieg im tatsächlichen Betrieb belegt", detail: "Für die Umstellung ist der tatsächliche Einsatz der Fahrzeuge zu belegen." },
+      { title: "Vergleichsdaten zeigen die Entwicklung von Flotte, Fahrleistung und Emissionen bei Bus und Bahn", detail: "Benötigt werden landesweit vergleichbare Betriebs- und Emissionsdaten." }
+    ]
+  }],
+  "MV26-09-037": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für bestimmte Leistungen im Teilnetz Westmecklenburg II verlangten die Vergabeunterlagen Akkutriebzüge. Für das Netz Warnow II ist die Umstellung auf Akkuzüge in den Verkehrsverträgen angelegt.",
+    sourceTitle: "Land · Vergabe Westmecklenburg II, PDF-S. 2",
+    url: "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1674565#page=2",
+    evidence: "Für bestimmte Leistungen im Teilnetz Westmecklenburg II verlangten die Vergabeunterlagen Akkutriebzüge. Für das Netz Warnow II ist die Umstellung auf Akkuzüge in den Verkehrsverträgen angelegt. Offen sind Entscheidungen bei weiteren Neuausschreibungen auf nicht elektrifizierten Strecken und die Begründungen eventueller Ausnahmen. Der Fahrzeugeinsatz ist separat zu belegen.",
+    status: "partial",
+    reason: "Für bestimmte Leistungen im Teilnetz Westmecklenburg II verlangten die Vergabeunterlagen Akkutriebzüge. Für das Netz Warnow II ist die Umstellung auf Akkuzüge in den Verkehrsverträgen angelegt.",
+    open: "Entscheidungen bei weiteren Neuausschreibungen auf nicht elektrifizierten Strecken und die Begründungen eventueller Ausnahmen. Der Fahrzeugeinsatz ist separat zu belegen.",
+    relatedSources: [
+      ["Landtag · Antriebe in SPNV-Vergaben, PDF-S. 6", "https://www.dokumentation.landtag-mv.de/parldok/dokument/66306/8_5293_elektrifizierung_des_schienennetzes_in_mecklenburg_vorpommern#page=6"],
+      ["VMV · Übergangsvertrag Warnow", "https://www.vmv-mbh.de/db-regio-erhaelt-zuschlag-im-vergabeverfahren-teilnetz-wanda/"]
+    ]
+  }],
+  "MV26-09-040": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat ein Bahnsteiglängenkonzept erstellt. DB InfraGO hat im Dezember die Verlängerung der Bahnsteige 1 und 2/3 in Bützow um rund 35 Meter auf 355 Meter ausgeschrieben.",
+    sourceTitle: "Landtag · Bahnsteiglängenkonzept, PDF-S. 2",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/60140/8_3546_bahnsteiglaengenkonzept_mecklenburg_vorpommern_2024#page=2",
+    evidence: "Das Land hat ein Bahnsteiglängenkonzept erstellt. DB InfraGO hat im Dezember die Verlängerung der Bahnsteige 1 und 2/3 in Bützow um rund 35 Meter auf 355 Meter ausgeschrieben. Offen sind Zuschlag, Bau und Inbetriebnahme sowie eine aktuelle Standortliste mit zugeordneten Zuglängen und tatsächlichem Einsatz längerer Züge.",
+    status: "active",
+    reason: "Das Land hat ein Bahnsteiglängenkonzept erstellt. DB InfraGO hat im Dezember die Verlängerung der Bahnsteige 1 und 2/3 in Bützow um rund 35 Meter auf 355 Meter ausgeschrieben.",
+    open: "Zuschlag, Bau und Inbetriebnahme sowie eine aktuelle Standortliste mit zugeordneten Zuglängen und tatsächlichem Einsatz längerer Züge.",
+    relatedSources: [
+      ["Öffentliche Vergabe · DB-Ausschreibung für Bützow", "https://oeffentlichevergabe.de/ui/de/search/details?lotId=LOT-0000&noticeId=26105136"]
+    ],
+    checklist: [
+      { title: "Das Land hat den Bedarf im Bahnsteiglängenkonzept erfasst", detail: "Die Landtagsantwort benennt die im Bahnsteiglängenkonzept betrachteten Standorte.", source: 0 },
+      { title: "DB InfraGO hat die Verlängerung in Bützow ausgeschrieben", detail: "Die Ausschreibung sieht eine Verlängerung um rund 35 Meter auf 355 Meter vor.", source: 1 },
+      { title: "Vergabe, Bau und Inbetriebnahme der Verlängerung sind belegt", detail: "Zuschlag, Bau und Freigabe bleiben zu belegen." },
+      { title: "Der Einsatz längerer Züge und weitere betroffene Stationen sind nachvollziehbar", detail: "Offen ist, wo und wann tatsächlich längere Züge eingesetzt werden." }
+    ]
+  }],
+  "MV26-09-N001": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Straßenbauverwaltung beschreibt die regelmäßige Zustandsbewertung als Grundlage der Erhaltung. Für 2026 waren Landesmittel für Erhalt sowie Um- und Ausbau vorgesehen. Parallel sind Neubauprojekte wie die Ortsumgehung Dargun im Bau.",
+    sourceTitle: "Land · Straßenbauprogramm 2026",
+    url: "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1686550#page=1",
+    evidence: "Die Straßenbauverwaltung beschreibt die regelmäßige Zustandsbewertung als Grundlage der Erhaltung. Für 2026 waren Landesmittel für Erhalt sowie Um- und Ausbau vorgesehen. Parallel sind Neubauprojekte wie die Ortsumgehung Dargun im Bau. Offen ist eine nachvollziehbare Gegenüberstellung von Erhalt und Neubau mit priorisierten Vorhaben, tatsächlichen Ausgaben und Begründungen für Ausnahmen.",
+    status: "partial",
+    reason: "Die Straßenbauverwaltung beschreibt die regelmäßige Zustandsbewertung als Grundlage der Erhaltung. Für 2026 waren Landesmittel für Erhalt sowie Um- und Ausbau vorgesehen. Parallel sind Neubauprojekte wie die Ortsumgehung Dargun im Bau.",
+    open: "Eine nachvollziehbare Gegenüberstellung von Erhalt und Neubau mit priorisierten Vorhaben, tatsächlichen Ausgaben und Begründungen für Ausnahmen.",
+    relatedSources: [
+      ["Straßenbauverwaltung · Erhaltung", "https://www.strassen-mv.de/de/strassenbau/erhaltung/"],
+      ["Straßenbauverwaltung · Dargun", "https://www.strassen-mv.de/de/projekte/bau/ou-dargun/"]
+    ]
+  }],
+  "MV26-09-042": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Messfahrzeuge erfassen Straßenoberflächen. Die Straßenbauverwaltung veröffentlicht Brückenzustandsnoten mit Stand Mai 2026 und erläutert, wie sie Brücken nach Zustand und Bedeutung priorisiert. Das Straßenbauprogramm nennt die für 2026 vorgesehenen Investitionen.",
+    sourceTitle: "Straßenbauverwaltung · Straßenerfassung",
+    url: "https://www.strassen-mv.de/de/strassenbau/erhaltung/",
+    evidence: "Messfahrzeuge erfassen Straßenoberflächen. Die Straßenbauverwaltung veröffentlicht Brückenzustandsnoten mit Stand Mai 2026 und erläutert, wie sie Brücken nach Zustand und Bedeutung priorisiert. Das Straßenbauprogramm nennt die für 2026 vorgesehenen Investitionen. Offen sind eine veröffentlichte mehrjährige Projekt- und Finanzierungsliste für Landesstraßen und Landesbrücken sowie der Nachweis der realisierten Sanierungen.",
+    status: "partial",
+    reason: "Messfahrzeuge erfassen Straßenoberflächen. Die Straßenbauverwaltung veröffentlicht Brückenzustandsnoten mit Stand Mai 2026 und erläutert, wie sie Brücken nach Zustand und Bedeutung priorisiert. Das Straßenbauprogramm nennt die für 2026 vorgesehenen Investitionen.",
+    open: "Eine veröffentlichte mehrjährige Projekt- und Finanzierungsliste für Landesstraßen und Landesbrücken sowie der Nachweis der realisierten Sanierungen.",
+    relatedSources: [
+      ["Straßenbauverwaltung · Brückenzustand", "https://www.strassen-mv.de/de/bruecken/zustand/"],
+      ["Straßenbauverwaltung · Erhaltungsprioritäten", "https://www.strassen-mv.de/de/bruecken/erhaltung/"],
+      ["Land · Straßenbauprogramm", "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1686550#page=1"]
+    ],
+    checklist: [
+      { title: "Landesstraßen werden mit Messfahrzeugen systematisch erfasst", detail: "Die Straßenbauverwaltung beschreibt die regelmäßige Messung nach einheitlichen Kriterien.", source: 0 },
+      { title: "Die Verwaltung beschreibt, nach welchen Kriterien sie den Brückenerhalt priorisiert", detail: "Die Straßenbauverwaltung bewertet Zustand und verkehrliche Bedeutung der Bauwerke.", source: 2 },
+      { title: "Eine veröffentlichte Projektliste zeigt Prioritäten und verlässlich finanzierte Sanierungen über mehrere Jahre", detail: "Benötigt wird eine mehrjährige Übersicht mit Prioritäten, Mitteln und Vorhaben." }
+    ]
+  }],
+  "MV26-09-043": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV legte im Januar 2026 einen eigenen Bundesratsantrag zum Infrastruktur-Zukunftsgesetz vor. Die Landesbehörde veröffentlicht laufende Straßen-Anhörungsverfahren zentral.",
+    sourceTitle: "Bundesrat · Antrag Mecklenburg-Vorpommerns, PDF-S. 1",
+    url: "https://dserver.bundestag.de/brd/2025/0780-2-25.pdf#page=1",
+    evidence: "MV legte im Januar 2026 einen eigenen Bundesratsantrag zum Infrastruktur-Zukunftsgesetz vor. Die Landesbehörde veröffentlicht laufende Straßen-Anhörungsverfahren zentral. Offen sind in MV tatsächlich eingeführte Beschleunigungsmaßnahmen für die betroffenen Straßenverfahren und vergleichbare Vorher-Nachher-Daten zu Dauer, Aufwand und Nachforderungen.",
+    status: "active",
+    reason: "MV legte im Januar 2026 einen eigenen Bundesratsantrag zum Infrastruktur-Zukunftsgesetz vor. Die Landesbehörde veröffentlicht laufende Straßen-Anhörungsverfahren zentral.",
+    open: "In MV tatsächlich eingeführte Beschleunigungsmaßnahmen für die betroffenen Straßenverfahren und vergleichbare Vorher-Nachher-Daten zu Dauer, Aufwand und Nachforderungen.",
+    relatedSources: [
+      ["Straßenbauverwaltung · Laufende Anhörungen", "https://www.strassen-mv.de/de/planfeststellung/anhoerungen/"],
+      ["Bundesregierung · Infrastruktur-Zukunftsgesetz", "https://www.bundesregierung.de/breg-de/aktuelles/infrastruktur-zukunftsgesetz-2399998"]
+    ]
+  }],
+  "MV26-09-046-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV und Brandenburg haben den Ausbau der B96 gemeinsam als Anliegen vertreten und ihre Verkehrsminister haben die Abschnitte im Januar 2026 erörtert. Beim B110-Projekt Dargun sind die Abstimmung mit dem Bundesverkehrsministerium und die Freigabe des Baubeginns durch den Bund dokumentiert.",
+    sourceTitle: "Landesregierungen · Gemeinsame B96-Position",
+    url: "https://brandenburg.de/cms/detail.php/brandenburg_06.c.888125.de",
+    evidence: "MV und Brandenburg haben den Ausbau der B96 gemeinsam als Anliegen vertreten und ihre Verkehrsminister haben die Abschnitte im Januar 2026 erörtert. Beim B110-Projekt Dargun sind die Abstimmung mit dem Bundesverkehrsministerium und die Freigabe des Baubeginns durch den Bund dokumentiert. Offen ist eine aktuelle Liste der vom Land beim Bund vertretenen prioritären Straßenprojekte mit Forderungen und Reaktionen je Vorhaben. Die tatsächliche Umsetzung wird auf der gesonderten Karte verfolgt.",
+    status: "partial",
+    reason: "MV und Brandenburg haben den Ausbau der B96 gemeinsam als Anliegen vertreten und ihre Verkehrsminister haben die Abschnitte im Januar 2026 erörtert. Beim B110-Projekt Dargun sind die Abstimmung mit dem Bundesverkehrsministerium und die Freigabe des Baubeginns durch den Bund dokumentiert.",
+    open: "Eine aktuelle Liste der vom Land beim Bund vertretenen prioritären Straßenprojekte mit Forderungen und Reaktionen je Vorhaben. Die tatsächliche Umsetzung wird auf der gesonderten Karte verfolgt.",
+    relatedSources: [
+      ["Brandenburg · Gespräch mit dem MV-Verkehrsminister", "https://mil.brandenburg.de/mil/de/presse/detail/~30-01-2026-min-gespraech-mit-mvp"],
+      ["Landtag · Austausch mit dem Bund zur Ortsumgehung Dargun, PDF-S. 1–2", "https://www.dokumentation.landtag-mv.de/parldok/dokument/67723/8_5450_ortsumgehung_dargun#page=1"]
+    ]
+  }],
+  "MV26-09-047": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Ortsumgehung Dargun ging im Juni 2026 in Bau. Die Straßenbauverwaltung nennt die Entlastung der Ortsdurchfahrt als Ziel. In Wolgast laufen Arbeiten an der Ortsumgehung zur Entlastung der Stadt und zur besseren Anbindung Usedoms.",
+    sourceTitle: "Straßenbauverwaltung · Baustart und Ziele in Dargun",
+    url: "https://www.strassen-mv.de/de/projekte/bau/ou-dargun/",
+    evidence: "Die Ortsumgehung Dargun ging im Juni 2026 in Bau. Die Straßenbauverwaltung nennt die Entlastung der Ortsdurchfahrt als Ziel. In Wolgast laufen Arbeiten an der Ortsumgehung zur Entlastung der Stadt und zur besseren Anbindung Usedoms. Offen sind die tatsächliche Entlastung nach Verkehrsfreigabe und projektbezogene Vorher-Nachher-Daten zu Verkehr und Sicherheit.",
+    status: "partial",
+    reason: "Die Ortsumgehung Dargun ging im Juni 2026 in Bau. Die Straßenbauverwaltung nennt die Entlastung der Ortsdurchfahrt als Ziel. In Wolgast laufen Arbeiten an der Ortsumgehung zur Entlastung der Stadt und zur besseren Anbindung Usedoms.",
+    open: "Die tatsächliche Entlastung nach Verkehrsfreigabe und projektbezogene Vorher-Nachher-Daten zu Verkehr und Sicherheit.",
+    relatedSources: [
+      ["Straßenbauverwaltung · Ortsumgehung Wolgast", "https://www.strassen-mv.de/de/ou-wolgast/ueberblick/"]
+    ]
+  }],
+  "MV26-09-048": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "In der Regionalplanung Rostock sind die Anbindungen von Seehafen und Güterverkehrszentrum ausdrücklich erfasst. Die Ortsumgehung Wolgast berücksichtigt die Verkehrsanbindung der Insel Usedom.",
+    sourceTitle: "Planungsverband Rostock · Fachbeitrag Verkehr, PDF-S. 118",
+    url: "https://www.planungsverband-rostock.de/wp-content/uploads/2025/12/4_1_Fachbeitrag_RREPRostockSept25.pdf#page=118",
+    evidence: "In der Regionalplanung Rostock sind die Anbindungen von Seehafen und Güterverkehrszentrum ausdrücklich erfasst. Die Ortsumgehung Wolgast berücksichtigt die Verkehrsanbindung der Insel Usedom. Offen sind vergleichbare Beispiele für weitere Wirtschafts- und Tourismusstandorte und veröffentlichte Entscheidungen, aus denen das Gewicht der Erreichbarkeit hervorgeht.",
+    status: "partial",
+    reason: "In der Regionalplanung Rostock sind die Anbindungen von Seehafen und Güterverkehrszentrum ausdrücklich erfasst. Die Ortsumgehung Wolgast berücksichtigt die Verkehrsanbindung der Insel Usedom.",
+    open: "Vergleichbare Beispiele für weitere Wirtschafts- und Tourismusstandorte und veröffentlichte Entscheidungen, aus denen das Gewicht der Erreichbarkeit hervorgeht.",
+    relatedSources: [
+      ["DEGES · Ortsumgehung Wolgast", "https://www.deges.de/projekte/projekt/b-111-neubau-ortsumgehung-wolgast/"]
+    ]
+  }],
+  "MV26-09-049": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesverwaltung beschreibt die Routenprüfung und das laufende Genehmigungsverfahren über VEMAGS. Der Landtag behandelte Anforderungen an Schwertransporte und die nutzbare Infrastruktur.",
+    sourceTitle: "Straßenbauverwaltung · Verfahren für Großraum- und Schwertransporte",
+    url: "https://www.strassen-mv.de/de/verwaltungsleistungen/grossraum-schwerverkehr/",
+    evidence: "Die Landesverwaltung beschreibt die Routenprüfung und das laufende Genehmigungsverfahren über VEMAGS. Der Landtag behandelte Anforderungen an Schwertransporte und die nutzbare Infrastruktur. Offen sind eine aktuelle Übersicht tatsächlich verfügbarer Korridore sowie belastbare Angaben zu Sperrungen, Umwegen und Genehmigungszeiten.",
+    status: "partial",
+    reason: "Die Landesverwaltung beschreibt die Routenprüfung und das laufende Genehmigungsverfahren über VEMAGS. Der Landtag behandelte Anforderungen an Schwertransporte und die nutzbare Infrastruktur.",
+    open: "Eine aktuelle Übersicht tatsächlich verfügbarer Korridore sowie belastbare Angaben zu Sperrungen, Umwegen und Genehmigungszeiten.",
+    relatedSources: [
+      ["Landtag · Anforderungen an Großraum- und Schwertransporte", "https://www.dokumentation.landtag-mv.de/parldok/dokument/55988/anforderungen_an_den_grossraum_und_schwertransportverkehr.pdf#page=1"]
+    ]
+  }],
+  "MV26-09-050": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Straßenbauverwaltung beschreibt die systematische Erfassung von Unfallhäufungen. Im Landkreis Vorpommern-Greifswald tagte die Unfallkommission im Dezember. Das Land dokumentiert zudem Schulwegsicherungsangebote.",
+    sourceTitle: "Straßenbauverwaltung · Analyse von Unfallhäufungen",
+    url: "https://www.strassen-mv.de/de/verkehr/verkehrssicherheit/",
+    evidence: "Die Straßenbauverwaltung beschreibt die systematische Erfassung von Unfallhäufungen. Im Landkreis Vorpommern-Greifswald tagte die Unfallkommission im Dezember. Das Land dokumentiert zudem Schulwegsicherungsangebote. Offen sind eine Übersicht ausgeführter Maßnahmen an Unfallstellen, Querungen und Schulwegen sowie deren Wirkungen auf Unfallzahlen und Geschwindigkeiten.",
+    status: "partial",
+    reason: "Die Straßenbauverwaltung beschreibt die systematische Erfassung von Unfallhäufungen. Im Landkreis Vorpommern-Greifswald tagte die Unfallkommission im Dezember. Das Land dokumentiert zudem Schulwegsicherungsangebote.",
+    open: "Eine Übersicht ausgeführter Maßnahmen an Unfallstellen, Querungen und Schulwegen sowie deren Wirkungen auf Unfallzahlen und Geschwindigkeiten.",
+    relatedSources: [
+      ["Landkreis · Unfallkommission im Dezember", "https://www.kreis-vg.de/Landkreis/PM-Archiv/F%C3%BCr-mehr-Sicherheit-auf-unseren-Stra%C3%9Fen-Unfallkommission-tagte.php?FID=3079.47859.1&ModID=255"],
+      ["Land · Schulwegsicherung", "https://www.land-mv.de/thema/verkehrssicherheit-und-schulweg"]
+    ]
+  }],
+  "MV26-09-051": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Autobahn GmbH meldete neue Schnellladeparks an der A14 in MV. Am 15. Dezember wurde der Ladepark der Stadtwerke Neustrelitz an der B96 eröffnet.",
+    sourceTitle: "Autobahn GmbH · Schnellladeparks an der A14",
+    url: "https://www.autobahn.de/presse/mitteilung/premiere-fuer-mecklenburg-vorpommern-schnellladeparks-an-der-a14-gehen-in-betrieb",
+    evidence: "Die Autobahn GmbH meldete neue Schnellladeparks an der A14 in MV. Am 15. Dezember wurde der Ladepark der Stadtwerke Neustrelitz an der B96 eröffnet. Offen sind Daten zu verbleibenden regionalen Versorgungslücken und Fälle, in denen Ladeparks planmäßig mit Großbatteriespeichern kombiniert werden.",
+    status: "partial",
+    reason: "Die Autobahn GmbH meldete neue Schnellladeparks an der A14 in MV. Am 15. Dezember wurde der Ladepark der Stadtwerke Neustrelitz an der B96 eröffnet.",
+    open: "Daten zu verbleibenden regionalen Versorgungslücken und Fälle, in denen Ladeparks planmäßig mit Großbatteriespeichern kombiniert werden.",
+    relatedSources: [
+      ["NDR/Tagesschau · Eröffnung in Neustrelitz", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/e-ladepark-in-neustrelitz-eroeffnet%2Cmvregioneubrandenburg-6160.html"]
+    ],
+    checklist: [
+      { title: "Schnellladeparks an der A14 sind in Betrieb", detail: "Die Autobahn GmbH meldet den Betrieb der Schnellladeparks.", source: 0 },
+      { title: "Ein weiterer Ladepark ist in Neustrelitz eröffnet", detail: "Der NDR dokumentiert die Eröffnung an der B96 am 15. Dezember.", source: 1 },
+      { title: "Flächendaten zeigen, wo das Angebot ausreichend ist und wo Versorgungslücken bleiben", detail: "Offen bleiben Auswertungen zur räumlichen Versorgung und zur Nachfrage." },
+      { title: "Kombinierte Vorhaben mit Lademöglichkeiten und Großbatteriespeicher sind dokumentiert", detail: "Offen bleibt die belegte Kopplung konkreter Ladeparks mit Großspeichern." }
+    ]
+  }],
+  "MV26-09-052": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "In Rostock fahren E-Busse und der dafür angepasste Betriebshof ist in Betrieb. Auf Rügen kam 2026 ein weiterer E-Bus hinzu. Für klimafreundlichen Schwerlastverkehr gibt es eine Bundesförderung.",
+    sourceTitle: "RSAG · Betriebshof und alternative Antriebe",
+    url: "https://www.rsag-online.de/unternehmen/presse/pressemitteilungen/2023/saubere-und-emissionsfreie-antriebstechniken-umgebauter-busbetriebshof-der-rsag-eingeweiht",
+    evidence: "In Rostock fahren E-Busse und der dafür angepasste Betriebshof ist in Betrieb. Auf Rügen kam 2026 ein weiterer E-Bus hinzu. Für klimafreundlichen Schwerlastverkehr gibt es eine Bundesförderung. Offen sind aktuelle Förderentscheidungen und eingesetzte Fahrzeuge für den Wirtschafts- und Schwerlastverkehr in MV sowie der Beitrag des Landes zu diesen Projekten.",
+    status: "partial",
+    reason: "In Rostock fahren E-Busse und der dafür angepasste Betriebshof ist in Betrieb. Auf Rügen kam 2026 ein weiterer E-Bus hinzu. Für klimafreundlichen Schwerlastverkehr gibt es eine Bundesförderung.",
+    open: "Aktuelle Förderentscheidungen und eingesetzte Fahrzeuge für den Wirtschafts- und Schwerlastverkehr in MV sowie der Beitrag des Landes zu diesen Projekten.",
+    relatedSources: [
+      ["Omnibusrevue · Weiterer E-Bus auf Rügen", "https://www.omnibusrevue.de/nachrichten/technik/elektromobilitaet-vvr-nimmt-weiteren-e-bus-auf-ruegen-in-betrieb-3823925"],
+      ["Bundesverkehrsministerium · Förderung Schwerlastverkehr", "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/005-schnieder-bmv-foerdert-klimafreundlichen-schwerlastverkehr.html"]
+    ]
+  }],
+  "MV26-09-053": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat ein Zielnetz entwickelt und 2026 Kommunen am Entwurf beteiligt. Das Straßenbauamt kündigte im Juni Arbeiten zur Schließung der Lücke zwischen Groß Schönwalde und Hanshagen an.",
+    sourceTitle: "Land · Landesradnetz",
+    url: "https://www.land-mv.de/seite/landesradnetz",
+    evidence: "Das Land hat ein Zielnetz entwickelt und 2026 Kommunen am Entwurf beteiligt. Das Straßenbauamt kündigte im Juni Arbeiten zur Schließung der Lücke zwischen Groß Schönwalde und Hanshagen an. Offen sind der verbindliche Netzstand, fertiggestellte Lückenschlüsse und ein Vergleich der durchgängig befahrbaren Strecken mit dem Ausgangsstand.",
+    status: "partial",
+    reason: "Das Land hat ein Zielnetz entwickelt und 2026 Kommunen am Entwurf beteiligt. Das Straßenbauamt kündigte im Juni Arbeiten zur Schließung der Lücke zwischen Groß Schönwalde und Hanshagen an.",
+    open: "Der verbindliche Netzstand, fertiggestellte Lückenschlüsse und ein Vergleich der durchgängig befahrbaren Strecken mit dem Ausgangsstand.",
+    relatedSources: [
+      ["Kröpelin · Beteiligung am Zielnetz", "https://kroepelin.sitzung-mv.de/public/vo020?TOLFDNR=13884&VOLFDNR=2332&refresh=false&selfaction=print"],
+      ["Straßenbauverwaltung · Lückenschluss", "https://www.strassen-mv.de/de/presse/informationen/?id=220891&processor=processor.sa.pressemitteilung"]
+    ],
+    checklist: [
+      { title: "Der Entwurf für das Landesradnetz ist veröffentlicht", detail: "Das Land dokumentiert den Zielnetzentwurf und den weiteren Prozess.", source: 0 },
+      { title: "Kommunen konnten 2026 zum Entwurf Stellung nehmen", detail: "Die Kröpeliner Verwaltung dokumentiert die Beteiligungsphase 2026.", source: 1 },
+      { title: "Zielnetz, realisierte Lückenschlüsse und der Zuwachs durchgängig befahrbarer Strecken sind dokumentiert", detail: "Offen bleiben der verbindliche Netzstand und der messbare Zuwachs durch realisierte Lückenschlüsse." }
+    ]
+  }],
+  "MV26-09-056": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Rostock meldete im September 28 neue Fahrradbügel. In Schwerin ist ein Fahrradparkhaus mit gesicherten Stellplätzen am Hauptbahnhof im Bau.",
+    sourceTitle: "Stadt Rostock · Neue Fahrradbügel",
+    url: "https://rathaus.rostock.de/meldungen/415103",
+    evidence: "Rostock meldete im September 28 neue Fahrradbügel. In Schwerin ist ein Fahrradparkhaus mit gesicherten Stellplätzen am Hauptbahnhof im Bau. Offen sind die Inbetriebnahme in Schwerin sowie eine Übersicht über die zusätzlich nutzbaren Stellplätze und deren Sicherungsstandard an weiteren Standorten.",
+    status: "partial",
+    reason: "Rostock meldete im September 28 neue Fahrradbügel. In Schwerin ist ein Fahrradparkhaus mit gesicherten Stellplätzen am Hauptbahnhof im Bau.",
+    open: "Die Inbetriebnahme in Schwerin sowie eine Übersicht über die zusätzlich nutzbaren Stellplätze und deren Sicherungsstandard an weiteren Standorten.",
+    relatedSources: [
+      ["Stadt Schwerin · Fahrradparkhaus am Bahnhof", "https://wirtschaft.schwerin.de/news/richtfest-mobilitaetsstation/"]
+    ]
+  }],
+  "MV26-09-059": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat Kommunen in die Netzplanung einbezogen. Landkreis Vorpommern-Rügen und Gemeinde Klausdorf haben für den Radweg an der NVP 10 die Aufgaben bei Planung, Bau und Unterhaltung in einer Kooperationsvereinbarung konkretisiert.",
+    sourceTitle: "Land · Gemeinsame Netzplanung",
+    url: "https://www.land-mv.de/seite/landesradnetz",
+    evidence: "Das Land hat Kommunen in die Netzplanung einbezogen. Landkreis Vorpommern-Rügen und Gemeinde Klausdorf haben für den Radweg an der NVP 10 die Aufgaben bei Planung, Bau und Unterhaltung in einer Kooperationsvereinbarung konkretisiert. Offen sind vergleichbare Vereinbarungen mit dem Land als Straßenbaulastträger und nachvollziehbare Ergebnisse auch für Sanierung und dauerhafte Unterhaltung.",
+    status: "partial",
+    reason: "Das Land hat Kommunen in die Netzplanung einbezogen. Landkreis Vorpommern-Rügen und Gemeinde Klausdorf haben für den Radweg an der NVP 10 die Aufgaben bei Planung, Bau und Unterhaltung in einer Kooperationsvereinbarung konkretisiert.",
+    open: "Vergleichbare Vereinbarungen mit dem Land als Straßenbaulastträger und nachvollziehbare Ergebnisse auch für Sanierung und dauerhafte Unterhaltung.",
+    relatedSources: [
+      ["Landkreis · Kooperationsvereinbarung NVP 10", "https://ris.kreis-vr.de/sessionnet/bi_vr/getfile.php?id=87248&type=do#page=2"]
+    ]
+  }],
+  "MV26-09-060": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Seit August können Anträge für den Radwegebau im Förderportal des LFI gestellt werden. Für das Sonderprogramm „Stadt und Land“ nennt das Land Bundesmittel bis 2030.",
+    sourceTitle: "LFI · Online-Anträge für den Radwegebau",
+    url: "https://www.lfi-mv.de/faq-foerderportal/",
+    evidence: "Seit August können Anträge für den Radwegebau im Förderportal des LFI gestellt werden. Für das Sonderprogramm „Stadt und Land“ nennt das Land Bundesmittel bis 2030. Offen sind verlässliche Bewilligungszeiträume je Förderprogramm und Vergleiche zu Bearbeitungsdauer, Zahl der Nachforderungen und Aufwand bei Kommunen.",
+    status: "partial",
+    reason: "Seit August können Anträge für den Radwegebau im Förderportal des LFI gestellt werden. Für das Sonderprogramm „Stadt und Land“ nennt das Land Bundesmittel bis 2030.",
+    open: "Verlässliche Bewilligungszeiträume je Förderprogramm und Vergleiche zu Bearbeitungsdauer, Zahl der Nachforderungen und Aufwand bei Kommunen.",
+    relatedSources: [
+      ["Land · Förderprogramme und Bundesmittel bis 2030", "https://land-mv.de/seite/foerderprogramme-radverkehrsinfrastruktur"]
+    ]
+  }],
+  "MV26-09-063": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die AGFK nennt in ihrer Mitteilung von 2026 Landesfördermittel als Finanzierungsquelle und dokumentiert laufende Beratung. Hinzu kommt das vom Bund geförderte Projekt LandRadMV.",
+    sourceTitle: "AGFK · Finanzierung der Facharbeit, PDF-S. 2",
+    url: "https://agfk-mv.de/wp-content/uploads/AGFK-MV_Pressemitteilung_Werkzeugkasten_KI-Assitenz.pdf#page=2",
+    evidence: "Die AGFK nennt in ihrer Mitteilung von 2026 Landesfördermittel als Finanzierungsquelle und dokumentiert laufende Beratung. Hinzu kommt das vom Bund geförderte Projekt LandRadMV. Offen sind Höhe, Laufzeit und dokumentierte Weiterförderung der fachlichen Arbeit aus Landesmitteln für die neue Wahlperiode.",
+    status: "partial",
+    reason: "Die AGFK nennt in ihrer Mitteilung von 2026 Landesfördermittel als Finanzierungsquelle und dokumentiert laufende Beratung. Hinzu kommt das vom Bund geförderte Projekt LandRadMV.",
+    open: "Höhe, Laufzeit und dokumentierte Weiterförderung der fachlichen Arbeit aus Landesmitteln für die neue Wahlperiode.",
+    relatedSources: [
+      ["AGFK · Bundesprojekt LandRadMV", "https://agfk-mv.de/2026/12/02/landradmv-gestartet-was-bremst-den-radwegebau-auf-dem-land/"],
+      ["Land · Bisherige AGFK-Förderung", "https://www.regierung-mv.de/Landesregierung/wm/Infrastruktur/Radverkehr/agfk-mv/"]
+    ]
+  }],
+  "MV26-09-064": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Verkehrsministerkonferenz beschloss im Oktober 2026 einstimmig, den Fußverkehr und seine Verknüpfung mit dem ÖPNV zu stärken. Der Beschluss betont sichere Querungen und barrierefreie Wege.",
+    sourceTitle: "Verkehrsministerkonferenz · TOP 6.6, PDF-S. 97–98",
+    url: "https://table.media/assets/berlin/26_10_29_vmk-ergebnisse.pdf#page=97",
+    evidence: "Die Verkehrsministerkonferenz beschloss im Oktober 2026 einstimmig, den Fußverkehr und seine Verknüpfung mit dem ÖPNV zu stärken. Der Beschluss betont sichere Querungen und barrierefreie Wege. Offen sind eine konkretere Forderung des Landes gegenüber dem Bund zu Rechten und Regelungen für zu Fuß Gehende und der weitere Umgang des Bundes mit dem Beschluss.",
+    status: "partial",
+    reason: "Die Verkehrsministerkonferenz beschloss im Oktober 2026 einstimmig, den Fußverkehr und seine Verknüpfung mit dem ÖPNV zu stärken. Der Beschluss betont sichere Querungen und barrierefreie Wege.",
+    open: "Eine konkretere Forderung des Landes gegenüber dem Bund zu Rechten und Regelungen für zu Fuß Gehende und der weitere Umgang des Bundes mit dem Beschluss.",
+    relatedSources: [
+      ["Bund · Rolle der Verkehrsministerkonferenz", "https://www.bmv.de/DE/Ministerium/Ministerkonferenzen/Verkehrsministerkonferenz/verkehrsministerkonferenz.html"]
+    ]
+  }],
+  "MV26-09-065": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Landesverkehrswacht und Land dokumentieren Angebote für Kinder, ältere Menschen und junge Fahrerinnen und Fahrer.",
+    sourceTitle: "Land · Verkehrssicherheitsarbeit",
+    url: "https://www.land-mv.de/seite/verkehrssicherheit",
+    evidence: "Landesverkehrswacht und Land dokumentieren Angebote für Kinder, ältere Menschen und junge Fahrerinnen und Fahrer. Offen sind konkrete zusätzliche Angebote, die Menschen mit Behinderungen einbeziehen, und Vergleichszahlen zu Umfang und Teilnahme bei allen vier Zielgruppen.",
+    status: "partial",
+    reason: "Landesverkehrswacht und Land dokumentieren Angebote für Kinder, ältere Menschen und junge Fahrerinnen und Fahrer.",
+    open: "Konkrete zusätzliche Angebote, die Menschen mit Behinderungen einbeziehen, und Vergleichszahlen zu Umfang und Teilnahme bei allen vier Zielgruppen.",
+    relatedSources: [
+      ["Landesverkehrswacht · Angebote für Schulen", "https://www.verkehrswacht-mv.de/angebote/schule"],
+      ["Landesverkehrswacht · Junge Fahrerinnen und Fahrer", "https://www.verkehrswacht-mv.de/angebote/junge-fahrer-fahrerinnen"],
+      ["Landesverkehrswacht · Sicher mobil", "https://www.verkehrswacht-mv.de/angebote/erwachsene-senioren/sicher-mobil"]
+    ]
+  }],
+  "MV26-09-066": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land und die Landesverkehrswacht unterstützen Schulwegsicherung und Mobilitätsbildung. In Rostock ist eine Abstimmung mit der RSAG zu einer konkreten Schulwegsituation dokumentiert.",
+    sourceTitle: "Land · Sichere Schulwege",
+    url: "https://www.land-mv.de/thema/verkehrssicherheit-und-schulweg",
+    evidence: "Das Land und die Landesverkehrswacht unterstützen Schulwegsicherung und Mobilitätsbildung. In Rostock ist eine Abstimmung mit der RSAG zu einer konkreten Schulwegsituation dokumentiert. Offen sind eine Übersicht tatsächlich eingeführter Schulwegpläne und baulicher Verbesserungen auf Wegen zu Kitas, Schulen und Haltestellen.",
+    status: "partial",
+    reason: "Das Land und die Landesverkehrswacht unterstützen Schulwegsicherung und Mobilitätsbildung. In Rostock ist eine Abstimmung mit der RSAG zu einer konkreten Schulwegsituation dokumentiert.",
+    open: "Eine Übersicht tatsächlich eingeführter Schulwegpläne und baulicher Verbesserungen auf Wegen zu Kitas, Schulen und Haltestellen.",
+    relatedSources: [
+      ["Landesverkehrswacht · Schulwegsicherung in MV", "https://www.verkehrswacht-mv.de/angebote/schulwegsicherung-mv"],
+      ["Stadt Rostock · Vorlage zur Schulwegsituation", "https://ksd.rostock.de/bi/vo020?TOLFDNR=7229906&VOLFDNR=1030332&refresh=false"]
+    ],
+    checklist: [
+      { title: "Die Landesverkehrswacht bietet Schulwegsicherung und Materialien für die Mobilitätsbildung an", detail: "Die Landesverkehrswacht bietet Informationen und praktische Bausteine für sichere Schulwege.", source: 1 },
+      { title: "Eine Kommune hat eine konkrete Schulwegsituation mit dem Verkehrsunternehmen bearbeitet", detail: "Die Rostocker Vorlage hält die Abstimmung mit der RSAG fest.", source: 2 },
+      { title: "Datierte Schulwegpläne und bauliche Verbesserungen an Wegen zu Kitas, Schulen und Haltestellen sind für weitere Kommunen dokumentiert", detail: "Benötigt werden dokumentierte Schulwegpläne und realisierte Verbesserungen in weiteren Kommunen." }
+    ]
+  }],
+  "MV26-09-067": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesverkehrswacht stellt die MV-Rallye mit Bike & Bahn für die Klassen 7 bis 9 als aktuelles Angebot bereit. Laut DB Regio unterstützte das Landesamt für Umwelt, Naturschutz und Geologie die Erstellung der kostenlosen digitalen Unterrichtsmaterialien.",
+    sourceTitle: "Landesverkehrswacht · MV-Rallye für Schulen",
+    url: "https://www.verkehrswacht-mv.de/angebote/schule/mv-rallye-mit-bike-und-bahn",
+    evidence: "Die Landesverkehrswacht stellt die MV-Rallye mit Bike & Bahn für die Klassen 7 bis 9 als aktuelles Angebot bereit. Laut DB Regio unterstützte das Landesamt für Umwelt, Naturschutz und Geologie die Erstellung der kostenlosen digitalen Unterrichtsmaterialien. Offen bleibt der erneute Nachweis des Angebots und der Unterstützung im nächsten Schuljahr. Nutzungszahlen können seine Reichweite genauer zeigen.",
+    status: "done",
+    reason: "Die Landesverkehrswacht stellt die MV-Rallye mit Bike & Bahn für die Klassen 7 bis 9 als aktuelles Angebot bereit. Laut DB Regio unterstützte das Landesamt für Umwelt, Naturschutz und Geologie die Erstellung der kostenlosen digitalen Unterrichtsmaterialien.",
+    open: "Der erneute Nachweis des Angebots und der Unterstützung im nächsten Schuljahr. Nutzungszahlen können seine Reichweite genauer zeigen.",
+    relatedSources: [
+      ["DB Regio · Kooperationsprojekt", "https://www.dbregio-mecklenburg-vorpommern.de/db-regio-mv/Neues-E-Learning-Programm-fuer-Schulen-zur-Verkehrssicherheit-in-MV--13731574"]
+    ]
+  }],
+  "MV26-09-073": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Regionalisierungsgesetz regelt Bundesmittel und setzt für das Deutschlandticket einen Rahmen bis Ende 2030. MV hat eine Richtlinie zum Ausgleich von Mindereinnahmen 2026 veröffentlicht. Das Land fördert kommunale Rufbusse und Regiobusse über eigene Programme.",
+    sourceTitle: "Bund · § 9 Regionalisierungsgesetz",
+    url: "https://www.gesetze-im-internet.de/regg/__9.html",
+    evidence: "Das Regionalisierungsgesetz regelt Bundesmittel und setzt für das Deutschlandticket einen Rahmen bis Ende 2030. MV hat eine Richtlinie zum Ausgleich von Mindereinnahmen 2026 veröffentlicht. Das Land fördert kommunale Rufbusse und Regiobusse über eigene Programme. Offen sind eine längerfristige, nachvollziehbare Gesamtlösung für Bus und Bahn zwischen allen drei Ebenen und die Finanzierung über bestehende Befristungen hinaus.",
+    status: "partial",
+    reason: "Das Regionalisierungsgesetz regelt Bundesmittel und setzt für das Deutschlandticket einen Rahmen bis Ende 2030. MV hat eine Richtlinie zum Ausgleich von Mindereinnahmen 2026 veröffentlicht. Das Land fördert kommunale Rufbusse und Regiobusse über eigene Programme.",
+    open: "Eine längerfristige, nachvollziehbare Gesamtlösung für Bus und Bahn zwischen allen drei Ebenen und die Finanzierung über bestehende Befristungen hinaus.",
+    relatedSources: [
+      ["Land · Deutschlandticket-Richtlinie 2026, PDF-S. 11", "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/AmtsBl.M-V/AmtsBl.%20M-V_52_2025-1.pdf#page=11"],
+      ["VMV · Förderunterlagen für Busverkehre", "https://www.vmv-mbh.de/die-vmv/foerderung/downloads/"]
+    ]
+  }],
+  "MV26-09-074": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der MV-Verkehrsminister verlangte im August 2026 eine Erhöhung der Regionalisierungsmittel. Die Verkehrsministerkonferenz bekräftigte im Oktober einstimmig ihre Forderung nach einer unverzüglichen und ausreichenden Aufstockung. Für das Deutschlandticket besteht eine Bundesregelung bis 2030.",
+    sourceTitle: "Land · Position zur ostdeutschen Verkehrsministerkonferenz",
+    url: "https://www.regierung-mv.de/Landesregierung/wm/Aktuell/?id=222406&processor=processor.sa.pressemitteilung",
+    evidence: "Der MV-Verkehrsminister verlangte im August 2026 eine Erhöhung der Regionalisierungsmittel. Die Verkehrsministerkonferenz bekräftigte im Oktober einstimmig ihre Forderung nach einer unverzüglichen und ausreichenden Aufstockung. Für das Deutschlandticket besteht eine Bundesregelung bis 2030. Offen sind ein konkreter Vorstoß des Landes zur Höhe des Sockelbetrags, zur künftigen Dynamisierung und zur ausreichenden Finanzierung des Tickets.",
+    status: "partial",
+    reason: "Der MV-Verkehrsminister verlangte im August 2026 eine Erhöhung der Regionalisierungsmittel. Die Verkehrsministerkonferenz bekräftigte im Oktober einstimmig ihre Forderung nach einer unverzüglichen und ausreichenden Aufstockung. Für das Deutschlandticket besteht eine Bundesregelung bis 2030.",
+    open: "Ein konkreter Vorstoß des Landes zur Höhe des Sockelbetrags, zur künftigen Dynamisierung und zur ausreichenden Finanzierung des Tickets.",
+    relatedSources: [
+      ["Verkehrsministerkonferenz · Regionalisierungsmittel, PDF-S. 47", "https://table.media/assets/berlin/26_10_29_vmk-ergebnisse.pdf#page=47"],
+      ["Bund · Deutschlandticket-Finanzierung", "https://www.gesetze-im-internet.de/regg/__9.html"]
+    ],
+    checklist: [
+      { title: "MV hat eine Erhöhung der Regionalisierungsmittel öffentlich gefordert", detail: "Das Land dokumentiert die Forderung seines Verkehrsministers im August 2026.", source: 0 },
+      { title: "Die Länder haben die Aufstockung beim Bund gemeinsam und einstimmig eingefordert", detail: "Die einstimmige Entschließung fordert eine unverzügliche und ausreichende Erhöhung.", source: 1 },
+      { title: "Konkrete Forderungen von MV zu Sockelbetrag, Dynamisierung und auskömmlicher Finanzierung des Deutschlandtickets sind veröffentlicht", detail: "Offen ist die konkrete Landesforderung zu Sockelbetrag, Anpassungsrate und Finanzierung des Deutschlandtickets." }
+    ]
   }]
 };
