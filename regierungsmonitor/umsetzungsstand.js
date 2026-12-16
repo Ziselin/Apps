@@ -2754,6 +2754,31 @@ const publishedReviews = {
     relatedSources: [
       ["IT-Planungsrat · Jahresbericht zum Vorsitz Mecklenburg-Vorpommerns und zur Vorbereitung der EUDI-Wallet", "https://www.it-planungsrat.de/fileadmin/it-planungsrat/der-it-planungsrat/IT-PLR_Jahresbericht_2025-26_barrierefrei.pdf#page=14"]
     ]
+  }, {
+    "date": "2026-12-11",
+    "type": "Verkündung",
+    "text": "Am 11. Dezember 2026 wurde das Digitale Identitätengesetz im Bundesgesetzblatt verkündet.",
+    "evidence": "Die nationale Rechtsgrundlage für die Europäische Brieftasche für die Digitale Identität ist verkündet. Die staatliche Lösung und die Anbindung an Verwaltungsdienste waren bereits in Vorbereitung.",
+    "reason": "Das verkündete Bundesgesetz schafft die Rechtsgrundlage. Ein in Mecklenburg-Vorpommern nutzbarer Verwaltungsdienst mit erprobter Identifikation und Datenfreigabe ist noch nicht belegt.",
+    "reviewed": "2026-12-16",
+    "status": "active",
+    "open": "Ein freigeschalteter Verwaltungsdienst in Mecklenburg-Vorpommern und ein dokumentierter Test, in dem Identifikation und Datenfreigabe mit der Wallet funktionieren.",
+    "sourceTitle": "Bundesgesetzblatt · Digitales Identitätengesetz vom 8. Dezember 2026, verkündet am 11. Dezember",
+    "url": "https://www.recht.bund.de/bgbl/1/2026/372/VO.html",
+    "relatedSources": [
+      [
+        "Digitales Identitätengesetz · Fundstelle und Auszug aus dem Bundesgesetzblatt",
+        "https://synlegis.de/bgbl/1/2026/372"
+      ],
+      [
+        "Bundesdigitalministerium · Staatliche EUDI-Wallet und Einführung ab Anfang 2027",
+        "https://bmds.bund.de/themen/digitaler-staat/digitale-identitaeten/eudi-wallet"
+      ],
+      [
+        "IT-Planungsrat · Jahresbericht zum Vorsitz Mecklenburg-Vorpommerns und zur Vorbereitung der EUDI-Wallet",
+        "https://www.it-planungsrat.de/fileadmin/it-planungsrat/der-it-planungsrat/IT-PLR_Jahresbericht_2025-26_barrierefrei.pdf#page=14"
+      ]
+    ]
   }],
   "MV26-21-055": [{
     date: "2026-12-11",
@@ -2842,6 +2867,31 @@ const publishedReviews = {
     relatedSources: [
       ["Landesregierung M-V · Wohngeld und Online-Antrag", "https://land-mv.de/seite/wohngeld"],
       ["Bundesarbeitsministerium · Roadmap zur Digitalisierung der Sozialverwaltung", "https://www.bmas.de/DE/Soziales/Modernisierung-des-Sozialstaats/Digitalisierung-und-Modernisierung-der-Verwaltung/Digitalisierung-der-Sozialverwaltung/digitalisierung-der-sozialverwaltung-roadmap-und-naechste-schritte.html"]
+    ]
+  }, {
+    "date": "2026-12-10",
+    "type": "Beschluss der MPK",
+    "text": "Die Ministerpräsidentenkonferenz beschloss am 10. Dezember 2026 weitere Arbeiten zur Bündelung, Digitalisierung und Modernisierung sozialstaatlicher Verwaltungsleistungen.",
+    "evidence": "Die Länder haben sich auf gemeinsame vorbereitende Arbeiten verständigt. Der Landeshaushalt ermöglicht bereits den Aufbau von IT-Fachverfahren insbesondere für die Eingliederungshilfe.",
+    "reason": "Der MPK-Beschluss und die Vorbereitung im Landeshaushalt belegen konkrete Schritte. Eine im vorgesehenen Sozialbereich durchgängig eingesetzte gemeinsame Plattform in Mecklenburg-Vorpommern ist noch nicht nachgewiesen.",
+    "reviewed": "2026-12-16",
+    "status": "active",
+    "open": "Wirksame landesrechtliche Grundlagen, in Betrieb genommene Plattformen im vorgesehenen Sozialbereich und Nachweise über gemeinsame Bearbeitungsstandards und nutzbare Planungsdaten.",
+    "sourceTitle": "MPK · Beschluss zur Digitalisierung sozialstaatlicher Leistungen vom 10. Dezember 2026",
+    "url": "https://www.rlp.de/fileadmin/02/MPK_Vorsitz/Beschlluesse_MPK_10122026/TOP_1.5.3_Umsetzung_der_Sozialstaatsreform_Buendelung_Digitalisierung_und_Modernisierung_sozialstaatlicher_Verwaltungsleistungen.pdf#page=1",
+    "relatedSources": [
+      [
+        "Finanzministerium M-V · Haushaltsgesetz 2026/27, § 8 Absatz 24 zur Eingliederungshilfe",
+        "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=19"
+      ],
+      [
+        "Landesregierung M-V · Wohngeld und Online-Antrag",
+        "https://land-mv.de/seite/wohngeld"
+      ],
+      [
+        "Bundesarbeitsministerium · Roadmap zur Digitalisierung der Sozialverwaltung",
+        "https://www.bmas.de/DE/Soziales/Modernisierung-des-Sozialstaats/Digitalisierung-und-Modernisierung-der-Verwaltung/Digitalisierung-der-Sozialverwaltung/digitalisierung-der-sozialverwaltung-roadmap-und-naechste-schritte.html"
+      ]
     ]
   }],
   "MV26-21-076": [{
@@ -13992,6 +14042,1343 @@ const publishedReviews = {
       ["4. Bürgermeisterfachtagung: lpb-mv", "https://www.lpb-mv.de/nc/veranstaltungen/details/4-buergermeisterfachtagung/"],
       ["Bürgerbeteiligung stärken - Bürgerräte für MV", "https://buergerraete-mv.de/"],
       ["K80/26 Qualifizierung zum/zur Kommunalberater:in Kinder- und Jugendbeteiligung in Güstrow - weiterbildung-mv.de", "https://www.weiterbildung-mv.de/kurs/k80-26-qualifizierung-zum-zur-kommunalberater-in-kinder-und-jugendbeteiligung-guestrow/id%3A381270/mode%3Asearchext/page%3A4"]
+    ]
+  }],
+  "MV26-21-004": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Stabilitätsbericht 2026 beschreibt die Haushaltslage. Der MV-Plan dokumentiert bewilligte Investitionen, und das Land hat den Wechsel zu einem neuen Haushalts- und Abrechnungssystem vorbereitet. Das belegt Schritte bei Investitionen und Modernisierung.",
+    sourceTitle: "Stabilitätsbericht 2026 vorgelegt · Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/stabilitaetsbericht-2026-vorgelegt-0",
+    evidence: "Der Stabilitätsbericht 2026 beschreibt die Haushaltslage. Der MV-Plan dokumentiert bewilligte Investitionen, und das Land hat den Wechsel zu einem neuen Haushalts- und Abrechnungssystem vorbereitet. Das belegt Schritte bei Investitionen und Modernisierung.",
+    status: "partial",
+    reason: "Der Stabilitätsbericht 2026 beschreibt die Haushaltslage. Der MV-Plan dokumentiert bewilligte Investitionen, und das Land hat den Wechsel zu einem neuen Haushalts- und Abrechnungssystem vorbereitet. Das belegt Schritte bei Investitionen und Modernisierung.",
+    open: "Eine gemeinsame Bilanz mit tatsächlich wirksamen Konsolidierungsmaßnahmen, dokumentierten Strukturänderungen und Ergebnissen der Wachstumsförderung. Finanzkennzahlen über mehrere Jahre vergleichen.",
+    relatedSources: [
+      ["Der Finanzplan 2025 bis 2030 des Landes Mecklenburg-Vorpommern nach dem Gemeinsamen Schema des Stabilitätsrats", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5198.pdf#page=48"],
+      ["MV-Plan 2035: Rund 30 Prozent der Mittel bereits bewilligt · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/mv-plan-2035-rund-30-prozent-der-mittel-bereits-bewilligt"],
+      ["Neues Haushalts- und Abrechnungssystem des Landes startet zum Jahreswechsel · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/neues-haushalts-und-abrechnungssystem-des-landes-startet-zum"]
+    ]
+  }],
+  "MV26-21-010": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Landeshaushalt und die Finanzplanung weisen die Finanzierung von EU-Fonds aus. Für Bundesprogramme ist etwa der Landesbeitrag zum Startchancen-Programm dokumentiert. Die Haushaltsansätze zeigen die Finanzierungsvorsorge.",
+    sourceTitle: "XI. Europäische Fonds ELER, EFRE und ESF",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=12",
+    evidence: "Der Landeshaushalt und die Finanzplanung weisen die Finanzierung von EU-Fonds aus. Für Bundesprogramme ist etwa der Landesbeitrag zum Startchancen-Programm dokumentiert. Die Haushaltsansätze zeigen die Finanzierungsvorsorge.",
+    status: "partial",
+    reason: "Der Landeshaushalt und die Finanzplanung weisen die Finanzierung von EU-Fonds aus. Für Bundesprogramme ist etwa der Landesbeitrag zum Startchancen-Programm dokumentiert. Die Haushaltsansätze zeigen die Finanzierungsvorsorge.",
+    open: "Programmbezogene Ist-Zahlungen mit getrenntem Landes-, Bundes- und EU-Anteil für den aktuellen Berichtszeitraum.",
+    relatedSources: [
+      ["Haushaltsplan M-V 2026/2027", "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=82"],
+      ["Europaportal MV · EU-Fonds 2021–2027 und Projekte", "https://www.europa-mv.de/foerderinstrumente/fonds_mv/"],
+      ["Landeshaushalt 2026/27 · Einzelplan Bildung, Chancenbudgets", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP07-Bildung.pdf#page=101"],
+      ["Bundesregierung · Mittelverwendung des Startchancen-Programms, Drucksache 21/9313", "https://dserver.bundestag.de/btd/21/093/2109313.pdf#page=1"]
+    ],
+    checklist: [
+      { title: "Landes-, Bundes- und EU-Finanzierungsrahmen in Haushalts- und Förderunterlagen ausgewiesen", detail: "Die Landesunterlagen weisen die Struktur der europäischen Fonds und ihre Verankerung im Landeshaushalt aus.", source: 0 },
+      { title: "Finanzierungsvorsorge für das Startchancen-Programm dokumentiert", detail: "Der Bildungsplan veranschlagt Mittel für Chancenbudgets und die Umsetzung an Startchancen-Schulen.", source: 3 },
+      { title: "Tatsächliche Zahlungen je Programm nach Landes-, Bundes- und EU-Mitteln aufgeschlüsselt", detail: "Bewilligungen und ausgezahlte Mittel sollen je Förderprogramm und Haushaltsjahr nach Herkunft aufgeschlüsselt werden." }
+    ]
+  }],
+  "MV26-21-011": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landeshaushaltsordnung und Förderinformationen regeln Verwendungsnachweise. Das Landesförderinstitut ermöglicht die digitale Einreichung von Unterlagen. Damit sind Regeln und ein konkreter Meldeweg belegt.",
+    sourceTitle: "Landeshaushaltsordnung Mecklenburg-Vorpommern (LHO)",
+    url: "https://land-mv.de/sites/default/files/2026-10/LHO-VV-Gesamt%2BDezember%2B2024.pdf#page=174",
+    evidence: "Die Landeshaushaltsordnung und Förderinformationen regeln Verwendungsnachweise. Das Landesförderinstitut ermöglicht die digitale Einreichung von Unterlagen. Damit sind Regeln und ein konkreter Meldeweg belegt.",
+    status: "partial",
+    reason: "Die Landeshaushaltsordnung und Förderinformationen regeln Verwendungsnachweise. Das Landesförderinstitut ermöglicht die digitale Einreichung von Unterlagen. Damit sind Regeln und ein konkreter Meldeweg belegt.",
+    open: "Förderbedingungen und tatsächlich genutzte Berichte, die zeigen, welche Empfänger welche Wirkungsdaten mit dem Land teilen. Die bisherige Nachweispraxis und neue Anforderungen vergleichbar ausweisen.",
+    relatedSources: [
+      ["Neues Förderportal startet · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/neues-foerderportal-startet"],
+      ["Informationen zur Projektförderung · Regierung MV", "https://land-mv.de/seite/informationen-zur-projektfoerderung"]
+    ]
+  }],
+  "MV26-21-N002": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Bund-Länder-Unterlagen dokumentieren Vereinbarungen über die Finanzierung neuer Aufgaben. Sie geben den bundesweiten Rahmen wieder. Eine konkrete Landesentscheidung nach dem zugesagten Grundsatz war in den geprüften Unterlagen nicht auffindbar.",
+    sourceTitle: "Koalitionsvertrag · PDF-Seite 150",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=150",
+    evidence: "Die Bund-Länder-Unterlagen dokumentieren Vereinbarungen über die Finanzierung neuer Aufgaben. Sie geben den bundesweiten Rahmen wieder. Eine konkrete Landesentscheidung nach dem zugesagten Grundsatz war in den geprüften Unterlagen nicht auffindbar.",
+    status: "noEvidence",
+    reason: "Die Bund-Länder-Unterlagen dokumentieren Vereinbarungen über die Finanzierung neuer Aufgaben. Sie geben den bundesweiten Rahmen wieder. Eine konkrete Landesentscheidung nach dem zugesagten Grundsatz war in den geprüften Unterlagen nicht auffindbar.",
+    open: "Eine begründete Annahme oder Ablehnung eines befristeten Bundesangebots für dauerhaft höhere Standards in Mecklenburg-Vorpommern.",
+    relatedSources: [
+      ["Bund-Länder-Beratungen im Juni 2026 · Bundesregierung", "https://www.bundesregierung.de/breg-de/aktuelles/bund-laender-beratungen-juni-26-2437146"],
+      ["Bundesministerium der Finanzen", "https://files.insm.de/uploads/2026/07/U2-Papier-zur-Veranlassungskonnexitaet_260626.pdf#page=1"]
+    ]
+  }],
+  "MV26-21-012": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Doppelhaushalt legt einen Schwerpunkt auf Bildung. Für Startchancen-Schulen sind Finanzmittel vorgesehen, und auch der höhere Ansatz für Schulfahrten zu Gedenkstätten ist im Landeshaushalt konkret ausgewiesen.",
+    sourceTitle: "Doppelhaushalt 2026/2027: Bildung weiter Schwerpunkt",
+    url: "https://www.bildung-mv.de/aktuelles/doppelhaushalt-2026-2027/",
+    evidence: "Der Doppelhaushalt legt einen Schwerpunkt auf Bildung. Für Startchancen-Schulen sind Finanzmittel vorgesehen, und auch der höhere Ansatz für Schulfahrten zu Gedenkstätten ist im Landeshaushalt konkret ausgewiesen.",
+    status: "partial",
+    reason: "Der Doppelhaushalt legt einen Schwerpunkt auf Bildung. Für Startchancen-Schulen sind Finanzmittel vorgesehen, und auch der höhere Ansatz für Schulfahrten zu Gedenkstätten ist im Landeshaushalt konkret ausgewiesen.",
+    open: "Für zusätzliche Qualitätsmaßnahmen die eingesetzten Landesmittel gegenüber dem Ausgangsstand und die tatsächlichen Ausgaben je Maßnahme nachweisen.",
+    relatedSources: [
+      ["Landeshaushalt 2026/27 · Einzelplan Bildung, Chancenbudgets", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP07-Bildung.pdf#page=101"],
+      ["Landeshaushalt 2026/27 · Einzelplan Bildung, Förderung von Gedenkstättenfahrten", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP07-Bildung.pdf#page=82"],
+      ["Bundesregierung · Mittelverwendung des Startchancen-Programms, Drucksache 21/9313", "https://dserver.bundestag.de/btd/21/093/2109313.pdf#page=1"]
+    ]
+  }],
+  "MV26-21-013": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Finanzplanung und Bildungshaushalt dokumentieren die Ausgangslage. Eine gemeinsam ausgewiesene Entlastung aus günstigerem Länderfinanzausgleich und frei werdenden Ressourcen im Kita- und Schulsystem ist darin bisher nicht nachvollziehbar.",
+    sourceTitle: "Koalitionsvertrag · PDF-Seite 150",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=150",
+    evidence: "Finanzplanung und Bildungshaushalt dokumentieren die Ausgangslage. Eine gemeinsam ausgewiesene Entlastung aus günstigerem Länderfinanzausgleich und frei werdenden Ressourcen im Kita- und Schulsystem ist darin bisher nicht nachvollziehbar.",
+    status: "noEvidence",
+    reason: "Finanzplanung und Bildungshaushalt dokumentieren die Ausgangslage. Eine gemeinsam ausgewiesene Entlastung aus günstigerem Länderfinanzausgleich und frei werdenden Ressourcen im Kita- und Schulsystem ist darin bisher nicht nachvollziehbar.",
+    open: "Belegen, ob beide Bedingungen eingetreten sind, welcher Betrag frei wurde und wo er im Bildungssystem eingesetzt wurde. Bis zum Eintritt beider Bedingungen bleibt der Sonderfall offen.",
+    relatedSources: [
+      ["Der Finanzplan 2025 bis 2030 des Landes Mecklenburg-Vorpommern nach dem Gemeinsamen Schema des Stabilitätsrats", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5198.pdf#page=48"],
+      ["Doppelhaushalt 2026/2027: Bildung weiter Schwerpunkt", "https://www.bildung-mv.de/aktuelles/doppelhaushalt-2026-2027/"]
+    ],
+    checklist: [
+      { title: "Abweichung der Einnahmen aus dem Länderfinanzausgleich gegenüber der ursprünglichen Erwartung festgestellt", detail: "Benötigt wird der Vergleich des tatsächlichen Mittelrückgangs mit der zugrunde gelegten Finanzplanung." },
+      { title: "Durch Weiterentwicklung von Kita und Schule frei werdende Ressourcen beziffert", detail: "Das Land soll die zusätzlich frei werdenden Ressourcen aus Kita und Schule getrennt beziffern." },
+      { title: "Mittelverbleib im Bildungssystem anhand von Haushalt und Ausgaben dokumentiert", detail: "Erst wenn beide Voraussetzungen vorliegen, lässt sich anhand der Haushaltsrechnung der Verbleib der Mittel nachvollziehen." }
+    ]
+  }],
+  "MV26-21-016": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Haushaltsunterlagen dokumentieren eine organisatorische Bündelung von Zuständigkeiten für Staatsmodernisierung und die interne Beratung für Prozess- und Organisationsfragen.",
+    sourceTitle: "Drucksache 8/5200                                                                         Landtag Mecklenburg-Vorpommern - 8. Wahlperiode",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=30",
+    evidence: "Haushaltsunterlagen dokumentieren eine organisatorische Bündelung von Zuständigkeiten für Staatsmodernisierung und die interne Beratung für Prozess- und Organisationsfragen.",
+    status: "active",
+    reason: "Haushaltsunterlagen dokumentieren eine organisatorische Bündelung von Zuständigkeiten für Staatsmodernisierung und die interne Beratung für Prozess- und Organisationsfragen.",
+    open: "Ein ressortübergreifendes Prüfergebnis mit untersuchten Aufgaben, Prioritäten und begründeten Vorschlägen zur Neuordnung. Die anschließende Umsetzung getrennt nachhalten.",
+    relatedSources: [
+      ["Haushaltsplan-Entwurf M-V 2026/2027", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP05-Finanzen-Digitalisierung.pdf#page=5"],
+      ["Haushaltsplan-Entwurf M-V 2026/2027", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP05-Finanzen-Digitalisierung.pdf#page=31"]
+    ]
+  }],
+  "MV26-21-024": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Ministerien veröffentlichen Organigramme. Die vorliegenden Fassungen beschreiben den organisatorischen Aufbau und liefern Ausgangsdaten für spätere Vergleiche.",
+    sourceTitle: "Organigramm - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Landesregierung/bm/Ministerium/Organigramm",
+    evidence: "Die Ministerien veröffentlichen Organigramme. Die vorliegenden Fassungen beschreiben den organisatorischen Aufbau und liefern Ausgangsdaten für spätere Vergleiche.",
+    status: "noEvidence",
+    reason: "Die Ministerien veröffentlichen Organigramme. Die vorliegenden Fassungen beschreiben den organisatorischen Aufbau und liefern Ausgangsdaten für spätere Vergleiche.",
+    open: "Vergleichbare Organigramme und Zahlen zu direkt unterstellten Beschäftigten oder Einheiten, aus denen sich größere Leitungsspannen ablesen lassen.",
+    relatedSources: [
+      ["Organigramm - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/im/Ministerium/Organigramm"],
+      ["Koalitionsvertrag · PDF-Seite 151", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=151"]
+    ]
+  }],
+  "MV26-21-026": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Haushaltsaufstellungserlass beschreibt den Modernisierungsfonds und seine Verwendung. Unterlagen zum Finanzressort dokumentieren die Einbettung der Modernisierungsarbeit in die Landesverwaltung.",
+    sourceTitle: "Finanzministerium",
+    url: "https://www.regierung-mv.de/serviceassistent/download?id=1675875#page=8",
+    evidence: "Der Haushaltsaufstellungserlass beschreibt den Modernisierungsfonds und seine Verwendung. Unterlagen zum Finanzressort dokumentieren die Einbettung der Modernisierungsarbeit in die Landesverwaltung.",
+    status: "partial",
+    reason: "Der Haushaltsaufstellungserlass beschreibt den Modernisierungsfonds und seine Verwendung. Unterlagen zum Finanzressort dokumentieren die Einbettung der Modernisierungsarbeit in die Landesverwaltung.",
+    open: "Eine aktuelle Liste der aus dem Fonds bewilligten Projekte, der gebundenen oder ausgezahlten Beträge und der dokumentierten Verbesserungen je Projekt.",
+    relatedSources: [
+      ["Haushaltsplan-Entwurf M-V 2026/2027", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP05-Finanzen-Digitalisierung.pdf#page=11"],
+      ["Drucksache 8/5200                                                                         Landtag Mecklenburg-Vorpommern - 8. Wahlperiode", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=30"],
+      ["Finanzministerium MV · Bewirtschaftungserlass 2026, Titel 1108 461.03", "https://land-mv.de/sites/default/files/2026-10/1.%2BBewirtschaftungserlass%2B2026%2Bnebst%2BAnlagen-1.pdf#page=48"]
+    ]
+  }],
+  "MV26-21-027": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Haushaltsentwurf und die Darstellung des Finanzministeriums dokumentieren die MV-Beratung als interne Einheit mit Methoden für Projektmanagement, Prozessanalyse und Organisation.",
+    sourceTitle: "Drucksache 8/5200",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=84",
+    evidence: "Der Haushaltsentwurf und die Darstellung des Finanzministeriums dokumentieren die MV-Beratung als interne Einheit mit Methoden für Projektmanagement, Prozessanalyse und Organisation.",
+    status: "active",
+    reason: "Der Haushaltsentwurf und die Darstellung des Finanzministeriums dokumentieren die MV-Beratung als interne Einheit mit Methoden für Projektmanagement, Prozessanalyse und Organisation.",
+    open: "Datierte Beratungsaufträge und dokumentierte Ergebnisse aus Ministerien. Für eine Weiterentwicklung zusätzlich neue Beratungsleistungen oder Methoden ausweisen.",
+    relatedSources: [
+      ["Haushaltsplan-Entwurf M-V 2026/2027", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP05-Finanzen-Digitalisierung.pdf#page=31"],
+      ["Finanzministerium MV · Organisation und Geschäftsbereich", "https://land-mv.de/landesregierung/finanzministerium"],
+      ["Landesrechnungshof MV · Landesfinanzbericht 2024, Abschnitt 91", "https://www.dokumentation.landtag-mv.de/parldok/dokument/61122/jahresbericht_2024_teil_1_landesfinanzbericht_2024.pdf#page=42"]
+    ]
+  }],
+  "MV26-21-029": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Finanzplanung und Stabilitätsbericht dokumentieren den Ausgangsstand. Das Land hat die Erneuerung des Haushalts- und Abrechnungssystems angekündigt. Neue, konkret bezifferte Konsolidierungsschritte für die Folgejahre waren in den geprüften Haushaltsbeschlüssen noch nicht ausgewiesen.",
+    sourceTitle: "Stabilitätsbericht 2026 vorgelegt · Regierung MV",
+    url: "https://mecklenburg-vorpommern.de/aktuelles/presse/pressemitteilung/stabilitaetsbericht-2026-vorgelegt-0",
+    evidence: "Finanzplanung und Stabilitätsbericht dokumentieren den Ausgangsstand. Das Land hat die Erneuerung des Haushalts- und Abrechnungssystems angekündigt. Neue, konkret bezifferte Konsolidierungsschritte für die Folgejahre waren in den geprüften Haushaltsbeschlüssen noch nicht ausgewiesen.",
+    status: "noEvidence",
+    reason: "Finanzplanung und Stabilitätsbericht dokumentieren den Ausgangsstand. Das Land hat die Erneuerung des Haushalts- und Abrechnungssystems angekündigt. Neue, konkret bezifferte Konsolidierungsschritte für die Folgejahre waren in den geprüften Haushaltsbeschlüssen noch nicht ausgewiesen.",
+    open: "In der neuen Wahlperiode zusätzlich vereinbarte Maßnahmen zur Haushaltsstabilisierung, mit Beschluss, erwartetem Finanzbeitrag und Zeitraum.",
+    relatedSources: [
+      ["Der Finanzplan 2025 bis 2030 des Landes Mecklenburg-Vorpommern nach dem Gemeinsamen Schema des Stabilitätsrats", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5198.pdf#page=48"],
+      ["Neues Haushalts- und Abrechnungssystem des Landes startet zum Jahreswechsel · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/neues-haushalts-und-abrechnungssystem-des-landes-startet-zum"]
+    ]
+  }],
+  "MV26-21-031": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Finanzverwaltung hat MAXi als KI-Auskunftsangebot eingeführt. Das Land dokumentiert weitere Anwendungen und Vorhaben für den KI-Einsatz in der Verwaltung.",
+    sourceTitle: "Finanzämter in Mecklenburg-Vorpommern starten mit KI-Chatbot MAXi · Regierung MV",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/finanzaemter-mecklenburg-vorpommern-starten-mit-ki-chatbot-maxi",
+    evidence: "Die Finanzverwaltung hat MAXi als KI-Auskunftsangebot eingeführt. Das Land dokumentiert weitere Anwendungen und Vorhaben für den KI-Einsatz in der Verwaltung.",
+    status: "active",
+    reason: "Die Finanzverwaltung hat MAXi als KI-Auskunftsangebot eingeführt. Das Land dokumentiert weitere Anwendungen und Vorhaben für den KI-Einsatz in der Verwaltung.",
+    open: "Vergleichbare Daten aus tatsächlich eingesetzten Diensten zu Bearbeitungszeit, Qualität und Ressourceneinsatz. Ein Chatbot allein belegt keine schnellere Entscheidung über Anträge.",
+    relatedSources: [
+      ["Landtag Mecklenburg-Vorpommern - 8. Wahlperiode", "https://www.dokumentation.landtag-mv.de/parldok/dokument/62843/digitalisierungsstrategie.pdf#page=3"],
+      ["Aktuell - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/fm/Aktuell/?id=223161&processor=processor.sa.pressemitteilung"]
+    ],
+    checklist: [
+      { title: "Ein KI-gestützter öffentlicher Auskunftsdienst des Landes eingeführt", detail: "Die Finanzverwaltung dokumentiert MAXi als KI-gestützten Dienst für allgemeine Auskünfte.", source: 0 },
+      { title: "Weitere Anwendungen im laufenden Verfahren dokumentiert", detail: "Für weitere Anwendungen sind Produktivbetrieb und Einsatzgebiet durch Tätigkeitsberichte zu belegen." },
+      { title: "Bearbeitungszeit, Qualität und Ressourceneinsatz vor und nach Einführung verglichen", detail: "Vergleichbare Fallgruppen sollen zeigen, ob Bearbeitungszeit, Qualität oder Aufwand sich durch KI verändert haben." }
+    ]
+  }],
+  "MV26-21-036": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bund und Länder haben die Föderale Modernisierungsagenda beschlossen und einen Fortschrittsbericht vorgelegt. Das erste Bürokratieentlastungsgesetz und die Vereinbarung mit dem Bund zur Verwaltungsdigitalisierung belegen Beiträge Mecklenburg-Vorpommerns.",
+    sourceTitle: "Modernisierungsagenda Föderal: „Auf einen Blick“",
+    url: "https://bmds.bund.de/themen/staatsmodernisierung/modernisierungsagenda-foederal/modernisierungsagenda-foederal-auf-einen-blick",
+    evidence: "Bund und Länder haben die Föderale Modernisierungsagenda beschlossen und einen Fortschrittsbericht vorgelegt. Das erste Bürokratieentlastungsgesetz und die Vereinbarung mit dem Bund zur Verwaltungsdigitalisierung belegen Beiträge Mecklenburg-Vorpommerns.",
+    status: "partial",
+    reason: "Bund und Länder haben die Föderale Modernisierungsagenda beschlossen und einen Fortschrittsbericht vorgelegt. Das erste Bürokratieentlastungsgesetz und die Vereinbarung mit dem Bund zur Verwaltungsdigitalisierung belegen Beiträge Mecklenburg-Vorpommerns.",
+    open: "Ein Abgleich je einschlägiger Maßnahme mit Landeszuständigkeit, Termin, Rechtsgrundlage und dokumentierter Nutzung.",
+    relatedSources: [
+      ["Zweiter Fortschrittsbericht Föderale Modernisierungsagenda · Bundesregierung", "https://www.bundeskanzler.de/bk-de/aktuelles/fortschrittsbericht-modernisierungsagenda-2465956"],
+      ["Aktuelle Pressemitteilungen - Regierungsportal M-V", "https://www.regierung-mv.de/Aktuell/?id=221509&processor=processor.sa.pressemitteilung"],
+      ["Bundesdigitalministerium · Vereinbarung zur Verwaltungsdigitalisierung mit MV", "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/bmds-und-mecklenburg-vorpommern-beschleunigen-verwaltungsdigitalisierung-gemeinsam"]
+    ]
+  }],
+  "MV26-21-037": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesverwaltung beschreibt den digitalen Bauantrag mit gemeinsamem Bearbeitungsraum. Der Landkreis Nordwestmecklenburg dokumentiert Einführung und Nutzung der elektronischen Bauakte.",
+    sourceTitle: "Landesregierung MV · Einführung des digitalen Bauantrags und gemeinsame Bearbeitung",
+    url: "https://www.regierung-mv.de/Landesregierung/im/Aktuell/?id=223558&processor=processor.sa.pressemitteilung",
+    evidence: "Die Landesverwaltung beschreibt den digitalen Bauantrag mit gemeinsamem Bearbeitungsraum. Der Landkreis Nordwestmecklenburg dokumentiert Einführung und Nutzung der elektronischen Bauakte.",
+    status: "partial",
+    reason: "Die Landesverwaltung beschreibt den digitalen Bauantrag mit gemeinsamem Bearbeitungsraum. Der Landkreis Nordwestmecklenburg dokumentiert Einführung und Nutzung der elektronischen Bauakte.",
+    open: "Vollständig dokumentierte Vorgänge mit Antrag, Beteiligung und Bescheid über die Verwaltungsebenen hinweg sowie entsprechende Nachweise für weitere Verfahren.",
+    relatedSources: [
+      ["Hansestadt Rostock · Digitaler Bauantrag als Landes- und Kommunalpilot", "https://rathaus.rostock.de/de/digital_statt_papierstapel_rostock_startet_als_pilotkommune_den_digitalen_bauantrag_in_m_v/404518"],
+      ["LK NWM - Bauen Digitalisiert", "https://www.nordwestmecklenburg.de/de/bauen-digitalisiert.html"]
+    ],
+    checklist: [
+      { title: "Digitaler Bauantrag mit gemeinsamem Bearbeitungsraum dokumentiert", detail: "Der digitale Bauantrag ermöglicht die Zusammenarbeit von Antragstellenden und beteiligten Stellen im selben digitalen Raum.", source: 0 },
+      { title: "Elektronische Bauakte in einem Landkreis als konkreter Verfahrensbaustein dokumentiert", detail: "Der Landkreis Nordwestmecklenburg beschreibt die elektronische Bauakte als Bestandteil der digitalen Bearbeitung.", source: 2 },
+      { title: "Durchgängige Vorgänge bis zum Bescheid und Anwendung in weiteren Verfahren nachvollziehbar belegt", detail: "Für weitere Verfahren werden Nachweise zum durchgängigen Weg von der Einreichung bis zum Bescheid benötigt." }
+    ]
+  }],
+  "MV26-21-039": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Finanzplanung stützt sich auf ausgewiesene Prognosen. Bei LEADER werden regionale Entwicklungsstrategien und Auswahlkriterien für die Förderentscheidung herangezogen.",
+    sourceTitle: "Förderprogramme - Zuwendungen zur Unterstützung der Umsetzung von LEADER--Liaison Entre Actions de Développement de l'Économie Rurale 2024 bis 2029 (LEADER--Liaison Entre Actions de Développement de l'Économie Rurale-FöRL--Förderrichtlinie M-V--Mecklenburg-Vorpommern)",
+    url: "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Mecklenburg-Vorpommern/foerderung-lokale-entwicklung-leader-rl-m-v.html",
+    evidence: "Die Finanzplanung stützt sich auf ausgewiesene Prognosen. Bei LEADER werden regionale Entwicklungsstrategien und Auswahlkriterien für die Förderentscheidung herangezogen.",
+    status: "partial",
+    reason: "Die Finanzplanung stützt sich auf ausgewiesene Prognosen. Bei LEADER werden regionale Entwicklungsstrategien und Auswahlkriterien für die Förderentscheidung herangezogen.",
+    open: "Weitere veröffentlichte Haushalts- oder Förderentscheidungen, die konkrete Eingangsdaten, Alternativen und den Einfluss der Auswertung auf die Entscheidung dokumentieren.",
+    relatedSources: [
+      ["Der Finanzplan 2025 bis 2030 des Landes Mecklenburg-Vorpommern nach dem Gemeinsamen Schema des Stabilitätsrats", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5198.pdf#page=48"],
+      ["Stabilitätsbericht 2026 vorgelegt · Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/stabilitaetsbericht-2026-vorgelegt-0"]
+    ]
+  }],
+  "MV26-21-044": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land finanziert das KI-Zentrum an der Universität Rostock und beschreibt seine Transferaufgabe. Die Digitalen Innovationszentren bieten Unternehmen regionale Anlaufstellen.",
+    sourceTitle: "Digitalisierung und KI: Wissen vernetzen, Innovationen ermöglichen · Wissenschaft und Forschung fördern",
+    url: "https://mecklenburg-vorpommern.de/thema/digitalisierung-und-ki",
+    evidence: "Das Land finanziert das KI-Zentrum an der Universität Rostock und beschreibt seine Transferaufgabe. Die Digitalen Innovationszentren bieten Unternehmen regionale Anlaufstellen.",
+    status: "partial",
+    reason: "Das Land finanziert das KI-Zentrum an der Universität Rostock und beschreibt seine Transferaufgabe. Die Digitalen Innovationszentren bieten Unternehmen regionale Anlaufstellen.",
+    open: "Gemeinsam umgesetzte Vorhaben des KI-Zentrums mit Digitalunternehmen im Land und nachvollziehbare Mitwirkung ihrer Beschäftigten.",
+    relatedSources: [
+      ["Aktuelle Pressemitteilungen - Regierungsportal M-V", "https://www.regierung-mv.de/Aktuell/?id=223556&processor=processor.sa.pressemitteilung"],
+      ["Digitale Innovationszentren in Mecklenburg-Vorpommern · digitales MV", "https://www.digitalesmv.de/digitaler-innovationsraum"]
+    ]
+  }],
+  "MV26-21-045": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Finanzministerium dokumentiert den Einsatz und die Einführung freier Software, darunter Nextcloud und OpenProject. Die Europäische Kommission beschreibt Mecklenburg-Vorpommerns Umstieg; weitere Infrastrukturprojekte sind angekündigt.",
+    sourceTitle: "Aktuell - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=221531&processor=processor.sa.pressemitteilung",
+    evidence: "Das Finanzministerium dokumentiert den Einsatz und die Einführung freier Software, darunter Nextcloud und OpenProject. Die Europäische Kommission beschreibt Mecklenburg-Vorpommerns Umstieg; weitere Infrastrukturprojekte sind angekündigt.",
+    status: "partial",
+    reason: "Das Finanzministerium dokumentiert den Einsatz und die Einführung freier Software, darunter Nextcloud und OpenProject. Die Europäische Kommission beschreibt Mecklenburg-Vorpommerns Umstieg; weitere Infrastrukturprojekte sind angekündigt.",
+    open: "Eine aktuelle Übersicht über vorhandene und tatsächlich abgelöste Lösungen, die beteiligten Behörden und den Einsatz im Regelbetrieb.",
+    relatedSources: [
+      ["Mecklenburg-Vorpommern transitions to open source · Interoperable Europe Portal", "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/mecklenburg-vorpommern-transitions-open-source"],
+      ["Mecklenburg-Vorpommern und Schwarz Digits treiben digitale Souveränität voran · Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/mecklenburg-vorpommern-und-schwarz-digits-treiben-digitale"]
+    ]
+  }],
+  "MV26-21-046": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert den Einsatz von LEA und die geplante Erprobung weiterer Funktionen am digitalen Arbeitsplatz. Rostock erprobt KI bei kommunalen Arbeitsabläufen.",
+    sourceTitle: "Aktuell - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Landesregierung/fm/Aktuell/?id=223161&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land dokumentiert den Einsatz von LEA und die geplante Erprobung weiterer Funktionen am digitalen Arbeitsplatz. Rostock erprobt KI bei kommunalen Arbeitsabläufen.",
+    status: "active",
+    reason: "Das Land dokumentiert den Einsatz von LEA und die geplante Erprobung weiterer Funktionen am digitalen Arbeitsplatz. Rostock erprobt KI bei kommunalen Arbeitsabläufen.",
+    open: "Zeitvergleiche und Rückmeldungen von Beschäftigten zu eingeführten Anwendungen. Landesweite Nutzung und kommunale Pilotprojekte separat ausweisen.",
+    relatedSources: [
+      ["Künstliche Intelligenz hilft Rostocker Stadtverwaltung", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/kuenstliche-intelligenz-hilft-rostocker-stadtverwaltung%2Cmvregiorostock-2774.html"],
+      ["Aktuell - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=221531&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-21-047": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung dokumentiert die Investitionsentscheidung eines deutschen Unternehmens für ein Rechenzentrum in Dummerstorf. Die Standortplanung und Fragen zur Energieversorgung und Abwärmenutzung werden öffentlich erörtert.",
+    sourceTitle: "Aktuelle Pressemitteilungen - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Landesregierung/stk/Presse/?id=222907&processor=processor.sa.pressemitteilung",
+    evidence: "Die Landesregierung dokumentiert die Investitionsentscheidung eines deutschen Unternehmens für ein Rechenzentrum in Dummerstorf. Die Standortplanung und Fragen zur Energieversorgung und Abwärmenutzung werden öffentlich erörtert.",
+    status: "partial",
+    reason: "Die Landesregierung dokumentiert die Investitionsentscheidung eines deutschen Unternehmens für ein Rechenzentrum in Dummerstorf. Die Standortplanung und Fragen zur Energieversorgung und Abwärmenutzung werden öffentlich erörtert.",
+    open: "Genehmigte Auflagen und belastbare Angaben zu Strom- und Wasserbedarf, Abwärmenutzung und Umweltwirkungen. Die tatsächliche Inbetriebnahme separat nachhalten.",
+    relatedSources: [
+      ["Rechenzentrum Dummerstorf: Investor will Einwohner informieren", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rostock/rechenzentrum-dummerstorf-nimmt-naechste-huerde%2Cmvregiorostock-4790.html"],
+      ["Rechenzentrum Dummerstorf: Lärm, Abwärme - und ein Schwimmbad?", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/rechenzentrum-dummerstorf-laerm-abwaerme-und-ein-schwimmbad%2Cdummerstorf-112.html"]
+    ],
+    checklist: [
+      { title: "Standort und Investitionsentscheidung in Dummerstorf öffentlich dokumentiert", detail: "Die Staatskanzlei hat den Standort Dummerstorf und die geplante Investition der Schwarz Gruppe öffentlich vorgestellt.", source: 0 },
+      { title: "Verbindliche Auflagen und Angaben zu Energie, Wasser und Abwärmenutzung vorgelegt", detail: "Benötigt werden Genehmigungs- und Projektunterlagen, die den Wasser- und Strombedarf sowie die Nutzung der Abwärme verbindlich beschreiben." },
+      { title: "Inbetriebnahme und tatsächliche Umweltwirkungen dokumentiert", detail: "Der Betrieb und gemessene Umweltwirkungen sollen getrennt von Planung und Investitionsentscheidung nachgewiesen werden." }
+    ]
+  }],
+  "MV26-21-052": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Beim digitalen Bauantrag ist ein gemeinsamer Bearbeitungsraum dokumentiert. Ein kommunales Konzept beschreibt den Aufbau geteilter digitaler Infrastruktur. Die vorhandenen Nachweise betreffen vor allem den Bau und allgemeine Architekturbausteine.",
+    sourceTitle: "Landesregierung MV · Einführung des digitalen Bauantrags und gemeinsame Bearbeitung",
+    url: "https://www.regierung-mv.de/Landesregierung/im/Aktuell/?id=223558&processor=processor.sa.pressemitteilung",
+    evidence: "Beim digitalen Bauantrag ist ein gemeinsamer Bearbeitungsraum dokumentiert. Ein kommunales Konzept beschreibt den Aufbau geteilter digitaler Infrastruktur. Die vorhandenen Nachweise betreffen vor allem den Bau und allgemeine Architekturbausteine.",
+    status: "active",
+    reason: "Beim digitalen Bauantrag ist ein gemeinsamer Bearbeitungsraum dokumentiert. Ein kommunales Konzept beschreibt den Aufbau geteilter digitaler Infrastruktur. Die vorhandenen Nachweise betreffen vor allem den Bau und allgemeine Architekturbausteine.",
+    open: "Eine Liste zusätzlich in Betrieb genommener Verfahren, in denen die Beteiligten Anträge tatsächlich in einem gemeinsamen digitalen Raum bearbeiten.",
+    relatedSources: [
+      ["Hansestadt Rostock · Digitaler Bauantrag als Landes- und Kommunalpilot", "https://rathaus.rostock.de/de/digital_statt_papierstapel_rostock_startet_als_pilotkommune_den_digitalen_bauantrag_in_m_v/404518"],
+      ["GROBKONZEPTION", "https://www.ego-mv.de/downloads/datei/N2FhMmNlZWM1YWI2ZDEzMGFtOFMyVDJ3Q0hBK3N0UVU5VDh2R0ZYL0ZTOU5RaEhEWDBJbDZvS0kreTFKbVZvV3BhT3Uza0xqanU2SHZidUlmRUlLemFmVGtoZVYzdGhaV2lVRkx4K3lCZVQxOXRrank4YUFzRTh0MUJjYU9paG9zd1owOHJ1VGFqSDAzSDBIbm5hTHVyOURIdGpJZ20veTBMQ3oxZz09#page=3"],
+      ["Koalitionsvertrag · PDF-Seite 152", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=152"]
+    ]
+  }],
+  "MV26-21-054": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Digitale Identitätengesetz wurde am 11. Dezember 2026 verkündet. Bundesregierung und IT-Planungsrat dokumentieren Freiwilligkeit und die geplante Anbindung von Verwaltungsdiensten an die digitale Brieftasche.",
+    sourceTitle: "Die digitale Brieftasche kommt · Bundesregierung",
+    url: "https://www.bundesregierung.de/breg-de/aktuelles/digitale-brieftasche-2431500",
+    evidence: "Das Digitale Identitätengesetz wurde am 11. Dezember 2026 verkündet. Bundesregierung und IT-Planungsrat dokumentieren Freiwilligkeit und die geplante Anbindung von Verwaltungsdiensten an die digitale Brieftasche.",
+    status: "active",
+    reason: "Das Digitale Identitätengesetz wurde am 11. Dezember 2026 verkündet. Bundesregierung und IT-Planungsrat dokumentieren Freiwilligkeit und die geplante Anbindung von Verwaltungsdiensten an die digitale Brieftasche.",
+    open: "Ein in MV nutzbarer Dienst mit Datenschutzunterlagen und ein Praxisnachweis, dass derselbe Verwaltungszugang auch ohne Wallet tatsächlich verfügbar ist.",
+    relatedSources: [
+      ["Häufig gestellte Fragen · EUDI-Wallet", "https://eudi-wallet.gov.de/faq"],
+      ["B-2026/19-IT - Verwaltungsanbindung EUDI-Wallet · IT-Planungsrat", "https://www.it-planungsrat.de/beschluss/b-2026-19-it"],
+      ["Bundesgesetzblatt · Digitales Identitätengesetz vom 8. Dezember 2026, verkündet am 11. Dezember", "https://www.recht.bund.de/bgbl/1/2026/372/VO.html"],
+      ["Digitales Identitätengesetz · Fundstelle und Auszug aus dem Bundesgesetzblatt", "https://synlegis.de/bgbl/1/2026/372"]
+    ]
+  }],
+  "MV26-21-N003": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Digitalstrategie dokumentiert länderübergreifende Nachnutzung. Der digitale Bauantrag und eingeführte Standardsoftware zeigen praktische Nachnutzung beziehungsweise den Einsatz bestehender Lösungen.",
+    sourceTitle: "Rahmenstrategie Digitalisierung und IT Mecklenbug-Vorpommern",
+    url: "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=25",
+    evidence: "Die Digitalstrategie dokumentiert länderübergreifende Nachnutzung. Der digitale Bauantrag und eingeführte Standardsoftware zeigen praktische Nachnutzung beziehungsweise den Einsatz bestehender Lösungen.",
+    status: "partial",
+    reason: "Die Digitalstrategie dokumentiert länderübergreifende Nachnutzung. Der digitale Bauantrag und eingeführte Standardsoftware zeigen praktische Nachnutzung beziehungsweise den Einsatz bestehender Lösungen.",
+    open: "Beschaffungsunterlagen, die für konkrete Vorhaben den Vergleich mit verfügbaren Standardlösungen und die Gründe etwaiger Sonderentwicklungen veröffentlichen.",
+    relatedSources: [
+      ["Digitaler Bauantrag . Ministerium für Kommunen, Bauen, Wohnen und Kultur", "https://mkbwk.rlp.de/themen/baurecht-und-bautechnik/digitaler-bauantrag"],
+      ["Aktuell - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=221531&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-21-N004": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land setzt in einzelnen Verfahren freie Software ein und veröffentlicht Ausschreibungen zentral. Die geprüften Fundstellen zeigen keinen dokumentierten Vorrang von Open Source in konkreten Beschaffungsentscheidungen.",
+    sourceTitle: "Landesregierung MV · Vergabemarktplatz",
+    url: "https://vergabe.mv-regierung.de/NetServer/index.jsp",
+    evidence: "Das Land setzt in einzelnen Verfahren freie Software ein und veröffentlicht Ausschreibungen zentral. Die geprüften Fundstellen zeigen keinen dokumentierten Vorrang von Open Source in konkreten Beschaffungsentscheidungen.",
+    status: "noEvidence",
+    reason: "Das Land setzt in einzelnen Verfahren freie Software ein und veröffentlicht Ausschreibungen zentral. Die geprüften Fundstellen zeigen keinen dokumentierten Vorrang von Open Source in konkreten Beschaffungsentscheidungen.",
+    open: "Vergabe- oder Bewertungsunterlagen, die Auswahlschritte und den Vorrang geeigneter Open-Source-Angebote oder die Gründe für eine Abweichung erkennen lassen.",
+    relatedSources: [
+      ["Aktuell - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/em/Aktuell/?id=221531&processor=processor.sa.pressemitteilung"],
+      ["Koalitionsvertrag · PDF-Seite 153", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=153"]
+    ]
+  }],
+  "MV26-21-N005": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bund und Länder arbeiten an gemeinsamen Standards und Schnittstellen im Deutschland-Stack. Die Landesstrategie sieht dazu Nachnutzung und gemeinsame Architekturbausteine vor.",
+    sourceTitle: "Drucksache 21/9020",
+    url: "https://dserver.bundestag.de/btd/21/090/2109020.pdf#page=2",
+    evidence: "Bund und Länder arbeiten an gemeinsamen Standards und Schnittstellen im Deutschland-Stack. Die Landesstrategie sieht dazu Nachnutzung und gemeinsame Architekturbausteine vor.",
+    status: "active",
+    reason: "Bund und Länder arbeiten an gemeinsamen Standards und Schnittstellen im Deutschland-Stack. Die Landesstrategie sieht dazu Nachnutzung und gemeinsame Architekturbausteine vor.",
+    open: "Konkrete technische Anforderungen und Abnahmeunterlagen von Landesvorhaben, aus denen hervorgeht, welche vereinbarten Standards angewandt wurden.",
+    relatedSources: [
+      ["Bund: Die Standardisierung bundeseinheitlicher Schnittstellen, Basisdienste und Prozesse wird über den Deutschland-Stack erreicht. Der Deutschland-Stack soll künftig ein Rahmenwerk bestehend aus Standards und Technologien, offenen Schnittstellen und einer einheitlichen (Deutschland-)Architektur inklusive Architekturprinzipien sowie eine gemeinsame digitale öffentliche Infrastruktur bereitstellen.", "https://www.bundesregierung.de/resource/blob/992814/2465962/932c3f790c50d45304c94b6ec38b642b/2026-10-12-foema-mpk-data.pdf?download=1#page=43"],
+      ["Rahmenstrategie Digitalisierung und IT Mecklenbug-Vorpommern", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=25"]
+    ]
+  }],
+  "MV26-21-059": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Ein kommunales Konzept beschreibt geteilte IT-Infrastruktur. Beim digitalen Bauantrag ist die gemeinsame technische Bearbeitung durch mehrere Stellen in der Praxis angelegt und in Landkreisen nutzbar.",
+    sourceTitle: "GROBKONZEPTION",
+    url: "https://www.ego-mv.de/downloads/datei/N2FhMmNlZWM1YWI2ZDEzMGFtOFMyVDJ3Q0hBK3N0UVU5VDh2R0ZYL0ZTOU5RaEhEWDBJbDZvS0kreTFKbVZvV3BhT3Uza0xqanU2SHZidUlmRUlLemFmVGtoZVYzdGhaV2lVRkx4K3lCZVQxOXRrank4YUFzRTh0MUJjYU9paG9zd1owOHJ1VGFqSDAzSDBIbm5hTHVyOURIdGpJZ20veTBMQ3oxZz09#page=3",
+    evidence: "Ein kommunales Konzept beschreibt geteilte IT-Infrastruktur. Beim digitalen Bauantrag ist die gemeinsame technische Bearbeitung durch mehrere Stellen in der Praxis angelegt und in Landkreisen nutzbar.",
+    status: "partial",
+    reason: "Ein kommunales Konzept beschreibt geteilte IT-Infrastruktur. Beim digitalen Bauantrag ist die gemeinsame technische Bearbeitung durch mehrere Stellen in der Praxis angelegt und in Landkreisen nutzbar.",
+    open: "Dokumentierte Aufgabenübertragungen mit produktivem Betrieb auf einer gemeinsamen Open-Source-Plattform sowie Aufwand und Kosten vor und nach der Bündelung.",
+    relatedSources: [
+      ["Digitalisierung", "https://www.stgt-mv.de/Themen/Digitalisierung/"],
+      ["LK NWM - Bauen Digitalisiert", "https://www.nordwestmecklenburg.de/de/bauen-digitalisiert.html"]
+    ]
+  }],
+  "MV26-21-061": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Beim Wohngeld werden zuständige örtliche Stellen und Antragswege im Landesportal ausgewiesen. Für Bauanträge nennt das Land die örtlich zuständigen Behörden auch bei digitaler Beantragung.",
+    sourceTitle: "Wohngeld als Mietzuschuss beantragen · MV-Serviceportal",
+    url: "https://www.mv-serviceportal.de/leistung/109769681",
+    evidence: "Beim Wohngeld werden zuständige örtliche Stellen und Antragswege im Landesportal ausgewiesen. Für Bauanträge nennt das Land die örtlich zuständigen Behörden auch bei digitaler Beantragung.",
+    status: "partial",
+    reason: "Beim Wohngeld werden zuständige örtliche Stellen und Antragswege im Landesportal ausgewiesen. Für Bauanträge nennt das Land die örtlich zuständigen Behörden auch bei digitaler Beantragung.",
+    open: "Für tatsächlich gebündelte Leistungen nachweisen, welche örtlichen Stellen weiter Anträge annehmen und beraten. Erreichbarkeit und Öffnungszeiten im Zeitverlauf vergleichen.",
+    relatedSources: [
+      ["Wohngeldformulare · Regierung MV", "https://land-mv.de/seite/wohngeldformulare"],
+      ["Digitaler Bauantrag . Ministerium für Kommunen, Bauen, Wohnen und Kultur", "https://mkbwk.rlp.de/themen/baurecht-und-bautechnik/digitaler-bauantrag"]
+    ]
+  }],
+  "MV26-21-062": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Behördenverzeichnis und das GeoPortal dokumentieren staatliche Standorte auch außerhalb der größeren Städte. Die Landesübersicht beschreibt regionale Finanzämter als bestehende Anlaufstellen.",
+    sourceTitle: "Behördenverzeichnis M-V",
+    url: "https://behoerdenverzeichnis.mv-serviceportal.de/",
+    evidence: "Das Behördenverzeichnis und das GeoPortal dokumentieren staatliche Standorte auch außerhalb der größeren Städte. Die Landesübersicht beschreibt regionale Finanzämter als bestehende Anlaufstellen.",
+    status: "partial",
+    reason: "Das Behördenverzeichnis und das GeoPortal dokumentieren staatliche Standorte auch außerhalb der größeren Städte. Die Landesübersicht beschreibt regionale Finanzämter als bestehende Anlaufstellen.",
+    open: "Ein vergleichbares Standortverzeichnis mit Öffnungszeiten und Funktionsumfang für den Ausgangsstand und den nächsten Berichtszeitraum. Umzüge oder Schließungen einzeln dokumentieren.",
+    relatedSources: [
+      ["INSPIRE Download Service - Versorgungswirtschaft und staatliche Dienste (Administration) im Landkreis Vorpommern-Greifswald (INSPIRE - Behördenstandorte) - 65388a29-6956-4623-ab41-0b82f37dc657 - Metadaten - GeoPortal Mecklenburg-Vorpommern", "https://www.geoportal-mv.de/portal/Suche/Metadatenuebersicht/Details/INSPIRE%20Download%20Service%20-%20Versorgungswirtschaft%20und%20staatliche%20Dienste%20%28Administration%29%20im%20Landkreis%20Vorpommern-Greifswald/65388a29-6956-4623-ab41-0b82f37dc657"],
+      ["Landesregierung MV · Zehn regionale Finanzämter", "https://www.land-mv.de/thema/steuern-und-finanzaemter"]
+    ]
+  }],
+  "MV26-21-063": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Doppelhaushalt weist IT-Sicherheitsmittel und Zuständigkeiten nach, darunter einen eigenen Titel für IT-Sicherheit. Die Digitalstrategie sieht den Ausbau der zentralen Sicherheitsstrukturen vor.",
+    sourceTitle: "Haushaltsplan-Entwurf M-V 2026/2027",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP15-Digitalisierung.pdf#page=21",
+    evidence: "Der Doppelhaushalt weist IT-Sicherheitsmittel und Zuständigkeiten nach, darunter einen eigenen Titel für IT-Sicherheit. Die Digitalstrategie sieht den Ausbau der zentralen Sicherheitsstrukturen vor.",
+    status: "partial",
+    reason: "Der Doppelhaushalt weist IT-Sicherheitsmittel und Zuständigkeiten nach, darunter einen eigenen Titel für IT-Sicherheit. Die Digitalstrategie sieht den Ausbau der zentralen Sicherheitsstrukturen vor.",
+    open: "Vergleichbare bereinigte Haushalts- und Ausgabedaten, weil Zuständigkeitswechsel Mittel verschieben. Hinzu kommen öffentlich dokumentierte abgeschlossene Schutzprojekte.",
+    relatedSources: [
+      ["Beschlussempfehlung des FA zum Haushaltsplan-Entwurf M-V 2026/2027", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68627#page=17"],
+      ["Rahmenstrategie Digitalisierung und IT Mecklenbug-Vorpommern", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=34"]
+    ]
+  }],
+  "MV26-21-064": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Informationssicherheitsgesetz wurde verkündet und legt Zuständigkeiten und Zusammenarbeit fest. Die Digitalstrategie dokumentiert konkrete Schritte zur Stärkung der zentralen Sicherheitsstellen.",
+    sourceTitle: "GVOBL_Mecklenburg-Vorpommern_14_2026_v5.indd",
+    url: "https://land-mv.de/sites/default/files/2026-05/GVOBl.%20Nr.%2014%20v.%2019.5.2026_neu.pdf#page=5",
+    evidence: "Das Informationssicherheitsgesetz wurde verkündet und legt Zuständigkeiten und Zusammenarbeit fest. Die Digitalstrategie dokumentiert konkrete Schritte zur Stärkung der zentralen Sicherheitsstellen.",
+    status: "partial",
+    reason: "Das Informationssicherheitsgesetz wurde verkündet und legt Zuständigkeiten und Zusammenarbeit fest. Die Digitalstrategie dokumentiert konkrete Schritte zur Stärkung der zentralen Sicherheitsstellen.",
+    open: "Vollzugsberichte zur Zusammenarbeit mit Kommunen und Nachweise über Ausstattung und tatsächlich wahrgenommene Aufgaben der drei Stellen.",
+    relatedSources: [
+      ["Rahmenstrategie Digitalisierung und IT Mecklenbug-Vorpommern", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=34"],
+      ["GVOBL_Mecklenburg-Vorpommern_14_2026_v5.indd", "https://land-mv.de/sites/default/files/2026-05/GVOBl.%20Nr.%2014%20v.%2019.5.2026_neu.pdf#page=10"],
+      ["Digitalisierung", "https://www.stgt-mv.de/Themen/Digitalisierung/"]
+    ],
+    checklist: [
+      { title: "Informationssicherheitsgesetz mit Zuständigkeiten und Kooperationspflichten verkündet", detail: "Das verkündete Landesgesetz benennt Aufgaben und Kooperationspflichten im Bereich der Informationssicherheit.", source: 0 },
+      { title: "Ausbauschritte für die zentralen Sicherheitsstellen dokumentiert", detail: "Die Rahmenstrategie dokumentiert Schritte zur Weiterentwicklung des Sicherheitsbetriebs und der zentralen Anlaufstellen.", source: 1 },
+      { title: "Kommunaler Vollzug und Aufgabenwahrnehmung durch alle drei Sicherheitsstellen nachgewiesen", detail: "Ein Vollzugsbericht soll die Zusammenarbeit mit Kommunen und die Tätigkeit von CISO MV, CERT MV und SOC MV belegen." }
+    ]
+  }],
+  "MV26-21-066": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Informationssicherheitsgesetz und die öffentliche Beschreibung der zentralen Anlaufstelle dokumentieren Verfahren für sicherheitsrelevante Hinweise, darunter sichere Kommunikation. Die Rahmenstrategie beschreibt weitere Aufgaben für die IT-Sicherheit.",
+    sourceTitle: "GVOBL_Mecklenburg-Vorpommern_14_2026_v5.indd",
+    url: "https://land-mv.de/sites/default/files/2026-05/GVOBl.%20Nr.%2014%20v.%2019.5.2026_neu.pdf#page=10",
+    evidence: "Das Informationssicherheitsgesetz und die öffentliche Beschreibung der zentralen Anlaufstelle dokumentieren Verfahren für sicherheitsrelevante Hinweise, darunter sichere Kommunikation. Die Rahmenstrategie beschreibt weitere Aufgaben für die IT-Sicherheit.",
+    status: "partial",
+    reason: "Das Informationssicherheitsgesetz und die öffentliche Beschreibung der zentralen Anlaufstelle dokumentieren Verfahren für sicherheitsrelevante Hinweise, darunter sichere Kommunikation. Die Rahmenstrategie beschreibt weitere Aufgaben für die IT-Sicherheit.",
+    open: "Öffentliche, zusammengefasste Audit- oder Tätigkeitsberichte, die den Ausbau der Verschlüsselung und dokumentierte Verbesserungen aufgrund unabhängiger Forschung belegen.",
+    relatedSources: [
+      ["Beschreibung nach RFC 2350", "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Energie%2C%20Infrastruktur%20und%20Digitalisierung/Dateien/Downloads/P-10-RFC2350_CERT_M-V_V1.7.pdf#page=5"],
+      ["Rahmenstrategie Digitalisierung und IT Mecklenbug-Vorpommern", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=26"]
+    ]
+  }],
+  "MV26-21-067": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie dokumentiert Arbeiten zu Daten und KI. Die geprüften Unterlagen zeigen keine KI-gestützte Untersuchung, die die Mittelverteilung nach Geschlecht in den drei vereinbarten Feldern untersucht.",
+    sourceTitle: "Koalitionsvertrag · PDF-Seite 153",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=153",
+    evidence: "Die Landesstrategie dokumentiert Arbeiten zu Daten und KI. Die geprüften Unterlagen zeigen keine KI-gestützte Untersuchung, die die Mittelverteilung nach Geschlecht in den drei vereinbarten Feldern untersucht.",
+    status: "noEvidence",
+    reason: "Die Landesstrategie dokumentiert Arbeiten zu Daten und KI. Die geprüften Unterlagen zeigen keine KI-gestützte Untersuchung, die die Mittelverteilung nach Geschlecht in den drei vereinbarten Feldern untersucht.",
+    open: "Ein dokumentierter Prüfauftrag und anschließend Datenbasis, Methode, Ergebnisse und Grenzen für Gesundheitsforschung, Arbeitsmarkt und Kultur.",
+    relatedSources: [
+      ["Landtag Mecklenburg-Vorpommern - 8. Wahlperiode", "https://www.dokumentation.landtag-mv.de/parldok/dokument/62843/digitalisierungsstrategie.pdf#page=3"],
+      ["Rahmenstrategie Digitalisierung und IT Mecklenbug-Vorpommern", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=25"]
+    ]
+  }],
+  "MV26-21-068": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Breitbandkompetenzzentrum und mehrere Landkreise dokumentieren koordinierte Fördergebiete, laufende Vorhaben und bereits angeschlossene Orte. Damit ist die Fortsetzung im Prüfzeitraum belegt.",
+    sourceTitle: "Breitbandausbau / Landkreis Ludwigslust-Parchim",
+    url: "https://www.kreis-lup.de/Verwaltung/Unsere-Themen/Breitbandausbau/",
+    evidence: "Das Breitbandkompetenzzentrum und mehrere Landkreise dokumentieren koordinierte Fördergebiete, laufende Vorhaben und bereits angeschlossene Orte. Damit ist die Fortsetzung im Prüfzeitraum belegt.",
+    status: "done",
+    reason: "Das Breitbandkompetenzzentrum und mehrere Landkreise dokumentieren koordinierte Fördergebiete, laufende Vorhaben und bereits angeschlossene Orte. Damit ist die Fortsetzung im Prüfzeitraum belegt.",
+    open: "Weitere neu versorgte Adressen und ausstehende Vorhaben je Landkreis und kreisfreier Stadt regelmäßig nachhalten.",
+    relatedSources: [
+      ["Breitbandausbau · Breitbandkompetenzzentrum M-V", "https://www.breitband-mv.de/breitbandausbau"],
+      ["Breitbandausbau / LK Vorpommern-Greifswald", "https://www.kreis-vg.de/wirtschaft/breitbandausbau"],
+      ["Breitband", "https://www.lk-mecklenburgische-seenplatte.de/Landkreis/Breitband/"]
+    ]
+  }],
+  "MV26-21-069": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Seit Juni 2026 gibt es eine Landesrichtlinie für Investitionen von KMU in KI. Das MV-Serviceportal dokumentiert den Antragsweg und die geförderten Investitionsarten.",
+    sourceTitle: "Förderung: Zuschuss zur Anwendung von Künstlicher Intelligenz in KMU beantragen",
+    url: "https://web05720.pvm.imv.de/de/verwaltung-politik/verwaltungsleistungen_basis/Foerderung-Zuschuss-zur-Anwendung-von-Kuenstlicher-Intelligenz-in-KMU-beantragen/",
+    evidence: "Seit Juni 2026 gibt es eine Landesrichtlinie für Investitionen von KMU in KI. Das MV-Serviceportal dokumentiert den Antragsweg und die geförderten Investitionsarten.",
+    status: "partial",
+    reason: "Seit Juni 2026 gibt es eine Landesrichtlinie für Investitionen von KMU in KI. Das MV-Serviceportal dokumentiert den Antragsweg und die geförderten Investitionsarten.",
+    open: "Bewilligte und ausgezahlte Zuschüsse sowie Beispiele tatsächlich umgesetzter KI-Vorhaben bei Kleinst-, kleinen und mittleren Betrieben.",
+    relatedSources: [
+      ["Nr. 26   Amtsblatt für Mecklenburg-Vorpommern 2026", "https://www.tbi-mv.de/fileadmin/user_upload/Richtline_KI-Foerderung.pdf#page=1"],
+      ["Förderprogramm zur Einführung von KI in gewerblichen KMU - GründerMV", "https://gruender-mv.de/foerderung/foerderprogramm-zur-einfuehrung-von-ki-in-gewerblichen-kmu/"]
+    ],
+    checklist: [
+      { title: "Förderrichtlinie für den Einsatz von KI in KMU in Kraft", detail: "Die 2026 veröffentlichte Landesrichtlinie regelt die Förderung von Investitionen in KI.", source: 1 },
+      { title: "Antragsweg und förderfähige Investitionen veröffentlicht", detail: "Das Landesportal nennt die Voraussetzungen und erläutert, wie KMU den Zuschuss beantragen können.", source: 0 },
+      { title: "Bewilligungen, Auszahlungen und umgesetzte Vorhaben dokumentiert", detail: "Sammelangaben zu bewilligten und ausgezahlten Mitteln und Beispiele für eingesetzte Lösungen stehen für den Prüfzeitraum aus." }
+    ]
+  }],
+  "MV26-21-070": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Digitales MV führt sechs Innovationszentren und regionale Partner auf. Die Staatskanzlei dokumentiert geförderte Qualifizierungs- und Coworking-Angebote an einzelnen Standorten.",
+    sourceTitle: "Kompetenzentwicklung für den digitalen Wandel und seine Transformationsprozesse, CoWork und Digilotse DeveLUP – Staatskanzlei MV",
+    url: "https://foerdermittel.europa-mv.de/project/kompetenzentwicklung-fuer-den-digitalen-wandel-und-seine-transformationsprozesse/",
+    evidence: "Digitales MV führt sechs Innovationszentren und regionale Partner auf. Die Staatskanzlei dokumentiert geförderte Qualifizierungs- und Coworking-Angebote an einzelnen Standorten.",
+    status: "partial",
+    reason: "Digitales MV führt sechs Innovationszentren und regionale Partner auf. Die Staatskanzlei dokumentiert geförderte Qualifizierungs- und Coworking-Angebote an einzelnen Standorten.",
+    open: "Vergleichbare Zahlen zu betreuten Gründungen und Nutzenden sowie dokumentierte neue gemeinsame Leistungen der sechs Zentren mit den IT-Dienstleistern.",
+    relatedSources: [
+      ["Digitale Innovationszentren in Mecklenburg-Vorpommern · digitales MV", "https://www.digitalesmv.de/digitaler-innovationsraum"],
+      ["Kompetenzentwicklung für den digitalen Wandel und seine Transformationsprozesse, Digitales Innovationszentrum Wismar – Staatskanzlei MV", "https://foerdermittel.europa-mv.de/project/foerderung-von-entrepreneurship-in-mv-gruendungsunterstuetzung-im-digitalen-innovationszentrum-wismar-diz-als-innovationsraum-mv/"],
+      ["Kompetenzentwicklung für den digitalen Wandel und seine Transformationsprozesse, Digitales Innovationszentrum Schwerin – Staatskanzlei MV", "https://foerdermittel.europa-mv.de/project/foerderung-von-entrepreneurship-in-mv-gruendungsunterstuetzung-im-digitalen-innovationszentrum-schwerin-diz-als-innovationsraum-mv/"]
+    ]
+  }],
+  "MV26-21-072": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Haushaltsentwurf und der Landesrechnungshof beschreiben den Anstieg der Sozialausgaben. Die Finanzplanung nennt eine gemeinsame Task Force mit den Kommunen als vorbereitenden Schritt.",
+    sourceTitle: "Landtag Mecklenburg-Vorpommern - 8. Wahlperiode  Drucksache 8/5200",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=7",
+    evidence: "Der Haushaltsentwurf und der Landesrechnungshof beschreiben den Anstieg der Sozialausgaben. Die Finanzplanung nennt eine gemeinsame Task Force mit den Kommunen als vorbereitenden Schritt.",
+    status: "active",
+    reason: "Der Haushaltsentwurf und der Landesrechnungshof beschreiben den Anstieg der Sozialausgaben. Die Finanzplanung nennt eine gemeinsame Task Force mit den Kommunen als vorbereitenden Schritt.",
+    open: "Beschlossene und tatsächlich angewandte Maßnahmen sowie vergleichbare Wachstumsraten der Sozialausgaben von Land und Kommunen vor und nach ihrer Einführung.",
+    relatedSources: [
+      ["24  Eckzahlen Haushaltsplan-Entwurf 2026/2027 und", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5198.pdf#page=27"],
+      ["Ohne Reformen keine Besserung der kommunalen Finanzsituation", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/ohne-reformen-keine-besserung-der-kommunalen-finanzsituation%2Ckommunalfinanzen-116.html"]
+    ]
+  }],
+  "MV26-21-074": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bund und Länder haben eine Roadmap für die Digitalisierung der Sozialverwaltung. Die Landesplanung und ein kommunales Infrastrukturkonzept belegen Vorarbeit für gemeinsame digitale Verfahren.",
+    sourceTitle: "Das digitale Ökosystem für die Arbeits- und Sozialverwaltung: Weichenstellungen für eine moderne, vernetzte und bürgernahe Verwaltung - BMAS",
+    url: "https://bmas.de/DE/Soziales/Modernisierung-des-Sozialstaats/Digitalisierung-und-Modernisierung-der-Verwaltung/Digitalisierung-der-Sozialverwaltung/das-digitale-oekosystem-fuer-die-arbeits-und-sozialverwaltung.html",
+    evidence: "Bund und Länder haben eine Roadmap für die Digitalisierung der Sozialverwaltung. Die Landesplanung und ein kommunales Infrastrukturkonzept belegen Vorarbeit für gemeinsame digitale Verfahren.",
+    status: "active",
+    reason: "Bund und Länder haben eine Roadmap für die Digitalisierung der Sozialverwaltung. Die Landesplanung und ein kommunales Infrastrukturkonzept belegen Vorarbeit für gemeinsame digitale Verfahren.",
+    open: "Eine produktiv genutzte gemeinsame Fachsoftware für die betroffenen Sozialleistungen mit beteiligten Stellen und einem Vergleich von Kosten und Bearbeitungsaufwand.",
+    relatedSources: [
+      ["Digitalisierung der Sozialverwaltung: Roadmap und nächste Schritte - BMAS", "https://bmas.bund.de/DE/Soziales/Modernisierung-des-Sozialstaats/Digitalisierung-und-Modernisierung-der-Verwaltung/Digitalisierung-der-Sozialverwaltung/digitalisierung-der-sozialverwaltung-roadmap-und-naechste-schritte.html"],
+      ["GROBKONZEPTION", "https://www.ego-mv.de/downloads/datei/N2FhMmNlZWM1YWI2ZDEzMGFtOFMyVDJ3Q0hBK3N0UVU5VDh2R0ZYL0ZTOU5RaEhEWDBJbDZvS0kreTFKbVZvV3BhT3Uza0xqanU2SHZidUlmRUlLemFmVGtoZVYzdGhaV2lVRkx4K3lCZVQxOXRrank4YUFzRTh0MUJjYU9paG9zd1owOHJ1VGFqSDAzSDBIbm5hTHVyOURIdGpJZ20veTBMQ3oxZz09#page=3"],
+      ["Landesregierung MV · Rahmenstrategie Digitalisierung und IT", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=26"]
+    ]
+  }],
+  "MV26-21-077": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Kommunale Sozialverband bearbeitet weiterhin eigene Aufgaben. Seine veröffentlichten Zuständigkeiten liefern den Ausgangsstand. Ein Prüfergebnis zur Eingliederung in das geplante Landesamt ist öffentlich nicht belegt.",
+    sourceTitle: "Mecklenburg-Vorpommern - BAGüS",
+    url: "https://www.bagues.de/de/mitglieder/mecklenburg-vorpommern/",
+    evidence: "Der Kommunale Sozialverband bearbeitet weiterhin eigene Aufgaben. Seine veröffentlichten Zuständigkeiten liefern den Ausgangsstand. Ein Prüfergebnis zur Eingliederung in das geplante Landesamt ist öffentlich nicht belegt.",
+    status: "noEvidence",
+    reason: "Der Kommunale Sozialverband bearbeitet weiterhin eigene Aufgaben. Seine veröffentlichten Zuständigkeiten liefern den Ausgangsstand. Ein Prüfergebnis zur Eingliederung in das geplante Landesamt ist öffentlich nicht belegt.",
+    open: "Ein dokumentierter Vergleich der Organisationsmodelle, Kosten, Zuständigkeiten und Folgen für die Leistungen.",
+    relatedSources: [
+      ["Kommunaler Sozialverband Mecklenburg-Vorpommern · Eingliederungshilfe", "https://www.ksv-mv.de/eingliederungshilfe"],
+      ["Koalitionsvertrag · PDF-Seite 154", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=154"]
+    ]
+  }],
+  "MV26-21-080-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Finanzplanung dokumentiert die vorgesehene Arbeitsgruppe von Land und Kommunen. Die öffentliche Tagesordnung des Sozialausschusses ist ein aktueller Kontextbeleg. Sie dokumentiert keine eigene Sitzung der Task Force.",
+    sourceTitle: "Landtag Mecklenburg-Vorpommern - 8. Wahlperiode  Drucksache 8/5200",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=7",
+    evidence: "Die Finanzplanung dokumentiert die vorgesehene Arbeitsgruppe von Land und Kommunen. Die öffentliche Tagesordnung des Sozialausschusses ist ein aktueller Kontextbeleg. Sie dokumentiert keine eigene Sitzung der Task Force.",
+    status: "noEvidence",
+    reason: "Die Finanzplanung dokumentiert die vorgesehene Arbeitsgruppe von Land und Kommunen. Die öffentliche Tagesordnung des Sozialausschusses ist ein aktueller Kontextbeleg. Sie dokumentiert keine eigene Sitzung der Task Force.",
+    open: "Ein datiertes Sitzungsprotokoll, ein erteilter Arbeitsauftrag oder ein Tätigkeitsbericht der Task Force in der neuen Wahlperiode.",
+    relatedSources: [
+      ["Sozialausschuss MV · Tagesordnung vom 16. Dezember 2026", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72604#page=2"],
+      ["Koalitionsvertrag · PDF-Seite 154", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=154"]
+    ]
+  }],
+  "MV26-21-080-C": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Finanzplanung nennt die geplante Task Force, und die ständige Kommission im Sozialbereich arbeitet an fachlichen Fragen. Ein konkretes Prüfprogramm zu weiteren strukturellen Entlastungen ist öffentlich noch nicht belegt.",
+    sourceTitle: "Landtag Mecklenburg-Vorpommern - 8. Wahlperiode  Drucksache 8/5200",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=7",
+    evidence: "Die Finanzplanung nennt die geplante Task Force, und die ständige Kommission im Sozialbereich arbeitet an fachlichen Fragen. Ein konkretes Prüfprogramm zu weiteren strukturellen Entlastungen ist öffentlich noch nicht belegt.",
+    status: "noEvidence",
+    reason: "Die Finanzplanung nennt die geplante Task Force, und die ständige Kommission im Sozialbereich arbeitet an fachlichen Fragen. Ein konkretes Prüfprogramm zu weiteren strukturellen Entlastungen ist öffentlich noch nicht belegt.",
+    open: "Protokolle oder Berichte der zuständigen Stellen, die zusätzliche Entlastungsoptionen konkret benennen und deren Folgen bewerten.",
+    relatedSources: [
+      ["Kommunaler Sozialverband Mecklenburg-Vorpommern · Ständige Kommission LRV", "https://www.ksv-mv.de/sozialhilfe/staendige-kommission-lrv"],
+      ["Sozialausschuss MV · Tagesordnung und Berichtspunkte im Dezember 2026", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72604#page=2"]
+    ]
+  }],
+  "MV26-21-081": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Kommunalverfassung beschreibt die gegenwärtige Finanzierung übertragener Aufgaben. Der Landesrechnungshof fordert Änderungen an den Finanzbeziehungen. Eine landesbezogene Prüfung konkreter Aufgabenrückübertragungen war öffentlich nicht auffindbar.",
+    sourceTitle: "§ 4 KV M-V – Finanzierung der Aufgaben, Konnexität · OpenLex",
+    url: "https://openlex.de/mecklenburg-vorpommern/kv-m-v/4",
+    evidence: "Die Kommunalverfassung beschreibt die gegenwärtige Finanzierung übertragener Aufgaben. Der Landesrechnungshof fordert Änderungen an den Finanzbeziehungen. Eine landesbezogene Prüfung konkreter Aufgabenrückübertragungen war öffentlich nicht auffindbar.",
+    status: "noEvidence",
+    reason: "Die Kommunalverfassung beschreibt die gegenwärtige Finanzierung übertragener Aufgaben. Der Landesrechnungshof fordert Änderungen an den Finanzbeziehungen. Eine landesbezogene Prüfung konkreter Aufgabenrückübertragungen war öffentlich nicht auffindbar.",
+    open: "Ein dokumentierter Vorher-Nachher-Vergleich für einzelne Aufgaben mit Kosten und Auswirkungen auf die Qualität der Bearbeitung.",
+    relatedSources: [
+      ["Ohne Reformen keine Besserung der kommunalen Finanzsituation", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/ohne-reformen-keine-besserung-der-kommunalen-finanzsituation%2Ckommunalfinanzen-116.html"],
+      ["Koalitionsvertrag · PDF-Seite 154", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=154"]
+    ]
+  }],
+  "MV26-21-082": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Bundesregierung dokumentiert den Auftrag der Bund-Länder-Konferenz vom 25. Juni zu Kinder- und Jugendhilfe, Eingliederungshilfe und Unterhaltsvorschuss. Die MPK beschloss am 10. Dezember weitere Arbeiten zur Bündelung und Digitalisierung von Sozialleistungen.",
+    sourceTitle: "Koalitionsvertrag · PDF-Seite 154",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=154",
+    evidence: "Die Bundesregierung dokumentiert den Auftrag der Bund-Länder-Konferenz vom 25. Juni zu Kinder- und Jugendhilfe, Eingliederungshilfe und Unterhaltsvorschuss. Die MPK beschloss am 10. Dezember weitere Arbeiten zur Bündelung und Digitalisierung von Sozialleistungen.",
+    status: "active",
+    reason: "Die Bundesregierung dokumentiert den Auftrag der Bund-Länder-Konferenz vom 25. Juni zu Kinder- und Jugendhilfe, Eingliederungshilfe und Unterhaltsvorschuss. Die MPK beschloss am 10. Dezember weitere Arbeiten zur Bündelung und Digitalisierung von Sozialleistungen.",
+    open: "Die Protokollerklärung Mecklenburg-Vorpommerns im Wortlaut und eine Zuordnung der Landespositionen, trilateralen Gespräche und vollzogenen Maßnahmen zu den einzelnen Beschlusspunkten.",
+    relatedSources: [
+      ["Bundesregierung · Einsparungen und Effizienzgewinne bei Leistungsgesetzen, Drucksache 21/7497", "https://dserver.bundestag.de/btd/21/074/2107497.pdf"],
+      ["MPK · Beschluss zur Digitalisierung sozialstaatlicher Leistungen vom 10. Dezember 2026", "https://www.rlp.de/fileadmin/02/MPK_Vorsitz/Beschlluesse_MPK_10122026/TOP_1.5.3_Umsetzung_der_Sozialstaatsreform_Buendelung_Digitalisierung_und_Modernisierung_sozialstaatlicher_Verwaltungsleistungen.pdf#page=1"],
+      ["Sozialausschuss MV · Tagesordnung und Berichtspunkte im Dezember 2026", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72604#page=2"]
+    ],
+    checklist: [
+      { title: "Bund-Länder-Beschluss zu mehreren Sozialleistungsgesetzen öffentlich bestätigt", detail: "Die Bundesregierung bestätigt den Beschluss vom 25. Juni zu Kinder- und Jugendhilfe, Eingliederungshilfe und Unterhaltsvorschuss.", source: 1 },
+      { title: "Weitere Arbeiten zur Verwaltungsdigitalisierung von der MPK beschlossen", detail: "Die MPK hat am 10. Dezember 2026 weitere Arbeiten an einer gebündelten und digitalen Sozialverwaltung beschlossen.", source: 2 },
+      { title: "Protokollerklärung des Landes und konkrete Landesbeiträge je Beschlusspunkt zugeordnet", detail: "Der Wortlaut der Landeserklärung und die dokumentierten Beiträge von Mecklenburg-Vorpommern müssen den einzelnen Beschlusspunkten zugeordnet werden." }
+    ]
+  }],
+  "MV26-21-084": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht die bestehenden kommunalen Haushaltsregeln. In den geprüften Unterlagen ist keine gemeinsame Prüfung dokumentiert, die flexible Investitionen und Sammelbeschaffung behandelt.",
+    sourceTitle: "Landesrecht M-V - Ministerium für Inneres und Europa · Verwaltungsvorschrift (Mecklenburg-Vorpommern) · Verwaltungsvorschrift zur Gemeindehaushaltsverordnung-Doppik und Gemeindekassenverordnung-Doppik ... · i. d. F. v. 24.05.2024 · gültig ab 09.06.2024",
+    url: "https://www.landesrecht-mv.de/bsmv/document/VVMV-VVMV000011901/format/xsl/anchor/gesivz39?oi=KET4hAcaAD&sourceP=%7B%22source%22%3A%22SameDoc%22%7D",
+    evidence: "Das Land veröffentlicht die bestehenden kommunalen Haushaltsregeln. In den geprüften Unterlagen ist keine gemeinsame Prüfung dokumentiert, die flexible Investitionen und Sammelbeschaffung behandelt.",
+    status: "noEvidence",
+    reason: "Das Land veröffentlicht die bestehenden kommunalen Haushaltsregeln. In den geprüften Unterlagen ist keine gemeinsame Prüfung dokumentiert, die flexible Investitionen und Sammelbeschaffung behandelt.",
+    open: "Ein datiertes Prüfergebnis mit möglichen Änderungen für beide Bereiche und einer Bewertung der finanziellen und organisatorischen Folgen.",
+    relatedSources: [
+      ["Kommunales Haushaltsrecht · Regierung MV", "https://land-mv.de/seite/kommunales-haushaltsrecht"],
+      ["Koalitionsvertrag · PDF-Seite 155", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=155"]
+    ]
+  }],
+  "MV26-21-085": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Kommunalverfassung regelt öffentlich-rechtliche Formen kommunaler Zusammenarbeit. Der Städte- und Gemeindetag und der kommunale IT-Zweckverband dokumentieren gemeinsame Arbeit an digitalen Diensten.",
+    sourceTitle: "§ 149 KV - Grundsätze und Formen kommunaler Zusammenarbeit",
+    url: "https://www.landesrecht.online/MV/KV/149",
+    evidence: "Die Kommunalverfassung regelt öffentlich-rechtliche Formen kommunaler Zusammenarbeit. Der Städte- und Gemeindetag und der kommunale IT-Zweckverband dokumentieren gemeinsame Arbeit an digitalen Diensten.",
+    status: "partial",
+    reason: "Die Kommunalverfassung regelt öffentlich-rechtliche Formen kommunaler Zusammenarbeit. Der Städte- und Gemeindetag und der kommunale IT-Zweckverband dokumentieren gemeinsame Arbeit an digitalen Diensten.",
+    open: "Neue Rechts- oder Organisationshilfen und konkrete Vereinbarungen mit Aufgabenübertragung, Beteiligten und nachweisbarer Entlastung.",
+    relatedSources: [
+      ["GVOBL_Mecklenburg-Vorpommern_13_2024_v3.indd", "https://www.dokumentation.landtag-mv.de/parldok/dokument/60901/gesetz_und_verordnungsblatt_13_2024.pdf#page=51"],
+      ["Digitalisierung", "https://www.stgt-mv.de/Themen/Digitalisierung/"],
+      ["GROBKONZEPTION", "https://www.ego-mv.de/downloads/datei/N2FhMmNlZWM1YWI2ZDEzMGFtOFMyVDJ3Q0hBK3N0UVU5VDh2R0ZYL0ZTOU5RaEhEWDBJbDZvS0kreTFKbVZvV3BhT3Uza0xqanU2SHZidUlmRUlLemFmVGtoZVYzdGhaV2lVRkx4K3lCZVQxOXRrank4YUFzRTh0MUJjYU9paG9zd1owOHJ1VGFqSDAzSDBIbm5hTHVyOURIdGpJZ20veTBMQ3oxZz09#page=3"]
+    ]
+  }],
+  "MV26-21-086": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Gleichmäßigkeitsgrundsatz ist im kommunalen Finanzausgleich verankert. Der amtliche Auszahlungserlass für 2026 und die Haushaltsunterlagen dokumentieren die Berechnung und Auszahlung der Finanzausgleichsleistungen.",
+    sourceTitle: "Amtsblatt M-V_20_2026_v2.indd",
+    url: "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/AmtsBl.M-V/Dateien/Amtsblatt%20M-V_20_2026.pdf#page=2",
+    evidence: "Der Gleichmäßigkeitsgrundsatz ist im kommunalen Finanzausgleich verankert. Der amtliche Auszahlungserlass für 2026 und die Haushaltsunterlagen dokumentieren die Berechnung und Auszahlung der Finanzausgleichsleistungen.",
+    status: "done",
+    reason: "Der Gleichmäßigkeitsgrundsatz ist im kommunalen Finanzausgleich verankert. Der amtliche Auszahlungserlass für 2026 und die Haushaltsunterlagen dokumentieren die Berechnung und Auszahlung der Finanzausgleichsleistungen.",
+    open: "Für den nächsten Zeitraum die Regelanwendung und die Entwicklung der Einnahmen von Land und Kommunen erneut prüfen.",
+    relatedSources: [
+      ["Drucksache 8/5200", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=26"],
+      ["Finanzausgleich · Regierung MV", "https://land-mv.de/seite/finanzausgleich/bundesweit/kommunal"]
+    ]
+  }],
+  "MV26-21-087": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land und das Landesförderinstitut dokumentieren die Fortsetzung der Altschuldenhilfe für die kommunale Wohnungswirtschaft. Haushaltsunterlagen weisen den Entschuldungsfonds und einschlägige Mittel aus.",
+    sourceTitle: "Wohnungsbaualtschulden - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Landesregierung/im/Kommunales/Wohnungsbau-Altschulden/",
+    evidence: "Das Land und das Landesförderinstitut dokumentieren die Fortsetzung der Altschuldenhilfe für die kommunale Wohnungswirtschaft. Haushaltsunterlagen weisen den Entschuldungsfonds und einschlägige Mittel aus.",
+    status: "partial",
+    reason: "Das Land und das Landesförderinstitut dokumentieren die Fortsetzung der Altschuldenhilfe für die kommunale Wohnungswirtschaft. Haushaltsunterlagen weisen den Entschuldungsfonds und einschlägige Mittel aus.",
+    open: "Ausgezahlte Beträge und Entwicklung der verbleibenden Altschulden pro Berichtszeitraum, getrennt von anderen Aufgaben des Entschuldungsfonds.",
+    relatedSources: [
+      ["Merkblatt Wohnungsbaualtschulden", "https://www.lfi-mv.de/export/sites/lfi/.galleries/wohnungsbaualtschulden/merkblatt.pdf#page=1"],
+      ["Haushaltsplan-Entwurf M-V 2026/2027", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP11-Allgemeine-Finanzverwaltung.pdf#page=98"]
+    ],
+    checklist: [
+      { title: "Landesprogramm zur Ablösung von Wohnungsbaualtschulden dokumentiert", detail: "Die Landesregierung beschreibt die Fortsetzung der Entschuldungshilfe für die kommunale Wohnungswirtschaft.", source: 0 },
+      { title: "Voraussetzungen und Antragsweg veröffentlicht", detail: "Das Landesförderinstitut dokumentiert Antragsvoraussetzungen und Bewilligungsweg.", source: 1 },
+      { title: "Tatsächliche Landeszahlungen und verbleibende Restschulden nach Jahren ausgewiesen", detail: "Eine aktuelle Abrechnung soll zeigen, welche Wohnungsbaualtschulden durch tatsächlich ausgezahlte Mittel abgelöst wurden." }
+    ]
+  }],
+  "MV26-21-088": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung hat beim Bund dokumentiert für eine Wiederaufnahme der Altschuldenentlastung geworben. Der Bund hat auf Initiative des Landes die Europäische Kommission befragt. Im Bundestag wurde 2026 ein eigener Fraktionsantrag behandelt.",
+    sourceTitle: "Landesregierung MV · Initiative zur Zukunft des Wohnens, Abschnitt Altschulden",
+    url: "https://www.regierung-mv.de/static/Regierungsportal/Ministerpr%C3%A4sidentin%20und%20Staatskanzlei/Dateien/pdf-Dokumente/Initiative%20zur%20Zukunft%20des%20Wohnens%20in%20MV.pdf#page=6",
+    evidence: "Die Landesregierung hat beim Bund dokumentiert für eine Wiederaufnahme der Altschuldenentlastung geworben. Der Bund hat auf Initiative des Landes die Europäische Kommission befragt. Im Bundestag wurde 2026 ein eigener Fraktionsantrag behandelt.",
+    status: "partial",
+    reason: "Die Landesregierung hat beim Bund dokumentiert für eine Wiederaufnahme der Altschuldenentlastung geworben. Der Bund hat auf Initiative des Landes die Europäische Kommission befragt. Im Bundestag wurde 2026 ein eigener Fraktionsantrag behandelt.",
+    open: "Ein aktueller, Mecklenburg-Vorpommern zurechenbarer Vorschlag für kommunale Gesellschaften und Genossenschaften. Ob eine Bundesregelung zustande kommt, wird getrennt verfolgt.",
+    relatedSources: [
+      ["Innenministerium MV · Landesprogramm und Anfrage des Bundes bei der EU", "https://www.presseportal.de/blaulicht/pm/108531/5439022"],
+      ["Bundestag · Länder- und Kommunalentlastungsgesetz und Antrag zu Wohnungsbaualtschulden", "https://www.bundestag.de/dokumente/textarchiv/2026/kw28-de-laender-kommunalentlastungsgesetz-1192560"]
+    ]
+  }],
+  "MV26-21-090": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bund und Länder haben 2026 einen Finanzierungsmechanismus für neue Belastungen vereinbart. Der Landesrechnungshof dokumentiert den Reformbedarf bei den kommunalen Finanzen in MV.",
+    sourceTitle: "Bundesministerium der Finanzen",
+    url: "https://files.insm.de/uploads/2026/07/U2-Papier-zur-Veranlassungskonnexitaet_260626.pdf#page=1",
+    evidence: "Bund und Länder haben 2026 einen Finanzierungsmechanismus für neue Belastungen vereinbart. Der Landesrechnungshof dokumentiert den Reformbedarf bei den kommunalen Finanzen in MV.",
+    status: "partial",
+    reason: "Bund und Länder haben 2026 einen Finanzierungsmechanismus für neue Belastungen vereinbart. Der Landesrechnungshof dokumentiert den Reformbedarf bei den kommunalen Finanzen in MV.",
+    open: "Ein dokumentierter Vorschlag Mecklenburg-Vorpommerns für die dauerhafte Finanzierung kommunaler Aufgaben, der über einzelne Entlastungsbeträge oder neue Bundesgesetze hinausgeht.",
+    relatedSources: [
+      ["Bund-Länder-Beratungen im Juni 2026 · Bundesregierung", "https://www.bundesregierung.de/breg-de/aktuelles/bund-laender-beratungen-juni-26-2437146"],
+      ["Regierungspressekonferenz vom 7. Dezember 2026", "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-7-dezember-2026-2463998"],
+      ["Ohne Reformen keine Besserung der kommunalen Finanzsituation", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/ohne-reformen-keine-besserung-der-kommunalen-finanzsituation%2Ckommunalfinanzen-116.html"]
+    ]
+  }],
+  "MV26-21-098": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Bürokratiemelder nimmt Vorschläge zentral entgegen. Die Kammern dokumentieren Beteiligungsangebote, und das Land verabschiedete ein ressortübergreifendes Entlastungsgesetz.",
+    sourceTitle: "Startseite · Bürokratiemelder",
+    url: "https://www.buerokratiemelder-mv.de/",
+    evidence: "Der Bürokratiemelder nimmt Vorschläge zentral entgegen. Die Kammern dokumentieren Beteiligungsangebote, und das Land verabschiedete ein ressortübergreifendes Entlastungsgesetz.",
+    status: "partial",
+    reason: "Der Bürokratiemelder nimmt Vorschläge zentral entgegen. Die Kammern dokumentieren Beteiligungsangebote, und das Land verabschiedete ein ressortübergreifendes Entlastungsgesetz.",
+    open: "Anonymisierte Beispiele oder Verfahrensstatistiken, die die ressortübergreifende Prüfung und Rückmeldung an die Einreichenden zeigen.",
+    relatedSources: [
+      ["Bürokratieentlastung in Mecklenburg-Vorpommern – Ihre Vorschläge aus der Praxis - IHK zu Rostock", "https://www.ihk.de/rostock/beteiligungsportal/aktuelle-beteiligungen/buerokratieumfrage-7216712"],
+      ["Aufruf zur Rückmeldung: Welche Pflichten belasten Ihr Unternehmen? - IHK Schwerin", "https://www.ihk.de/schwerin/recht/aktuelles/bab-rueckmeldung-zur-pflichtenreduzierung-im-landesrecht-7176178"],
+      ["Aktuelle Pressemitteilungen - Regierungsportal M-V", "https://www.regierung-mv.de/Aktuell/?id=221509&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-21-099": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Beim Kindergeld hat der Bundestag einen konkreten antragslosen Ablauf beschlossen. Mecklenburg-Vorpommern arbeitet mit dem Bund bei digitalen Verwaltungsleistungen zusammen. Ein eigener oder gemeinsamer Prüfauftrag zu den landesbezogenen Rechtsgrundlagen ist öffentlich noch nicht belegt.",
+    sourceTitle: "Bundestag macht den Weg für antragsloses Kindergeld frei - Deutscher Bundestag",
+    url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw28-de-antragsloses-kindergeld-1192542",
+    evidence: "Beim Kindergeld hat der Bundestag einen konkreten antragslosen Ablauf beschlossen. Mecklenburg-Vorpommern arbeitet mit dem Bund bei digitalen Verwaltungsleistungen zusammen. Ein eigener oder gemeinsamer Prüfauftrag zu den landesbezogenen Rechtsgrundlagen ist öffentlich noch nicht belegt.",
+    status: "noEvidence",
+    reason: "Beim Kindergeld hat der Bundestag einen konkreten antragslosen Ablauf beschlossen. Mecklenburg-Vorpommern arbeitet mit dem Bund bei digitalen Verwaltungsleistungen zusammen. Ein eigener oder gemeinsamer Prüfauftrag zu den landesbezogenen Rechtsgrundlagen ist öffentlich noch nicht belegt.",
+    open: "Ein landeseigenes oder gemeinsam mit dem Bund erstelltes Prüfergebnis mit Auswertung des Verwaltungs- und Datenschutzrechts und konkreten übertragbaren Leistungen.",
+    relatedSources: [
+      ["Kindergeld ohne Antrag · Bundesregierung", "https://www.bundesregierung.de/breg-de/aktuelles/kindergeld-ohne-antrag-2412916"],
+      ["Bundesdigitalministerium · Vereinbarung zur Verwaltungsdigitalisierung mit MV", "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/bmds-und-mecklenburg-vorpommern-beschleunigen-verwaltungsdigitalisierung-gemeinsam"]
+    ]
+  }],
+  "MV26-21-101": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Föderale Modernisierungsagenda und das Landesportal dokumentieren allgemeine Instrumente der Erprobung. Eine Zusage des Bundes für die im Vertrag vorausgesetzte Unterstützung solcher Gebiete ist für diese Zusage noch nicht belegt.",
+    sourceTitle: "Koalitionsvertrag · PDF-Seite 156",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=156",
+    evidence: "Die Föderale Modernisierungsagenda und das Landesportal dokumentieren allgemeine Instrumente der Erprobung. Eine Zusage des Bundes für die im Vertrag vorausgesetzte Unterstützung solcher Gebiete ist für diese Zusage noch nicht belegt.",
+    status: "noEvidence",
+    reason: "Die Föderale Modernisierungsagenda und das Landesportal dokumentieren allgemeine Instrumente der Erprobung. Eine Zusage des Bundes für die im Vertrag vorausgesetzte Unterstützung solcher Gebiete ist für diese Zusage noch nicht belegt.",
+    open: "Zunächst die Unterstützung des Bundes für entsprechende Gebiete klären. Sobald diese vorliegt, eine dokumentierte Eignungsprüfung für Lubmin und Mukran vorlegen.",
+    relatedSources: [
+      ["Modernisierungsagenda Föderal: „Auf einen Blick“", "https://bmds.bund.de/themen/staatsmodernisierung/modernisierungsagenda-foederal/modernisierungsagenda-foederal-auf-einen-blick"],
+      ["Standarderprobung · Regierung MV", "https://www.land-mv.de/seite/standarderprobung"]
+    ]
+  }],
+  "MV26-21-103": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das erste Bürokratieentlastungsgesetz ändert konkrete Landesvorschriften. Bund und Land arbeiten an digitaltauglicher Rechtsetzung; der Bund stellt hierfür ein öffentliches Prüfverfahren bereit.",
+    sourceTitle: "Aktuelle Pressemitteilungen - Regierungsportal M-V",
+    url: "https://www.regierung-mv.de/Aktuell/?id=221509&processor=processor.sa.pressemitteilung",
+    evidence: "Das erste Bürokratieentlastungsgesetz ändert konkrete Landesvorschriften. Bund und Land arbeiten an digitaltauglicher Rechtsetzung; der Bund stellt hierfür ein öffentliches Prüfverfahren bereit.",
+    status: "partial",
+    reason: "Das erste Bürokratieentlastungsgesetz ändert konkrete Landesvorschriften. Bund und Land arbeiten an digitaltauglicher Rechtsetzung; der Bund stellt hierfür ein öffentliches Prüfverfahren bereit.",
+    open: "Einzelne neue Landesvorschriften mit veröffentlichten Unterlagen, die Änderungen für Verständlichkeit und digitale Anwendbarkeit nachvollziehbar machen.",
+    relatedSources: [
+      ["Bundesdigitalministerium · Vereinbarung zur Verwaltungsdigitalisierung mit MV", "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/bmds-und-mecklenburg-vorpommern-beschleunigen-verwaltungsdigitalisierung-gemeinsam"],
+      ["Digitalcheck: Digitaltaugliche Regelungen erarbeiten", "https://digitalcheck.bund.de/"]
+    ]
+  }],
+  "MV26-21-104": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Land und Bund haben die Digitalisierung von Verwaltungsprozessen und die Prüfung digitaltauglicher Regeln in ihre Programme aufgenommen. Der Digitalcheck ist als Methode verfügbar.",
+    sourceTitle: "Rahmenstrategie Digitalisierung und IT Mecklenbug-Vorpommern",
+    url: "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=22",
+    evidence: "Land und Bund haben die Digitalisierung von Verwaltungsprozessen und die Prüfung digitaltauglicher Regeln in ihre Programme aufgenommen. Der Digitalcheck ist als Methode verfügbar.",
+    status: "active",
+    reason: "Land und Bund haben die Digitalisierung von Verwaltungsprozessen und die Prüfung digitaltauglicher Regeln in ihre Programme aufgenommen. Der Digitalcheck ist als Methode verfügbar.",
+    open: "Ein konkreter Landesentwurf mit strukturierten Entscheidungsregeln und ein Praxisbeispiel, in dem daraus ein digitales Verfahren entwickelt wurde.",
+    relatedSources: [
+      ["Modernisierungsagenda Föderal: „Auf einen Blick“", "https://bmds.bund.de/themen/staatsmodernisierung/modernisierungsagenda-foederal/modernisierungsagenda-foederal-auf-einen-blick"],
+      ["Bundesdigitalministerium · Vereinbarung zur Verwaltungsdigitalisierung mit MV", "https://bmds.bund.de/aktuelles/aktuelle-meldungen/detail/bmds-und-mecklenburg-vorpommern-beschleunigen-verwaltungsdigitalisierung-gemeinsam"],
+      ["Digitalcheck: Digitaltaugliche Regelungen erarbeiten", "https://digitalcheck.bund.de/"]
+    ]
+  }],
+  "MV26-21-106": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Organisations- und Haushaltsunterlagen dokumentieren Befassung mit Zuständigkeiten und ressortübergreifender IT. Bestehende organisatorische Änderungen bieten einen konkreten Ausgangspunkt.",
+    sourceTitle: "Drucksache 8/5200                                                                         Landtag Mecklenburg-Vorpommern - 8. Wahlperiode",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=30",
+    evidence: "Organisations- und Haushaltsunterlagen dokumentieren Befassung mit Zuständigkeiten und ressortübergreifender IT. Bestehende organisatorische Änderungen bieten einen konkreten Ausgangspunkt.",
+    status: "active",
+    reason: "Organisations- und Haushaltsunterlagen dokumentieren Befassung mit Zuständigkeiten und ressortübergreifender IT. Bestehende organisatorische Änderungen bieten einen konkreten Ausgangspunkt.",
+    open: "Ein dokumentierter Vergleich weiterer Bündelungsoptionen, der Zuständigkeiten, Vorteile, Nachteile und Folgen für Betroffene benennt.",
+    relatedSources: [
+      ["Haushaltsplan-Entwurf M-V 2026/2027", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP05-Finanzen-Digitalisierung.pdf#page=5"],
+      ["Rahmenstrategie Digitalisierung und IT Mecklenbug-Vorpommern", "https://land-mv.de/sites/default/files/2026-08/Rahmenstrategie.pdf#page=10"]
+    ]
+  }],
+  "MV26-21-107": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die landeseigene Landgesellschaft hat mit EnergieLand MV eine Tochter für erneuerbare Energien gegründet. Die Landesregierung dokumentiert deren Aufgaben, einschließlich der Entwicklung eigener Energieanlagen.",
+    sourceTitle: "Landgesellschaft Mecklenburg-Vorpommern – Erneuerbare Energien",
+    url: "https://www.lgmv.de/bauen/erneuerbare-energien/",
+    evidence: "Die landeseigene Landgesellschaft hat mit EnergieLand MV eine Tochter für erneuerbare Energien gegründet. Die Landesregierung dokumentiert deren Aufgaben, einschließlich der Entwicklung eigener Energieanlagen.",
+    status: "partial",
+    reason: "Die landeseigene Landgesellschaft hat mit EnergieLand MV eine Tochter für erneuerbare Energien gegründet. Die Landesregierung dokumentiert deren Aufgaben, einschließlich der Entwicklung eigener Energieanlagen.",
+    open: "Neue, konkret erweiterte Investitionsmöglichkeiten und Vorhaben auf landeseigenen Grundstücken mit Angaben zu Energieart, Finanzierung und Projektstand.",
+    relatedSources: [
+      ["Microsoft Word - Antworten_Bio in MV.docx", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA6_Agrarausschuss/Dokumente_8.WP/Anhoerungen/Antworten_Bio_in_MV.pdf#page=4"],
+      ["LANDTAG MECKLENBURG-VORPOMMERN", "https://www.dokumentation.landtag-mv.de/parldok/dokument/64142#page=1"]
+    ]
+  }],
+  "MV26-21-108": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landgesellschaft vermittelt und verpachtet Flächen und arbeitet an erneuerbaren Energien. Eine eigens dokumentierte Flächenprüfung zugunsten von Bürgerenergiegenossenschaften war öffentlich nicht auffindbar.",
+    sourceTitle: "Landgesellschaft Mecklenburg-Vorpommern – Verpachtung landwirtschaftlicher Flächen",
+    url: "https://www.lgmv.de/flaechenmanagement/verpachtung-landwirtschaftlicher-flaechen",
+    evidence: "Die Landgesellschaft vermittelt und verpachtet Flächen und arbeitet an erneuerbaren Energien. Eine eigens dokumentierte Flächenprüfung zugunsten von Bürgerenergiegenossenschaften war öffentlich nicht auffindbar.",
+    status: "noEvidence",
+    reason: "Die Landgesellschaft vermittelt und verpachtet Flächen und arbeitet an erneuerbaren Energien. Eine eigens dokumentierte Flächenprüfung zugunsten von Bürgerenergiegenossenschaften war öffentlich nicht auffindbar.",
+    open: "Ein Prüfergebnis mit geeigneten Landesflächen, rechtlichen Möglichkeiten und Bedingungen für eine Bereitstellung an Bürgerenergiegenossenschaften.",
+    relatedSources: [
+      ["Landgesellschaft Mecklenburg-Vorpommern – Flächenverwaltung", "https://www.lgmv.de/flaechenmanagement/flaechenverwaltung/"],
+      ["LANDTAG MECKLENBURG-VORPOMMERN", "https://www.dokumentation.landtag-mv.de/parldok/dokument/64142#page=1"],
+      ["Koalitionsvertrag · PDF-Seite 156", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=156"]
+    ]
+  }],
+  "MV26-21-110-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land meldete am 1. Dezember 2026 rund 568 Millionen Euro an Bewilligungen und rund 7,8 Millionen Euro an Auszahlungen. Die parlamentarischen Unterlagen und die kommunalen Vereinbarungen dokumentieren die Umsetzung des MV-Plans im laufenden Zeitraum.",
+    sourceTitle: "MV-Plan 2035: Rund 30 Prozent der Mittel bereits bewilligt · Regierung MV",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/mv-plan-2035-rund-30-prozent-der-mittel-bereits-bewilligt",
+    evidence: "Das Land meldete am 1. Dezember 2026 rund 568 Millionen Euro an Bewilligungen und rund 7,8 Millionen Euro an Auszahlungen. Die parlamentarischen Unterlagen und die kommunalen Vereinbarungen dokumentieren die Umsetzung des MV-Plans im laufenden Zeitraum.",
+    status: "done",
+    reason: "Das Land meldete am 1. Dezember 2026 rund 568 Millionen Euro an Bewilligungen und rund 7,8 Millionen Euro an Auszahlungen. Die parlamentarischen Unterlagen und die kommunalen Vereinbarungen dokumentieren die Umsetzung des MV-Plans im laufenden Zeitraum.",
+    open: "Auszahlungen, Baufortschritt und Abschlüsse der bewilligten Vorhaben im nächsten Bericht getrennt nachhalten.",
+    relatedSources: [
+      ["Drucksache 8/6298", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70418#page=2"],
+      ["Staatskanzlei MV · Investitionspaket und Umsetzungsvereinbarung mit den Kommunen", "https://www.regierung-mv.de/Landesregierung/stk/Investitionspaket-f%C3%BCr-MV/"]
+    ],
+    checklist: [
+      { title: "Umsetzungsvereinbarung mit kommunaler Ebene dokumentiert", detail: "Die Vereinbarung erklärt, wie Land und Kommunen das Sondervermögen in öffentliche Investitionen umsetzen.", source: 2 },
+      { title: "Stand der Bewilligungen und Auszahlungen vom 1. Dezember 2026 veröffentlicht", detail: "Am 1. Dezember 2026 meldete das Land rund 568 Millionen Euro an Bewilligungen und rund 7,8 Millionen Euro an Auszahlungen.", source: 0 },
+      { title: "Abgerufene Mittel und abgeschlossene Vorhaben im nächsten Berichtszeitraum dokumentiert", detail: "Für den nächsten Bericht sind Auszahlungen und umgesetzte Vorhaben nach Projekt und Zeitraum fortzuschreiben." }
+    ]
+  }],
+  "MV26-21-110-B": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der MV-Plan ist in Umsetzung, und es liegen Angaben zu Bewilligungen vor. Die gesonderte Auswertung ist laut Koalitionsvertrag für 2027 vorgesehen.",
+    sourceTitle: "MV-Plan 2035: Rund 30 Prozent der Mittel bereits bewilligt · Regierung MV",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/mv-plan-2035-rund-30-prozent-der-mittel-bereits-bewilligt",
+    evidence: "Der MV-Plan ist in Umsetzung, und es liegen Angaben zu Bewilligungen vor. Die gesonderte Auswertung ist laut Koalitionsvertrag für 2027 vorgesehen.",
+    status: "noEvidence",
+    reason: "Der MV-Plan ist in Umsetzung, und es liegen Angaben zu Bewilligungen vor. Die gesonderte Auswertung ist laut Koalitionsvertrag für 2027 vorgesehen.",
+    open: "Ein dokumentierter Auftrag oder ein veröffentlichter Beginn der Evaluation und 2027 der Abschlussbericht mit Methode und Ergebnissen. Der vereinbarte Jahreszeitraum hat noch nicht begonnen.",
+    relatedSources: [
+      ["Staatskanzlei MV · Investitionspaket und Umsetzungsvereinbarung mit den Kommunen", "https://www.regierung-mv.de/Landesregierung/stk/Investitionspaket-f%C3%BCr-MV/"],
+      ["Koalitionsvertrag · PDF-Seite 156", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=156"]
+    ]
+  }],
+  "MV26-21-111": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die SPD-Landtagsfraktion dokumentiert am 11. Dezember bereits finanzierte Modellprojekte und Kurzzeitpflege. Ein Landtagsdokument enthält einen konkreten Haushaltsvorschlag für Pflegeeinrichtungen. Ein weitergehendes Investitionsprogramm ist angekündigt.",
+    sourceTitle: "Drucksache 8/6016",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/69492#page=2",
+    evidence: "Die SPD-Landtagsfraktion dokumentiert am 11. Dezember bereits finanzierte Modellprojekte und Kurzzeitpflege. Ein Landtagsdokument enthält einen konkreten Haushaltsvorschlag für Pflegeeinrichtungen. Ein weitergehendes Investitionsprogramm ist angekündigt.",
+    status: "active",
+    reason: "Die SPD-Landtagsfraktion dokumentiert am 11. Dezember bereits finanzierte Modellprojekte und Kurzzeitpflege. Ein Landtagsdokument enthält einen konkreten Haushaltsvorschlag für Pflegeeinrichtungen. Ein weitergehendes Investitionsprogramm ist angekündigt.",
+    open: "Ein vom Land beschlossenes, ausgearbeitetes Pflegeinvestitionsprogramm mit Finanzmitteln, Förderkriterien und gegebenenfalls ersten Bewilligungen.",
+    relatedSources: [
+      ["Förderungen des Landes Mecklenburg-Vorpommern - LAGuS", "https://www.lagus.mv-regierung.de/Foerderungen/MV"],
+      ["MV-Plan 2035: Rund 30 Prozent der Mittel bereits bewilligt · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/mv-plan-2035-rund-30-prozent-der-mittel-bereits-bewilligt"],
+      ["SPD-Landtagsfraktion · Stand des Pflegeinvestitionsprogramms vom 11. Dezember 2026", "https://www.spd-fraktion-mv.de/aktuelles/pressemitteilungen/tag-der-allgemeinen-gesundheitsversorgung-krankenhaeuser-erhalten-pflegeinvestitionen-auf-den-weg-bringen"]
+    ]
+  }],
+  "MV26-21-112": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der MV-Plan sieht Investitionen in Klimaneutralität und in Bildungs- und Gesundheitsinfrastruktur vor. Der Fortschrittsbericht dokumentiert Bewilligungen und nennt Energievorhaben als eigene Beispiele.",
+    sourceTitle: "Klimaanpassung in MV · Regierung MV",
+    url: "https://www.land-mv.de/seite/klimaanpassung-mv",
+    evidence: "Der MV-Plan sieht Investitionen in Klimaneutralität und in Bildungs- und Gesundheitsinfrastruktur vor. Der Fortschrittsbericht dokumentiert Bewilligungen und nennt Energievorhaben als eigene Beispiele.",
+    status: "partial",
+    reason: "Der MV-Plan sieht Investitionen in Klimaneutralität und in Bildungs- und Gesundheitsinfrastruktur vor. Der Fortschrittsbericht dokumentiert Bewilligungen und nennt Energievorhaben als eigene Beispiele.",
+    open: "Projektbezogene Nachweise über konkrete Klimaschutz- und Anpassungsmaßnahmen insbesondere bei Schulen und Krankenhäusern, einschließlich tatsächlichem Baufortschritt.",
+    relatedSources: [
+      ["MV-Plan 2035: Rund 30 Prozent der Mittel bereits bewilligt · Regierung MV", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/mv-plan-2035-rund-30-prozent-der-mittel-bereits-bewilligt"],
+      ["Drucksache 8/6298", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70418#page=2"],
+      ["Staatskanzlei MV · Investitionspaket und Umsetzungsvereinbarung mit den Kommunen", "https://www.regierung-mv.de/Landesregierung/stk/Investitionspaket-f%C3%BCr-MV/"],
+      ["Aktuelle Pressemitteilungen - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/stk/Presse/?id=223408&processor=processor.sa.pressemitteilung"]
+    ]
+  }],
+  "MV26-21-113": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Haushaltsplan und die Finanzplanung zeigen hohe geplante Investitionsausgaben und nennen Vergleichszahlen. Der Stabilitätsbericht erläutert die finanzielle Ausgangslage des Landes.",
+    sourceTitle: "Teil A - Der Landeshaushalt im Überblick",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5198.pdf#page=8",
+    evidence: "Der Haushaltsplan und die Finanzplanung zeigen hohe geplante Investitionsausgaben und nennen Vergleichszahlen. Der Stabilitätsbericht erläutert die finanzielle Ausgangslage des Landes.",
+    status: "partial",
+    reason: "Der Haushaltsplan und die Finanzplanung zeigen hohe geplante Investitionsausgaben und nennen Vergleichszahlen. Der Stabilitätsbericht erläutert die finanzielle Ausgangslage des Landes.",
+    open: "Die tatsächlich verbuchten Investitionsausgaben und Gesamtausgaben je Jahr im selben Zuschnitt vergleichen. Haushaltsansätze und Auszahlungen getrennt ausweisen.",
+    relatedSources: [
+      ["Drucksache 8/5200", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=18"],
+      ["Finanzwirtschaftliche Eckzahlen des Finanzplans 2025 bis 2030", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5198.pdf#page=40"],
+      ["Stabilitätsbericht 2026 vorgelegt · Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/stabilitaetsbericht-2026-vorgelegt-0"]
+    ]
+  }],
+  "MV26-21-116": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die 2025 neu gefasste Richtlinie und die Landtagsantwort belegen das laufende Förderangebot und bereits bewilligte Projekte. Der Haushaltsansatz endet 2026. Das Landesförderinstitut weist für die Kultursparte darauf hin, dass eine Weiterführung 2027 bisher nicht vorgesehen ist.",
+    sourceTitle: "(Amtsblatt M-V Nr. 30-2025 vom 28.07.2025 - BFFöRL M-V.pdf)",
+    url: "https://www.lagus.mv-regierung.de/static/LAGUS/Inhalte/Seiten/F%C3%B6rderungen/MV/B%C3%BCrgerfonds/Dokumente/B%C3%BCrgerfondsf%C3%B6rderrichtlinie%20-%20BFF%C3%B6RL%20M-V.pdf#page=1",
+    evidence: "Die 2025 neu gefasste Richtlinie und die Landtagsantwort belegen das laufende Förderangebot und bereits bewilligte Projekte. Der Haushaltsansatz endet 2026. Das Landesförderinstitut weist für die Kultursparte darauf hin, dass eine Weiterführung 2027 bisher nicht vorgesehen ist.",
+    status: "partial",
+    reason: "Die 2025 neu gefasste Richtlinie und die Landtagsantwort belegen das laufende Förderangebot und bereits bewilligte Projekte. Der Haushaltsansatz endet 2026. Das Landesförderinstitut weist für die Kultursparte darauf hin, dass eine Weiterführung 2027 bisher nicht vorgesehen ist.",
+    open: "Eine Finanzierungs- und Förderentscheidung ab 2027, aktuelle Bewilligungen und eine nachvollziehbare Gegenüberstellung der alten und neuen Antragsanforderungen.",
+    relatedSources: [
+      ["Förderungen des Landes Mecklenburg-Vorpommern - LAGuS", "https://www.lagus.mv-regierung.de/Foerderungen/MV/"],
+      ["Landesregierung MV · Bürgerfonds und Finanzierung, Drucksache 8/6119, Fragen 4–6", "https://www.dokumentation.landtag-mv.de/parldok/dokument/69200/8_6119_projekte_aus_dem_buergerfonds_ii#page=4"],
+      ["(Microsoft Word - Förderrichtlinie Bürgerfonds vom 18.01.2024)", "https://www.lagus.mv-regierung.de/static/LAGUS/Inhalte/Seiten/F%C3%B6rderungen/MV/B%C3%BCrgerfonds/Dokumente/F%C3%B6rderrichtlinie%20B%C3%BCrgerfonds%20vom%2018.01.2024.pdf#page=4"],
+      ["Landesförderinstitut MV · Bürgerfonds Kultur, Hinweis zum Förderende", "https://www.lfi-mv.de/foerderfinder/buergerfonds-kultur/"]
+    ],
+    checklist: [
+      { title: "Förderrichtlinie und Antragsinformationen dokumentiert", detail: "Die Förderrichtlinie nennt Förderzwecke, Empfängerkreis und Bedingungen für die Antragstellung.", source: 0 },
+      { title: "Frühere Bewilligungen und Haushaltslage im Landtag dokumentiert", detail: "Die Landesregierung hat dem Landtag frühere Förderentscheidungen und die bisherige Befristung der Haushaltsmittel erläutert.", source: 2 },
+      { title: "Fortführung ab 2027 und vereinfachte Antrags- oder Nachweisregeln beschlossen", detail: "Für 2027 werden neue Haushaltsmittel und geänderte Förderbedingungen benötigt, die eine Vereinfachung erkennen lassen." }
+    ]
+  }],
+  "MV26-21-117": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land führt zehn regionale Finanzämter. In der amtlichen Broschüre sind außerdem die Außenstelle in Pasewalk und Informations- und Annahmestellen in Ludwigslust und Malchin ausgewiesen. Diese Funktionen fallen in den amtlichen Quellen unter unterschiedliche Bezeichnungen.",
+    sourceTitle: "Landesregierung MV · Zehn regionale Finanzämter",
+    url: "https://www.land-mv.de/thema/steuern-und-finanzaemter",
+    evidence: "Das Land führt zehn regionale Finanzämter. In der amtlichen Broschüre sind außerdem die Außenstelle in Pasewalk und Informations- und Annahmestellen in Ludwigslust und Malchin ausgewiesen. Diese Funktionen fallen in den amtlichen Quellen unter unterschiedliche Bezeichnungen.",
+    status: "partial",
+    reason: "Das Land führt zehn regionale Finanzämter. In der amtlichen Broschüre sind außerdem die Außenstelle in Pasewalk und Informations- und Annahmestellen in Ludwigslust und Malchin ausgewiesen. Diese Funktionen fallen in den amtlichen Quellen unter unterschiedliche Bezeichnungen.",
+    open: "Eine amtliche Zuordnung, welche zwölf Standorte die Zusage umfasst, und der durchgehende Betrieb dieser Standorte. Die Zahl der eigenständigen Behörden ist gesondert nachvollziehbar.",
+    relatedSources: [
+      ["Finanzämter in Mecklenburg-Vorpommern - Regierungsportal M-V", "https://www.steuerportal-mv.de/Finanzaemter/"],
+      ["Finanzministerium MV · Standortübersicht, u. a. Pasewalk und Ludwigslust", "https://land-mv.de/sites/default/files/2026-09/Familienbroschuere_August_2026_Steuerportal-1.pdf#page=80"],
+      ["Finanzministerium MV · Standortübersicht, Finanzamt Waren und Annahmestelle Malchin", "https://land-mv.de/sites/default/files/2026-09/Familienbroschuere_August_2026_Steuerportal-1.pdf#page=82"]
+    ],
+    checklist: [
+      { title: "Zehn eigenständige regionale Finanzämter amtlich ausgewiesen", detail: "Die Landesübersicht beschreibt zehn eigenständige regionale Finanzämter.", source: 0 },
+      { title: "Weitere Anlaufstellen sind in der Standortübersicht dokumentiert", detail: "Die Broschüre führt weitere örtliche Anlaufstellen auf, darunter Pasewalk und Ludwigslust.", source: 2 },
+      { title: "Alle zwölf zugesagten Standorte eindeutig zugeordnet und weiter in Betrieb", detail: "Eine amtliche Liste soll die zwölf im Vertrag gemeinten Standorte benennen und den Betrieb im Prüfzeitraum bestätigen." }
+    ]
+  }],
+  "MV26-21-119": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesübersicht dokumentiert die bestehenden Hochschulstandorte. Ein beschlossener und finanzierter Ausbau mit belastbarem Vorher-Nachher-Vergleich für andere Hochschulstandorte ist noch nicht öffentlich belegt.",
+    sourceTitle: "Hochschulen · Regierung MV",
+    url: "https://www.land-mv.de/seite/hochschulen",
+    evidence: "Die Landesübersicht dokumentiert die bestehenden Hochschulstandorte. Ein beschlossener und finanzierter Ausbau mit belastbarem Vorher-Nachher-Vergleich für andere Hochschulstandorte ist noch nicht öffentlich belegt.",
+    status: "noEvidence",
+    reason: "Die Landesübersicht dokumentiert die bestehenden Hochschulstandorte. Ein beschlossener und finanzierter Ausbau mit belastbarem Vorher-Nachher-Vergleich für andere Hochschulstandorte ist noch nicht öffentlich belegt.",
+    open: "Organisations- und Finanzierungsentscheidungen zum Ausbau sowie Vergleichsdaten zu Personal, Studienangeboten und Mitteln der übrigen Hochschulstandorte.",
+    relatedSources: [
+      ["dpa Mitteilung - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/dpa-ticker/dpa-mitteilung?cHash=89e74ecd7210ea210d5e3cc46345b5cd&tx_w3dpa_dpalist%5Baction%5D=detail&tx_w3dpa_dpalist%5Bcontroller%5D=Dpa&tx_w3dpa_dpalist%5Buid%5D=8268"],
+      ["Koalitionsvertrag · PDF-Seite 157", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=157"]
+    ]
+  }],
+  "MV26-21-125": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht Zuständigkeitsgebiete und die örtlichen Anlaufstellen. Damit ist der Ausgangsstand für einen späteren Erreichbarkeitsvergleich dokumentiert.",
+    sourceTitle: "Finanzministerium MV · Standortübersicht, u. a. Pasewalk und Ludwigslust",
+    url: "https://land-mv.de/sites/default/files/2026-09/Familienbroschuere_August_2026_Steuerportal-1.pdf#page=80",
+    evidence: "Das Land veröffentlicht Zuständigkeitsgebiete und die örtlichen Anlaufstellen. Damit ist der Ausgangsstand für einen späteren Erreichbarkeitsvergleich dokumentiert.",
+    status: "partial",
+    reason: "Das Land veröffentlicht Zuständigkeitsgebiete und die örtlichen Anlaufstellen. Damit ist der Ausgangsstand für einen späteren Erreichbarkeitsvergleich dokumentiert.",
+    open: "Nach der Reform die Zuständigkeitsbereiche, Anlaufstellen, Öffnungszeiten und Fahrtwege im Vergleich zum bisherigen Stand prüfen.",
+    relatedSources: [
+      ["Finanzämter in Mecklenburg-Vorpommern - Regierungsportal M-V", "https://www.steuerportal-mv.de/Finanzaemter/"],
+      ["Finanzamtsgebiete in Mecklenburg-Vorpommern (Finanzamtsgebiete M-V) - c6c63237-876c-4880-93ad-dc34b822a4a2 - Metadaten - GeoPortal Mecklenburg-Vorpommern", "https://www.geoportal-mv.de/portal/Suche/Metadatenuebersicht/Details/Finanzamtsgebiete%20in%20Mecklenburg-Vorpommern/c6c63237-876c-4880-93ad-dc34b822a4a2"]
+    ]
+  }],
+  "MV26-21-126": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Zuständigkeitsverordnung weist einzelnen Finanzämtern bereits besondere Aufgaben zu. Der Haushalt beschreibt den organisatorischen Aufbau der Steuerverwaltung.",
+    sourceTitle: "Steuerverwaltung in Deutschland - Ausgabe 2026",
+    url: "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/steuerverwaltung-in-deutschland.pdf?__blob=publicationFile&v=4#page=20",
+    evidence: "Die Zuständigkeitsverordnung weist einzelnen Finanzämtern bereits besondere Aufgaben zu. Der Haushalt beschreibt den organisatorischen Aufbau der Steuerverwaltung.",
+    status: "partial",
+    reason: "Die Zuständigkeitsverordnung weist einzelnen Finanzämtern bereits besondere Aufgaben zu. Der Haushalt beschreibt den organisatorischen Aufbau der Steuerverwaltung.",
+    open: "Zusätzliche Bündelungen seit dem Ausgangsstand und ein Vergleich, wie sich Aufwand, Bearbeitungsdauer oder Qualität in den betroffenen Verfahren entwickeln.",
+    relatedSources: [
+      ["Haushaltsplan-Entwurf M-V 2026/2027", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/EP05-Finanzen-Digitalisierung.pdf#page=4"],
+      ["Verordnung über die Zuständigkeiten der Finanzämter (Finanzamtszuständigkeitsverordnung M-V - FAZustVO M-V) Vom 25. April 2019 (FAZustVO M-V) - 15.05.2019 - Auf einer Seite · Lexaris - Digital Laws", "https://www.lexaris.de/book/version/documentflat/head/1354910"]
+    ]
+  }],
+  "MV26-21-127": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MAXi unterstützt allgemeine Auskünfte. Ein weiterer Schritt ist die automatisierte Erstellung von Steuererklärungen für geeignete Fälle mit Lohn-, Renten- oder Pensionseinkünften. Ein externer Vergleich dokumentiert Bearbeitungszeiten; er ordnet die Veränderung keinem einzelnen Werkzeug zu.",
+    sourceTitle: "Finanzverwaltung in MV setzt auf Künstliche Intelligenz",
+    url: "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/finanzverwaltung-in-mv-setzt-auf-kuenstliche-intelligenz%2Cfinanzamtmv-100.html",
+    evidence: "MAXi unterstützt allgemeine Auskünfte. Ein weiterer Schritt ist die automatisierte Erstellung von Steuererklärungen für geeignete Fälle mit Lohn-, Renten- oder Pensionseinkünften. Ein externer Vergleich dokumentiert Bearbeitungszeiten; er ordnet die Veränderung keinem einzelnen Werkzeug zu.",
+    status: "partial",
+    reason: "MAXi unterstützt allgemeine Auskünfte. Ein weiterer Schritt ist die automatisierte Erstellung von Steuererklärungen für geeignete Fälle mit Lohn-, Renten- oder Pensionseinkünften. Ein externer Vergleich dokumentiert Bearbeitungszeiten; er ordnet die Veränderung keinem einzelnen Werkzeug zu.",
+    open: "Vorher-Nachher-Daten zu Bearbeitungszeit und Arbeitsaufwand für die jeweils eingeführten Funktionen. Auskunft, vorausgefüllte Erklärung und eigentliche Veranlagung getrennt prüfen.",
+    relatedSources: [
+      ["Ein Tag schneller, aber immer noch zu langsam: Mecklenburg-Vorpommern braucht 50 Tage bis zum Steuerbescheid · Bund der Steuerzahler e.V.", "https://www.steuerzahler.de/aktuelles/detail/ein-tag-schneller-aber-immer-noch-zu-langsam-mecklenburg-vorpommern-braucht-50-tage-bis-zum-steuer/?L=0&cHash=3776934f389fdf65bf11555e6f7e49fa"],
+      ["Finanzämter in Mecklenburg-Vorpommern starten mit KI-Chatbot MAXi · Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/finanzaemter-mecklenburg-vorpommern-starten-mit-ki-chatbot-maxi"],
+      ["Finanzministerium MV · Pilotprojekt „Die Steuer macht das Amt“", "https://www.steuerportal-mv.de/Service/Die-Steuer-macht-das-Amt/"]
+    ],
+    checklist: [
+      { title: "Vereinfachter Service für geeignete Steuerfälle mit Lohn, Rente oder Pension veröffentlicht", detail: "Das Steuerportal beschreibt den Pilotservice, bei dem das Finanzamt aus elektronisch übermittelten Daten einen Festsetzungsvorschlag erstellt.", source: 3 },
+      { title: "Automatisierte Bearbeitungsschritte in der Veranlagung nach Fallgruppen dokumentiert", detail: "Für die Veranlagung sollen die produktiv eingesetzten automatisierten Funktionen und ihre Fallgruppen dokumentiert werden." },
+      { title: "Vergleichbare Bearbeitungszeiten und Arbeitsaufwand für diese Fälle nachgewiesen", detail: "Vergleichbare Zahlen zu Arbeitsaufwand und Bearbeitungszeit sind je Verfahren erforderlich." }
+    ]
+  }],
+  "MV26-21-129": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Finanzverwaltung dokumentiert vorausgefüllte elektronische Verfahren. 2026 ging zusätzlich ein vereinfachter Pilotservice für geeignete Fälle mit Lohn-, Renten- oder Pensionseinkünften in Betrieb. Ob dabei die allgemeine ELSTER-Vorausfüllung selbst erweitert wurde, bleibt offen.",
+    sourceTitle: "Finanzministerium MV · Pilotprojekt „Die Steuer macht das Amt“",
+    url: "https://www.steuerportal-mv.de/Service/Die-Steuer-macht-das-Amt/",
+    evidence: "Die Finanzverwaltung dokumentiert vorausgefüllte elektronische Verfahren. 2026 ging zusätzlich ein vereinfachter Pilotservice für geeignete Fälle mit Lohn-, Renten- oder Pensionseinkünften in Betrieb. Ob dabei die allgemeine ELSTER-Vorausfüllung selbst erweitert wurde, bleibt offen.",
+    status: "active",
+    reason: "Die Finanzverwaltung dokumentiert vorausgefüllte elektronische Verfahren. 2026 ging zusätzlich ein vereinfachter Pilotservice für geeignete Fälle mit Lohn-, Renten- oder Pensionseinkünften in Betrieb. Ob dabei die allgemeine ELSTER-Vorausfüllung selbst erweitert wurde, bleibt offen.",
+    open: "Konkrete zusätzlich vorausgefüllte Angaben oder erweiterte Fallgruppen im Zeitvergleich und Nutzungszahlen. Den Service des Amtes von der allgemeinen ELSTER-Vorausfüllung getrennt erfassen.",
+    relatedSources: [
+      ["Elektronische Steuererklärung - Regierungsportal M-V", "https://www.steuerportal-mv.de/Service/Elektronische-Steuererkl%C3%A4rung/"],
+      ["Mecklenburg-Vorpommern: Steuererklärung vom Amt für bis zu 78.000 Menschen in MV - n-tv.de", "https://www.n-tv.de/regionales/mecklenburg-vorpommern/Steuererklaerung-vom-Amt-fuer-bis-zu-78-000-Menschen-in-MV-id30697033.html"]
+    ]
+  }],
+  "MV26-21-130": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Steuerverwaltung hat von Oktober 2025 bis September 2026 Bürgerinnen und Bürger sowie steuerberatende Berufe zu ihren Erfahrungen befragt. Pilotangebote und ein neuer Auskunftsdienst sind dokumentiert. Ihre Einführung lässt sich bisher keiner veröffentlichten Auswertung der Befragung zuordnen.",
+    sourceTitle: "Bürgerbefragung - Regierungsportal M-V",
+    url: "https://www.steuerportal-mv.de/Service/B%C3%BCrgerbefragung/",
+    evidence: "Die Steuerverwaltung hat von Oktober 2025 bis September 2026 Bürgerinnen und Bürger sowie steuerberatende Berufe zu ihren Erfahrungen befragt. Pilotangebote und ein neuer Auskunftsdienst sind dokumentiert. Ihre Einführung lässt sich bisher keiner veröffentlichten Auswertung der Befragung zuordnen.",
+    status: "active",
+    reason: "Die Steuerverwaltung hat von Oktober 2025 bis September 2026 Bürgerinnen und Bürger sowie steuerberatende Berufe zu ihren Erfahrungen befragt. Pilotangebote und ein neuer Auskunftsdienst sind dokumentiert. Ihre Einführung lässt sich bisher keiner veröffentlichten Auswertung der Befragung zuordnen.",
+    open: "Veröffentlichte Ergebnisse für Bürger und Unternehmen sowie konkrete Dienstleistungsänderungen, die nachweislich auf diese Rückmeldungen zurückgehen.",
+    relatedSources: [
+      ["Steuerportal Mecklenburg-Vorpommern - Regierungsportal M-V", "https://www.steuerportal-mv.de/"],
+      ["Finanzministerium MV · Pilotprojekt „Die Steuer macht das Amt“", "https://www.steuerportal-mv.de/Service/Die-Steuer-macht-das-Amt/"],
+      ["Finanzämter in Mecklenburg-Vorpommern starten mit KI-Chatbot MAXi · Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/finanzaemter-mecklenburg-vorpommern-starten-mit-ki-chatbot-maxi"]
+    ]
+  }],
+  "MV26-21-131": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Finanzverwaltung veröffentlicht Kontaktmöglichkeiten, digitale Hilfen und einen Rückmeldeweg. Externe Zahlen ermöglichen einen ersten Vergleich der Bearbeitungszeiten.",
+    sourceTitle: "Bürgerbefragung - Regierungsportal M-V",
+    url: "https://www.steuerportal-mv.de/Service/B%C3%BCrgerbefragung/",
+    evidence: "Die Finanzverwaltung veröffentlicht Kontaktmöglichkeiten, digitale Hilfen und einen Rückmeldeweg. Externe Zahlen ermöglichen einen ersten Vergleich der Bearbeitungszeiten.",
+    status: "partial",
+    reason: "Die Finanzverwaltung veröffentlicht Kontaktmöglichkeiten, digitale Hilfen und einen Rückmeldeweg. Externe Zahlen ermöglichen einen ersten Vergleich der Bearbeitungszeiten.",
+    open: "Vergleichbare Daten zu telefonischer und örtlicher Erreichbarkeit, Verständlichkeit und Bearbeitungsdauer nach Fallgruppen, ergänzt um die Ergebnisse der Bürgerbefragung.",
+    relatedSources: [
+      ["Ein Tag schneller, aber immer noch zu langsam: Mecklenburg-Vorpommern braucht 50 Tage bis zum Steuerbescheid · Bund der Steuerzahler e.V.", "https://www.steuerzahler.de/aktuelles/detail/ein-tag-schneller-aber-immer-noch-zu-langsam-mecklenburg-vorpommern-braucht-50-tage-bis-zum-steuer/?L=0&cHash=3776934f389fdf65bf11555e6f7e49fa"],
+      ["Finanzministerium MV · Standortübersicht, u. a. Pasewalk und Ludwigslust", "https://land-mv.de/sites/default/files/2026-09/Familienbroschuere_August_2026_Steuerportal-1.pdf#page=80"],
+      ["Finanzämter in Mecklenburg-Vorpommern starten mit KI-Chatbot MAXi · Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/finanzaemter-mecklenburg-vorpommern-starten-mit-ki-chatbot-maxi"]
+    ]
+  }],
+  "MV26-21-132": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bund und Länder veröffentlichen gemeinsame Vorgaben und zusammengefasste Vollzugsdaten zur Steuerfahndung. Eine Bundesratsvorlage beschreibt die Abstimmung von Strafverfolgung, Finanzverwaltung und Aufsicht.",
+    sourceTitle: "AO 2026 - Anhang 45 - Anweisungen für das Straf- und…",
+    url: "https://amtliche-handbuecher.bundesfinanzministerium.de/ao/2026/Anhaenge/BMF-Schreiben-und-gleichlautende-Laendererlasse/Anhang-45/inhalt.html",
+    evidence: "Bund und Länder veröffentlichen gemeinsame Vorgaben und zusammengefasste Vollzugsdaten zur Steuerfahndung. Eine Bundesratsvorlage beschreibt die Abstimmung von Strafverfolgung, Finanzverwaltung und Aufsicht.",
+    status: "partial",
+    reason: "Bund und Länder veröffentlichen gemeinsame Vorgaben und zusammengefasste Vollzugsdaten zur Steuerfahndung. Eine Bundesratsvorlage beschreibt die Abstimmung von Strafverfolgung, Finanzverwaltung und Aufsicht.",
+    open: "Öffentlich dokumentierte gemeinsame Maßnahmen von Mecklenburg-Vorpommern mit Bund oder anderen Ländern und aggregierte Ergebnisse für Steuervermeidung, Hinterziehung und Geldwäsche.",
+    relatedSources: [
+      ["Monatsbericht des BMF · Oktober 2026", "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Broschueren_Bestellservice/Monatsberichte/2026/monatsbericht-2026-10.pdf?__blob=publicationFile&v=4#page=16"],
+      ["Drucksache  -", "https://dserver.bundestag.de/brd/2026/0692-26.pdf#page=106"],
+      ["Bundesfinanzministerium · Aktionsplan gegen Steuer- und Finanzkriminalität, Juli 2026", "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2026/07/2026-07-16-aktionsplan-gegen-steuerkriminalitaet.html"]
+    ]
+  }],
+  "MV26-21-133": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Vertrag benennt Entlastung kleiner und mittlerer Einkommen, Reform der Erbschaftsteuer und Wiedereinführung der Vermögensteuer. Bundesratsunterlagen zeigen Beratungen zu Steueränderungen; in der Recherche war kein aktueller einschlägiger Landesvorstoß für das Bündel nachweisbar.",
+    sourceTitle: "Koalitionsvertrag · PDF-Seite 158",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=158",
+    evidence: "Der Vertrag benennt Entlastung kleiner und mittlerer Einkommen, Reform der Erbschaftsteuer und Wiedereinführung der Vermögensteuer. Bundesratsunterlagen zeigen Beratungen zu Steueränderungen; in der Recherche war kein aktueller einschlägiger Landesvorstoß für das Bündel nachweisbar.",
+    status: "noEvidence",
+    reason: "Der Vertrag benennt Entlastung kleiner und mittlerer Einkommen, Reform der Erbschaftsteuer und Wiedereinführung der Vermögensteuer. Bundesratsunterlagen zeigen Beratungen zu Steueränderungen; in der Recherche war kein aktueller einschlägiger Landesvorstoß für das Bündel nachweisbar.",
+    open: "Mecklenburg-Vorpommern zurechenbare Positionen, Anträge oder Verhandlungen zu den einzelnen Steuerreformen. Das spätere Bundesrecht separat erfassen.",
+    relatedSources: [
+      ["Landesregierung MV · Anträge und Länderinitiativen im Bundesrat", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"],
+      ["0579-24vor", "https://dserver.bundestag.de/brd/2024/0579-24.pdf#page=1"]
+    ]
+  }],
+  "MV26-21-136": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bund und Länder vereinbarten im Juni 2026 einen Mechanismus zur Finanzierung bundesgesetzlich veranlasster Mehrbelastungen. Nach Angaben der Bundesregierung sieht der Mechanismus bei Mehrkosten über 200 Millionen Euro eine Übernahme von 80 Prozent durch den Bund vor.",
+    sourceTitle: "Bundesministerium der Finanzen",
+    url: "https://files.insm.de/uploads/2026/07/U2-Papier-zur-Veranlassungskonnexitaet_260626.pdf#page=1",
+    evidence: "Bund und Länder vereinbarten im Juni 2026 einen Mechanismus zur Finanzierung bundesgesetzlich veranlasster Mehrbelastungen. Nach Angaben der Bundesregierung sieht der Mechanismus bei Mehrkosten über 200 Millionen Euro eine Übernahme von 80 Prozent durch den Bund vor.",
+    status: "partial",
+    reason: "Bund und Länder vereinbarten im Juni 2026 einen Mechanismus zur Finanzierung bundesgesetzlich veranlasster Mehrbelastungen. Nach Angaben der Bundesregierung sieht der Mechanismus bei Mehrkosten über 200 Millionen Euro eine Übernahme von 80 Prozent durch den Bund vor.",
+    open: "Eine konkrete Landesforderung nach einer bundesweit geltenden Regel für alle Leistungsgesetze. Anwendungsbereich und rechtliche Verbindlichkeit eines späteren Bundesbeschlusses getrennt prüfen.",
+    relatedSources: [
+      ["Bund-Länder-Beratungen im Juni 2026 · Bundesregierung", "https://www.bundesregierung.de/breg-de/aktuelles/bund-laender-beratungen-juni-26-2437146"],
+      ["Deutscher Bundestag", "https://dserver.bundestag.de/btd/21/017/2101728.pdf#page=3"]
+    ]
+  }],
+  "MV26-21-138": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht Umsetzungsgesetze und begründet einzelne Regelungen mit Bundes- oder EU-Vorgaben, etwa im Informationssicherheitsrecht. Das Bürokratieentlastungsgesetz dokumentiert Änderungen an konkreten Landespflichten.",
+    sourceTitle: "Landtag Mecklenburg-Vorpommern - 8. Wahlperiode  Drucksache 8/5028",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/64821/8_5028_impuls_der_bundesebene_fuer_entbuerokratisierung_und_staatsmodernisierung_auch_in_mecklenburg_vorpommern_aufgreifen_modernisierung_der_landesverwaltun#page=3",
+    evidence: "Das Land veröffentlicht Umsetzungsgesetze und begründet einzelne Regelungen mit Bundes- oder EU-Vorgaben, etwa im Informationssicherheitsrecht. Das Bürokratieentlastungsgesetz dokumentiert Änderungen an konkreten Landespflichten.",
+    status: "partial",
+    reason: "Das Land veröffentlicht Umsetzungsgesetze und begründet einzelne Regelungen mit Bundes- oder EU-Vorgaben, etwa im Informationssicherheitsrecht. Das Bürokratieentlastungsgesetz dokumentiert Änderungen an konkreten Landespflichten.",
+    open: "Für konkrete Umsetzungsgesetze ein Abgleich mit den Bundes- und EU-Mindestvorgaben, der zeigt, ob zusätzliche Landespflichten eingeführt oder gestrichen wurden.",
+    relatedSources: [
+      ["GVOBL_Mecklenburg-Vorpommern_14_2026_v5.indd", "https://land-mv.de/sites/default/files/2026-05/GVOBl.%20Nr.%2014%20v.%2019.5.2026_neu.pdf#page=5"],
+      ["Aktuelle Pressemitteilungen - Regierungsportal M-V", "https://www.regierung-mv.de/Aktuell/?id=221509&processor=processor.sa.pressemitteilung"],
+      ["Koalitionsvertrag · PDF-Seite 158", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=158"]
+    ]
+  }],
+  "MV26-21-139": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Mecklenburg-Vorpommern unterstützte 2025 die Änderung der Verschuldungsregeln auf Bundesebene. Die Landesfinanzplanung dokumentiert die daraus entstandenen Spielräume. Das Land berichtet 2026 weiter über seine eigene Schuldenregel.",
+    sourceTitle: "Schwesig zu gelockerter Schuldenbremse: \"Müssen kluge Schwerpunkte setzen\"",
+    url: "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/Schwesig-zu-gelockerter-Schuldenbremse-Muessen-kluge-Schwerpunkte-setzen%2Cschwesig1408.html",
+    evidence: "Mecklenburg-Vorpommern unterstützte 2025 die Änderung der Verschuldungsregeln auf Bundesebene. Die Landesfinanzplanung dokumentiert die daraus entstandenen Spielräume. Das Land berichtet 2026 weiter über seine eigene Schuldenregel.",
+    status: "partial",
+    reason: "Mecklenburg-Vorpommern unterstützte 2025 die Änderung der Verschuldungsregeln auf Bundesebene. Die Landesfinanzplanung dokumentiert die daraus entstandenen Spielräume. Das Land berichtet 2026 weiter über seine eigene Schuldenregel.",
+    open: "Ein aktueller, Mecklenburg-Vorpommern zurechenbarer Vorschlag zur weiteren Reform des Grundgesetzes und die Dokumentation der Verhandlungen auf Bundesebene.",
+    relatedSources: [
+      ["Plenarprotokoll 1052", "https://dserver.bundestag.de/brp/1052.pdf#page=42"],
+      ["Drucksache 8/5200", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=8"],
+      ["Stabilitätsbericht 2026 vorgelegt · Regierung MV", "https://land-mv.de/aktuelles/presse/pressemitteilung/stabilitaetsbericht-2026-vorgelegt-0"]
+    ]
+  }],
+  "MV26-21-141": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Mecklenburg-Vorpommern hat eine Protokollerklärung der ostdeutschen Länder im Bundesrat mitgetragen. Die MPK-Ost fordert einen Stufenplan zur vollständigen Übernahme der AAÜG-Sonderlasten durch den Bund. Der Einsatz des Landes ist für den Prüfzeitraum dokumentiert.",
+    sourceTitle: "Vertretung des Landes Sachsen-Anhalt beim Bund, 1068. Sitzung des BR am 25.09.2026,",
+    url: "https://lv.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/Landesvertretung/LV/Bundesrat_Erlaeuterungen_Ergebnisse/2026/Ergebnisse_1068._BR_am_25.09.2026___Abstimmungsverhalten_von_Sachsen-Anhalt.pdf#page=35",
+    evidence: "Mecklenburg-Vorpommern hat eine Protokollerklärung der ostdeutschen Länder im Bundesrat mitgetragen. Die MPK-Ost fordert einen Stufenplan zur vollständigen Übernahme der AAÜG-Sonderlasten durch den Bund. Der Einsatz des Landes ist für den Prüfzeitraum dokumentiert.",
+    status: "done",
+    reason: "Mecklenburg-Vorpommern hat eine Protokollerklärung der ostdeutschen Länder im Bundesrat mitgetragen. Die MPK-Ost fordert einen Stufenplan zur vollständigen Übernahme der AAÜG-Sonderlasten durch den Bund. Der Einsatz des Landes ist für den Prüfzeitraum dokumentiert.",
+    open: "Neue Schritte in der laufenden Wahlperiode dokumentieren. Eine tatsächliche Änderung der vom Bund übernommenen Anteile anhand des AAÜG gesondert bewerten.",
+    relatedSources: [
+      ["Microsoft Word - VorlÃ¤ufiges Ergebnisprotokoll MPK-Ost 25.-26.03.2026.docx", "https://www.berlin.de/rbmskzl/_assets/politik/bundesangelegenheiten/abbau-der-aaueg-sonderlasten-der-ostdeutschen-laender.pdf?ts=1774544453#page=1"],
+      ["AAÜG - Gesetz zur Überführung der Ansprüche und Anwartschaften aus Zusatz- und Sonderversorgungssystemen des Beitrittsgebiets", "https://www.gesetze-im-internet.de/aa_g/BJNR016770991.html"]
+    ],
+    checklist: [
+      { title: "Mecklenburg-Vorpommerns Mitwirkung an der Bundesrats-Protokollerklärung belegt", detail: "Die Protokollerklärung vom 25. September 2026 dokumentiert die Mitwirkung Mecklenburg-Vorpommerns an der gemeinsamen Bundesratsforderung.", source: 0 },
+      { title: "Gemeinsame Länderforderung nach vollständiger Übernahme über einen Stufenplan dokumentiert", detail: "Der Beschluss der MPK-Ost benennt eine schrittweise vollständige Übernahme der AAÜG-Sonderlasten durch den Bund.", source: 1 }
+    ]
+  }],
+  "MV26-21-143": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert den Kostenanstieg besonders in der Eingliederungshilfe. Bund und Länder haben hierzu einen Dialog geführt und weitere Reformarbeiten vereinbart. Der Bundesratsantrag vom November zur Entlastung der Kommunen stammt aus Nordrhein-Westfalen.",
+    sourceTitle: "Landtag Mecklenburg-Vorpommern - 8. Wahlperiode  Drucksache 8/5200",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PA4_Finanzausschuss/Dokumente_8.WP/Unterlagen_zum_Haushalt/Hpl_2026_2027/Drs08-5200.pdf#page=7",
+    evidence: "Das Land dokumentiert den Kostenanstieg besonders in der Eingliederungshilfe. Bund und Länder haben hierzu einen Dialog geführt und weitere Reformarbeiten vereinbart. Der Bundesratsantrag vom November zur Entlastung der Kommunen stammt aus Nordrhein-Westfalen.",
+    status: "noEvidence",
+    reason: "Das Land dokumentiert den Kostenanstieg besonders in der Eingliederungshilfe. Bund und Länder haben hierzu einen Dialog geführt und weitere Reformarbeiten vereinbart. Der Bundesratsantrag vom November zur Entlastung der Kommunen stammt aus Nordrhein-Westfalen.",
+    open: "Ein konkret Mecklenburg-Vorpommern zurechenbarer Vorschlag beim Bund zur Kostendämpfung beim Bundesteilhabegesetz und weiteren Sozialleistungsgesetzen. Gesetzesänderungen und tatsächliche Ausgaben getrennt ausweisen.",
+    relatedSources: [
+      ["Bundesarbeitsministerium · Abschluss des Dialogprozesses Eingliederungshilfe", "https://www.bmas.de/DE/Service/Presse/Meldungen/2026/abschluss-des-dialogprozesses-eingliederungshilfe.html"],
+      ["Bundesrat · Antrag Nordrhein-Westfalens, Drucksache 674/26", "https://dserver.bundestag.de/brd/2026/0674-26.pdf#page=1"],
+      ["Bundesregierung · Einsparungen und Effizienzgewinne bei Leistungsgesetzen, Drucksache 21/7497", "https://dserver.bundestag.de/btd/21/074/2107497.pdf"],
+      ["MPK · Beschluss zur Digitalisierung sozialstaatlicher Leistungen vom 10. Dezember 2026", "https://www.rlp.de/fileadmin/02/MPK_Vorsitz/Beschlluesse_MPK_10122026/TOP_1.5.3_Umsetzung_der_Sozialstaatsreform_Buendelung_Digitalisierung_und_Modernisierung_sozialstaatlicher_Verwaltungsleistungen.pdf#page=1"]
+    ]
+  }],
+  "MV26-21-146": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bund und EU veröffentlichen die aktuell geltenden Schwellenwerte. In den geprüften Bundesrats- und Bundesunterlagen ließ sich keine Landesforderung finden, die den verlangten Faktor zehn für Investitionen und Dienstleistungen belegt.",
+    sourceTitle: "Regeln und Vorschriften für die öffentliche Vergabe: das Vergaberecht · BMWE",
+    url: "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Wirtschaft/vergabe-uebersicht-und-rechtsgrundlagen.html",
+    evidence: "Bund und EU veröffentlichen die aktuell geltenden Schwellenwerte. In den geprüften Bundesrats- und Bundesunterlagen ließ sich keine Landesforderung finden, die den verlangten Faktor zehn für Investitionen und Dienstleistungen belegt.",
+    status: "noEvidence",
+    reason: "Bund und EU veröffentlichen die aktuell geltenden Schwellenwerte. In den geprüften Bundesrats- und Bundesunterlagen ließ sich keine Landesforderung finden, die den verlangten Faktor zehn für Investitionen und Dienstleistungen belegt.",
+    open: "Ein offizielles Schreiben, ein Antrag oder ein Verhandlungsnachweis Mecklenburg-Vorpommerns gegenüber Bund und EU, der beide Bereiche und die konkrete Verzehnfachung nennt.",
+    relatedSources: [
+      ["EU-Schwellenwerte ab 2026", "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_16122025_BII17040931.htm"],
+      ["Landesregierung MV · Anträge und Länderinitiativen im Bundesrat", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"],
+      ["Koalitionsvertrag · PDF-Seite 158", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=158"]
     ]
   }]
 };
