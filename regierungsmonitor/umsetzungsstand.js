@@ -9523,5 +9523,518 @@ const publishedReviews = {
       { title: "MV hat eine nachträgliche Bestätigung in Textform gemeinsam mit anderen Ländern beim Bund gefordert", detail: "MV, Sachsen und Berlin forderten die Bundesregierung zur Einführung einer Bestätigung in Textform auf.", source: 1 },
       { title: "Der Bund hat über das Anliegen entschieden", detail: "Die Reaktion des Bundes und die tatsächliche Rechtsänderung sind gesondert zu verfolgen." }
     ]
+  }],
+  "MV26-11-002": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Landesverzeichnis führt Nationalparks, Biosphärenreservate und Naturparks weiterhin. Die Klimaanpassungsstrategie benennt Handlungsbedarf und Maßnahmen für Lebensräume.",
+    sourceTitle: "Schutzgebiete  Regierung MV",
+    url: "https://www.land-mv.de/seite/schutzgebiete",
+    evidence: "Das Landesverzeichnis führt Nationalparks, Biosphärenreservate und Naturparks weiterhin. Die Klimaanpassungsstrategie benennt Handlungsbedarf und Maßnahmen für Lebensräume.",
+    status: "partial",
+    reason: "Das Landesverzeichnis führt Nationalparks, Biosphärenreservate und Naturparks weiterhin. Die Klimaanpassungsstrategie benennt Handlungsbedarf und Maßnahmen für Lebensräume.",
+    open: "Ein nach Gebieten aufgeschlüsselter Nachweis über Pflege, Entwicklung und die Nutzung der Umweltbildungsangebote.",
+    relatedSources: [
+      ["Handlungsfeld – Biodiversität und Naturschutz", "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=39"]
+    ]
+  }],
+  "MV26-11-003": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesstrategie führt Bildung für nachhaltige Entwicklung als Handlungsfeld. Der ANU-Landesverband dokumentiert das bestehende Bildungsnetz und die Zertifizierung außerschulischer Angebote.",
+    sourceTitle: "Landesstrategie · Bildung und Forschung",
+    url: "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=83",
+    evidence: "Die Landesstrategie führt Bildung für nachhaltige Entwicklung als Handlungsfeld. Der ANU-Landesverband dokumentiert das bestehende Bildungsnetz und die Zertifizierung außerschulischer Angebote.",
+    status: "partial",
+    reason: "Die Landesstrategie führt Bildung für nachhaltige Entwicklung als Handlungsfeld. Der ANU-Landesverband dokumentiert das bestehende Bildungsnetz und die Zertifizierung außerschulischer Angebote.",
+    open: "Eine Übersicht über fortgeführte Finanzierung, beteiligte Lernorte und Reichweite im Prüfzeitraum.",
+    relatedSources: [
+      ["ANU Landesverband Mecklenburg-Vorpommern: ANU LV Mecklenburg-Vorpommern e.V.", "https://www.umweltbildung-mv.de/"]
+    ]
+  }],
+  "MV26-11-005": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die neue Natura-2000-Förderrichtlinie nennt Maßnahmen für Arten und Lebensräume. Wald-MV dokumentiert das bestehende Natura-2000-Monitoring im Wald.",
+    sourceTitle: "Natura 2000-Förderrichtlinie - Nat2000FöRL",
+    url: "https://recht.nulegal.eu/verwaltungsvorschriften/richtlinie-zur-gewaehrung-von-zuwendungen-fuer-vorhaben-2026",
+    evidence: "Die neue Natura-2000-Förderrichtlinie nennt Maßnahmen für Arten und Lebensräume. Wald-MV dokumentiert das bestehende Natura-2000-Monitoring im Wald.",
+    status: "partial",
+    reason: "Die neue Natura-2000-Förderrichtlinie nennt Maßnahmen für Arten und Lebensräume. Wald-MV dokumentiert das bestehende Natura-2000-Monitoring im Wald.",
+    open: "Tätigkeitsberichte mit zusätzlichen Beobachtungsflächen oder Beteiligten sowie Projekt- und Zustandsdaten.",
+    relatedSources: [
+      ["Natura 2000 - Wald-MV", "https://www.wald-mv.de/waldprojekte/natura-2000/"]
+    ],
+    checklist: [
+      { title: "Aktueller Förderrahmen und bestehendes Monitoring dokumentiert", detail: "Die Richtlinie eröffnet Förderung für Erhaltungs- und Wiederherstellungsvorhaben. Wald-MV dokumentiert das bestehende Monitoring.", source: 0 },
+      { title: "Zusätzliche Beobachtungs- und Projektflächen nachgewiesen", detail: "Offen sind Projekt- und Monitoringberichte für weitere Flächen sowie zusätzliche Beteiligte." },
+      { title: "Erhaltungszustand und Wirkung vergleichbar ausgewiesen", detail: "Es fehlen vergleichbare Vorher-nachher-Daten zu den betroffenen Arten und Lebensräumen." }
+    ]
+  }],
+  "MV26-11-011": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Ausweisung als Nationales Naturmonument hat im September 2026 unter anderem bereits geschützte Flächen am Schaalsee und an der Elbe in einem gemeinsamen Schutzgebiet zusammengeführt.",
+    sourceTitle: "Land MV · Ausweisung Grünes Band, 17. September",
+    url: "https://www.regierung-mv.de/Landesregierung/lm/Service/Presse/Aktuelle-Pressemitteilungen/?id=223624&processor=processor.sa.pressemitteilung",
+    evidence: "Die Ausweisung als Nationales Naturmonument hat im September 2026 unter anderem bereits geschützte Flächen am Schaalsee und an der Elbe in einem gemeinsamen Schutzgebiet zusammengeführt.",
+    status: "partial",
+    reason: "Die Ausweisung als Nationales Naturmonument hat im September 2026 unter anderem bereits geschützte Flächen am Schaalsee und an der Elbe in einem gemeinsamen Schutzgebiet zusammengeführt.",
+    open: "Abschnittsbezogene Nachweise über zusätzliche Anbindungen und wirksame Vernetzungsmaßnahmen.",
+    relatedSources: [
+      ["Das Grüne Band in Mecklenburg-Vorpommern wird Nationales Naturmonument - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/lm/Service/Rechtsvorschriften/Das-Gruene-Band-wird-Nationales-Naturmonument"]
+    ]
+  }],
+  "MV26-11-012": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Umweltministerkonferenz befasste sich mit dem länderübergreifenden Welterbevorhaben. Der Deutsche Kulturrat erneuerte im Dezember seine Unterstützung für eine Stätte mit Natur- und Kulturwert.",
+    sourceTitle: "105. Umweltministerkonferenz",
+    url: "https://www.umweltministerkonferenz.de/documents/105.umk_endgueltiges-ergebnisprotokoll_08.12.2025.pdf#page=51",
+    evidence: "Die Umweltministerkonferenz befasste sich mit dem länderübergreifenden Welterbevorhaben. Der Deutsche Kulturrat erneuerte im Dezember seine Unterstützung für eine Stätte mit Natur- und Kulturwert.",
+    status: "active",
+    reason: "Die Umweltministerkonferenz befasste sich mit dem länderübergreifenden Welterbevorhaben. Der Deutsche Kulturrat erneuerte im Dezember seine Unterstützung für eine Stätte mit Natur- und Kulturwert.",
+    open: "Welche Länder welche Bewerbungsunterlagen gemeinsam erarbeiten und welchen Beitrag MV übernimmt. Die UNESCO-Entscheidung folgt separat.",
+    relatedSources: [
+      ["Plädoyer für das Grüne Band als gemischte UNESCO-Welterbestätte  Deutscher Kulturrat", "https://www.kulturrat.de/presse/pressemitteilung/plaedoyer-fuer-das-gruene-band-als-gemischte-unesco-welterbestaette/"]
+    ]
+  }],
+  "MV26-11-013": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Bundesumweltministerium dokumentiert Naturschutzgroßprojekte am Grünen Band, darunter die Schaalsee-Landschaft. Bei der neuen Ausweisung bestehen nach Angaben des Landes noch Unterbrechungen.",
+    sourceTitle: "BMUKN: Grünes Band",
+    url: "https://www.bundesumweltministerium.de/themen/naturschutz/gebietsschutz-und-vernetzung/gruenes-band",
+    evidence: "Das Bundesumweltministerium dokumentiert Naturschutzgroßprojekte am Grünen Band, darunter die Schaalsee-Landschaft. Bei der neuen Ausweisung bestehen nach Angaben des Landes noch Unterbrechungen.",
+    status: "active",
+    reason: "Das Bundesumweltministerium dokumentiert Naturschutzgroßprojekte am Grünen Band, darunter die Schaalsee-Landschaft. Bei der neuen Ausweisung bestehen nach Angaben des Landes noch Unterbrechungen.",
+    open: "Für die aktuellen Lücken fehlen Zuordnung, Vereinbarungen mit Partnern und Nachweise über fertiggestellte Verbindungen.",
+    relatedSources: [
+      ["Das Grüne Band ist jetzt auch in MV Nationales Naturmonument", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/das-gruene-band-ist-jetzt-auch-in-mv-nationales-naturmonument%2Cmvregioschwerin-5708.html"]
+    ]
+  }],
+  "MV26-11-015": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land veröffentlicht Pflanz- und Pflegezahlen des Alleenfonds. Für 2025 meldet es 229 gepflanzte und 1.109 gepflegte Bäume.",
+    sourceTitle: "Land MV · Bilanz des Alleenfonds",
+    url: "https://www.regierung-mv.de/Landesregierung/lm/Aktuell/?id=222397&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land veröffentlicht Pflanz- und Pflegezahlen des Alleenfonds. Für 2025 meldet es 229 gepflanzte und 1.109 gepflegte Bäume.",
+    status: "partial",
+    reason: "Das Land veröffentlicht Pflanz- und Pflegezahlen des Alleenfonds. Für 2025 meldet es 229 gepflanzte und 1.109 gepflegte Bäume.",
+    open: "Eine Standortbilanz mit geschlossenen Lücken, Fällungen, zugeordneten Ersatzpflanzungen und begründeten Ausnahmen.",
+    relatedSources: [
+      ["Alleen  Regierung MV", "https://www.land-mv.de/seite/alleen"]
+    ]
+  }],
+  "MV26-11-017": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "BUND und LUNG haben eine Alleen-Fachtagung angekündigt. Das Kommunale Studieninstitut führt einen Kurs zur Pflege von Jungbaumbeständen.",
+    sourceTitle: "Alleentag 2026",
+    url: "https://www.bund-mecklenburg-vorpommern.de/service/termine/detail/event/alleentag-2026/",
+    evidence: "BUND und LUNG haben eine Alleen-Fachtagung angekündigt. Das Kommunale Studieninstitut führt einen Kurs zur Pflege von Jungbaumbeständen.",
+    status: "partial",
+    reason: "BUND und LUNG haben eine Alleen-Fachtagung angekündigt. Das Kommunale Studieninstitut führt einen Kurs zur Pflege von Jungbaumbeständen.",
+    open: "Durchführungs- und Teilnahmeberichte sowie ein Nachweis, welche Angebote neu sind oder ausgebaut wurden.",
+    relatedSources: [
+      ["- Kommunales Studieninstitut M-V", "https://www.studieninstitut-mv.de/seminare/index.php?action=details&kat=B&mod=fach&seminar=0327B030"]
+    ]
+  }],
+  "MV26-11-018": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung legt in Drucksache 9/89 Einnahmen, Projekte und Umsetzungsstände bis Dezember 2026 vor. Das belegt die operative Fortführung des Angebots.",
+    sourceTitle: "Landtag · Auskunft zu Ökowertpapieren, Drs. 9/89",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72431#page=3",
+    evidence: "Die Landesregierung legt in Drucksache 9/89 Einnahmen, Projekte und Umsetzungsstände bis Dezember 2026 vor. Das belegt die operative Fortführung des Angebots.",
+    status: "partial",
+    reason: "Die Landesregierung legt in Drucksache 9/89 Einnahmen, Projekte und Umsetzungsstände bis Dezember 2026 vor. Das belegt die operative Fortführung des Angebots.",
+    open: "Ein aktueller Finanzierungs- und Tätigkeitsnachweis für das Zentrum selbst sowie Ergebnisse aus der angekündigten Weiterentwicklung der Instrumente.",
+    relatedSources: [
+      ["Landtag · Drs. 8/6278 zu Ökowertpapieren", "https://www.dokumentation.landtag-mv.de/parldok/dokument/70347#page=56"]
+    ],
+    checklist: [
+      { title: "Laufende Tätigkeit anhand dokumentierter Projekte und Einnahmen belegt", detail: "Die Landtagsantwort vom 2. Dezember 2026 schlüsselt Einnahmen und Projekte des Angebots auf.", source: 0 },
+      { title: "Finanzierung und Tätigkeit des Zentrums für den Prüfzeitraum gesondert ausgewiesen", detail: "Die Projektübersicht belegt keine gesonderte aktuelle Finanzierung und Leistung des Zentrums." },
+      { title: "Weiterentwickelte Angebote oder Verfahren mit Ergebnis dokumentiert", detail: "Für die Weiterentwicklung fehlen aktuelle Verfahrens- oder Projektberichte mit Ergebnis." }
+    ]
+  }],
+  "MV26-11-022": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Freiwillige Naturschutzleistungen auf Grünland sind im Förderzeitraum vorgesehen. Daneben regelt die neue Natura-2000-Richtlinie Naturschutzförderung.",
+    sourceTitle: "Förderung 2023-2027  Regierung MV",
+    url: "https://land-mv.de/seite/foerderung-2023-2027",
+    evidence: "Freiwillige Naturschutzleistungen auf Grünland sind im Förderzeitraum vorgesehen. Daneben regelt die neue Natura-2000-Richtlinie Naturschutzförderung.",
+    status: "partial",
+    reason: "Freiwillige Naturschutzleistungen auf Grünland sind im Förderzeitraum vorgesehen. Daneben regelt die neue Natura-2000-Richtlinie Naturschutzförderung.",
+    open: "Vertragszahlen, Flächen und Laufzeiten im Vergleich zu einem Ausgangsjahr, damit der Ausbau von bestehenden Angeboten unterschieden werden kann.",
+    relatedSources: [
+      ["Natura 2000-Förderrichtlinie - Nat2000FöRL", "https://recht.nulegal.eu/verwaltungsvorschriften/richtlinie-zur-gewaehrung-von-zuwendungen-fuer-vorhaben-2026"]
+    ]
+  }],
+  "MV26-11-023": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Nationalpark Jasmund und Landkreis Vorpommern-Rügen dokumentieren organisierte ehrenamtliche Naturschutzwacht und die Zusammenarbeit mit zuständigen Stellen.",
+    sourceTitle: "Naturschutzwarte",
+    url: "https://www.nationalpark-jasmund.de/mitmachen-lernen/mitmachen/ehrenamtliche-naturschutzwarte",
+    evidence: "Nationalpark Jasmund und Landkreis Vorpommern-Rügen dokumentieren organisierte ehrenamtliche Naturschutzwacht und die Zusammenarbeit mit zuständigen Stellen.",
+    status: "partial",
+    reason: "Nationalpark Jasmund und Landkreis Vorpommern-Rügen dokumentieren organisierte ehrenamtliche Naturschutzwacht und die Zusammenarbeit mit zuständigen Stellen.",
+    open: "Aktuelle Nachweise über Förderungen, Schulungen und gemeinsame Einsätze über die dokumentierten Beispiele hinaus.",
+    relatedSources: [
+      ["Naturschutzwarte / LK Vorpommern-Rügen Web", "https://www.lk-vr.de/Kreisverwaltung/Umwelt/Naturschutz/Naturschutzwarte/"]
+    ]
+  }],
+  "MV26-11-025-A": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Mooragentur stellt Genehmigungs- und Verfahrenshilfen bereit. Die Landesregierung hat im Landtag auch die bestehenden Genehmigungshürden erörtert.",
+    sourceTitle: "MoorAgentur MV – Genehmigung",
+    url: "https://www.mooragentur-mv.de/moorstrukturen/genehmigung/",
+    evidence: "Die Mooragentur stellt Genehmigungs- und Verfahrenshilfen bereit. Die Landesregierung hat im Landtag auch die bestehenden Genehmigungshürden erörtert.",
+    status: "active",
+    reason: "Die Mooragentur stellt Genehmigungs- und Verfahrenshilfen bereit. Die Landesregierung hat im Landtag auch die bestehenden Genehmigungshürden erörtert.",
+    open: "Angewandte neue Abläufe, nachvollziehbare Vorher-nachher-Zeiten und Beispiele erteilter Genehmigungen.",
+    relatedSources: [
+      ["Landtag · Auskunft zur Moor-Wiedervernässung, Drs. 8/4962", "https://www.fdpltmv.de/sites/default/files/resolutions/2026-03/64625.pdf#page=2"]
+    ]
+  }],
+  "MV26-11-026": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Mooragentur berät und vernetzt Beteiligte und stellt fachliche Informationen für Moorprojekte bereit.",
+    sourceTitle: "MoorAgentur MV – Aktuelles",
+    url: "https://www.mooragentur-mv.de/index-00001.html",
+    evidence: "Die Mooragentur berät und vernetzt Beteiligte und stellt fachliche Informationen für Moorprojekte bereit.",
+    status: "partial",
+    reason: "Die Mooragentur berät und vernetzt Beteiligte und stellt fachliche Informationen für Moorprojekte bereit.",
+    open: "Eine Auswertung, welche Behörden und Kommunen tatsächlich beraten wurden und wie sie die Planungshilfen einsetzen.",
+    relatedSources: [
+      ["MoorAgentur MV – MoorAgentur MV", "https://www.mooragentur-mv.de/moorstrukturen/mooragentur-mv/mooragentur-mv/"]
+    ]
+  }],
+  "MV26-11-028": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land dokumentiert frühere Agrarumweltverträge für moorschonende Stauhaltung und verweist auf ein Förderinstrument für dauerhafte Wiedervernässung und Paludikultur. Die Zugänge der Programme sind gesondert zu betrachten.",
+    sourceTitle: "MoorAgentur MV – AUKM",
+    url: "https://www.mooragentur-mv.de/moor-infos/landesfoerderprogramme-00001/moorschonende-stauhaltung-und-paludikultur/",
+    evidence: "Das Land dokumentiert frühere Agrarumweltverträge für moorschonende Stauhaltung und verweist auf ein Förderinstrument für dauerhafte Wiedervernässung und Paludikultur. Die Zugänge der Programme sind gesondert zu betrachten.",
+    status: "partial",
+    reason: "Das Land dokumentiert frühere Agrarumweltverträge für moorschonende Stauhaltung und verweist auf ein Förderinstrument für dauerhafte Wiedervernässung und Paludikultur. Die Zugänge der Programme sind gesondert zu betrachten.",
+    open: "Betriebsbezogene Nachweise über neue Förderfälle, tatsächlich umgestellte Flächen und im Betrieb nutzbare Wasserstandsregelung.",
+    relatedSources: [
+      ["MoorAgentur MV – Palu", "https://www.mooragentur-mv.de/moor-infos/page/palu-richtlinie/"]
+    ]
+  }],
+  "MV26-11-031": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das LUNG dokumentiert das Institut zur Ausbildung von Moorspezialisten und die Qualifizierung. Eine Auskunft im Landtag belegt frühere Landesunterstützung für die Moorforschung.",
+    sourceTitle: "Institut zur Ausbildung von Moorspezialisten (IMS) - LUNG",
+    url: "https://www.lung.mv-regierung.de/fachinformationen/moorspezialisten",
+    evidence: "Das LUNG dokumentiert das Institut zur Ausbildung von Moorspezialisten und die Qualifizierung. Eine Auskunft im Landtag belegt frühere Landesunterstützung für die Moorforschung.",
+    status: "partial",
+    reason: "Das LUNG dokumentiert das Institut zur Ausbildung von Moorspezialisten und die Qualifizierung. Eine Auskunft im Landtag belegt frühere Landesunterstützung für die Moorforschung.",
+    open: "Ein aktueller Finanzierungs- und Tätigkeitsnachweis, der Professur, Ausbildungsinstitut und Fachkräftequalifizierung einzeln erfasst.",
+    relatedSources: [
+      ["Landtag · Auskunft zum Greifswald Moor Centrum", "https://www.cdu-fraktion.de/sites/www.cdu-fraktion.de/files/kleine_anfragen_2023/moorschutz_in_mecklenburg_vorpommern_greifswald_moor_centrum.pdf#page=3"]
+    ],
+    checklist: [
+      { title: "Institution und Qualifizierungsangebote beim LUNG dokumentiert", detail: "Das LUNG veröffentlicht Informationen zum Institut und zur Ausbildung.", source: 0 },
+      { title: "Landesbeitrag für die Moorprofessur im Prüfzeitraum belegt", detail: "Ein aktueller Finanzierungs- und Tätigkeitsnachweis für die Professur bleibt offen." },
+      { title: "Durchgeführte Qualifizierung einschließlich Teilnahme und Finanzierung dokumentiert", detail: "Unterlagen über absolvierte Kurse, Teilnehmende und Finanzierung stehen aus." }
+    ]
+  }],
+  "MV26-11-032": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das StALU dokumentiert realisierte Maßnahmen für die Durchgängigkeit am Wallensteingraben. Die Wasserstrategie behandelt den Rückhalt und mögliche Zielkonflikte mit der Durchgängigkeit.",
+    sourceTitle: "StALU Westmecklenburg · Naturnaher Wasserbau",
+    url: "https://www.stalu-mv.de/wm/Themen/Wasser-und-Boden/Naturnaher-Wasserbau/",
+    evidence: "Das StALU dokumentiert realisierte Maßnahmen für die Durchgängigkeit am Wallensteingraben. Die Wasserstrategie behandelt den Rückhalt und mögliche Zielkonflikte mit der Durchgängigkeit.",
+    status: "partial",
+    reason: "Das StALU dokumentiert realisierte Maßnahmen für die Durchgängigkeit am Wallensteingraben. Die Wasserstrategie behandelt den Rückhalt und mögliche Zielkonflikte mit der Durchgängigkeit.",
+    open: "Belege für wirksamen zusätzlichen Rückhalt und vergleichbare Wasserstands- oder Abflussdaten für die betroffenen Vorhaben.",
+    relatedSources: [
+      ["Wasserstrategie für Mecklenburg-Vorpommern", "https://land-mv.de/sites/default/files/2026-10/Wasserstrategie_MV.pdf#page=32"]
+    ]
+  }],
+  "MV26-11-035": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land übergab 2026 einen Förderbescheid über 300.000 Euro für zusätzliche Unterhaltungsaufgaben von Wasser- und Bodenverbänden infolge von Biberaktivität. Ein Verband dokumentiert sein Bibermanagement.",
+    sourceTitle: "Land MV · Förderbescheid zum Bibermanagement 2026",
+    url: "https://www.regierung-mv.de/Landesregierung/lm/Aktuell/?id=222102&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land übergab 2026 einen Förderbescheid über 300.000 Euro für zusätzliche Unterhaltungsaufgaben von Wasser- und Bodenverbänden infolge von Biberaktivität. Ein Verband dokumentiert sein Bibermanagement.",
+    status: "partial",
+    reason: "Das Land übergab 2026 einen Förderbescheid über 300.000 Euro für zusätzliche Unterhaltungsaufgaben von Wasser- und Bodenverbänden infolge von Biberaktivität. Ein Verband dokumentiert sein Bibermanagement.",
+    open: "Förderabrechnungen und Tätigkeitsberichte zu erledigten Eingriffen und zu den zusätzlich unterstützten Aufgaben des Wassermanagements.",
+    relatedSources: [
+      ["Bibermanagement - Wasser- und Bodenverband \"Untere Peene\"", "https://wbv-untere-peene.de/bibermanagement/"],
+      ["Amt Malchin am Kummerower See - Minister übergibt Fördermittel für Wasserrückhalt und Bibermanagement", "https://www.amt-malchin-am-kummerower-see.de/news/1/1266327"]
+    ],
+    checklist: [
+      { title: "Förderbescheid 2026 für biberbedingte Unterhaltungsaufgaben dokumentiert", detail: "2026 wurde ein Förderbescheid über 300.000 Euro für biberbedingte Mehrkosten übergeben.", source: 0 },
+      { title: "Unterstützte Maßnahmen zur Beseitigung von Schäden abgerechnet", detail: "Offen sind Abrechnungen, die Zuschüsse einzelnen behobenen Schäden zuordnen." },
+      { title: "Weitere geförderte Aufgaben des Wassermanagements und ihre Durchführung belegt", detail: "Es fehlen Tätigkeitsnachweise zu den weiteren unterstützten Verbandsaufgaben." }
+    ]
+  }],
+  "MV26-11-036": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Bauernverband und Wasserversorgung haben eine Kooperationsvereinbarung zum Trinkwasserschutz dokumentiert. Die Wasserstrategie führt Maßnahmen gegen Stoffeinträge auf.",
+    sourceTitle: "Kooperationsvereinbarung ebnet Weg für mehr Trinkwasserschutz in Mecklenburg-Vorpommern – bauernverband-mv.de",
+    url: "https://www.bauernverband-mv.de/kooperationsvereinbarung-ebnet-weg-fuer-mehr-trinkwasserschutz-in-mecklenburg-vorpommern/",
+    evidence: "Bauernverband und Wasserversorgung haben eine Kooperationsvereinbarung zum Trinkwasserschutz dokumentiert. Die Wasserstrategie führt Maßnahmen gegen Stoffeinträge auf.",
+    status: "partial",
+    reason: "Bauernverband und Wasserversorgung haben eine Kooperationsvereinbarung zum Trinkwasserschutz dokumentiert. Die Wasserstrategie führt Maßnahmen gegen Stoffeinträge auf.",
+    open: "Praxisberichte mit beteiligten Betrieben und Flächen, ergriffenen Maßnahmen sowie danach erhobenen Messwerten.",
+    relatedSources: [
+      ["Land MV · Maßnahmenkatalog Wasserstrategie", "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Landwirtschaft%20und%20Umwelt/Inhalte/Wasserstrategie_MV_Massnahmenkatalog.pdf#page=23"]
+    ]
+  }],
+  "MV26-11-039": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Wasserstrategie samt Maßnahmenkatalog, Trinkwasserversorgungskonzeption und Landeswasser- und Küstenschutzgesetz liegen vor.",
+    sourceTitle: "Land MV · Wasserstrategie und Maßnahmenkatalog, März 2026",
+    url: "https://www.regierung-mv.de/serviceassistent/_php/download.php?datei_id=1687322#page=1",
+    evidence: "Wasserstrategie samt Maßnahmenkatalog, Trinkwasserversorgungskonzeption und Landeswasser- und Küstenschutzgesetz liegen vor.",
+    status: "partial",
+    reason: "Wasserstrategie samt Maßnahmenkatalog, Trinkwasserversorgungskonzeption und Landeswasser- und Küstenschutzgesetz liegen vor.",
+    open: "Aktuelle Fortschrittsberichte zu beiden Konzepten und auf das neue Gesetz gestützte Vollzugsentscheidungen.",
+    relatedSources: [
+      ["Wasser - Regierungsportal M-V", "https://www.regierung-mv.de/Landesregierung/lm/Umwelt/Wasser/?id=29468&processor=veroeff"],
+      ["Landeswasser- und Küstenschutzgesetz MV", "https://www.umwelt-online.de/regelwerk/wasser/laender/mv/lwg26.htm"]
+    ],
+    checklist: [
+      { title: "Wasserstrategie, Trinkwasserkonzeption und Rechtsgrundlage verfügbar", detail: "Beide Planungsinstrumente und das Landeswasser- und Küstenschutzgesetz liegen vor.", source: 0 },
+      { title: "Fortschritt bei der Umsetzung beider Planungsinstrumente veröffentlicht", detail: "Offen sind veröffentlichte Fortschrittsberichte zum Vollzug der beiden Konzepte." },
+      { title: "Anwendung des Landesgesetzes durch konkrete Entscheidungen oder Berichte belegt", detail: "Benötigt werden Entscheidungen oder Vollzugsberichte, die auf dem neuen Gesetz beruhen." }
+    ]
+  }],
+  "MV26-11-052": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV hat die Bundesratsinitiative für eine Gemeinschaftsaufgabe mitgetragen. Im Haushalt ist außerdem Vorsorge für eine Landesbeteiligung an einem GAK-Sonderrahmenplan getroffen.",
+    sourceTitle: "DIP · Bundesratsinitiative 533/26 zur Gemeinschaftsaufgabe",
+    url: "https://dip.bundestag.de/vorgang/entschlie%C3%9Fung-des-bundesrates-klimaanpassung-und-naturschutz-als-gemeinschaftsaufgabe-verankern/339093?ctx=d&pos=139&rows=25&start=125",
+    evidence: "MV hat die Bundesratsinitiative für eine Gemeinschaftsaufgabe mitgetragen. Im Haushalt ist außerdem Vorsorge für eine Landesbeteiligung an einem GAK-Sonderrahmenplan getroffen.",
+    status: "active",
+    reason: "MV hat die Bundesratsinitiative für eine Gemeinschaftsaufgabe mitgetragen. Im Haushalt ist außerdem Vorsorge für eine Landesbeteiligung an einem GAK-Sonderrahmenplan getroffen.",
+    open: "Ein veröffentlichter Vorstoß des Landes, der genau den Sonderrahmenplan gegenüber dem Bund als Alternative verlangt, oder ein entsprechend dokumentierter Verhandlungsbeitrag.",
+    relatedSources: [
+      ["Haushaltsplan M-V 2026/2027", "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=62"],
+      ["Landtag · Drucksache 8/5199, Begründung zur Kofinanzierung", "https://www.dokumentation.landtag-mv.de/parldok/dokument/66115/haushaltsbegleitgesetz_2026_2027.pdf#page=42"]
+    ]
+  }],
+  "MV26-11-053": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Haushaltsbegleitgesetz 2026/27 öffnet das Sondervermögen für die Kofinanzierung eines GAK-Sonderrahmenplans zu Klimaanpassung und Naturschutz.",
+    sourceTitle: "Haushaltsplan M-V 2026/2027",
+    url: "https://land-mv.de/sites/default/files/2026-09/Haushaltsplan%202026%202027.pdf#page=62",
+    evidence: "Das Haushaltsbegleitgesetz 2026/27 öffnet das Sondervermögen für die Kofinanzierung eines GAK-Sonderrahmenplans zu Klimaanpassung und Naturschutz.",
+    status: "partial",
+    reason: "Das Haushaltsbegleitgesetz 2026/27 öffnet das Sondervermögen für die Kofinanzierung eines GAK-Sonderrahmenplans zu Klimaanpassung und Naturschutz.",
+    open: "Ein betragsmäßig bezifferter Ansatz und Nachweis darüber, welche Landesmittel für die gemeinsame Finanzierung bereitgestellt wurden.",
+    relatedSources: [
+      ["Landtag · Drucksache 8/5199, Begründung zur Kofinanzierung", "https://www.dokumentation.landtag-mv.de/parldok/dokument/66115/haushaltsbegleitgesetz_2026_2027.pdf#page=42"]
+    ],
+    checklist: [
+      { title: "Gesetzliche Grundlage zur Kofinanzierung aus Landesmitteln vorhanden", detail: "Das Haushaltsbegleitgesetz 2026/27 lässt die Kofinanzierung aus dem Sondervermögen zu.", source: 0 },
+      { title: "Bewilligte Landesmittel für die gemeinsame Finanzierung beziffert", detail: "Ein konkreter Bewilligungsbetrag für die gemeinsame Finanzierung ist zu belegen." },
+      { title: "Tatsächliche Bereitstellung der Mittel belegt", detail: "Es fehlt ein Nachweis über die tatsächliche Bereitstellung der vorgesehenen Mittel." }
+    ]
+  }],
+  "MV26-11-055": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesunterlagen benennen die Anpassung von Ökowertpapieren an EU-Vorgaben als Arbeitsfeld. MoorFutures und der europäische Zertifizierungsrahmen bilden zwei unterschiedliche Ausgangspunkte.",
+    sourceTitle: "Landtag · Drs. 8/6278 zu Ökowertpapieren",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/70347#page=56",
+    evidence: "Die Landesunterlagen benennen die Anpassung von Ökowertpapieren an EU-Vorgaben als Arbeitsfeld. MoorFutures und der europäische Zertifizierungsrahmen bilden zwei unterschiedliche Ausgangspunkte.",
+    status: "active",
+    reason: "Die Landesunterlagen benennen die Anpassung von Ökowertpapieren an EU-Vorgaben als Arbeitsfeld. MoorFutures und der europäische Zertifizierungsrahmen bilden zwei unterschiedliche Ausgangspunkte.",
+    open: "Das Landesprüfergebnis zu geeigneten Flächen, Bilanzierung, rechtlichen Voraussetzungen und Zugang zum Handel, einschließlich Waldflächen.",
+    relatedSources: [
+      ["Certification schemes - Climate Action - European Commission", "https://climate.ec.europa.eu/areas-action/carbon-removals-and-carbon-farming/certification-schemes_en"],
+      ["MoorFutures - Klimaschutz trifft Biodiversität", "https://www.moorfutures.de/"]
+    ]
+  }],
+  "MV26-11-058": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesenergie- und Klimaschutzagentur bietet kommunale Beratung, auch zu Klimaschutzmanagement und Finanzierung. Das Gesetz regelt kommunale Klimaschutzkonzepte.",
+    sourceTitle: "Kommunalberatung - LEKA-MV",
+    url: "https://www.leka-mv.de/kommunalberatung/",
+    evidence: "Die Landesenergie- und Klimaschutzagentur bietet kommunale Beratung, auch zu Klimaschutzmanagement und Finanzierung. Das Gesetz regelt kommunale Klimaschutzkonzepte.",
+    status: "partial",
+    reason: "Die Landesenergie- und Klimaschutzagentur bietet kommunale Beratung, auch zu Klimaschutzmanagement und Finanzierung. Das Gesetz regelt kommunale Klimaschutzkonzepte.",
+    open: "Konkrete Beratungs- oder Förderfälle mit Gemeinde und konkretem Nutzen für die Erarbeitung der veröffentlichten Konzepte.",
+    relatedSources: [
+      ["Klimaverträglichkeitsgesetz MV", "https://www.umwelt-online.de/regelwerk/energie/laender/mv/kivg.htm"]
+    ]
+  }],
+  "MV26-11-061": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land arbeitet im bestehenden Rahmen des Ostseeschutzes. Die Wasserstrategie führt Minderungsmaßnahmen auf, das Umweltbundesamt dokumentiert Nährstoffeinträge.",
+    sourceTitle: "Regierung MV · Meeresumweltschutz",
+    url: "https://www.land-mv.de/seite/meeresumweltschutz",
+    evidence: "Das Land arbeitet im bestehenden Rahmen des Ostseeschutzes. Die Wasserstrategie führt Minderungsmaßnahmen auf, das Umweltbundesamt dokumentiert Nährstoffeinträge.",
+    status: "partial",
+    reason: "Das Land arbeitet im bestehenden Rahmen des Ostseeschutzes. Die Wasserstrategie führt Minderungsmaßnahmen auf, das Umweltbundesamt dokumentiert Nährstoffeinträge.",
+    open: "Ein datierter Landesvorschlag oder Verhandlungsbeitrag für eine gemeinsame Strategie, der Nährstoff- und Schadstoffeinträge konkret adressiert.",
+    relatedSources: [
+      ["Land MV · Maßnahmenkatalog Wasserstrategie", "https://www.regierung-mv.de/static/Regierungsportal/Ministerium%20f%C3%BCr%20Landwirtschaft%20und%20Umwelt/Inhalte/Wasserstrategie_MV_Massnahmenkatalog.pdf#page=6"],
+      ["Nährstoffeinträge über Flüsse und Direkteinleiter in die Ostsee  Umweltbundesamt", "https://www.umweltbundesamt.de/daten/umweltzustand-trends/wasser/ostsee/naehrstoffeintraege-ueber-fluesse-direkteinleiter"]
+    ]
+  }],
+  "MV26-11-063": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat das Thema auf der Umweltministerkonferenz eingebracht. Die Länder drängen auf Einrichtung und Ausstattung des Bundeskompetenzzentrums, der Bund dokumentiert sein Pilotprogramm.",
+    sourceTitle: "Land MV · Position auf der Umweltministerkonferenz",
+    url: "https://www.regierung-mv.de/Aktuell/?id=219976&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land hat das Thema auf der Umweltministerkonferenz eingebracht. Die Länder drängen auf Einrichtung und Ausstattung des Bundeskompetenzzentrums, der Bund dokumentiert sein Pilotprogramm.",
+    status: "partial",
+    reason: "Das Land hat das Thema auf der Umweltministerkonferenz eingebracht. Die Länder drängen auf Einrichtung und Ausstattung des Bundeskompetenzzentrums, der Bund dokumentiert sein Pilotprogramm.",
+    open: "Eine eindeutig MV zuordenbare Forderung nach dauerhafter, ausreichender Finanzierung der Bergung als Bundesaufgabe. Ausstattung und Ergebnisse des Bundes werden separat geprüft.",
+    relatedSources: [
+      ["Umweltministerkonferenz · Protokoll zum Bundeskompetenzzentrum", "https://www.umweltministerkonferenz.de/media/ack_protokoll.pdf#page=67"],
+      ["Bundestag · Auskunft zum Pilotprogramm, Drs. 21/9115", "https://dserver.bundestag.de/btd/21/091/2109115.pdf#page=2"]
+    ]
+  }],
+  "MV26-11-071": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Planfeststellungsbeschluss Darßer Ort dokumentiert eine Einzelfallprüfung zu Sandentnahme, Bedarf, Eingriff und Schutzgebieten.",
+    sourceTitle: "Bergamt Stralsund · Planfeststellung Darßer Ort, S. 176",
+    url: "https://www.uvp-verbund.de/documents-ige-ng/igc_mv/5F280079-4257-4B27-9757-B6508EA2E6F6/PFB%20Dar%C3%9Fer%20Ort.pdf#page=176",
+    evidence: "Der Planfeststellungsbeschluss Darßer Ort dokumentiert eine Einzelfallprüfung zu Sandentnahme, Bedarf, Eingriff und Schutzgebieten.",
+    status: "partial",
+    reason: "Der Planfeststellungsbeschluss Darßer Ort dokumentiert eine Einzelfallprüfung zu Sandentnahme, Bedarf, Eingriff und Schutzgebieten.",
+    open: "Veröffentlichte Einzelfallprüfungen zur Ablagerung und weitere Fälle mit direkter Betroffenheit von Meeresschutzgebieten.",
+    relatedSources: [
+      ["Handlungsfeld – Küstenschutz", "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=107"]
+    ]
+  }],
+  "MV26-11-072": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Land und Projektträger dokumentieren das geförderte MV-Vorhaben zur Wiederherstellung von Seegraswiesen.",
+    sourceTitle: "MV SEAGRASS for Climate (MVs4C)  Regierung MV",
+    url: "https://land-mv.de/seite/mv-seagrass-climate",
+    evidence: "Land und Projektträger dokumentieren das geförderte MV-Vorhaben zur Wiederherstellung von Seegraswiesen.",
+    status: "partial",
+    reason: "Land und Projektträger dokumentieren das geförderte MV-Vorhaben zur Wiederherstellung von Seegraswiesen.",
+    open: "Nachweise über Flächen und Entwicklung der Bestände sowie ein eigenständiges, belegtes Wiederherstellungsvorhaben für Steinriffe in MV.",
+    relatedSources: [
+      ["MV Seagrass for climate  Zukunft – Umwelt – Gesellschaft (ZUG)", "https://www.z-u-g.org/ank-meere-und-kuesten/foerderaufruf/projekte/mv-seagrass-for-climate/"]
+    ],
+    checklist: [
+      { title: "Gefördertes Vorhaben zur Seegraswiederherstellung in MV dokumentiert", detail: "Die Projektseite des Förderträgers dokumentiert die Unterstützung für MV Seagrass for Climate.", source: 1 },
+      { title: "Wiederhergestellte Seegrasflächen und Bestandsentwicklung belegt", detail: "Projektberichte müssen die wiederhergestellte Fläche und die Entwicklung der Bestände belegen." },
+      { title: "Wiederherstellung von Steinriffen in MV anhand von Projekt- und Flächendaten belegt", detail: "Für Steinriffe fehlen entsprechende Förder-, Projekt- und Flächennachweise aus MV." }
+    ]
+  }],
+  "MV26-11-074": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land und das StALU dokumentieren das Hochwasserschutzprojekt Boizenburg. Für den Küstenschutz meldet das Land eine Sandaufspülung auf Usedom.",
+    sourceTitle: "Land MV · Hochwasserschutz Boizenburg",
+    url: "https://www.regierung-mv.de/Landesregierung/lm/Aktuell/?id=222372&processor=processor.sa.pressemitteilung",
+    evidence: "Das Land und das StALU dokumentieren das Hochwasserschutzprojekt Boizenburg. Für den Küstenschutz meldet das Land eine Sandaufspülung auf Usedom.",
+    status: "partial",
+    reason: "Das Land und das StALU dokumentieren das Hochwasserschutzprojekt Boizenburg. Für den Küstenschutz meldet das Land eine Sandaufspülung auf Usedom.",
+    open: "Eine projektbezogene Übersicht der weiter finanzierten Küstenschutzbauten und Abnahmen mit nachvollziehbarer Schutzwirkung für beide Bereiche.",
+    relatedSources: [
+      ["Projekt Hochwasserschutz Boizenburg", "https://www.stalu-mv.de/wm/Themen/Wasser-und-Boden/Projekt-Hochwasserschutz-Boizenburg/"],
+      ["Regierung MV · Sandaufspülung auf Usedom", "https://land-mv.de/aktuelles/presse/pressemitteilung/20000-kubikmeter-sand-fuer-die-kueste-auf-usedom"]
+    ]
+  }],
+  "MV26-11-076": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Bund erläutert die Zusammenarbeit im Havariekommando. Land und Landkreis dokumentieren eine Küstenübung und die Indienststellung zusätzlicher Einsatzkapazität.",
+    sourceTitle: "BMUKN: Was ist das Havariekommando?  Frage",
+    url: "https://www.bundesumweltministerium.de/faq/was-ist-das-havariekommando",
+    evidence: "Der Bund erläutert die Zusammenarbeit im Havariekommando. Land und Landkreis dokumentieren eine Küstenübung und die Indienststellung zusätzlicher Einsatzkapazität.",
+    status: "partial",
+    reason: "Der Bund erläutert die Zusammenarbeit im Havariekommando. Land und Landkreis dokumentieren eine Küstenübung und die Indienststellung zusätzlicher Einsatzkapazität.",
+    open: "Aktualisierte Gefährdungsanalysen und abgestimmte Einsatzpläne, aus denen der Ausbau der Vorsorge im Prüfzeitraum konkret hervorgeht.",
+    relatedSources: [
+      ["Land MV · Küstenübung 2026", "https://www.regierung-mv.de/Landesregierung/lm/Aktuell/?id=223414&processor=processor.sa.pressemitteilung"],
+      ["Neues Mehrzweck- und Ölbekämpfungsschiff »LÜTT MATTEN« in Sassnitz getauft - maritime Sicherheit vor Rügen gestärkt / LK Vorpommern-Rügen Web", "https://www.lk-vr.de/Willkommen/Aktuelles/Neues-Mehrzweck-und-%C3%96lbek%C3%A4mpfungsschiff-L%C3%9CTT-MATTEN-in-Sassnitz-getauft-maritime-Sicherheit-vor-R%C3%BCgen-gest%C3%A4rkt.php?FID=3034.45351.1&ModID=255"]
+    ]
+  }],
+  "MV26-11-078": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Ein Sprecher des Umweltministeriums bestätigte am 1. Dezember gegenüber dpa, dass das Land eine zügige Verlegung anstrebt und darüber intensive Gespräche mit dem Bund führt.",
+    sourceTitle: "dpa beim Landtag · Verlegung der Eventin",
+    url: "https://www.landtag-mv.de/dpa-ticker/dpa-mitteilung?cHash=9637b086c508515abcaadf6a72c56460&tx_w3dpa_dpalist%5Baction%5D=detail&tx_w3dpa_dpalist%5Bcontroller%5D=Dpa&tx_w3dpa_dpalist%5Buid%5D=8626",
+    evidence: "Ein Sprecher des Umweltministeriums bestätigte am 1. Dezember gegenüber dpa, dass das Land eine zügige Verlegung anstrebt und darüber intensive Gespräche mit dem Bund führt.",
+    status: "done",
+    reason: "Ein Sprecher des Umweltministeriums bestätigte am 1. Dezember gegenüber dpa, dass das Land eine zügige Verlegung anstrebt und darüber intensive Gespräche mit dem Bund führt.",
+    open: "Ort und Zeitpunkt einer tatsächlichen Verlegung sind separat nachzuverfolgen. Für die Zusage zählen die Gespräche und das Drängen des Landes.",
+    relatedSources: [
+      ["Nacionale · Bericht über Gespräche mit dem Bund", "https://www.nacionale.com/de/articles/wann-kommt-oeltanker-eventin-weg-ruegen-schattenflotte-verlegung-zoll-eugh"]
+    ]
+  }],
+  "MV26-11-082": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung dokumentiert den polnischen Behördenkontakt zur Lagerstätte Wolin-Ost und Schritte der grenzüberschreitenden Umweltprüfung.",
+    sourceTitle: "Landtag · Drs. 9/65, Kontakt mit Polen",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72387#page=2",
+    evidence: "Die Landesregierung dokumentiert den polnischen Behördenkontakt zur Lagerstätte Wolin-Ost und Schritte der grenzüberschreitenden Umweltprüfung.",
+    status: "partial",
+    reason: "Die Landesregierung dokumentiert den polnischen Behördenkontakt zur Lagerstätte Wolin-Ost und Schritte der grenzüberschreitenden Umweltprüfung.",
+    open: "Weitere datierte Kontakte und ein Nachweis, ob und wie auch CO₂-Speicherung Gegenstand der Gespräche mit Polen war.",
+    relatedSources: [
+      ["Landtag · Drs. 9/65, Umweltprüfungsverfahren", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72387#page=3"]
+    ],
+    checklist: [
+      { title: "Offizieller Austausch mit Polen zum Vorhaben Wolin-Ost dokumentiert", detail: "Die Landtagsantwort dokumentiert den Behördenkontakt zum Vorhaben Wolin-Ost.", source: 0 },
+      { title: "Weitere Gespräche zu Öl und Gas mit Gegenstand und Ergebnis nachgewiesen", detail: "Für den weiteren Austausch fehlen datierte Gesprächsunterlagen zu Öl und Gas." },
+      { title: "Landesbeitrag zum Austausch über CO₂-Speicherung belegt", detail: "Offen ist, ob das Land auch die CO₂-Speicherung in Gesprächen mit Polen angesprochen hat." }
+    ]
   }]
 };
