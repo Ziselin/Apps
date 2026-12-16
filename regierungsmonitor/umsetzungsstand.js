@@ -15380,5 +15380,312 @@ const publishedReviews = {
       ["Landesregierung MV · Anträge und Länderinitiativen im Bundesrat", "https://land-mv.de/seite/antraege-und-laenderinitiativen-mv-im-bundesrat"],
       ["Koalitionsvertrag · PDF-Seite 158", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=158"]
     ]
+  }],
+  "MV26-22-001": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Am 16. November verwies die Regierungsmehrheit den AfD-Antrag auf einen Corona-Untersuchungsausschuss zur rechtlichen Prüfung. Die Verweisung legt das Sachvotum zum Antrag noch nicht fest. Am 2. Dezember lehnten die Koalitionsfraktionen die AfD-Änderungsanträge zum Abgeordnetengesetz gemeinsam öffentlich ab.",
+    sourceTitle: "dpa im Landtagsportal zum Untersuchungsausschuss",
+    url: "https://www.landtag-mv.de/dpa-ticker/dpa-mitteilung?cHash=6d2bb3079d5d5f71a11a6f3c64ef306f&tx_w3dpa_dpalist%5Baction%5D=detail&tx_w3dpa_dpalist%5Bcontroller%5D=Dpa&tx_w3dpa_dpalist%5Buid%5D=8445",
+    evidence: "Am 16. November verwies die Regierungsmehrheit den AfD-Antrag auf einen Corona-Untersuchungsausschuss zur rechtlichen Prüfung. Die Verweisung legt das Sachvotum zum Antrag noch nicht fest. Am 2. Dezember lehnten die Koalitionsfraktionen die AfD-Änderungsanträge zum Abgeordnetengesetz gemeinsam öffentlich ab.",
+    status: "partial",
+    reason: "Am 16. November verwies die Regierungsmehrheit den AfD-Antrag auf einen Corona-Untersuchungsausschuss zur rechtlichen Prüfung. Die Verweisung legt das Sachvotum zum Antrag noch nicht fest. Am 2. Dezember lehnten die Koalitionsfraktionen die AfD-Änderungsanträge zum Abgeordnetengesetz gemeinsam öffentlich ab.",
+    open: "Für die Fälle braucht es Sachvoten und, soweit das Prüfkriterium darauf abstellt, eine nachvollziehbare Zuordnung der öffentlichen Aussagen und Handlungen zu den jeweiligen Urhebern.",
+    relatedSources: [
+      ["Gemeinsame Erklärung zum Abgeordnetengesetz", "https://www.spd-fraktion-mv.de/aktuelles/pressemitteilungen/koalitionsfraktionen-legen-aenderungsantrag-zum-abgeordnetengesetz-vor-und-greifen-hinweise-aus-der-anhoerung-auf"],
+      ["NDR zur AfD-Landtagsfraktion", "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/landtagswahl/wie-radikal-ist-die-neue-landtagsfraktion-der-afd-in-mecklenburg-vorpommern%2Cmvwahl-454.html"]
+    ]
+  }],
+  "MV26-22-002": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die drei Koalitionsfraktionen brachten den Wahlvorschlag für Manuela Schwesig gemeinsam ein. Am 2. Dezember legten sie ihre gemeinsamen Änderungen zum Abgeordnetengesetz vor.",
+    sourceTitle: "Landtag zur Wahl der Ministerpräsidentin",
+    url: "https://www.landtag-mv.de/aktuelles/artikel/landtag-mecklenburg-vorpommern-waehlt-manuela-schwesig-erneut-zur-ministerpraesidentin",
+    evidence: "Die drei Koalitionsfraktionen brachten den Wahlvorschlag für Manuela Schwesig gemeinsam ein. Am 2. Dezember legten sie ihre gemeinsamen Änderungen zum Abgeordnetengesetz vor.",
+    status: "partial",
+    reason: "Die drei Koalitionsfraktionen brachten den Wahlvorschlag für Manuela Schwesig gemeinsam ein. Am 2. Dezember legten sie ihre gemeinsamen Änderungen zum Abgeordnetengesetz vor.",
+    open: "Bei einzeln eingebrachten Vorlagen seit Vertragsbeginn bleibt jeweils zu prüfen, ob alle Partner der Ausnahme zugestimmt haben.",
+    relatedSources: [
+      ["Gemeinsame Erklärung zum Abgeordnetengesetz", "https://www.spd-fraktion-mv.de/aktuelles/pressemitteilungen/koalitionsfraktionen-legen-aenderungsantrag-zum-abgeordnetengesetz-vor-und-greifen-hinweise-aus-der-anhoerung-auf"]
+    ],
+    checklist: [
+      { title: "Gemeinsamen Wahlvorschlag im Landtag belegen", detail: "Die amtliche Mitteilung zur Ministerpräsidentinnenwahl benennt die drei einbringenden Fraktionen.", source: 0 },
+      { title: "Weitere gemeinsam eingebrachte Änderung belegen", detail: "Die gemeinsame Erklärung vom 2. Dezember dokumentiert den gemeinsamen Änderungsantrag zum Abgeordnetengesetz.", source: 1 },
+      { title: "Bei einzeln eingebrachten Vorlagen die vorherige Zustimmung aller Partner prüfen", detail: "Geeignet ist eine gemeinsame Erklärung oder ein datierter Vermerk zum jeweiligen Ausnahmefall." }
+    ]
+  }],
+  "MV26-22-003": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die veröffentlichte Tagesordnung für den 16. und 17. Dezember führt eine Aktuelle Stunde auf Antrag der AfD. Für diesen Tagesordnungspunkt greift die Zusage der Koalitionsfraktionen zu eigenen Anträgen nicht.",
+    sourceTitle: "Landtagsagenda 16./17. Dezember",
+    url: "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PD1_Parlamentssekretariat_Aeltestenrat/Tagesordnungen_9._WP/TO-3-4-Sitzung.pdf#page=1",
+    evidence: "Die veröffentlichte Tagesordnung für den 16. und 17. Dezember führt eine Aktuelle Stunde auf Antrag der AfD. Für diesen Tagesordnungspunkt greift die Zusage der Koalitionsfraktionen zu eigenen Anträgen nicht.",
+    status: "noEvidence",
+    reason: "Die veröffentlichte Tagesordnung für den 16. und 17. Dezember führt eine Aktuelle Stunde auf Antrag der AfD. Für diesen Tagesordnungspunkt greift die Zusage der Koalitionsfraktionen zu eigenen Anträgen nicht.",
+    open: "Für einen einschlägigen Antrag einer Koalitionsfraktion fehlen die datierte Vorankündigung und ihr Abgleich mit dem Antragszeitpunkt.",
+    relatedSources: [
+
+    ]
+  }],
+  "MV26-22-004": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Beim Corona-Untersuchungsausschuss ist am 16. November eine gemeinsame Verfahrensentscheidung der Regierungsmehrheit belegt. Bei der geheimen Wahl der Ministerpräsidentin lassen sich Stimmen nur in der Summe nachvollziehen.",
+    sourceTitle: "dpa im Landtagsportal zum Untersuchungsausschuss",
+    url: "https://www.landtag-mv.de/dpa-ticker/dpa-mitteilung?cHash=6d2bb3079d5d5f71a11a6f3c64ef306f&tx_w3dpa_dpalist%5Baction%5D=detail&tx_w3dpa_dpalist%5Bcontroller%5D=Dpa&tx_w3dpa_dpalist%5Buid%5D=8445",
+    evidence: "Beim Corona-Untersuchungsausschuss ist am 16. November eine gemeinsame Verfahrensentscheidung der Regierungsmehrheit belegt. Bei der geheimen Wahl der Ministerpräsidentin lassen sich Stimmen nur in der Summe nachvollziehen.",
+    status: "partial",
+    reason: "Beim Corona-Untersuchungsausschuss ist am 16. November eine gemeinsame Verfahrensentscheidung der Regierungsmehrheit belegt. Bei der geheimen Wahl der Ministerpräsidentin lassen sich Stimmen nur in der Summe nachvollziehen.",
+    open: "Weitere nach Fraktionen nachvollziehbare Plenar- und Ausschussabstimmungen sind für die laufende Zusage zu prüfen.",
+    relatedSources: [
+      ["Landtag zur Wahl der Ministerpräsidentin", "https://www.landtag-mv.de/aktuelles/artikel/landtag-mecklenburg-vorpommern-waehlt-manuela-schwesig-erneut-zur-ministerpraesidentin"]
+    ]
+  }],
+  "MV26-22-005": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Nach der öffentlichen Anhörung im Rechtsausschuss am 25. November legten die Koalitionsfraktionen am 2. Dezember eine gemeinsame Position zum Abgeordnetengesetz vor. Die Position lag damit vor der vorgesehenen Plenarberatung.",
+    sourceTitle: "Landtag zur Anhörung im Rechtsausschuss",
+    url: "https://www.landtag-mv.de/aktuelles/artikel/nachbericht-zur-2-und-3-sitzung-des-rechtsausschusses",
+    evidence: "Nach der öffentlichen Anhörung im Rechtsausschuss am 25. November legten die Koalitionsfraktionen am 2. Dezember eine gemeinsame Position zum Abgeordnetengesetz vor. Die Position lag damit vor der vorgesehenen Plenarberatung.",
+    status: "partial",
+    reason: "Nach der öffentlichen Anhörung im Rechtsausschuss am 25. November legten die Koalitionsfraktionen am 2. Dezember eine gemeinsame Position zum Abgeordnetengesetz vor. Die Position lag damit vor der vorgesehenen Plenarberatung.",
+    open: "Zu prüfen bleiben der tatsächliche Verlauf der Abstimmung, dokumentierte Abweichungen einzelner Abgeordneter unter Beachtung der Gewissensfreiheit und weitere strittige Fälle.",
+    relatedSources: [
+      ["Gemeinsame Erklärung zum Abgeordnetengesetz", "https://www.spd-fraktion-mv.de/aktuelles/pressemitteilungen/koalitionsfraktionen-legen-aenderungsantrag-zum-abgeordnetengesetz-vor-und-greifen-hinweise-aus-der-anhoerung-auf"],
+      ["Landtagsagenda 16./17. Dezember", "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PD1_Parlamentssekretariat_Aeltestenrat/Tagesordnungen_9._WP/TO-3-4-Sitzung.pdf#page=2"]
+    ]
+  }],
+  "MV26-22-006": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das neue Kabinett tagte am 17. November erstmals. Die Geschäftsordnung regelt Kabinettssitzungen und die Vertraulichkeit der Beratungen.",
+    sourceTitle: "NDR zur ersten Kabinettssitzung",
+    url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/schwesig-macht-usedomer-spd-mann-beitz-zu-ihrem-ostbeauftragten%2Cspd-830.html",
+    evidence: "Das neue Kabinett tagte am 17. November erstmals. Die Geschäftsordnung regelt Kabinettssitzungen und die Vertraulichkeit der Beratungen.",
+    status: "noEvidence",
+    reason: "Das neue Kabinett tagte am 17. November erstmals. Die Geschäftsordnung regelt Kabinettssitzungen und die Vertraulichkeit der Beratungen.",
+    open: "Für mindestens eine datierte Sitzung fehlt ein Teilnahmevermerk, aus dem hervorgeht, welche Fraktionsvorsitzenden dabei waren und in welcher Rolle sie ohne Stimmrecht teilnahmen.",
+    relatedSources: [
+      ["Geschäftsordnung der Landesregierung", "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%2021%20v.%2014.11.2025.pdf#page=5"]
+    ]
+  }],
+  "MV26-22-007": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Am 16. November wurde das neue Kabinett nach der Wahl der Ministerpräsidentin ernannt. Die Landesverfassung regelt das reguläre Ende der Amtszeit des bisherigen Kabinetts. Eine Entlassung im laufenden neuen Kabinett ist bisher öffentlich nicht belegt.",
+    sourceTitle: "Kabinettsernennung",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/ministerpraesidentin-schwesig-ernennt-neues-kabinett",
+    evidence: "Am 16. November wurde das neue Kabinett nach der Wahl der Ministerpräsidentin ernannt. Die Landesverfassung regelt das reguläre Ende der Amtszeit des bisherigen Kabinetts. Eine Entlassung im laufenden neuen Kabinett ist bisher öffentlich nicht belegt.",
+    status: "noEvidence",
+    reason: "Am 16. November wurde das neue Kabinett nach der Wahl der Ministerpräsidentin ernannt. Die Landesverfassung regelt das reguläre Ende der Amtszeit des bisherigen Kabinetts. Eine Entlassung im laufenden neuen Kabinett ist bisher öffentlich nicht belegt.",
+    open: "Erst bei einer einschlägigen Entlassung lässt sich die vorherige Zustimmung des betroffenen Koalitionspartners prüfen.",
+    relatedSources: [
+      ["Landesverfassung, Art. 50", "https://www.landtag-mv.de/fileadmin/Publikationen/Publikationen_Aktuell/Verfassung_Neuauflage_April25.pdf#page=51"]
+    ]
+  }],
+  "MV26-22-008": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die drei Regierungsvertreterinnen stellten am 8. Dezember die Bundesratsinitiative zur Prüfung der Voraussetzungen für ein AfD-Verbot nach der Kabinettssitzung vor. Damit ist eine öffentlich gemeinsam getragene Position in diesem Fall belegt.",
+    sourceTitle: "Landesregierung zur Bundesratsinitiative vom 8. Dezember",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/bundesratsinitiative-voraussetzungen-fuer-afd-verbot",
+    evidence: "Die drei Regierungsvertreterinnen stellten am 8. Dezember die Bundesratsinitiative zur Prüfung der Voraussetzungen für ein AfD-Verbot nach der Kabinettssitzung vor. Damit ist eine öffentlich gemeinsam getragene Position in diesem Fall belegt.",
+    status: "noEvidence",
+    reason: "Die drei Regierungsvertreterinnen stellten am 8. Dezember die Bundesratsinitiative zur Prüfung der Voraussetzungen für ein AfD-Verbot nach der Kabinettssitzung vor. Damit ist eine öffentlich gemeinsam getragene Position in diesem Fall belegt.",
+    open: "Ein datierter Vermerk zur Einigung vor dem Kabinettsbeschluss sowie gegebenenfalls Unterlagen zu abweichenden Sachvoten und Widersprüchen fehlen.",
+    relatedSources: [
+      ["Geschäftsordnung der Landesregierung", "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%2021%20v.%2014.11.2025.pdf#page=5"]
+    ]
+  }],
+  "MV26-22-009": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Landesregierung veröffentlichte am 1. Dezember eine Zwischenbilanz zum MV-Plan 2035 mit bewilligten und ausgezahlten Mitteln. Die Bilanz belegt den Förderstand.",
+    sourceTitle: "Landesregierung zum MV-Plan 2035",
+    url: "https://www.land-mv.de/aktuelles/presse/pressemitteilung/mv-plan-2035-rund-30-prozent-der-mittel-bereits-bewilligt",
+    evidence: "Die Landesregierung veröffentlichte am 1. Dezember eine Zwischenbilanz zum MV-Plan 2035 mit bewilligten und ausgezahlten Mitteln. Die Bilanz belegt den Förderstand.",
+    status: "noEvidence",
+    reason: "Die Landesregierung veröffentlichte am 1. Dezember eine Zwischenbilanz zum MV-Plan 2035 mit bewilligten und ausgezahlten Mitteln. Die Bilanz belegt den Förderstand.",
+    open: "Es fehlt ein belastbar datiertes Paar aus Unterrichtung der Koalitionsspitzen und nachfolgender einschlägiger Haushaltsentscheidung.",
+    relatedSources: [
+      ["Geschäftsordnung der Landesregierung", "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%2021%20v.%2014.11.2025.pdf#page=3"]
+    ]
+  }],
+  "MV26-22-010": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Bundesratsprotokoll bestätigt die Bestellung am 17. November. Ordentliche Mitglieder sind Manuela Schwesig (SPD), Kerstin Mieth (Die Linke) und Claudia Müller (Bündnis 90/Die Grünen). Die übrigen Ministerinnen und Minister wurden als Stellvertretungen bestellt.",
+    sourceTitle: "Bundesratsprotokoll vom 20. November",
+    url: "https://dserver.bundestag.de/brp/1070.pdf#page=13",
+    evidence: "Das Bundesratsprotokoll bestätigt die Bestellung am 17. November. Ordentliche Mitglieder sind Manuela Schwesig (SPD), Kerstin Mieth (Die Linke) und Claudia Müller (Bündnis 90/Die Grünen). Die übrigen Ministerinnen und Minister wurden als Stellvertretungen bestellt.",
+    status: "done",
+    reason: "Das Bundesratsprotokoll bestätigt die Bestellung am 17. November. Ordentliche Mitglieder sind Manuela Schwesig (SPD), Kerstin Mieth (Die Linke) und Claudia Müller (Bündnis 90/Die Grünen). Die übrigen Ministerinnen und Minister wurden als Stellvertretungen bestellt.",
+    open: "Für die belegte Besetzung ist das Kriterium erfüllt. Bei einem Wechsel ist die Verteilung erneut zu prüfen.",
+    relatedSources: [
+      ["Kabinettsernennung", "https://land-mv.de/aktuelles/presse/pressemitteilung/ministerpraesidentin-schwesig-ernennt-neues-kabinett"]
+    ],
+    checklist: [
+      { title: "Ein ordentliches Mitglied der SPD ist bestellt", detail: "Manuela Schwesig gehört als ordentliches Mitglied der Vertretung an.", source: 0 },
+      { title: "Ein ordentliches Mitglied der Linken ist bestellt", detail: "Kerstin Mieth gehört als ordentliches Mitglied der Vertretung an.", source: 0 },
+      { title: "Ein ordentliches Mitglied der Grünen ist bestellt", detail: "Claudia Müller gehört als ordentliches Mitglied der Vertretung an.", source: 0 }
+    ]
+  }],
+  "MV26-22-011": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Geschäftsordnung weist die Festlegung des Landesvotums dem Kabinett zu. Für die Sitzung vom 20. November liegt die amtliche Aufstellung der Landesvoten vor.",
+    sourceTitle: "Geschäftsordnung der Landesregierung",
+    url: "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%2021%20v.%2014.11.2025.pdf#page=3",
+    evidence: "Die Geschäftsordnung weist die Festlegung des Landesvotums dem Kabinett zu. Für die Sitzung vom 20. November liegt die amtliche Aufstellung der Landesvoten vor.",
+    status: "noEvidence",
+    reason: "Die Geschäftsordnung weist die Festlegung des Landesvotums dem Kabinett zu. Für die Sitzung vom 20. November liegt die amtliche Aufstellung der Landesvoten vor.",
+    open: "Für diese Sitzung fehlt der datierte Kabinettsbeschluss vor dem Sitzungstermin. Bei weiteren Sitzungen ist derselbe Zeitabgleich nötig.",
+    relatedSources: [
+      ["Landesvoten vom 20. November", "https://www.land-mv.de/sites/default/files/2026-11/Abstimmungsverhalten%20des%20Landes%20M-V%20in%20der%201070.%20Sitzung%20des%20Bundesrates%20am%2020.%20November%202026.pdf"]
+    ],
+    checklist: [
+      { title: "Den Kabinettsbeschluss zum Landesvotum für die Sitzung vom 20. November belegen", detail: "Gesucht wird der Beschluss zum Landesvotum für die konkrete Sitzung. Das veröffentlichte Abstimmungsverhalten hält die abgegebenen Voten fest." },
+      { title: "Das Beschlussdatum mit dem Sitzungstag abgleichen", detail: "Der Beschluss muss vor der jeweiligen Bundesratssitzung datiert sein." }
+    ]
+  }],
+  "MV26-22-013": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die amtliche Votenliste vom 20. November dokumentiert die Positionen zu den Tagesordnungspunkten. Der Vertrag beschränkt interne Strittigmeldungen auf Grundsatzfragen.",
+    sourceTitle: "Landesvoten vom 20. November",
+    url: "https://www.land-mv.de/sites/default/files/2026-11/Abstimmungsverhalten%20des%20Landes%20M-V%20in%20der%201070.%20Sitzung%20des%20Bundesrates%20am%2020.%20November%202026.pdf",
+    evidence: "Die amtliche Votenliste vom 20. November dokumentiert die Positionen zu den Tagesordnungspunkten. Der Vertrag beschränkt interne Strittigmeldungen auf Grundsatzfragen.",
+    status: "noEvidence",
+    reason: "Die amtliche Votenliste vom 20. November dokumentiert die Positionen zu den Tagesordnungspunkten. Der Vertrag beschränkt interne Strittigmeldungen auf Grundsatzfragen.",
+    open: "Für einen als strittig angemeldeten Tagesordnungspunkt fehlen die interne Anmeldung und eine dokumentierte Begründung der Grundsatzfrage.",
+    relatedSources: [
+      ["Koalitionsvertrag, S. 160", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=160"]
+    ]
+  }],
+  "MV26-22-014": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Geschäftsordnung weist die Befassung mit dem Landesvotum dem Kabinett zu. Die publizierten November-Voten dokumentieren das Abstimmungsverhalten des Landes.",
+    sourceTitle: "Geschäftsordnung der Landesregierung",
+    url: "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%2021%20v.%2014.11.2025.pdf#page=3",
+    evidence: "Die Geschäftsordnung weist die Befassung mit dem Landesvotum dem Kabinett zu. Die publizierten November-Voten dokumentieren das Abstimmungsverhalten des Landes.",
+    status: "noEvidence",
+    reason: "Die Geschäftsordnung weist die Befassung mit dem Landesvotum dem Kabinett zu. Die publizierten November-Voten dokumentieren das Abstimmungsverhalten des Landes.",
+    open: "Für einen im Kabinett offengebliebenen Punkt fehlt ein datierter Nachweis der anschließenden Beratung durch die regierungsseitigen Koalitionsspitzen.",
+    relatedSources: [
+      ["Landesvoten vom 20. November", "https://www.land-mv.de/sites/default/files/2026-11/Abstimmungsverhalten%20des%20Landes%20M-V%20in%20der%201070.%20Sitzung%20des%20Bundesrates%20am%2020.%20November%202026.pdf"],
+      ["Koalitionsvertrag, S. 160", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=160"]
+    ]
+  }],
+  "MV26-22-015": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die amtliche Votenliste dokumentiert Enthaltungen, etwa zu TOP 24 am 20. November. Die Gründe für die einzelnen Voten gehen daraus nicht hervor.",
+    sourceTitle: "Landesvoten vom 20. November",
+    url: "https://www.land-mv.de/sites/default/files/2026-11/Abstimmungsverhalten%20des%20Landes%20M-V%20in%20der%201070.%20Sitzung%20des%20Bundesrates%20am%2020.%20November%202026.pdf#page=5",
+    evidence: "Die amtliche Votenliste dokumentiert Enthaltungen, etwa zu TOP 24 am 20. November. Die Gründe für die einzelnen Voten gehen daraus nicht hervor.",
+    status: "noEvidence",
+    reason: "Die amtliche Votenliste dokumentiert Enthaltungen, etwa zu TOP 24 am 20. November. Die Gründe für die einzelnen Voten gehen daraus nicht hervor.",
+    open: "Es fehlt für einen konkreten Tagesordnungspunkt der Beleg, dass die Partner bis zur Abstimmung keine Einigung erzielt hatten. Bereits laufende Initiativen sind dabei einzubeziehen.",
+    relatedSources: [
+      ["Koalitionsvertrag, S. 160", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=160"]
+    ]
+  }],
+  "MV26-22-016": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Vertrag sieht die Befassung des Koalitionsausschusses auf Verlangen vor. In den geprüften öffentlichen Unterlagen ließ sich kein einschlägiges Verlangen einer Seite mit zugehöriger Ausschusssitzung belegen.",
+    sourceTitle: "Koalitionsvertrag, S. 160",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=160",
+    evidence: "Der Vertrag sieht die Befassung des Koalitionsausschusses auf Verlangen vor. In den geprüften öffentlichen Unterlagen ließ sich kein einschlägiges Verlangen einer Seite mit zugehöriger Ausschusssitzung belegen.",
+    status: "noEvidence",
+    reason: "Der Vertrag sieht die Befassung des Koalitionsausschusses auf Verlangen vor. In den geprüften öffentlichen Unterlagen ließ sich kein einschlägiges Verlangen einer Seite mit zugehöriger Ausschusssitzung belegen.",
+    open: "Es fehlen der datierte Antrag und die zugehörige Tagesordnung oder ein Ergebnisvermerk zur Beratung.",
+    relatedSources: [
+
+    ]
+  }],
+  "MV26-22-017": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Am 8. Dezember vertraten die drei Regierungsvertreterinnen eine gemeinsame Position zur Bundesratsinitiative. Die Veröffentlichung dokumentiert einen Auftritt nach der Kabinettssitzung.",
+    sourceTitle: "Landesregierung zur Bundesratsinitiative vom 8. Dezember",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/bundesratsinitiative-voraussetzungen-fuer-afd-verbot",
+    evidence: "Am 8. Dezember vertraten die drei Regierungsvertreterinnen eine gemeinsame Position zur Bundesratsinitiative. Die Veröffentlichung dokumentiert einen Auftritt nach der Kabinettssitzung.",
+    status: "noEvidence",
+    reason: "Am 8. Dezember vertraten die drei Regierungsvertreterinnen eine gemeinsame Position zur Bundesratsinitiative. Die Veröffentlichung dokumentiert einen Auftritt nach der Kabinettssitzung.",
+    open: "Für einen Beschluss im Koalitionsausschuss fehlt ein Vermerk oder eine gemeinsame Erklärung, die die Zustimmung aller Partner in diesem Gremium bestätigt.",
+    relatedSources: [
+      ["Koalitionsvertrag, S. 160", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=160"]
+    ]
+  }],
+  "MV26-22-018": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Veröffentlichung zur Bundesratsinitiative vom 8. Dezember datiert die öffentliche Vorstellung nach der Kabinettssitzung. Sie weist weder eine vorherige Einstufung als Streitfrage noch einen Beschluss im Koalitionsausschuss aus.",
+    sourceTitle: "Landesregierung zur Bundesratsinitiative vom 8. Dezember",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/bundesratsinitiative-voraussetzungen-fuer-afd-verbot",
+    evidence: "Die Veröffentlichung zur Bundesratsinitiative vom 8. Dezember datiert die öffentliche Vorstellung nach der Kabinettssitzung. Sie weist weder eine vorherige Einstufung als Streitfrage noch einen Beschluss im Koalitionsausschuss aus.",
+    status: "noEvidence",
+    reason: "Die Veröffentlichung zur Bundesratsinitiative vom 8. Dezember datiert die öffentliche Vorstellung nach der Kabinettssitzung. Sie weist weder eine vorherige Einstufung als Streitfrage noch einen Beschluss im Koalitionsausschuss aus.",
+    open: "Für einen einschlägigen Streitfall fehlen die Einstufung und die datierten Beschlüsse des Koalitionsausschusses und des Kabinetts.",
+    relatedSources: [
+      ["Koalitionsvertrag, S. 160", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=160"]
+    ],
+    checklist: [
+      { title: "Einen einschlägigen Streitfall dokumentieren", detail: "Gesucht wird ein konkreter Fall, der unter die vereinbarte Behandlung von Streitfragen fällt." },
+      { title: "Für den Fall den Beschluss im Koalitionsausschuss belegen", detail: "Ein datierter Ergebnisvermerk oder eine bestätigte Auskunft kann den Beschluss des Ausschusses nachweisen." },
+      { title: "Den Kabinettsbeschluss datieren und die Reihenfolge abgleichen", detail: "Ein datierter Kabinettsbeschluss ermöglicht den Vergleich mit dem Beschlussdatum des Ausschusses." }
+    ]
+  }],
+  "MV26-22-019": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Vorsitzenden der Fraktionen sind öffentlich aufgeführt. Der Vertrag sieht eine wechselnde Einladung vor.",
+    sourceTitle: "Fraktionen der 9. Wahlperiode",
+    url: "https://www.landtag-mv.de/abgeordnete-und-fraktionen/fraktionen/fraktionen-der-9-wahlperiode",
+    evidence: "Die Vorsitzenden der Fraktionen sind öffentlich aufgeführt. Der Vertrag sieht eine wechselnde Einladung vor.",
+    status: "noEvidence",
+    reason: "Die Vorsitzenden der Fraktionen sind öffentlich aufgeführt. Der Vertrag sieht eine wechselnde Einladung vor.",
+    open: "Es fehlen datierte Einladungen oder bestätigte Angaben zu den Einladenden für mindestens zwei aufeinanderfolgende Sitzungen.",
+    relatedSources: [
+      ["Koalitionsvertrag, S. 160", "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=160"]
+    ]
+  }],
+  "MV26-22-020": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Der Vertrag verlangt schriftliche Ergebnisse des Koalitionsausschusses. Er sieht dafür keine öffentliche Bereitstellung vor.",
+    sourceTitle: "Koalitionsvertrag, S. 160",
+    url: "https://spd-mv.de/uploads/bilderpool/2-Mecklenburg-Vorpommern/Wahlen-und-Kandidaturen/2026-Landtagswahlen/Koalitionsvertrag/MV-Koalition_2026_Vertrag_web.pdf#page=160",
+    evidence: "Der Vertrag verlangt schriftliche Ergebnisse des Koalitionsausschusses. Er sieht dafür keine öffentliche Bereitstellung vor.",
+    status: "noEvidence",
+    reason: "Der Vertrag verlangt schriftliche Ergebnisse des Koalitionsausschusses. Er sieht dafür keine öffentliche Bereitstellung vor.",
+    open: "Für eine belegte Sitzung fehlt ein schriftlicher Ergebnisvermerk oder eine bestätigte Auskunft, dass er vorliegt.",
+    relatedSources: [
+
+    ]
   }]
 };
