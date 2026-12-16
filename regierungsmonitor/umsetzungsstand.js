@@ -7579,5 +7579,137 @@ const publishedReviews = {
       { title: "Für 2025 sind Auszahlungen an Taxiunternehmen belegt", detail: "Die Landesregierung weist für 2025 Auszahlungen an Taxiunternehmen aus.", source: 2 },
       { title: "Aktuelle Abrechnungs- und Nutzungszahlen zeigen, wie viele Fahrten 2026 bezuschusst wurden und in welchen Regionen das Angebot verfügbar war", detail: "Offen sind aktuelle Nutzungs- und Abrechnungsdaten sowie die regionale Abdeckung." }
     ]
+  }],
+  "MV26-09-025": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Land, VMV und DB führen im Programm MV-i+ zusätzliche Gleise und Bahnhofskapazitäten auf. Dazu gehört eine zusätzliche Bahnsteigkante in Neustrelitz mit der Möglichkeit, parallel Richtung Rostock und Stralsund auszufahren. Die DB dokumentiert erneuerte Gleise und Weichen bei der Korridorsanierung Hamburg–Berlin, die auch einen Abschnitt in MV umfasst.",
+    sourceTitle: "VMV · MV-i+-Projektliste und Bahnknoten Neustrelitz",
+    url: "https://www.vmv-mbh.de/die-vmv/foerderung/https-www-vmv-mv-i-rahmenvereinbarung-vmv-und-db-ag/",
+    evidence: "Land, VMV und DB führen im Programm MV-i+ zusätzliche Gleise und Bahnhofskapazitäten auf. Dazu gehört eine zusätzliche Bahnsteigkante in Neustrelitz mit der Möglichkeit, parallel Richtung Rostock und Stralsund auszufahren. Die DB dokumentiert erneuerte Gleise und Weichen bei der Korridorsanierung Hamburg–Berlin, die auch einen Abschnitt in MV umfasst. Offen sind der Baufortschritt der genannten MV-i+-Maßnahmen und Betriebsdaten dazu, ob Störungen seltener zu Ausfällen führen und ob der Verkehr schneller wieder anläuft.",
+    status: "partial",
+    reason: "Land, VMV und DB führen im Programm MV-i+ zusätzliche Gleise und Bahnhofskapazitäten auf. Dazu gehört eine zusätzliche Bahnsteigkante in Neustrelitz mit der Möglichkeit, parallel Richtung Rostock und Stralsund auszufahren. Die DB dokumentiert erneuerte Gleise und Weichen bei der Korridorsanierung Hamburg–Berlin, die auch einen Abschnitt in MV umfasst.",
+    open: "Der Baufortschritt der genannten MV-i+-Maßnahmen und Betriebsdaten dazu, ob Störungen seltener zu Ausfällen führen und ob der Verkehr schneller wieder anläuft.",
+    relatedSources: [
+      ["DB · Zwischenbericht zur Korridorsanierung", "https://zbir.deutschebahn.com/2026/de/konzern-zwischenlagebericht-ungeprueft/entwicklung-der-geschaeftsfelder/geschaeftsfeld-db-infrago/entwicklung-der-infrastruktur/"]
+    ]
+  }],
+  "MV26-09-027": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für MV-i+ gibt es eine nach Priorität geordnete Projektliste. Bei möglichen Streckenreaktivierungen hat das Land Fahrgastpotenziale untersucht und für die Kaiserbahn nach positivem Potenzialbefund eine standardisierte Nutzen-Kosten-Untersuchung vorgesehen. Für die Südbahn liegen Varianten mit Aussagen zu Erreichbarkeit, Nachfrage und Investitionskosten vor.",
+    sourceTitle: "VMV · Reihenfolge der MV-i+-Projekte",
+    url: "https://www.vmv-mbh.de/die-vmv/foerderung/https-www-vmv-mv-i-rahmenvereinbarung-vmv-und-db-ag/",
+    evidence: "Für MV-i+ gibt es eine nach Priorität geordnete Projektliste. Bei möglichen Streckenreaktivierungen hat das Land Fahrgastpotenziale untersucht und für die Kaiserbahn nach positivem Potenzialbefund eine standardisierte Nutzen-Kosten-Untersuchung vorgesehen. Für die Südbahn liegen Varianten mit Aussagen zu Erreichbarkeit, Nachfrage und Investitionskosten vor. Offen sind dokumentierte Auswahlentscheidungen für konkrete Projekte und Angebotsausweitungen, in denen auch die Klimawirkung und die Abwägung zwischen den vier Vertragskriterien nachvollziehbar sind.",
+    status: "partial",
+    reason: "Für MV-i+ gibt es eine nach Priorität geordnete Projektliste. Bei möglichen Streckenreaktivierungen hat das Land Fahrgastpotenziale untersucht und für die Kaiserbahn nach positivem Potenzialbefund eine standardisierte Nutzen-Kosten-Untersuchung vorgesehen. Für die Südbahn liegen Varianten mit Aussagen zu Erreichbarkeit, Nachfrage und Investitionskosten vor.",
+    open: "Dokumentierte Auswahlentscheidungen für konkrete Projekte und Angebotsausweitungen, in denen auch die Klimawirkung und die Abwägung zwischen den vier Vertragskriterien nachvollziehbar sind.",
+    relatedSources: [
+      ["Landtag · Konsequenzen aus der Potenzialanalyse, PDF-S. 2", "https://www.dokumentation.landtag-mv.de/parldok/dokument/63230/8_4365_untersuchung_zu_moeglichen_reaktivierungen_von_schienenstrecken#page=2"],
+      ["VMV und VBB · Variantenuntersuchung zur Südbahn", "https://mil.brandenburg.de/sixcms/media.php/9/Prignitz%20S%C3%BCdmecklenburg%20Abschlussbericht.4621356.pdf#page=3"]
+    ],
+    checklist: [
+      { title: "Für MV-i+ ist die Reihenfolge der gemeinsam verfolgten Projekte veröffentlicht", detail: "Die VMV führt die Projekte der Rahmenvereinbarung in ihrer Beschlussreihenfolge auf.", source: 0 },
+      { title: "Für die Südbahn liegen Varianten mit Verkehrs-, Erschließungs- und Kostendaten vor", detail: "Die gemeinsame Untersuchung vergleicht Varianten für Nachfrage, Erschließung und Infrastrukturkosten.", source: 2 },
+      { title: "Auswahlentscheidungen machen einschließlich der Klimawirkung nachvollziehbar, wie die vier Kriterien für Projekte und Angebotsausweitungen gewichtet wurden", detail: "Offen bleibt die dokumentierte Abwägung aller vier Kriterien bei konkreten Entscheidungen." }
+    ]
+  }],
+  "MV26-09-028": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Das Land hat sechs Strecken auf ihr Fahrgastpotenzial untersuchen lassen. Für die Kaiserbahn kündigte es als nächsten Schritt eine vertiefte Nutzen-Kosten-Untersuchung an. MV-i+ führt konkrete Stationsvorhaben, etwa den Ausbau des Bahnhofs Gadebusch.",
+    sourceTitle: "Landtag · Strecken und nächste Untersuchungen, PDF-S. 2",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/63230/8_4365_untersuchung_zu_moeglichen_reaktivierungen_von_schienenstrecken#page=2",
+    evidence: "Das Land hat sechs Strecken auf ihr Fahrgastpotenzial untersuchen lassen. Für die Kaiserbahn kündigte es als nächsten Schritt eine vertiefte Nutzen-Kosten-Untersuchung an. MV-i+ führt konkrete Stationsvorhaben, etwa den Ausbau des Bahnhofs Gadebusch. Offen sind der aktuelle Planungsstand nach dem Potenzialvergleich und eine MV-i+-Projektübersicht, die für Reaktivierungen und zusätzliche Haltepunkte den erwarteten Nutzen und den nächsten Planungsschritt ausweist.",
+    status: "partial",
+    reason: "Das Land hat sechs Strecken auf ihr Fahrgastpotenzial untersuchen lassen. Für die Kaiserbahn kündigte es als nächsten Schritt eine vertiefte Nutzen-Kosten-Untersuchung an. MV-i+ führt konkrete Stationsvorhaben, etwa den Ausbau des Bahnhofs Gadebusch.",
+    open: "Der aktuelle Planungsstand nach dem Potenzialvergleich und eine MV-i+-Projektübersicht, die für Reaktivierungen und zusätzliche Haltepunkte den erwarteten Nutzen und den nächsten Planungsschritt ausweist.",
+    relatedSources: [
+      ["PTV im Auftrag der VMV · Vergleich von sechs Strecken", "https://media.frag-den-staat.de/files/foi/997709/vmv-fahrgastpotenziale-streckenreaktivierungen-bericht-03042025_geschwaerzt.pdf#page=43"],
+      ["VMV · Stationsvorhaben im Rahmen von MV-i+", "https://www.vmv-mbh.de/die-vmv/foerderung/https-www-vmv-mv-i-rahmenvereinbarung-vmv-und-db-ag/"]
+    ]
+  }],
+  "MV26-09-029": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Für die Darßbahn sind Bauabschnitte und Planungsleistungen dokumentiert. Die Landesregierung nannte 2027 als vorgesehenen Baubeginn für den ersten Abschnitt. Für die Südanbindung Usedom bestätigt der Bund die Anmeldung für das GVFG-Bundesprogramm 2026 bis 2030. Der Wirtschaftsausschuss hatte sich bereits mit Machbarkeitsstudie und Vorplanung befasst.",
+    sourceTitle: "Landtag · Zeitplan Darßbahn, PDF-S. 5",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/67074/8_5390_planungsstand_und_kostenschaetzung_zur_reaktivierung_der_darssbahn#page=5",
+    evidence: "Für die Darßbahn sind Bauabschnitte und Planungsleistungen dokumentiert. Die Landesregierung nannte 2027 als vorgesehenen Baubeginn für den ersten Abschnitt. Für die Südanbindung Usedom bestätigt der Bund die Anmeldung für das GVFG-Bundesprogramm 2026 bis 2030. Der Wirtschaftsausschuss hatte sich bereits mit Machbarkeitsstudie und Vorplanung befasst. Offen sind für die Darßbahn der tatsächliche Baubeginn und der weitere Genehmigungsfortschritt sowie für Usedom die tragfähige Planungs- und Finanzierungsperspektive.",
+    status: "partial",
+    reason: "Für die Darßbahn sind Bauabschnitte und Planungsleistungen dokumentiert. Die Landesregierung nannte 2027 als vorgesehenen Baubeginn für den ersten Abschnitt. Für die Südanbindung Usedom bestätigt der Bund die Anmeldung für das GVFG-Bundesprogramm 2026 bis 2030. Der Wirtschaftsausschuss hatte sich bereits mit Machbarkeitsstudie und Vorplanung befasst.",
+    open: "Für die Darßbahn der tatsächliche Baubeginn und der weitere Genehmigungsfortschritt sowie für Usedom die tragfähige Planungs- und Finanzierungsperspektive.",
+    relatedSources: [
+      ["UBB · Projektbeschreibung Darßbahn", "https://www.ubb-online.com/ubb/ueber-uns/infrastrukturprojekte"],
+      ["Landtag · Ausschussbefassung zur Südanbindung", "https://www.dokumentation.landtag-mv.de/parldok/dokument/68448/8_0100_100_sitzung_des_ausschusses_fuer_wirtschaft_infrastruktur_energie_tourismus_und_arbeit_wirtschaftsausschuss_am_27_november_2025#page=1"],
+      ["Bund · Anmeldung Südanbindung, PDF-S. 105", "https://dserver.bundestag.de/btd/21/041/2104115.pdf#page=105"]
+    ],
+    checklist: [
+      { title: "Für die Darßbahn sind Bauabschnitte und der vorgesehene Baubeginn dokumentiert", detail: "Die Landtagsantwort nennt Bauabschnitte und einen vorgesehenen Baubeginn.", source: 0 },
+      { title: "Die Südanbindung Usedom wurde für das GVFG-Bundesprogramm angemeldet", detail: "Die Bundesregierung bestätigt die Anmeldung zum GVFG-Bundesprogramm.", source: 3 },
+      { title: "Bei der Darßbahn sind der tatsächliche Baubeginn und weitere Genehmigungsschritte dokumentiert", detail: "Offen bleiben dokumentierter Baubeginn und weitere Genehmigungsschritte." },
+      { title: "Für die Südanbindung sind Planung, Finanzierung und nächster verbindlicher Schritt geklärt", detail: "Offen bleiben die Finanzierung und ein verbindlicher nächster Planungsschritt für die Südanbindung." }
+    ]
+  }],
+  "MV26-09-030": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Bundesregierung bestätigt die Anmeldung der Südanbindung durch das Land und die Bereitschaft, eine GVFG-Förderung zu prüfen. Für die Darßbahn hat das Land den vorgesehenen Finanzierungsweg beschrieben. Laut Land soll die UBB den konkreten Förderantrag mit weiter fortgeschrittener Planung einreichen.",
+    sourceTitle: "Bund · Antwort zur Initiative des Landes, PDF-S. 105",
+    url: "https://dserver.bundestag.de/btd/21/041/2104115.pdf#page=105",
+    evidence: "Die Bundesregierung bestätigt die Anmeldung der Südanbindung durch das Land und die Bereitschaft, eine GVFG-Förderung zu prüfen. Für die Darßbahn hat das Land den vorgesehenen Finanzierungsweg beschrieben. Laut Land soll die UBB den konkreten Förderantrag mit weiter fortgeschrittener Planung einreichen. Offen sind für die Darßbahn ein dokumentierter Förderantrag oder eine konkrete Finanzierungsverhandlung mit dem Bund und für beide Projekte die jeweiligen Bundesentscheidungen.",
+    status: "partial",
+    reason: "Die Bundesregierung bestätigt die Anmeldung der Südanbindung durch das Land und die Bereitschaft, eine GVFG-Förderung zu prüfen. Für die Darßbahn hat das Land den vorgesehenen Finanzierungsweg beschrieben. Laut Land soll die UBB den konkreten Förderantrag mit weiter fortgeschrittener Planung einreichen.",
+    open: "Für die Darßbahn ein dokumentierter Förderantrag oder eine konkrete Finanzierungsverhandlung mit dem Bund und für beide Projekte die jeweiligen Bundesentscheidungen.",
+    relatedSources: [
+      ["Landtag · Finanzierung und Antragsweg der Darßbahn, PDF-S. 3", "https://www.dokumentation.landtag-mv.de/parldok/dokument/67074/8_5390_planungsstand_und_kostenschaetzung_zur_reaktivierung_der_darssbahn#page=3"]
+    ],
+    checklist: [
+      { title: "Der Bund bestätigt die Anmeldung für Usedom und seine Bereitschaft, eine finanzielle Beteiligung zu prüfen", detail: "Die Bundesantwort bestätigt den Vorstoß und die Prüfung einer anteiligen Förderung.", source: 0 },
+      { title: "Für die Darßbahn liegt ein konkreter Förderantrag oder eine dokumentierte Finanzierungsverhandlung mit dem Bund vor", detail: "Offen ist ein konkreter Antrag oder eine dokumentierte Finanzierungsverhandlung zur Darßbahn." },
+      { title: "Entscheidungen des Bundes zu beiden Vorhaben sind dokumentiert", detail: "Offen bleiben Förderentscheidungen für beide Projekte." }
+    ]
+  }],
+  "MV26-09-031": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "MV und Brandenburg beauftragten ihre Verkehrsminister 2025, mit dem Bund die Finanzierung der Strecken Neustadt (Dosse)–Güstrow und Parchim–Waren zu prüfen. Beide Länder bezeichneten eine maßgebliche Beteiligung des Bundes als Voraussetzung. Die Verkehrsminister bekräftigten 2026 den gemeinsamen Einsatz. Die gemeinsame Potenzialstudie betrachtet Varianten über Karow bei Plau am See.",
+    sourceTitle: "Landesregierungen · Gemeinsamer Kabinettsbeschluss",
+    url: "https://brandenburg.de/cms/detail.php/brandenburg_06.c.888125.de",
+    evidence: "MV und Brandenburg beauftragten ihre Verkehrsminister 2025, mit dem Bund die Finanzierung der Strecken Neustadt (Dosse)–Güstrow und Parchim–Waren zu prüfen. Beide Länder bezeichneten eine maßgebliche Beteiligung des Bundes als Voraussetzung. Die Verkehrsminister bekräftigten 2026 den gemeinsamen Einsatz. Die gemeinsame Potenzialstudie betrachtet Varianten über Karow bei Plau am See. Offen ist ein dokumentierter gemeinsamer Vorstoß gegenüber dem Bund, der die Investitionen am Knoten Karow ausdrücklich nennt. Eine Bundesfinanzierung wäre ein eigener Meilenstein.",
+    status: "partial",
+    reason: "MV und Brandenburg beauftragten ihre Verkehrsminister 2025, mit dem Bund die Finanzierung der Strecken Neustadt (Dosse)–Güstrow und Parchim–Waren zu prüfen. Beide Länder bezeichneten eine maßgebliche Beteiligung des Bundes als Voraussetzung. Die Verkehrsminister bekräftigten 2026 den gemeinsamen Einsatz. Die gemeinsame Potenzialstudie betrachtet Varianten über Karow bei Plau am See.",
+    open: "Ein dokumentierter gemeinsamer Vorstoß gegenüber dem Bund, der die Investitionen am Knoten Karow ausdrücklich nennt. Eine Bundesfinanzierung wäre ein eigener Meilenstein.",
+    relatedSources: [
+      ["Brandenburg · Arbeitsgespräch vom Januar 2026", "https://mil.brandenburg.de/mil/de/presse/detail/~30-01-2026-min-gespraech-mit-mvp"],
+      ["VMV und VBB · Varianten am Karower Kreuz, PDF-S. 65", "https://mil.brandenburg.de/sixcms/media.php/9/Prignitz%2520S%25C3%25BCdmecklenburg%2520Abschlussbericht.4621356.pdf#page=65"]
+    ]
+  }],
+  "MV26-09-032": [{
+    date: "2026-12-16",
+    reviewed: "2026-12-16",
+    type: "Quellenprüfung",
+    text: "Die Ministerpräsidentin sprach den Ausbau der Vorpommernmagistrale beim Bundesverkehrsminister an. Das Land berichtet von einer Zusage zum Planungsstart. Für Lübeck–Schwerin dokumentiert die DB die Ausbauabschnitte und die neue Verbindungskurve bei Bad Kleinen. Das Land führt auch das VDE-1-Projekt Hagenow Land–Rostock als Ausbauvorhaben.",
+    sourceTitle: "Land · Gespräch zur Vorpommernmagistrale",
+    url: "https://land-mv.de/seite/vorpommern-magistrale-bund-sagt-beginn-der-planungen-zu",
+    evidence: "Die Ministerpräsidentin sprach den Ausbau der Vorpommernmagistrale beim Bundesverkehrsminister an. Das Land berichtet von einer Zusage zum Planungsstart. Für Lübeck–Schwerin dokumentiert die DB die Ausbauabschnitte und die neue Verbindungskurve bei Bad Kleinen. Das Land führt auch das VDE-1-Projekt Hagenow Land–Rostock als Ausbauvorhaben. Offen sind konkrete aktuelle Interventionen des Landes für die beiden letztgenannten Strecken sowie der Planungs-, Finanzierungs- und Baustand aller drei Vorhaben.",
+    status: "partial",
+    reason: "Die Ministerpräsidentin sprach den Ausbau der Vorpommernmagistrale beim Bundesverkehrsminister an. Das Land berichtet von einer Zusage zum Planungsstart. Für Lübeck–Schwerin dokumentiert die DB die Ausbauabschnitte und die neue Verbindungskurve bei Bad Kleinen. Das Land führt auch das VDE-1-Projekt Hagenow Land–Rostock als Ausbauvorhaben.",
+    open: "Konkrete aktuelle Interventionen des Landes für die beiden letztgenannten Strecken sowie der Planungs-, Finanzierungs- und Baustand aller drei Vorhaben.",
+    relatedSources: [
+      ["Land · Übersicht der Eisenbahnprojekte", "https://www.land-mv.de/seite/eisenbahn"],
+      ["DB InfraGO · Projekt Lübeck–Schwerin", "https://bauprojekte.deutschebahn.com/p/luebeck-schwerin"]
+    ],
+    checklist: [
+      { title: "Das Land hat die Vorpommernmagistrale beim Bundesverkehrsminister angesprochen", detail: "Die Landesregierung dokumentiert das Gespräch der Ministerpräsidentin mit dem Bundesverkehrsminister.", source: 0 },
+      { title: "Der konkrete Einsatz des Landes für den zügigen Ausbau Hagenow Land–Rostock ist dokumentiert", detail: "Offen bleibt ein konkreter Vorstoß für Hagenow Land–Rostock." },
+      { title: "Der konkrete Einsatz des Landes für den zügigen Ausbau Lübeck–Schwerin ist dokumentiert", detail: "Offen bleibt ein konkreter Vorstoß für Lübeck–Schwerin." }
+    ]
   }]
 };
