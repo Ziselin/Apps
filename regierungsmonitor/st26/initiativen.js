@@ -11,23 +11,73 @@ const stOctoberPlenary = "https://www.landtag.sachsen-anhalt.de/2-sitzungsperiod
 const stNovemberPlenary = "https://www.landtag.sachsen-anhalt.de/3-sitzungsperide";
 const stDecemberAgenda = "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1";
 const stPrintRoot = "https://www.landtag.sachsen-anhalt.de/fileadmin/files/drs/wp9/drs/";
+const stPersonnelReport = "https://www.mdr.de/nachrichten/deutschland/politik/afd-lehrer-polizisten-reichardt-buettner,video-klartext-haushaltssperre-einstellungsstopp-100.html";
 
 const termInitiatives = [
+  {
+    id: "landtag-9-191",
+    title: "Über die Risiken von Haushaltskürzungen debattieren",
+    topics: ["finance", "culture", "education", "social"],
+    origins: ["opposition"],
+    actors: ["SPD-Fraktion"],
+    date: "2026-12-15",
+    stage: "Aktuelle Debatte durchgeführt",
+    summary: "Die SPD-Fraktion ließ im Landtag darüber beraten, welche Folgen die Haushaltssperre und mögliche Kürzungen für Kultur, Wissenschaft, Sport, Vereine und soziale Angebote haben könnten.",
+    result: "open",
+    resultNote: "Die Debatte fand am 15. Dezember ohne Sachbeschluss statt. Entscheidungen über die Finanzierung einzelner Angebote oder Förderprogramme bleiben offen.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag auf Aktuelle Debatte, Drucksache 9/191", stPrintRoot + "d0191sad.pdf"],
+      ["Landtag Sachsen-Anhalt · Ablauf und Ergebnis, TOP 5", stDecemberAgenda + "#section-inner-tops05-4784"]
+    ]
+  },
+  {
+    id: "landtag-9-192",
+    title: "Über Studiengebühren für ausländische Studierende debattieren",
+    topics: ["education", "finance"],
+    origins: ["opposition"],
+    actors: ["CDU-Fraktion"],
+    date: "2026-12-15",
+    stage: "Aktuelle Debatte durchgeführt",
+    summary: "Die CDU-Fraktion stellte Studiengebühren für ausländische Studierende zur Debatte. Sie verband das Thema mit der Finanzierung der Hochschulen und der Frage, wie Sachsen-Anhalt ausgebildete Fachkräfte im Land halten kann.",
+    result: "open",
+    resultNote: "Die Debatte fand am 15. Dezember ohne Sachbeschluss statt. Ein Gesetzentwurf und eine Entscheidung über Gebühren stehen aus.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag auf Aktuelle Debatte, Drucksache 9/192", stPrintRoot + "d0192cad.pdf"],
+      ["Landtag Sachsen-Anhalt · Ablauf und Ergebnis, TOP 6", stDecemberAgenda + "#section-inner-tops07-4785"]
+    ]
+  },
+  {
+    id: "landtag-9-193",
+    title: "Über den Schutz der Zivilgesellschaft debattieren",
+    topics: ["parliament", "social"],
+    origins: ["opposition"],
+    actors: ["Fraktion Bündnis 90/Die Grünen"],
+    date: "2026-12-15",
+    stage: "Aktuelle Debatte durchgeführt",
+    summary: "Die Grünen beantragten eine Debatte darüber, wie Sachsen-Anhalt zivilgesellschaftliche Organisationen und demokratisches Engagement schützen kann. Anlass waren Berichte von Organisationen und Minderheitenvertretungen über Einschüchterungsversuche.",
+    result: "open",
+    resultNote: "Die Debatte fand am 15. Dezember ohne Sachbeschluss statt. Konkrete Landesmaßnahmen bleiben offen.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Antrag auf Aktuelle Debatte, Drucksache 9/193", stPrintRoot + "d0193gad.pdf"],
+      ["Landtag Sachsen-Anhalt · Ablauf und Ergebnis, TOP 7", stDecemberAgenda + "#section-inner-tops08-4786"]
+    ]
+  },
   {
     id: "landtag-9-184",
     title: "Rundfunkstaatsverträge kündigen",
     topics: ["culture"],
     origins: ["governing"],
     actors: ["AfD-Fraktion"],
-    date: "2026-12-11",
-    stage: "Beratung für den 16. Dezember vorgesehen",
+    date: "2026-12-16",
+    stage: "Landtag nimmt Aufforderungsantrag an",
     summary: "Die AfD-Fraktion fordert die Landesregierung auf, die Rundfunkstaatsverträge zum nächstmöglichen Zeitpunkt zu kündigen. Aus ihrer Sicht soll das eine grundlegende Neuordnung des öffentlich-rechtlichen Rundfunks ermöglichen.",
-    result: "open",
-    resultNote: "Der Antrag ist eingereicht und steht auf der Tagesordnung. Ein Beschluss des Landtags und Kündigungserklärungen des Landes stehen aus.",
+    result: "successful",
+    resultNote: "Die Landesregierung bestätigte ihr Vorhaben am 15. Dezember. Am 16. Dezember beschloss der Landtag den Aufforderungsantrag. Der parlamentarische Antrag war damit erfolgreich. Kündigungserklärungen und das tatsächliche Wirksamwerden der Kündigungen sind gesondert nachzuweisen.",
     relatedItem: "ST26-15-003",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/184", stPrintRoot + "d0184aan.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 11 a", stDecemberAgenda]
+      ["Landtag Sachsen-Anhalt · Beschluss vom 16. Dezember, TOP 11 a", stDecemberAgenda + "#section-inner-tops14-4790"],
+      ["Regierungserklärung · Ankündigung zu den Medienstaatsverträgen", "https://sachsen-anhalt.de/api/media/12-15-Regierungserkla%CC%88rung-00005ca0.pdf?collection=document#page=4"]
     ]
   },
   {
@@ -54,14 +104,14 @@ const termInitiatives = [
     origins: ["government", "associations"],
     actors: ["Geschäftsführende Landesregierung vor dem 8. Dezember 2026"],
     actorLabel: "Vorgelegt von",
-    date: "2026-12-11",
-    stage: "Erste Beratung für den 15. Dezember vorgesehen",
+    date: "2026-12-15",
+    stage: "Von der Tagesordnung abgesetzt",
     summary: "Die vorherige Landesregierung hat einen Entwurf der kommunalen Spitzenverbände eingebracht. Er soll die Kommunalaufsicht neu ordnen und Gemeinden von Schriftform-, Anzeige- und Berichtspflichten entlasten.",
     result: "open",
-    resultNote: "Der Gesetzentwurf steht zur ersten Beratung auf der Tagesordnung. Ein Beschluss liegt noch nicht vor.",
+    resultNote: "Der Landtag setzte die erste Beratung am 15. Dezember ab. Ein neuer Termin und eine Sachentscheidung stehen aus. Die in der Regierungserklärung angekündigte Neuordnung von Aufgaben des Landesverwaltungsamts betrifft ein eigenes Vorhaben.",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/158", stPrintRoot + "d0158lge.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 14", stDecemberAgenda]
+      ["Landtag Sachsen-Anhalt · Absetzung, TOP 14", stDecemberAgenda + "#section-inner-tops011-4793"]
     ]
   },
   {
@@ -271,11 +321,11 @@ const termInitiatives = [
     topics: ["education", "social", "finance"],
     origins: ["beforeGovernment"],
     actors: ["Fraktion Die Linke"],
-    date: "2026-12-04",
-    stage: "Ausschuss empfiehlt Ablehnung",
+    date: "2026-12-15",
+    stage: "Landtag lehnt Gesetzentwurf ab",
     summary: "Die Linke will die Entlastung von Familien mit mehreren Kindern bis Ende 2031 sichern und die Zahlungen an Kommunen an steigende Personalkosten anpassen.",
-    result: "open",
-    resultNote: "Der Sozialausschuss empfiehlt, den Entwurf und den zugehörigen Entschließungsantrag abzulehnen. Die zweite Beratung ist für den 15. Dezember vorgesehen.",
+    result: "unsuccessful",
+    resultNote: "Der Landtag folgte am 15. Dezember der Empfehlung des Sozialausschusses. Er lehnte den Gesetzentwurf 9/44 und den zugehörigen Entschließungsantrag 9/46 ab.",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/44", stPrintRoot + "d0044dge.pdf"],
       ["Landtag Sachsen-Anhalt · Entschließungsantrag, Drucksache 9/46", stPrintRoot + "d0046dea.pdf"],
@@ -337,11 +387,11 @@ const termInitiatives = [
     topics: ["education", "social", "finance"],
     origins: ["beforeGovernment"],
     actors: ["AfD-Fraktion", "BSW-Fraktion"],
-    date: "2026-12-04",
-    stage: "Ausschuss empfiehlt Annahme",
+    date: "2026-12-15",
+    stage: "Landtag beschließt Verlängerung bis Ende 2028",
     summary: "AfD und BSW wollen die befristete Entlastung von Familien mit mehreren Kindern bis Ende 2028 im Kinderförderungsgesetz fortschreiben. Der Entwurf regelt den Übergang, während der gesonderte Antrag 9/62 auch die Beitragsfreiheit ab 2029 zum Ziel hat.",
-    result: "open",
-    resultNote: "Der Sozialausschuss empfiehlt die Annahme. Der Landtag soll am 15. Dezember in zweiter Beratung entscheiden.",
+    result: "successful",
+    resultNote: "Der Landtag stimmte am 15. Dezember der Beschlussempfehlung 9/155 zu. Damit ist das Gesetz parlamentarisch beschlossen. Verkündung und Inkrafttreten werden gesondert nachgewiesen.",
     relatedItem: "ST26-01-013",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/63", stPrintRoot + "d0063rge.pdf"],
@@ -355,11 +405,11 @@ const termInitiatives = [
     topics: ["education", "social", "finance"],
     origins: ["beforeGovernment"],
     actors: ["Fraktion Bündnis 90/Die Grünen"],
-    date: "2026-12-04",
-    stage: "Ausschuss empfiehlt Ablehnung",
+    date: "2026-12-15",
+    stage: "Landtag lehnt Gesetzentwurf ab",
     summary: "Die Grünen wollen die Beitragsentlastung bis Ende 2029 verlängern und die Unterstützung der Kommunen, die Fachberatung und zusätzliches Personal in Kitas mit besonderem Förderbedarf weiter sichern.",
-    result: "open",
-    resultNote: "Der Sozialausschuss empfiehlt die Ablehnung. Die zweite Beratung ist für den 15. Dezember vorgesehen.",
+    result: "unsuccessful",
+    resultNote: "Der Landtag folgte am 15. Dezember der Beschlussempfehlung 9/153. Damit ist das Paket der Grünen zur Entlastung bis Ende 2029 abgelehnt.",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/71", stPrintRoot + "d0071gge.pdf"],
       ["Landtag Sachsen-Anhalt · Beschlussempfehlung, Drucksache 9/153", stPrintRoot + "d0153vbe.pdf"],
@@ -453,11 +503,11 @@ const termInitiatives = [
     topics: ["education", "social", "finance"],
     origins: ["beforeGovernment"],
     actors: ["SPD-Fraktion"],
-    date: "2026-12-04",
-    stage: "Ausschuss empfiehlt Ablehnung",
+    date: "2026-12-15",
+    stage: "Landtag lehnt Gesetzentwurf ab",
     summary: "Die SPD will die Beitragsentlastung für Familien mit mehreren Kindern um ein Jahr verlängern. Ihr Entwurf sieht außerdem Unterstützung für Kommunen, pädagogische Beratung und Personal für Kitas mit besonderem Bedarf vor.",
-    result: "open",
-    resultNote: "Der Sozialausschuss empfiehlt, den Entwurf und den zugehörigen Entschließungsantrag abzulehnen. Die zweite Beratung ist für den 15. Dezember vorgesehen.",
+    result: "unsuccessful",
+    resultNote: "Der Landtag folgte am 15. Dezember der Beschlussempfehlung 9/154. Er lehnte den Gesetzentwurf 9/91 und den zugehörigen Entschließungsantrag 9/109 ab.",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/91", stPrintRoot + "d0091sge.pdf"],
       ["Landtag Sachsen-Anhalt · Früherer SPD-Entwurf zum selben Anliegen, Drucksache 9/47", stPrintRoot + "d0047sge.pdf"],
@@ -490,14 +540,14 @@ const termInitiatives = [
     origins: ["government"],
     actors: ["Landesregierung unter Sven Schulze"],
     actorLabel: "Vorgelegt von",
-    date: "2026-12-11",
-    stage: "Erste Beratung für den 15. Dezember vorgesehen",
+    date: "2026-12-15",
+    stage: "An den Ausschuss für Infrastruktur und Digitales überwiesen",
     summary: "Die frühere Landesregierung will die kostenpflichtige Vermessungspflicht für Eigentümer aufheben. Das Land soll Gebäudeänderungen für das Kataster von Amts wegen erfassen, vor allem mit hochaufgelösten Luftbildern.",
     result: "open",
-    resultNote: "Der Gesetzentwurf steht zur ersten Beratung an. Über die Abschaffung der Vermessungspflicht ist noch nicht entschieden.",
+    resultNote: "Der Landtag überwies den Gesetzentwurf am 15. Dezember nach erster Beratung. Die Ausschussberatung und ein Gesetzesbeschluss stehen aus.",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/139", stPrintRoot + "d0139lge.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 12", stDecemberAgenda + "#section-inner-tops08-4791"]
+      ["Landtag Sachsen-Anhalt · Überweisung, TOP 12", stDecemberAgenda + "#section-inner-tops09-4791"]
     ]
   },
   {
@@ -506,14 +556,14 @@ const termInitiatives = [
     topics: ["municipal", "finance"],
     origins: ["beforeGovernment"],
     actors: ["CDU-Fraktion"],
-    date: "2026-12-11",
-    stage: "Erste Beratung für den 15. Dezember vorgesehen",
+    date: "2026-12-15",
+    stage: "An Rechts- und Wirtschaftsausschuss überwiesen",
     summary: "Die CDU will das Gesetz über den Normenkontrollrat aufheben, bevor sich das Gremium konstituiert. Sie begründet dies unter anderem mit den erwarteten Haushaltsbelastungen.",
     result: "open",
-    resultNote: "Der Gesetzentwurf steht zur ersten Beratung an. Das Gesetz ist damit noch nicht aufgehoben.",
+    resultNote: "Der Rechtsausschuss führt die Beratung, der Ausschuss für Wirtschaft und Tourismus berät mit. Eine Aufhebung des geltenden Gesetzes steht noch aus.",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/140", stPrintRoot + "d0140cge.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 13", stDecemberAgenda + "#section-inner-tops09-4792"]
+      ["Landtag Sachsen-Anhalt · Überweisung, TOP 13", stDecemberAgenda + "#section-inner-tops010-4792"]
     ]
   },
   {
@@ -554,14 +604,14 @@ const termInitiatives = [
     topics: ["parliament", "finance"],
     origins: ["beforeGovernment"],
     actors: ["Fraktion Bündnis 90/Die Grünen"],
-    date: "2026-12-11",
-    stage: "Erste Beratung für den 15. Dezember vorgesehen",
+    date: "2026-12-15",
+    stage: "An Ältestenrat, Rechts- und Finanzausschuss überwiesen",
     summary: "Die Grünen wollen ab 2028 monatliche Vorsorgebeiträge für die Abgeordneten. Die Beiträge sollen eine freiwillige gesetzliche Rentenversicherung oder eine andere eigene Altersvorsorge finanzieren.",
     result: "open",
-    resultNote: "Der Gesetzentwurf steht zur ersten Beratung an. Eine neue Regelung ist noch nicht beschlossen.",
+    resultNote: "Der Ältestenrat führt die Beratung. Rechts- und Finanzausschuss beraten mit. Ein Beschluss über die neue Altersvorsorge steht aus.",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/161", stPrintRoot + "d0161gge.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 15", stDecemberAgenda + "#section-inner-tops011-4794"]
+      ["Landtag Sachsen-Anhalt · Überweisung, TOP 15", stDecemberAgenda + "#section-inner-tops012-4794"]
     ]
   },
   {
@@ -654,15 +704,17 @@ const termInitiatives = [
     origins: ["government"],
     actors: ["Peter Kurth, Minister für Finanzen und Wirtschaft"],
     actorLabel: "Erlassen von",
-    date: "2026-12-12",
-    stage: "Erlass gilt, Gespräche über weitere Personalausnahmen angekündigt",
+    date: "2026-12-15",
+    stage: "Erlass gilt, geplante Personalübernahmen konkretisiert",
     summary: "Das Finanzministerium hat die Haushaltsführung am 10. Dezember weiter eingeschränkt. Grundsätzlich sind nur rechtlich zwingende Ausgaben zulässig. Der Minister kann in begründeten Fällen Ausnahmen zulassen.",
     result: "successful",
-    resultNote: "Die zusätzlichen Ausgaberegeln gelten. Die Landesregierung hat Ausnahmen für bestimmte Lehrkräfteeinstellungen bekanntgegeben. Für den 14. und 15. Dezember hat das Kabinett Gespräche über weitere Personalregelungen für Schulen und Polizei angekündigt. Weitere Ausnahmen und die Höhe der tatsächlichen Einsparungen sind noch offen.",
+    resultNote: "Die Regierung kündigte am 15. Dezember die Übernahme von Referendaren in Halle und Magdeburg sowie von Polizeianwärtern im Jahr 2027 an. Ab März sind außerdem 150 neue Polizeianwärter vorgesehen. Schriftliche Einzelfreigaben, tatsächliche Einstellungen und die Höhe der Einsparungen bleiben offen.",
     sources: [
       ["Finanzministerium Sachsen-Anhalt · Erlass zur Haushaltsführung vom 10. Dezember", "https://mf.sachsen-anhalt.de/news/article/landeshaushalt-weitere-einschraenkungen-in-der-haushaltsfuehrung"],
       ["MDR · Bericht zur Pressekonferenz und zu den Ausnahmen", "https://www.mdr.de/nachrichten/sachsen-anhalt/politik/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"],
-      ["Staatskanzlei · Kabinettsmitteilung vom 11. Dezember zu Bildung und Polizei", "https://presse.sachsen-anhalt.de/staatskanzlei/2026/12/11/kabinett-haushaltssperre-wird-nicht-zu-sachwidrigen-ergebnissen-im-personalbereich-bildung-und-polizei-fuehren"]
+      ["Staatskanzlei · Kabinettsmitteilung vom 11. Dezember zu Bildung und Polizei", "https://presse.sachsen-anhalt.de/staatskanzlei/2026/12/11/kabinett-haushaltssperre-wird-nicht-zu-sachwidrigen-ergebnissen-im-personalbereich-bildung-und-polizei-fuehren"],
+      ["Landtag Sachsen-Anhalt · Regierungsbefragung vom 15. Dezember, TOP 1", stDecemberAgenda + "#section-inner-tops01-4780"],
+      ["MDR · Übernahmen von Referendaren und Polizeianwärtern", stPersonnelReport]
     ]
   },
   {

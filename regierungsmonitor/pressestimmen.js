@@ -6,6 +6,22 @@ const pressTypes = {
   statement: "Stellungnahme"
 };
 
+const stCoordinationPress = {
+  date: "2026-12-15", type: "report", publisher: "Deutschlandfunk",
+  title: "Diakonie kritisiert die geplante Koordinierungsstelle",
+  url: "https://www.deutschlandfunk.de/diakonie-kritisiert-siegmunds-plaene-fuer-remigrations-koordinierungsstelle-100.html"
+};
+const stPersonnelPress = {
+  date: "2026-12-15", type: "report", publisher: "MDR",
+  title: "Geplante Personalübernahmen trotz Haushaltssperre",
+  url: "https://www.mdr.de/nachrichten/deutschland/politik/afd-lehrer-polizisten-reichardt-buettner,video-klartext-haushaltssperre-einstellungsstopp-100.html"
+};
+const stMedicalPlacesPress = {
+  date: "2026-12-15", type: "report", publisher: "dpa / Süddeutsche Zeitung",
+  title: "Sachsen-Anhalt kündigt mehr Medizinstudienplätze und eine höhere Landarztquote an",
+  url: "https://www.sueddeutsche.de/politik/landtag-sachsen-anhalt-plant-20-prozent-mehr-medizinstudienplaetze-dpa.urn-newsml-dpa-com-20090101-261215-930-150605"
+};
+
 const pressCoverage = {
   "MV26-00-001": [
     {
@@ -439,6 +455,12 @@ const pressCoverage = {
   ],
   "ST26-01-013": [
     {
+      date: "2026-12-15", type: "report", publisher: "MDR",
+      title: "Landtag verlängert Kita-Geschwisterbonus bis Ende 2028",
+      url: "https://www.tagesschau.de/inland/regional/sachsenanhalt/kita-beitrag-landtag-gesetz-verlaengert-2028,kinderfoerdergesetz-100.html",
+      context: "Der MDR berichtet über die Mehrheit für die Verlängerung des Geschwisterbonus bis Ende 2028. Die beschlossene Entlastung betrifft Familien mit mehreren Kindern."
+    },
+    {
       date: "2026-11-19", type: "report", publisher: "MDR",
       title: "Landtag fordert einen Plan für beitragsfreie Kitas",
       url: "https://www.tagesschau.de/inland/regional/sachsenanhalt/kita-beitraege-abschaffung-antrag-angenommen-geschwister,landtag-638.html",
@@ -493,6 +515,10 @@ const pressCoverage = {
   ],
   "ST26-02-030": [
     {
+      ...stCoordinationPress,
+      context: "Die Diakonie äußert Bedenken zur Ausrichtung der angekündigten Rückführungspolitik. Der Beitrag liefert keine Vollzugszahlen."
+    },
+    {
       date: "2026-12-09", type: "report", publisher: "ZDFheute",
       title: "Welche Vorhaben Sachsen-Anhalts Regierung kurzfristig ändern kann",
       url: "https://www.zdfheute.de/politik/deutschland/afd-sachsen-anhalt-siegmund-versprechen-plaene-100.html",
@@ -509,10 +535,20 @@ const pressCoverage = {
   ],
   "ST26-02-035": [
     {
+      ...stCoordinationPress,
+      context: "Der Deutschlandfunk dokumentiert Kritik der Diakonie an der angekündigten Koordinierungsstelle und ihrer Bezeichnung. Die Stelle ist mit der Taskforce aus dem Wahlprogramm thematisch verwandt."
+    },
+    {
       date: "2026-11-15", type: "report", publisher: "tagesschau.de",
       title: "Menschen mit Einwanderungsgeschichte berichten von Verunsicherung",
       url: "https://www.tagesschau.de/inland/gesellschaft/sachsen-anhalt-afd-migranten-residenzpflicht-100.html",
       context: "Die tagesschau nennt die geplante Taskforce und dokumentiert, welche Sorgen zu Abschiebungen das Landesnetzwerk aus Beratungsgesprächen kennt."
+    }
+  ],
+  "ST26-02-044": [
+    {
+      ...stCoordinationPress,
+      context: "Der Deutschlandfunk berichtet über die Reaktion der Diakonie auf die in der Regierungserklärung angekündigte Koordinierungsstelle in der Staatskanzlei."
     }
   ],
   "ST26-03-002": [
@@ -603,6 +639,10 @@ const pressCoverage = {
   ],
   "ST26-04-023": [
     {
+      ...stPersonnelPress,
+      context: "Laut MDR kündigt der Bildungsminister an, Referendarinnen und Referendare in Halle und Magdeburg trotz Haushaltssperre zu übernehmen."
+    },
+    {
       date: "2026-12-11", type: "statement", publisher: "GEW Sachsen-Anhalt",
       title: "GEW fordert Ausnahmen vom Einstellungsstopp",
       url: "https://www.gew-sachsenanhalt.net/presse/detailseite/gew-konfrontiert-ministerpraesident-siegmund-mit-seiner-eigenen-warnung-einstellungsstopp-als-bankrotterklaerung-4",
@@ -657,6 +697,12 @@ const pressCoverage = {
       title: "Bildungs-, Wissenschafts- und Kulturpläne lösen Kritik aus",
       url: "https://www.tagesschau.de/inland/regional/sachsenanhalt/kultur-wissenschaft-sonderklassen-vorhaben-afd,bildung-akt-102.html",
       context: "Die Vorsitzende der Studierendenrätekonferenz warnt vor dem Wegfall von Beratung, Sportangeboten und Sozialdarlehen, falls die Vertretungen geschwächt werden."
+    }
+  ],
+  "ST26-06-001": [
+    {
+      ...stPersonnelPress,
+      context: "Der Innenminister kündigt laut MDR für 2027 die Übernahme der derzeit ausgebildeten Polizeianwärter an. Ab März sollen außerdem 150 neue Anwärter eingestellt werden."
     }
   ],
   "ST26-06-020": [
@@ -849,6 +895,12 @@ const pressCoverage = {
   ],
   "ST26-15-003": [
     {
+      date: "2026-12-16", type: "report", publisher: "tagesschau.de",
+      title: "Fragen und Antworten zur Kündigung der Medienstaatsverträge",
+      url: "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html",
+      context: "Die tagesschau erläutert, welche Verträge betroffen sind und welche Schritte zwischen dem Antrag, einer Kündigung und ihrem Wirksamwerden liegen."
+    },
+    {
       date: "2026-12-10", type: "report", publisher: "ZDFheute",
       title: "AfD-Fraktion beantragt Kündigung von Rundfunkverträgen",
       url: "https://www.zdfheute.de/politik/deutschland/afd-medien-staatsvertraege-sachsen-anhalt-kuendigung-100.html",
@@ -919,6 +971,12 @@ const pressCoverage = {
       context: "Der Wahlprogrammvergleich ordnet regionale Gesundheitszentren als eines von mehreren Modellen ein, mit denen Parteien die wohnortnahe Versorgung sichern wollen."
     }
   ],
+  "ST26-17-010": [
+    {
+      ...stMedicalPlacesPress,
+      context: "Die dpa berichtet über eine geplante Steigerung um rund 20 Prozent in Human- und Zahnmedizin. Das Wahlprogramm hatte mindestens 20 Prozent gefordert."
+    }
+  ],
   "ST26-17-011": [
     {
       date: "2026-09-02", type: "report", publisher: "MDR",
@@ -941,6 +999,18 @@ const pressCoverage = {
       title: "Landesregierung stellt erste Vorhaben und Ausnahmen von der Haushaltssperre vor",
       url: "https://www.mdr.de/nachrichten/sachsen-anhalt/politik/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html",
       context: "Der Ministerpräsident stellt einen Corona-Untersuchungsausschuss für Januar oder Februar in Aussicht. Der Bericht hält die Ankündigung der Regierung fest."
+    }
+  ],
+  "ST26-17-018": [
+    {
+      ...stMedicalPlacesPress,
+      context: "Die dpa berichtet über den angekündigten Ausbau in Human- und Zahnmedizin. Die Landesregierung möchte die zusätzlichen Plätze möglichst im Doppelhaushalt 2028/29 berücksichtigen."
+    }
+  ],
+  "ST26-17-019": [
+    {
+      ...stMedicalPlacesPress,
+      context: "Die dpa berichtet, dass der Ministerpräsident neben dem Ausbau der Studienplätze eine Landarztquote von etwa 30 Prozent in Aussicht stellt."
     }
   ]
 };

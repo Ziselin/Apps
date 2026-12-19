@@ -694,10 +694,15 @@ const stSpeechReviews = [
   ["15-003", "active", ["speech4", "mediaTerminationMotion", "speechSchedule", "decemberMediaTOP", "mediaTerminationProcedure"],
     "Die Regierung bestätigt das Kündigungsvorhaben. Der Antrag 9/184 der AfD-Fraktion vom 10. Dezember fordert die Landesregierung zum Handeln auf.",
     "Der Antrag belegt einen parlamentarischen Schritt. Die Rede dokumentiert die Position der Regierung. Eine sofortige Einleitung und das angestrebte Wirksamwerden Ende 2029 sind unterschiedliche Zeitpunkte.",
-    "Ergebnis der Beratung vom 16. Dezember zum Prüfstand noch offen. Für die Umsetzung fehlen die Zustimmung zu den konkreten Kündigungen, die bei den Vertragspartnern eingegangenen Erklärungen und das jeweilige Wirksamkeitsdatum.",
-    undefined, "Regierungserklärung", [
+    "Für die Umsetzung fehlen die Zustimmung zu den konkreten Kündigungen, die bei den Vertragspartnern eingegangenen Erklärungen und das jeweilige Wirksamkeitsdatum."],
+  ["15-003", "active", ["decemberMediaTOP", "mediaTerminationMotion", "mediaTerminationProcedure"],
+    "Am 16. Dezember nahm der Landtag den Antrag 9/184 an und forderte damit die Landesregierung zur Kündigung der Rundfunkstaatsverträge auf.",
+    "Die Annahme des Aufforderungsantrags ist ein weiterer parlamentarischer Schritt. Die Kündigungserklärungen und das jeweilige Wirksamkeitsdatum sind weiterhin gesondert nachzuweisen.",
+    "Die Zustimmung zu den konkreten Kündigungen, die bei den Vertragspartnern eingegangenen Erklärungen und das jeweilige Wirksamkeitsdatum.",
+    "2026-12-16", "Landtagsbeschluss zum Aufforderungsantrag", [
       {title: "Aufforderungsantrag als Vorarbeit eingebracht", detail: "Die AfD-Fraktion reichte den Antrag 9/184 am 10. Dezember ein.", source: 1},
-      {title: "Zustimmung zu konkreten Kündigungen dokumentiert", detail: "Maßgeblich ist ein Beschluss zur jeweils ausgewiesenen Kündigung. Die angesetzte Beratung betrifft zunächst den Aufforderungsantrag."},
+      {title: "Aufforderungsantrag angenommen", detail: "Der Landtag beschloss den Antrag 9/184 am 16. Dezember.", source: 0},
+      {title: "Zustimmung zu konkreten Kündigungen dokumentiert", detail: "Maßgeblich ist ein Beschluss zur jeweils ausgewiesenen Kündigung."},
       {title: "Kündigungen und Wirksamkeit nachgewiesen", detail: "Es fehlen die Erklärungen, ihr Zugang bei den Vertragspartnern und das jeweilige Wirksamkeitsdatum."}
     ]],
   ["17-010", "withdrawn", ["speech7", "medicineSeatsHalle2026", "medicineSeatsMagdeburg2026"],
