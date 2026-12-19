@@ -19,6 +19,7 @@ const stReviewSources = {
   decemberCultureAlternative: ["Landtag · Angenommener Alternativantrag zur Kunstfreiheit, Drucksache 9/205", "https://www.landtag.sachsen-anhalt.de/fileadmin/files/drs/wp9/drs/d0205caa.pdf"],
   decemberCultureMinister: ["Landtag · Plenarrede von Kulturminister Reichardt zur Kulturförderung", "https://www.landtag.sachsen-anhalt.de/plenarsitzungen/transkript?cHash=4cb0dc25f191eb8e8ead60236515d49d&tx_lsasessions_transcript%5Bspeaker%5D=19628"],
   decemberBudgetTransparencyTOP: ["Landtag · Abstimmung über den Antrag zur Haushaltstransparenz vom 16. Dezember, TOP 21", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops110-4800"],
+  budgetTransparencyBaseline: ["Landtag · Doppelhaushalt 2025/2026 und zugehörige Drucksachen", "https://www.landtag.sachsen-anhalt.de/haushalt-25-26"],
   mediaTerminationProcedure: ["Tagesschau · Verfahrensschritte und Vertragsfristen", "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"],
   decemberAgenda: ["Landtag · Tagesordnung und Ergebnisse der 5. Sitzungsperiode", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1"],
   org: ["Staatskanzlei · Organisationsplan vom 8. Dezember 2026", "https://stk.sachsen-anhalt.de/api/media/Organigramm%208.%20Dezember%202026-e3b0c442-1.pdf?collection=document#page=1"],
@@ -742,8 +743,8 @@ const stDecemberDecisionReviews = [
       {title: "Zustimmung zu konkreten Kündigungen dokumentiert", detail: "Maßgeblich ist ein Beschluss zur jeweils ausgewiesenen Kündigung."},
       {title: "Kündigungen und Wirksamkeit nachgewiesen", detail: "Es fehlen die Erklärungen, ihr Zugang bei den Vertragspartnern und das jeweilige Wirksamkeitsdatum."}
     ]],
-  ["16-009", "noEvidence", ["decemberBudgetTransparencyTOP", "budgetTransparencyMotion", "stateBudgetCurrent"],
-    "Der Landtag lehnte am 16. Dezember den SPD-Antrag auf monatliche Veröffentlichung der tatsächlichen Einnahmen und Ausgaben sowie den Ausbau des digitalen Haushalts ab. Die bereits veröffentlichten Haushaltspläne bleiben als Ausgangsstand dokumentiert.",
+  ["16-009", "noEvidence", ["decemberBudgetTransparencyTOP", "budgetTransparencyMotion", "budgetTransparencyBaseline"],
+    "Der Landtag lehnte am 16. Dezember den SPD-Antrag auf monatliche Veröffentlichung der tatsächlichen Einnahmen und Ausgaben sowie den Ausbau des digitalen Haushalts ab. Der veröffentlichte Doppelhaushalt 2025/26 dokumentiert den Ausgangsstand.",
     "Der abgelehnte Antrag der Opposition war der bisher einzige dokumentierte Verfahrensschritt mit Bezug zur zugesagten Transparenz. Ein eigener konkreter Schritt zum angekündigten Haushaltstransparenzgesetz ist in den geprüften Quellen nicht belegt.",
     "Zunächst ein veröffentlichter Gesetzentwurf oder ein anderer dokumentierter Gesetzgebungsschritt. Für die Erfüllung braucht es eine wirksame Regelung zur Offenlegung und zum Ausschluss pauschaler globaler Minderausgaben.",
     "2026-12-16", "Ablehnung des parlamentarischen Antrags"]
