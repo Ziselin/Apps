@@ -14,6 +14,11 @@ const stReviewSources = {
   decemberCompanyReview: ["MDR · Haushalts- und Strukturpläne vom 15. Dezember", "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/ulrich-siegmund-landtag-afd,regierungserklaerung-124.html"],
   decemberAdminTOP: ["Landtag · Abgesetzte Beratung zum Verwaltungsverfahrensgesetz, TOP 14", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops011-4793"],
   decemberMediaTOP: ["Landtag · Beratung des Aufforderungsantrags am 16. Dezember, TOP 11 a", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops14-4790"],
+  decemberDigitalMediaTOP: ["Landtag · Entscheidungsverlangen zum Digitalen Medien-Staatsvertrag, TOP 16", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops15-4795"],
+  decemberCultureTOP: ["Landtag · Abstimmungen zur Kunstfreiheit vom 16. Dezember, TOP 9", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops12-4788"],
+  decemberCultureAlternative: ["Landtag · Angenommener Alternativantrag zur Kunstfreiheit, Drucksache 9/205", "https://www.landtag.sachsen-anhalt.de/fileadmin/files/drs/wp9/drs/d0205caa.pdf"],
+  decemberCultureMinister: ["Landtag · Plenarrede von Kulturminister Reichardt zur Kulturförderung", "https://www.landtag.sachsen-anhalt.de/plenarsitzungen/transkript?cHash=4cb0dc25f191eb8e8ead60236515d49d&tx_lsasessions_transcript%5Bspeaker%5D=19628"],
+  decemberBudgetTransparencyTOP: ["Landtag · Abstimmung über den Antrag zur Haushaltstransparenz vom 16. Dezember, TOP 21", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops110-4800"],
   mediaTerminationProcedure: ["Tagesschau · Verfahrensschritte und Vertragsfristen", "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"],
   decemberAgenda: ["Landtag · Tagesordnung und Ergebnisse der 5. Sitzungsperiode", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1"],
   org: ["Staatskanzlei · Organisationsplan vom 8. Dezember 2026", "https://stk.sachsen-anhalt.de/api/media/Organigramm%208.%20Dezember%202026-e3b0c442-1.pdf?collection=document#page=1"],
@@ -305,7 +310,7 @@ const stReviewSources = {
   budgetPerformance: ["Haushaltsführungs-Erlass 2026 · Abschnitt 3 zur leistungsbezogenen Haushaltsführung (Wiedergabe)", "https://recht.nulegal.eu/verwaltungsvorschriften/haushaltsfuehrung-ab-dem-haushaltsjahr-2026#3"],
   infrastructureSpecialFund: ["Finanzministerium · Landes-Sondervermögen Infrastruktur und seine Finanzierung aus Bundesmitteln", "https://mf.sachsen-anhalt.de/finanzen/page/sondervermoegen-infrastruktur"],
   coronaSpecialFund: ["§ 4 Corona-Sondervermögensgesetz Sachsen-Anhalt · Laufzeit und Auflösung (Wiedergabe)", "https://lexaris.de/book/version/documentflat/head/1313635"],
-  budgetTransparencyMotion: ["Landtag · kommentierte Tagesordnung, TOP 21 zum Transparenzantrag der SPD-Fraktion (Drs. 9/190)", "https://www.landtag.sachsen-anhalt.de/fileadmin/Bilder/Artikel_9._WP/Rund_um_den_Landtag/Kommentierte_Tagesordnung/Komm.TO.Dezember.2026_II.pdf#page=5"],
+  budgetTransparencyMotion: ["Landtag · Antrag der SPD-Fraktion zur Haushaltstransparenz, Drucksache 9/190", "https://www.landtag.sachsen-anhalt.de/fileadmin/files/drs/wp9/drs/d0190san.pdf"],
   hospitalInvestments: ["Deutsche Krankenhausgesellschaft · KHG-Investitionsförderung, Tabellen 16 und 17", "https://www.dkgev.de/fileadmin/Mediapool/1_DKG/1.7_Presse/1.7.1_Pressemitteilungen/2026/DKG_Bestandsaufnahme_2025.pdf#page=98"],
   hospitalInvestment2026: ["Ministerialblatt LSA 2026, S. 302 · Investitionsprogramm für das Klinikum Magdeburg (Wiedergabe)", "https://recht.nulegal.eu/verwaltungsvorschriften/beschluss-der-landesregierung-2026-2"],
   hospitalPlanningDebate: ["Landtag · Landesregierung zur Zuweisung von Leistungsgruppen und zu ergänzenden Landeskriterien", "https://www.landtag.sachsen-anhalt.de/plenarsitzungen/transkript?cHash=c67b2ca0dfe6c9d819c1a58b5c336914&tx_lsasessions_transcript%5Bspeaker%5D=18874"],
@@ -564,7 +569,6 @@ const stReviewRows = [
   ["16-006", "partial", ["auditRights", "auditExpansion"], "Nach § 91 der Landeshaushaltsordnung kann der Landesrechnungshof bereits Zuwendungsempfänger und unter bestimmten Voraussetzungen die Empfänger weitergeleiteter Mittel prüfen. Die Änderung vom Dezember 2025 erlaubt ihm zudem eigene Prüfungen bei externen Trägern in Teilen des Sozialrechts, soweit Land oder Kommunen dort selbst Prüfrechte haben.", "Die vor der Wahl erweiterte Prüfung erfasst damit auch bestimmte privatrechtliche Leistungserbringer. Ihre Reichweite bei Sozialleistungen hängt von den bestehenden gesetzlichen oder vertraglichen Prüfrechten ab. Ein umfassender Zugriff auf alle im Programm gemeinten Endempfänger ist damit noch nicht belegt.", "Eine wirksame Erweiterung, die die bisher nicht erfassten privatrechtlichen Träger mit Vergütungsvereinbarungen und die Reichweite der Prüfung bis zu den Endempfängern ausdrücklich bestimmt."],
   ["16-007", "partial", ["budgetPerformance", "stateBudgetCurrent", "municipalEqualizationAnswer"], "Der Haushaltsführungs-Erlass für 2026 regelt leistungsbezogene Planung und Bewirtschaftung für ausgewählte Bereiche und enthält Berichtspflichten für Produkt- und Globalhaushalte. Der geltende Doppelhaushalt wird weiterhin nach Einzelplänen veröffentlicht.", "Einzelne Bereiche arbeiten bereits mit einer leistungsbezogenen Haushaltsplanung. Ein verabschiedeter Landeshaushalt, der jede Ausgabe einer Leistung zuordnet und mit einem Ziel oder einer Kennzahl verbindet, ist bisher nicht belegt.", "Ein verabschiedeter Haushalt, der die Ausgaben aller Ressorts nach Leistungen gliedert und dafür messbare Ziele oder Kennzahlen veröffentlicht."],
   ["16-008", "noEvidence", ["stateBudgetCurrent", "coronaSpecialFund", "infrastructureSpecialFund"], "Der geltende Landeshaushalt enthält getrennte Wirtschaftspläne für Corona und Infrastruktur. Das Corona-Gesetz sieht die Auflösung nach Erfüllung der gesetzlichen Aufgaben vor. Das Landes-Sondervermögen Infrastruktur wird aus Mitteln des Bundes-Sondervermögens gespeist.", "Die allgemeine Auflösungsregel für Corona belegt noch keine vollzogene Rückabwicklung. Ein entsprechender Beschluss für die bestehenden Landessondervermögen oder eine verbindliche Regel gegen neue Landessondervermögen ist in den geprüften Quellen bisher nicht belegt.", "Wirksame Rückabwicklungsbeschlüsse, Schlussabrechnungen zu Restmitteln und offenen Verpflichtungen sowie Haushaltsunterlagen, die den Verzicht auf neue Landessondervermögen dokumentieren."],
-  ["16-009", "active", ["budgetTransparencyMotion", "decemberPlenarySchedule", "stateBudgetCurrent"], "Die SPD-Fraktion hat mit dem Antrag 9/190 die monatliche Veröffentlichung der tatsächlichen Einnahmen und Ausgaben sowie den Ausbau des digitalen Haushalts angestoßen. Der Landtag hat die Beratung für den 16. Dezember vorgesehen. Das Finanzministerium veröffentlicht bereits die Haushaltspläne.", "Der Antrag der Opposition ist ein konkreter parlamentarischer Schritt für einen Teil der zugesagten Transparenz. Die angekündigte gesetzliche Regelung zur vollständigen Ausweisung und zum Verzicht auf pauschale globale Minderausgaben ist bisher nicht belegt.", "Ein verkündetes und wirksames Haushaltstransparenzgesetz mit nachvollziehbaren Offenlegungspflichten und Regeln zum Ausschluss globaler Minderausgaben."],
   ["16-010", "active", ["municipalEqualizationAnswer", "municipalEqualization"], "Die Landesregierung hat dem Landtag am 9. Dezember mitgeteilt, dass sie die Änderung des Finanzausgleichsgesetzes vorbereitet und im Rahmen des Doppelhaushalts 2027/2028 vorlegen möchte. Das Finanzministerium veröffentlicht die bisherige Verteilung und ein Reformgutachten.", "Die amtlich bestätigte Vorbereitung ist belegt. Zuweisungen auf Grundlage eines höheren Gesamtbetrags, eines stärkeren Schlüsselausgleichs und eines automatischen Ausgleichs für neue kommunale Aufgaben sind bisher nicht belegt.", "Ein in Kraft getretenes Finanzausgleichsgesetz mit neuem Gesamtbetrag, geänderten Schlüsselzuweisungen und verbindlichem Ausgleich für neue Aufgaben. Amtliche Zuweisungsdaten müssen die Anwendung zeigen.", "2026-12-09", "Antwort der Landesregierung"],
 
   // XVII. Gesundheit und Pflege
@@ -695,16 +699,6 @@ const stSpeechReviews = [
     "Die Regierung bestätigt das Kündigungsvorhaben. Der Antrag 9/184 der AfD-Fraktion vom 10. Dezember fordert die Landesregierung zum Handeln auf.",
     "Der Antrag belegt einen parlamentarischen Schritt. Die Rede dokumentiert die Position der Regierung. Eine sofortige Einleitung und das angestrebte Wirksamwerden Ende 2029 sind unterschiedliche Zeitpunkte.",
     "Für die Umsetzung fehlen die Zustimmung zu den konkreten Kündigungen, die bei den Vertragspartnern eingegangenen Erklärungen und das jeweilige Wirksamkeitsdatum."],
-  ["15-003", "active", ["decemberMediaTOP", "mediaTerminationMotion", "mediaTerminationProcedure"],
-    "Am 16. Dezember nahm der Landtag den Antrag 9/184 an und forderte damit die Landesregierung zur Kündigung der Rundfunkstaatsverträge auf.",
-    "Die Annahme des Aufforderungsantrags ist ein weiterer parlamentarischer Schritt. Die Kündigungserklärungen und das jeweilige Wirksamkeitsdatum sind weiterhin gesondert nachzuweisen.",
-    "Die Zustimmung zu den konkreten Kündigungen, die bei den Vertragspartnern eingegangenen Erklärungen und das jeweilige Wirksamkeitsdatum.",
-    "2026-12-16", "Landtagsbeschluss zum Aufforderungsantrag", [
-      {title: "Aufforderungsantrag als Vorarbeit eingebracht", detail: "Die AfD-Fraktion reichte den Antrag 9/184 am 10. Dezember ein.", source: 1},
-      {title: "Aufforderungsantrag angenommen", detail: "Der Landtag beschloss den Antrag 9/184 am 16. Dezember.", source: 0},
-      {title: "Zustimmung zu konkreten Kündigungen dokumentiert", detail: "Maßgeblich ist ein Beschluss zur jeweils ausgewiesenen Kündigung."},
-      {title: "Kündigungen und Wirksamkeit nachgewiesen", detail: "Es fehlen die Erklärungen, ihr Zugang bei den Vertragspartnern und das jeweilige Wirksamkeitsdatum."}
-    ]],
   ["17-010", "withdrawn", ["speech7", "medicineSeatsHalle2026", "medicineSeatsMagdeburg2026"],
     "Das Wahlprogramm setzt eine Untergrenze von mindestens 20 Prozent. Die Regierungserklärung nennt für Human- und Zahnmedizin rund 20 Prozent und strebt die Umsetzung über den Doppelhaushalt 2028/29 an.",
     "Der Monitor kennzeichnet die striktere Wahlzusage wegen der amtlich belegten Abschwächung als zurückgenommen. Eine förmliche Rücknahme ist nicht belegt. Der vor dem Regierungswechsel festgesetzte Anstieg in Humanmedizin bleibt als Ausgangsstand dokumentiert.",
@@ -732,11 +726,35 @@ const stSpeechReviews = [
     "Eine wirksame Regelung mit Quotenhöhe und Geltungsbereich sowie Zulassungszahlen, die ihre Anwendung zeigen."]
 ];
 
+const stDecemberDecisionReviews = [
+  ["03-007", "noEvidence", ["decemberCultureTOP", "decemberCultureAlternative", "decemberCultureMinister", "cultureFunding"],
+    "Kulturminister Reichardt warb im Landtag für eine Erklärung, dass sich Geförderte mit Deutschland identifizieren. Der Landtag lehnte den Grünen-Antrag 9/160 ab und nahm den Alternativantrag 9/205 für sachliche, transparente und von parteipolitischen oder weltanschaulichen Vorgaben freie Förderentscheidungen an.",
+    "Die Ministerrede dokumentiert die Absicht. Der angenommene Alternativantrag gibt die Position des Landtags wieder. Eine geänderte Förderrichtlinie oder eine Förderentscheidung nach dem angekündigten Identitätskriterium ist in den geprüften Quellen nicht belegt.",
+    "Ein veröffentlichter Richtlinien- oder Antragswortlaut mit Geltungsbereich und Datum sowie dokumentierte Förderentscheidungen, die zeigen, ob das angekündigte Kriterium angewandt wird.",
+    "2026-12-16", "Landtagsdebatte und Beschluss zur Kulturförderung"],
+  ["15-003", "active", ["decemberMediaTOP", "mediaTerminationMotion", "mediaTerminationProcedure", "decemberDigitalMediaTOP"],
+    "Der Landtag nahm den Antrag 9/184 an und forderte die Landesregierung zur Kündigung der Rundfunkstaatsverträge auf. Er lehnte den Grünen-Antrag 9/159 auf eine Reformkommission ab. Bei 9/127 folgte er dem ablehnenden Ausschussvotum zum Entwurf des Digitalen Medien-Staatsvertrags nicht.",
+    "Für das Kündigungsvorhaben zählt der Beschluss zu 9/184. Die Abstimmungen über die Reformkommission und die Ausschussstellungnahme betreffen eigene Verfahren. Sie belegen weder eine Kündigung noch das Inkrafttreten des Digitalen Medien-Staatsvertrags.",
+    "Die Zustimmung zu den konkreten Kündigungen, die bei den Vertragspartnern eingegangenen Erklärungen und das jeweilige Wirksamkeitsdatum.",
+    "2026-12-16", "Landtagsbeschlüsse zu den Medienstaatsverträgen", [
+      {title: "Aufforderungsantrag als Vorarbeit eingebracht", detail: "Die AfD-Fraktion reichte den Antrag 9/184 am 10. Dezember ein.", source: 1},
+      {title: "Aufforderungsantrag angenommen", detail: "Der Landtag beschloss den Antrag 9/184 am 16. Dezember.", source: 0},
+      {title: "Zustimmung zu konkreten Kündigungen dokumentiert", detail: "Maßgeblich ist ein Beschluss zur jeweils ausgewiesenen Kündigung."},
+      {title: "Kündigungen und Wirksamkeit nachgewiesen", detail: "Es fehlen die Erklärungen, ihr Zugang bei den Vertragspartnern und das jeweilige Wirksamkeitsdatum."}
+    ]],
+  ["16-009", "noEvidence", ["decemberBudgetTransparencyTOP", "budgetTransparencyMotion", "stateBudgetCurrent"],
+    "Der Landtag lehnte am 16. Dezember den SPD-Antrag auf monatliche Veröffentlichung der tatsächlichen Einnahmen und Ausgaben sowie den Ausbau des digitalen Haushalts ab. Die bereits veröffentlichten Haushaltspläne bleiben als Ausgangsstand dokumentiert.",
+    "Der abgelehnte Antrag der Opposition war der bisher einzige dokumentierte Verfahrensschritt mit Bezug zur zugesagten Transparenz. Ein eigener konkreter Schritt zum angekündigten Haushaltstransparenzgesetz ist in den geprüften Quellen nicht belegt.",
+    "Zunächst ein veröffentlichter Gesetzentwurf oder ein anderer dokumentierter Gesetzgebungsschritt. Für die Erfüllung braucht es eine wirksame Regelung zur Offenlegung und zum Ausschluss pauschaler globaler Minderausgaben.",
+    "2026-12-16", "Ablehnung des parlamentarischen Antrags"]
+];
+
 const publishedReviews = {};
 for (const [rows, reviewed, defaultType, eventDate = reviewed] of [
   [stReviewRows, stReviewDate, "Bestandsprüfung"],
   [stReviewRechecks, "2026-12-13", "Bestandsprüfung"],
-  [stSpeechReviews, "2026-12-16", "Regierungserklärung", "2026-12-15"]
+  [stSpeechReviews, "2026-12-16", "Regierungserklärung", "2026-12-15"],
+  [stDecemberDecisionReviews, "2026-12-19", "Landtagsbeschluss"]
 ]) {
   for (const [id, status, sources, evidence, reason, open, date, type, checklist] of rows) {
     const [main, ...related] = sources.map(source => stReviewSources[source]);
