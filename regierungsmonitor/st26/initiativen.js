@@ -15,6 +15,58 @@ const stPersonnelReport = "https://www.mdr.de/nachrichten/deutschland/politik/af
 
 const termInitiatives = [
   {
+    id: "landtag-9-183",
+    title: "Mitglied und Vizepräsidenten des Landesverfassungsgerichts wählen",
+    topics: ["parliament", "interior"],
+    origins: ["institutions"],
+    actors: ["Ausschuss für Recht, Verfassung und Verbraucherschutz"],
+    actorLabel: "Vorgeschlagen von",
+    date: "2026-12-15",
+    stage: "Wahlvorschlag erhält die erforderliche Mehrheit",
+    summary: "Der Rechtsausschuss schlug Heidi Völker-Clausen als Mitglied und Volker Buchloh als Vizepräsidenten des Landesverfassungsgerichts vor.",
+    result: "successful",
+    resultNote: "Der Landtag wählte beide Vorgeschlagenen. Heidi Völker-Clausen wurde am selben Sitzungstag vereidigt.",
+    relatedItem: "ST26-07-005",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Wahlvorschlag, Drucksache 9/183", stPrintRoot + "d0183vwv.pdf"],
+      ["Landtag Sachsen-Anhalt · Wahlergebnis, TOP 4", stDecemberAgenda + "#section-inner-tops04-4783"],
+      ["Landtag Sachsen-Anhalt · Vereidigung, TOP 22", stDecemberAgenda + "#section-inner-tops06-4801"]
+    ]
+  },
+  {
+    id: "landtag-9-204",
+    title: "Eine Landesstrategie zur psychischen Gesundheit junger Menschen erarbeiten",
+    topics: ["health", "social", "education"],
+    origins: ["opposition"],
+    actors: ["Fraktion Die Linke"],
+    date: "2026-12-16",
+    stage: "Mit dem SPD-Antrag an den Sozialausschuss überwiesen",
+    summary: "Die Linke schlägt eine ressortübergreifende Strategie für die psychische Gesundheit junger Menschen vor. Sie fordert unter anderem, bestehende Angebote zu sichern, Versorgungslücken zu erfassen und die Hilfen für Kinder psychisch oder suchterkrankter Eltern zu verbessern.",
+    result: "open",
+    resultNote: "Der Landtag überwies den Alternativantrag zusammen mit dem SPD-Antrag 9/188. Die Ausschussberatung, eine Entscheidung über die Strategie und ihre Finanzierung stehen aus.",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Alternativantrag, Drucksache 9/204", stPrintRoot + "d0204daa.pdf"],
+      ["Landtag Sachsen-Anhalt · Gemeinsame Überweisung, TOP 20", stDecemberAgenda + "#section-inner-tops19-4799"]
+    ]
+  },
+  {
+    id: "landtag-9-205",
+    title: "Kunstfreiheit schützen und Kulturförderung an fachlichen Kriterien ausrichten",
+    topics: ["culture", "parliament"],
+    origins: ["opposition"],
+    actors: ["CDU-Fraktion"],
+    date: "2026-12-16",
+    stage: "Landtag nimmt Alternativantrag mehrheitlich an",
+    summary: "Die CDU fordert, das geltende Kulturfördergesetz umzusetzen, Kunstfreiheit und Eigenständigkeit zu schützen und Förderentscheidungen transparent und ohne parteipolitische oder weltanschauliche Vorgaben zu treffen.",
+    result: "successful",
+    resultNote: "Der Landtag nahm den Alternativantrag an und lehnte den Grünen-Antrag 9/160 ab. Wie die Landesregierung den Beschluss in der Förderpraxis berücksichtigt, bleibt zu prüfen.",
+    relatedItem: "ST26-03-007",
+    sources: [
+      ["Landtag Sachsen-Anhalt · Alternativantrag, Drucksache 9/205", stPrintRoot + "d0205caa.pdf"],
+      ["Landtag Sachsen-Anhalt · Beide Abstimmungen vom 16. Dezember, TOP 9", stDecemberAgenda + "#section-inner-tops12-4788"]
+    ]
+  },
+  {
     id: "landtag-9-191",
     title: "Über die Risiken von Haushaltskürzungen debattieren",
     topics: ["finance", "culture", "education", "social"],
@@ -108,7 +160,8 @@ const termInitiatives = [
     stage: "Von der Tagesordnung abgesetzt",
     summary: "Die vorherige Landesregierung hat einen Entwurf der kommunalen Spitzenverbände eingebracht. Er soll die Kommunalaufsicht neu ordnen und Gemeinden von Schriftform-, Anzeige- und Berichtspflichten entlasten.",
     result: "open",
-    resultNote: "Der Landtag setzte die erste Beratung am 15. Dezember ab. Ein neuer Termin und eine Sachentscheidung stehen aus. Die in der Regierungserklärung angekündigte Neuordnung von Aufgaben des Landesverwaltungsamts betrifft ein eigenes Vorhaben.",
+    resultNote: "Der Landtag setzte die erste Beratung am 15. Dezember ab. Der Entwurf würde die obere Kommunalaufsicht beim Landesverwaltungsamt entfallen lassen und berührt damit einen Teil der in der Regierungserklärung angekündigten Neuordnung. Ein neuer Termin und eine Sachentscheidung stehen aus.",
+    relatedItem: "ST26-14-015",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/158", stPrintRoot + "d0158lge.pdf"],
       ["Landtag Sachsen-Anhalt · Absetzung, TOP 14", stDecemberAgenda + "#section-inner-tops011-4793"]
@@ -120,14 +173,14 @@ const termInitiatives = [
     topics: ["social"],
     origins: ["opposition"],
     actors: ["SPD-Fraktion"],
-    date: "2026-12-11",
-    stage: "Beratung für den 16. Dezember vorgesehen",
+    date: "2026-12-16",
+    stage: "An Sozial-, Rechts- und Finanzausschuss überwiesen",
     summary: "Die SPD-Fraktion will Frauenhäuser, Beratungsstellen und weitere Hilfen für von Gewalt betroffene Frauen und Mädchen dauerhaft finanzieren und nach Bedarf ausbauen.",
     result: "open",
-    resultNote: "Der Antrag steht zur Beratung an. Über die geforderte Absicherung und Finanzierung ist noch nicht entschieden.",
+    resultNote: "Der Ausschuss für Arbeit, Soziales, Gesundheit und Gleichstellung führt die Beratung. Rechts- und Finanzausschuss beraten mit. Ein Sachbeschluss und eine gesicherte Finanzierung stehen aus.",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/187", stPrintRoot + "d0187san.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 8", stDecemberAgenda]
+      ["Landtag Sachsen-Anhalt · Überweisung vom 16. Dezember, TOP 8", stDecemberAgenda + "#section-inner-tops11-4787"]
     ]
   },
   {
@@ -355,14 +408,16 @@ const termInitiatives = [
     topics: ["education", "social"],
     origins: ["beforeGovernment"],
     actors: ["BSW-Fraktion"],
-    date: "2026-12-11",
-    stage: "Beratung für den 16. Dezember vorgesehen",
+    date: "2026-12-16",
+    stage: "Von der Tagesordnung abgesetzt",
     summary: "Das BSW beantragt unter anderem bessere Bedingungen in Freiwilligendiensten. Schülerinnen und Schüler sollen ohne schulische Sanktionen gegen die Wehrpflicht demonstrieren können.",
     result: "open",
-    resultNote: "Über diesen Antrag ist noch nicht entschieden. Ein ähnlicher Antrag der Linken (9/87) wurde bereits im November abgelehnt.",
+    resultNote: "Der Landtag setzte TOP 18 am 16. Dezember ab. Für den BSW-Antrag, den SPD-Änderungsantrag 9/200 und den Alternativantrag der Linken 9/202 ist in der Sitzung keine Sachentscheidung ausgewiesen.",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/59", stPrintRoot + "d0059ban.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 18", stDecemberAgenda + "#section-inner-tops17-4797"]
+      ["Landtag Sachsen-Anhalt · SPD-Änderungsantrag, Drucksache 9/200", stPrintRoot + "d0200sae.pdf"],
+      ["Landtag Sachsen-Anhalt · Alternativantrag der Linken, Drucksache 9/202", stPrintRoot + "d0202daa.pdf"],
+      ["Landtag Sachsen-Anhalt · Absetzung vom 16. Dezember, TOP 18", stDecemberAgenda + "#section-inner-tops17-4797"]
     ]
   },
   {
@@ -621,14 +676,16 @@ const termInitiatives = [
     topics: ["culture", "finance"],
     origins: ["governing"],
     actors: ["AfD-Fraktion"],
-    date: "2026-12-11",
-    stage: "Beratung für den 16. Dezember vorgesehen",
+    date: "2026-12-16",
+    stage: "Antrag von der AfD-Fraktion zurückgezogen",
     summary: "Die AfD-Fraktion beantragt, ab 2027 ausfallende Bundesmittel von jährlich 150.000 Euro für das Festspiel der deutschen Sprache vollständig aus dem Landeshaushalt auszugleichen.",
-    result: "open",
-    resultNote: "Der konkrete Landesfinanzierungsantrag steht zur Beratung an. Eine Bewilligung ist noch nicht belegt.",
+    result: "unsuccessful",
+    resultNote: "Der Landtagspräsident dokumentiert die Rücknahme am 16. Dezember in Drucksache 9/212. Der Tagesordnungspunkt wurde abgesetzt. Diese Sitzung belegt keine Landesbewilligung. Der Alternativantrag der Linken 9/203 ist als Beratungsunterlage verzeichnet.",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/182", stPrintRoot + "d0182aan.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 19", stDecemberAgenda + "#section-inner-tops18-4798"]
+      ["Landtag Sachsen-Anhalt · Unterrichtung über die Rücknahme, Drucksache 9/212", stPrintRoot + "d0212vun.pdf"],
+      ["Landtag Sachsen-Anhalt · Alternativantrag, Drucksache 9/203", stPrintRoot + "d0203daa.pdf"],
+      ["Landtag Sachsen-Anhalt · Absetzung vom 16. Dezember, TOP 19", stDecemberAgenda + "#section-inner-tops18-4798"]
     ]
   },
   {
@@ -637,14 +694,14 @@ const termInitiatives = [
     topics: ["health", "social"],
     origins: ["opposition"],
     actors: ["Fraktion Die Linke"],
-    date: "2026-12-11",
-    stage: "Beratung für den 16. Dezember vorgesehen",
+    date: "2026-12-16",
+    stage: "Landtag lehnt Antrag ab",
     summary: "Die Linke will, dass das Land dem geplanten Bundesgesetz zur Neuordnung der Pflege nicht zustimmt und im Bundesrat eine Pflegevollversicherung anstößt, in die alle Einkommensgruppen einzahlen.",
-    result: "open",
-    resultNote: "Der Landtag hat über den Antrag noch nicht entschieden. Das geforderte Handeln im Bundesrat steht aus.",
+    result: "unsuccessful",
+    resultNote: "Der Landtag lehnte den Antrag 9/185 am 16. Dezember ab. Aus diesem Verfahren folgt kein Auftrag an die Landesregierung für einen Vorstoß im Bundesrat.",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/185", stPrintRoot + "d0185dan.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 10", stDecemberAgenda + "#section-inner-tops13-4789"]
+      ["Landtag Sachsen-Anhalt · Abstimmung vom 16. Dezember, TOP 10", stDecemberAgenda + "#section-inner-tops13-4789"]
     ]
   },
   {
@@ -653,14 +710,15 @@ const termInitiatives = [
     topics: ["health", "social"],
     origins: ["opposition"],
     actors: ["SPD-Fraktion"],
-    date: "2026-12-11",
-    stage: "Beratung für den 16. Dezember vorgesehen",
+    date: "2026-12-16",
+    stage: "Mit dem Alternativantrag an den Sozialausschuss überwiesen",
     summary: "Die SPD will zunächst klären lassen, welche Hilfen es im Land gibt und wie sie finanziert werden. Anschließend sollen leicht zugängliche Angebote für betroffene Kinder eingerichtet und im Haushalt abgesichert werden.",
     result: "open",
-    resultNote: "Der Antrag steht zur Beratung an. Ein Landtagsbeschluss, neue Hilfsangebote und ihre Finanzierung stehen aus.",
+    resultNote: "Der Landtag überwies am 16. Dezember beide Anträge, 9/188 und 9/204, an den Ausschuss für Arbeit, Soziales, Gesundheit und Gleichstellung. Die Sachentscheidung, neue Hilfsangebote und ihre Finanzierung stehen aus.",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/188", stPrintRoot + "d0188san.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 20", stDecemberAgenda + "#section-inner-tops19-4799"]
+      ["Landtag Sachsen-Anhalt · Alternativantrag der Linken, Drucksache 9/204", stPrintRoot + "d0204daa.pdf"],
+      ["Landtag Sachsen-Anhalt · Gemeinsame Überweisung, TOP 20", stDecemberAgenda + "#section-inner-tops19-4799"]
     ]
   },
   {
