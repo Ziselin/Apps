@@ -242,7 +242,7 @@ function renderDetail(id) {
     row.append(link(documentName + reference + " · S. " + pages, `#vertrag/${page}/${item.id}`));
     sourceList.append(row);
   }
-  source.append(element("h2", project.sourceHeading ?? "Vertragsfundstellen"), sourceList);
+  if (linkedPages.size) source.append(element("h2", project.sourceHeading ?? "Vertragsfundstellen"), sourceList);
   for (const [key, supplemental] of Object.entries(project.supplementalDocuments ?? {})) {
     const pages = Object.keys(supplemental.highlights[item.id] ?? {});
     if (!pages.length) continue;
@@ -252,7 +252,7 @@ function renderDetail(id) {
       row.append(link(supplemental.title + " · S. " + page, `#vertrag/${key}/${page}/${item.id}`));
       references.append(row);
     }
-    source.append(element("h3", supplemental.heading), references);
+    source.append(element(linkedPages.size ? "h3" : "h2", supplemental.heading), references);
   }
   if (item.sources?.length) {
     const additionalSources = element("ul", "", "source-list");
@@ -267,11 +267,20 @@ function renderDetail(id) {
   showEvents(chronology, events.sort((a, b) => Number(isUndatedReview(a)) - Number(isUndatedReview(b)) || byDate(a, b)));
   const intro = element("div", "", "detail-intro");
   intro.append(element("p", contractChapters[item.chapter], "eyebrow"), heading,
-    element("p", [project.promiseOrigin, types[item.type].name, item.id].filter(Boolean).join(" · "), "meta"));
+    element("p", [item.promiseOrigin ?? project.promiseOrigin, types[item.type].name, item.id].filter(Boolean).join(" · "), "meta"));
   const content = element("div", "", "detail-content");
   content.append(element("h2", "Worum geht es?"));
   const explanation = item.explanation ?? item.promise;
   if (explanation && explanation !== item.title) content.append(element("p", explanation));
+  if (item.goalLinks?.length) {
+    const related = element("ul", "", "source-list");
+    for (const [label, id] of item.goalLinks) {
+      const row = element("li");
+      row.append(link(label + ": " + byId.get(id).title, "#vorhaben/" + id));
+      related.append(row);
+    }
+    content.append(related);
+  }
   content.append(element("p", types[item.type].meaning, "type-context"));
   const terms = glossaryFor(item);
   if (terms.length) {
@@ -760,6 +769,15 @@ function renderTimelineContent(content, entry, item) {
   content.append(description);
   if (item) content.append(link("Zum Vorhaben", "#vorhaben/" + item.id));
   if (entry.source) content.append(link(...entry.source));
+  if (entry.relatedSources?.length) {
+    const sources = element("ul", "", "source-list");
+    for (const reference of entry.relatedSources) {
+      const row = element("li");
+      row.append(link(...reference));
+      sources.append(row);
+    }
+    content.append(sources);
+  }
 }
 
 function renderTimelineEntries(container, entries, renderContent = renderTimelineContent) {

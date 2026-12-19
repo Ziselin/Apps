@@ -19,10 +19,13 @@ const {items, chapterTexts, types, measurements, statuses, isCoreItem, published
   "({items: project.items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights, pressCoverage, pressTypes})", context
 );
 const stRegister = read("st26/zielregister.js");
+const stGovernmentGoalsFile = "st26/regierungserklaerung-ziele.js";
+const stGovernmentGoalsScript = read(stGovernmentGoalsFile);
 runInContext(stRegister, context, {filename: "st26/zielregister.js"});
 runInContext(read("st26/erklaertexte.js"), context, {filename: "st26/erklaertexte.js"});
-const {stChapters, stGoalRows, stGoalMarks, stExplanations} = runInContext(
-  "({stChapters, stGoalRows, stGoalMarks, stExplanations})", context
+runInContext(stGovernmentGoalsScript, context, {filename: stGovernmentGoalsFile});
+const {stChapters, stGoalRows, stGoalMarks, stExplanations, stGovernmentGoals} = runInContext(
+  "({stChapters, stGoalRows, stGoalMarks, stExplanations, stGovernmentGoals})", context
 );
 
 const errors = [];
@@ -267,6 +270,29 @@ if (Object.keys(stGoalMarks).length !== stIds.size || Object.keys(stExplanations
   errors.push("Sachsen-Anhalt: PDF-Markierungen und Erklärtexte müssen genau den Einträgen im Wahlprogrammregister entsprechen.");
 }
 
+const stWahlIds = new Set(stIds);
+const stReplacedIds = new Set();
+for (const goal of stGovernmentGoals) {
+  const {id, chapter, type, measurement, related = []} = goal;
+  const prefix = "ST26-" + String(chapter + 1).padStart(2, "0") + "-";
+  if (!/^ST26-\d{2}-\d{3}$/u.test(id) || !id.startsWith(prefix) || stIds.has(id) ||
+      !Number.isInteger(chapter) || !stChapters[chapter] || !Object.hasOwn(types, type) ||
+      !Object.hasOwn(measurements, measurement)) {
+    errors.push(`${id}: Ungültige oder mehrfache Regierungszusage.`);
+  }
+  requireText(goal, ["title", "explanation", "criterion"], id);
+  if (new Set(related.map(link => link.id)).size !== related.length) {
+    errors.push(`${id}: Doppelte Verknüpfung zu einem Wahlziel.`);
+  }
+  for (const link of related) {
+    if (!stWahlIds.has(link.id) || !["overlap", "separate", "step", "replacement"].includes(link.kind)) {
+      errors.push(`${id}: Ungültige Verknüpfung zu einem Wahlziel.`);
+    }
+    if (link.kind === "replacement") stReplacedIds.add(link.id);
+  }
+  stIds.add(id);
+}
+
 const speechMarksFile = "st26/regierungserklaerung-fundstellen.js";
 const speechMarks = read(speechMarksFile);
 const speechPdf = readFileSync(new URL("st26/regierungserklaerung-2026-12-15.pdf", import.meta.url));
@@ -289,10 +315,12 @@ for (const [id, pages] of Object.entries(stSpeechHighlights)) {
 
 const mvSourceCount = sourceCount;
 const {stReviews, stInitialCount} = runInContext(
-  read("st26/umsetzungsstand.js") + "\n;({stReviews: publishedReviews, stInitialCount: stReviewRows.length})",
+  stGovernmentGoalsScript + "\n" + read("st26/umsetzungsstand.js") +
+    "\n;({stReviews: publishedReviews, stInitialCount: stReviewRows.length})",
   createContext({}), {filename: "st26/umsetzungsstand.js", timeout: 5000}
 );
 const stTypes = new Map(stGoalRows.map(([id, , , , , type]) => [id, type]));
+for (const {id, type} of stGovernmentGoals) stTypes.set(id, type);
 let stReviewCount = 0;
 for (const [id, reviews] of Object.entries(stReviews)) {
   if (!stTypes.has(id) || stTypes.get(id) === "L" || !Array.isArray(reviews) || !reviews.length) {
@@ -317,6 +345,16 @@ for (const [id, reviews] of Object.entries(stReviews)) {
   }
 }
 if (Object.keys(stReviews).length < stInitialCount) errors.push("Sachsen-Anhalt: Mehrfache ID in der Erstprüfung.");
+for (const {id} of stGovernmentGoals) {
+  if (!Object.hasOwn(stSpeechHighlights, id) || !stReviews[id]?.length) {
+    errors.push(`${id}: Regierungszusage ohne PDF-Markierung oder Bewertung.`);
+  }
+}
+for (const id of stReplacedIds) {
+  if (stReviews[id]?.at(-1)?.status !== "withdrawn") {
+    errors.push(`${id}: Das ersetzte Wahlziel ist nicht als zurückgenommen gekennzeichnet.`);
+  }
+}
 for (const [id, , , , , type, measurement] of stGoalRows) {
   if (isCoreItem({type, measurement: "M" + measurement}) && !stReviews[id]) {
     errors.push(`${id}: Umsetzungsbewertung für konkretes Vorhaben in Sachsen-Anhalt fehlt.`);
@@ -360,7 +398,7 @@ if (errors.length) {
   process.exitCode = 1;
 } else {
   console.log(`Mecklenburg-Vorpommern: ${items.length} Registereinträge mit Erklärtexten und Vertragsmarkierungen, ${coreItems.length} konkrete Vorhaben, ${reviewCount} Prüfungen und ${mvSourceCount} Quellenverweise geprüft.`);
-  console.log(`Sachsen-Anhalt: ${stGoalRows.length} Einträge, ${stRefs.size} Programmabschnitte, ${stReviewCount} Prüfungen und ${stSourceCount} Quellenverweise geprüft.`);
+  console.log(`Sachsen-Anhalt: ${stIds.size} Einträge aus ${stRefs.size} Programmabschnitten und ${stGovernmentGoals.length} Regierungszusagen, ${stReviewCount} Prüfungen und ${stSourceCount} Quellenverweise geprüft.`);
   console.log(`Presselinks: ${mvPressCount} in Mecklenburg-Vorpommern und ${stPressCount} in Sachsen-Anhalt geprüft.`);
   console.log(`Initiativen: ${mvInitiativeCount} in Mecklenburg-Vorpommern und ${stInitiativeCount} in Sachsen-Anhalt geprüft.`);
 }

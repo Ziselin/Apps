@@ -2,6 +2,20 @@
 
 const stReviewDate = "2026-12-12";
 const stReviewSources = {
+  speech3: ["Regierungserklärung · Ressortzuschnitt", stGovernmentSpeechUrl + "#page=3"],
+  speech4: ["Regierungserklärung · Schwerpunkte des 100-Tage-Programms", stGovernmentSpeechUrl + "#page=4"],
+  speech5: ["Regierungserklärung · Migration und Wirtschaft", stGovernmentSpeechUrl + "#page=5"],
+  speech6: ["Regierungserklärung · Verwaltung und Lehrpläne", stGovernmentSpeechUrl + "#page=6"],
+  speech7: ["Regierungserklärung · Schule und Gesundheitsversorgung", stGovernmentSpeechUrl + "#page=7"],
+  speechAnalysis: ["Landtag · Regierungserklärung und Aussprache", "https://www.landtag.sachsen-anhalt.de/artikel/regierungserklaerung"],
+  speechSchedule: ["Landtag · Zeitplan am 16. Dezember, TOP 11 a", "https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Zeitplan/zp005sp_20261215.pdf#page=2"],
+  decemberQuestions: ["Landtag · Regierungsbefragung vom 15. Dezember, TOP 1", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops01-4780"],
+  decemberPersonnel: ["MDR · Übernahmen von Referendaren und Polizeianwärtern", "https://www.mdr.de/nachrichten/deutschland/politik/afd-lehrer-polizisten-reichardt-buettner,video-klartext-haushaltssperre-einstellungsstopp-100.html"],
+  decemberCompanyReview: ["MDR · Haushalts- und Strukturpläne vom 15. Dezember", "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/ulrich-siegmund-landtag-afd,regierungserklaerung-124.html"],
+  decemberAdminTOP: ["Landtag · Abgesetzte Beratung zum Verwaltungsverfahrensgesetz, TOP 14", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops011-4793"],
+  decemberMediaTOP: ["Landtag · Beratung des Aufforderungsantrags am 16. Dezember, TOP 11 a", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops14-4790"],
+  mediaTerminationProcedure: ["Tagesschau · Verfahrensschritte und Vertragsfristen", "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"],
+  decemberAgenda: ["Landtag · Tagesordnung und Ergebnisse der 5. Sitzungsperiode", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1"],
   org: ["Staatskanzlei · Organisationsplan vom 8. Dezember 2026", "https://stk.sachsen-anhalt.de/api/media/Organigramm%208.%20Dezember%202026-e3b0c442-1.pdf?collection=document#page=1"],
   family: ["Sozialministerium · Familienförderung", "https://ms.sachsen-anhalt.de/themen/familie-und-jugend/page/familienfoerderung"],
   birth: ["Landesjugendamt · Hilfe bei Mehrlingsgeburten", "https://las.sachsen-anhalt.de/themen/landesjugendamt/familien-und-frauen/finanzielle-hilfe-fuer-familien-mit-mehrlingsgeburten-ab-drillinge"],
@@ -589,20 +603,141 @@ const stReviewRechecks = [
   ["10-022", "partial", ["windSolarResearchScope", "windSolarResearch", "solarResearch"], "BiWiBi untersuchte kombinierte Wind- und Solarnutzung unter anderem mit ökologischen Fragestellungen. Das von Land und EU geförderte Forschungszentrum Agri-Photovoltaik untersucht unter anderem Auswirkungen auf Pflanzen und die Artenvielfalt.", "Geförderte Forschung zu Umweltfolgen und gesellschaftlicher Akzeptanz ist belegt. Die geprüften Projektunterlagen weisen keine Untersuchung der im Wahlprogramm zusätzlich genannten Auswirkungen der Anlagen auf Menschen nach, etwa zu Gesundheit oder Wohlbefinden.", "Projektunterlagen zu tatsächlich beauftragter oder geförderter Forschung, die neben den belegten ökologischen Fragen auch Auswirkungen der Anlagen auf Menschen untersucht.", undefined, undefined, [
     {title: "Geförderte Forschung zu Umweltfolgen dokumentiert", detail: "Das von Land und EU geförderte Forschungszentrum untersucht unter anderem Pflanzen und Artenvielfalt bei Agri-Photovoltaik.", source: 2},
     {title: "Geförderte Forschung zu Auswirkungen auf Menschen dokumentiert", detail: "In den geprüften Projekten fehlen Nachweise zu den zusätzlich genannten Auswirkungen auf Menschen, etwa auf Gesundheit oder Wohlbefinden."}
-  ]],
-  ["14-002", "done", ["cabinetRoster", "previousCabinetDepartments", "cabinetReshuffle", "cabinetOath", "newCabinet"], "Die bisherige amtliche Geschäftsbereichsliste führt neun Ressorts einschließlich Staatskanzlei. Der Landtag dokumentiert am 8. Dezember das neue Kabinett mit acht Ressortleitungen einschließlich des Chefs der Staatskanzlei. Der Ministerpräsident wird bei beiden Zahlen nicht als eigenes Ressort gezählt.", "Die Ressortzahl ist bei gleicher Zählweise durch den neuen Zuschnitt von neun auf acht gesunken. Damit ist das Kriterium erfüllt.", "", "2026-12-08", "Vereidigung des Kabinetts"]
+  ]]
+];
+
+const stSpeechReviews = [
+  ["01-013", "active", ["kitaDecemberAgenda", "kita", "kitaExtensionRecommendation"],
+    "Der Landtag nahm die Beschlussempfehlung 9/155 an. Damit ist die Verlängerung des Geschwisterbonus bis Ende 2028 parlamentarisch beschlossen.",
+    "Der Auftrag vom 18. November, Beitragsfreiheit ab 2029 vorzubereiten, bleibt ein konkreter Schritt. Der Geschwisterbonus entlastet Familien mit mehreren Kindern.",
+    "Verkündung der Übergangsregelung sowie eine wirksame Landesregelung ab dem ersten Kind, gesicherte Finanzierung und Anwendung durch die Träger.",
+    undefined, "Landtagsbeschluss zur Übergangsregelung", [
+      {title: "Vorbereitung beitragsfreier Kitas beschlossen", detail: "Der Landtag erteilte den Auftrag am 18. November. Am 15. Dezember beschloss er außerdem die befristete Verlängerung des Geschwisterbonus.", source: 1},
+      {title: "Beitragsfreiheit ab dem ersten Kind wirksam geregelt", detail: "Eine wirksame Regelung für Krippen und Kindergärten fehlt."},
+      {title: "Landesfinanzierung gesichert", detail: "Für die Beitragsfreiheit ab dem ersten Kind fehlen Haushalts- oder Finanzierungsunterlagen."},
+      {title: "Anwendung durch die Träger belegt", detail: "Es fehlen Beiträge oder Abrechnungsdaten der Träger, die die tatsächliche Beitragsfreiheit zeigen."}
+    ]],
+  ["02-014", "partial", ["speech4", "press", "work"],
+    "Die Regierung bestätigt die landesweite Heranziehung von Asylsuchenden zu Arbeitsgelegenheiten als Ziel.",
+    "Die bisherige Bewertung stützt sich auf geltende Vorgaben und kommunale Fälle. Die Rede dokumentiert keinen zusätzlichen Vollzugsfall.",
+    "Ein neuer Erlass mit Geltungsbereich und vergleichbare Zuweisungs- und Vollzugsdaten, die die flächendeckende Anwendung zeigen."],
+  ["02-030", "noEvidence", ["speech5", "figures"],
+    "Der Ministerpräsident nennt beschleunigte Rückführungen als Ziel der angekündigten Koordinierungsstelle.",
+    "Das Manuskript dokumentiert die Zielsetzung. Ein neuer operativer Schritt oder ein Anstieg der Rückführungen geht daraus nicht hervor.",
+    "Ein Landesprogramm oder verbindliche Vorgaben und vergleichbare amtliche Vollzugszahlen, getrennt nach Abschiebungen und freiwilligen Ausreisen."],
+  ["02-035", "noEvidence", ["speech5"],
+    "Die angekündigte Koordinierungsstelle in der Staatskanzlei hat einen weiter gefassten Auftrag als die Taskforce aus dem Wahlprogramm. Beide betreffen die Koordination von Rückführungen.",
+    "Die Ankündigung belegt keine eingerichtete Taskforce. Ob die neue Stelle das Wahlziel ablöst oder ergänzt, bleibt offen.",
+    "Einsetzungsakt, benannte Zuständigkeiten und operative Tätigkeit sowie eine Klärung, ob die neue Stelle die Wahlprogramm-Taskforce ersetzt."],
+  ["02-044", "noEvidence", ["speech5"],
+    "Die Regierung kündigt eine Koordinierungsstelle in der Staatskanzlei an und skizziert Aufgaben für mehrere Ressorts.",
+    "Die geplante Stelle ist im Manuskript belegt. Einrichtung oder Arbeitsbeginn sind in der geprüften Quelle nicht dokumentiert.",
+    "Amtlicher Einsetzungsakt, Organisationsplan, Aufgaben und Zuständigkeiten, beteiligte Ressorts und Arbeitsbeginn."],
+  ["03-011", "noEvidence", ["speech6"],
+    "Der Ministerpräsident kündigt Einschränkungen beim Gebrauch geschlechtergerechter Sprache im Verwaltungshandeln an.",
+    "Die Aussage bezieht sich auf das Verwaltungshandeln. Das Wahlziel erfasst öffentliche Einrichtungen und ist weiter gefasst.",
+    "Verbindlicher Wortlaut, Geltungsbeginn und Adressatenkreis. Erst damit lässt sich klären, ob der engere Umfang die ursprüngliche Zusage ersetzt."],
+  ["04-008", "noEvidence", ["speech6", "historyCurriculum"],
+    "Die Landesregierung kündigt die Überprüfung der Lehrpläne und mögliche erste Korrekturen zum Schuljahr 2027/28 an.",
+    "Die Ankündigung konkretisiert die historischen Schwerpunkte des Wahlprogramms nicht.",
+    "Veröffentlichte Fachlehrpläne und ein Vergleich der Gewichtung der konkret zugesagten historischen Themen."],
+  ["04-023", "partial", ["speech7", "decemberQuestions", "decemberPersonnel", "teacherHiringExceptions"],
+    "Die Regierung kündigt weniger Bürokratie im Schulalltag an. Laut MDR stellte der Bildungsminister im Rahmen der Regierungsbefragung die Übernahme von Referendaren in Halle und Magdeburg in Aussicht.",
+    "Der dokumentierte Arbeitsvertrag in Gardelegen belegt weiterhin einen Einstellungsfall. Die angekündigten Übernahmen und der Bürokratieabbau stehen zur Prüfung.",
+    "Start und Ergebnisse der bundesweiten Anwerbekampagne, tatsächlich erfolgte Übernahmen der angekündigten Gruppen und dokumentierte Änderungen im Schulalltag.",
+    undefined, "Regierungserklärung und Regierungsbefragung", [
+      {title: "Ein konkreter Einstellungsfall belegt", detail: "Laut Stadt hat eine Lehrkraft in Gardelegen ihren Arbeitsvertrag erhalten.", source: 3},
+      {title: "Bundesweite Anwerbekampagne gestartet", detail: "Start und Zahl der tatsächlich darüber gewonnenen Lehrkräfte sind offen."},
+      {title: "Lehrkräfte im Schulalltag bürokratisch entlastet", detail: "Die Rede nennt das Ziel. Dokumentierte Änderungen der Arbeitsabläufe und ihre Anwendung fehlen."}
+    ]],
+  ["06-001", "active", ["decemberQuestions", "decemberPersonnel", "policeStaff"],
+    "Laut MDR kündigte der Innenminister in der Regierungsbefragung an, die derzeit ausgebildeten Polizeianwärter 2027 zu übernehmen und ab März 150 neue Anwärter einzustellen.",
+    "Die Ankündigung präzisiert die Personalplanung. Anwärter und aktive Vollzugsbeamte sind unterschiedliche Personalgruppen.",
+    "Wirksame Personalentscheidungen und eine amtliche Stichtagszahl der aktiven Vollzugsbeamten. Anwärterzahlen separat ausweisen.",
+    undefined, "Regierungsbefragung"],
+  ["07-013", "noEvidence", ["speech4", "coronaAmnestyDebate"],
+    "Der Ministerpräsident berichtet, der Justizminister prüfe ein Corona-Aufarbeitungsgesetz.",
+    "Die Aussage belegt einen Prüfauftrag. Sie nennt keine konkrete Amnestie und keine Erstattung.",
+    "Ein Arbeitsergebnis oder Entwurf speziell zur Aufhebung einschlägiger Entscheidungen und zur Erstattung sowie später belegte Anwendungsfälle."],
+  ["07-016", "active", ["speech4"],
+    "Der Ministerpräsident berichtet ausdrücklich von einer laufenden Prüfung durch den Justizminister.",
+    "Damit ist der Beginn der Prüfung belegt. Ein Ergebnis ist im Manuskript nicht ausgewiesen.",
+    "Dokumentierter Prüfgegenstand, rechtliche Optionen und ein Ergebnisvermerk oder Entwurf."],
+  ["09-008", "partial", ["speech4", "apprenticeDriving"],
+    "Den Führerscheinzuschuss nennt die Regierung als Schwerpunkt des 100-Tage-Programms.",
+    "Der bisherige Teilbeleg bleibt bestehen. Die Rede beziffert weder die Höhe noch die Anspruchsbedingungen der Wahlzusage.",
+    "Eine Förderrichtlinie über 1.500 Euro nach erfolgreichem Abschluss in der Regelzeit, gesicherte Finanzierung und dokumentierte Bewilligungen."],
+  ["09-015", "noEvidence", ["speech5"],
+    "Der Ministerpräsident berichtet, der Aufbau einer Stabsstelle für Großansiedlungen sei angestoßen.",
+    "Das Manuskript erklärt, was die Stelle tun soll. Welcher organisatorische Schritt bereits erfolgt ist, geht daraus nicht hervor.",
+    "Ein veröffentlichter Einsetzungsakt oder Organisationsplan, eine Aufgabenbeschreibung und ein erster nachvollziehbarer Ansiedlungsfall."],
+  ["14-002", "done", ["cabinetRoster", "previousCabinetDepartments", "cabinetReshuffle", "cabinetOath", "newCabinet", "speech3"],
+    "Der Landtag dokumentiert für den 8. Dezember acht Ressortleitungen einschließlich Staatskanzlei. Zuvor waren es bei gleicher Zählweise neun. Die Regierungserklärung vom 15. Dezember bestätigt den damaligen Kabinettsbeschluss.",
+    "Der Rückgang von neun auf acht Ressortleitungen erfüllt das Kriterium. Etwaige finanzielle Einsparungen sind erst mit belastbaren Zahlen bewertbar.",
+    "", "2026-12-08", "Vereidigung und Ressortzuschnitt"],
+  ["14-005", "noEvidence", ["speechAnalysis", "decemberCompanyReview"],
+    "Der Landtagsbericht nennt eine Prüfung landeseigener Gesellschaften. Laut MDR werden Auflösung und Zusammenlegung als Optionen geprüft.",
+    "Der Prüfauftrag belegt keine Entscheidung zur Auflösung der im Wahlprogramm bezeichneten Einrichtungen.",
+    "Ein Prüfbericht mit den untersuchten Gesellschaften, Auflösungs- oder Fusionsbeschlüsse und Nachweise über deren Umsetzung."],
+  ["14-006", "noEvidence", ["speech6", "decemberAdminTOP"],
+    "Die Regierung will erste Aufgaben des Landesverwaltungsamts mit den Kommunen neu ordnen. Die abgesetzte Landtagsberatung betraf einen anderen Entwurf zum Verwaltungsverfahren.",
+    "Die Rede kündigt eine Teilmaßnahme an. Ein Vollzug oder die Ablösung des weitergehenden Wahlziels ist nicht belegt.",
+    "Liste der Aufgaben, verbindliche Übertragungsakte und Vollzugsnachweise. Gegebenenfalls eine ausdrückliche Entscheidung darüber, ob die Teilreform die vollständige Auflösung ersetzt."],
+  ["14-007", "noEvidence", ["speechAnalysis", "spendingFreeze"],
+    "Laut Landtagsbericht kündigte der Ministerpräsident an, parteipolitische Stiftungen nicht mehr aus dem Landeshaushalt zu fördern. Das veröffentlichte Manuskript enthält die Passage nicht.",
+    "Die Haushaltssperre ist belegt. Aus ihr ergibt sich bislang kein Nachweis eines spezifischen gesetzlichen Förderverbots.",
+    "Ein Gesetzentwurf, ein wirksames Gesetz und Haushalts- oder Förderunterlagen zu seiner Anwendung."],
+  ["14-015", "noEvidence", ["speech6"],
+    "Die Landesregierung kündigt an, erste Bereiche aus dem Landesverwaltungsamt herauszulösen und mit den Kommunen neu zu ordnen.",
+    "Das Manuskript belegt die Absicht. Welche Aufgaben tatsächlich übertragen werden, geht daraus noch nicht hervor.",
+    "Veröffentlichte Zuständigkeitsregelungen mit Aufgaben, neuen Trägern und Wirksamkeitsdatum sowie Vollzugsnachweise."],
+  ["15-003", "active", ["speech4", "mediaTerminationMotion", "speechSchedule", "decemberMediaTOP", "mediaTerminationProcedure"],
+    "Die Regierung bestätigt das Kündigungsvorhaben. Der Antrag 9/184 der AfD-Fraktion vom 10. Dezember fordert die Landesregierung zum Handeln auf.",
+    "Der Antrag belegt einen parlamentarischen Schritt. Die Rede dokumentiert die Position der Regierung. Eine sofortige Einleitung und das angestrebte Wirksamwerden Ende 2029 sind unterschiedliche Zeitpunkte.",
+    "Ergebnis der Beratung vom 16. Dezember zum Prüfstand noch offen. Für die Umsetzung fehlen die Zustimmung zu den konkreten Kündigungen, die bei den Vertragspartnern eingegangenen Erklärungen und das jeweilige Wirksamkeitsdatum.",
+    undefined, "Regierungserklärung", [
+      {title: "Aufforderungsantrag als Vorarbeit eingebracht", detail: "Die AfD-Fraktion reichte den Antrag 9/184 am 10. Dezember ein.", source: 1},
+      {title: "Zustimmung zu konkreten Kündigungen dokumentiert", detail: "Maßgeblich ist ein Beschluss zur jeweils ausgewiesenen Kündigung. Die angesetzte Beratung betrifft zunächst den Aufforderungsantrag."},
+      {title: "Kündigungen und Wirksamkeit nachgewiesen", detail: "Es fehlen die Erklärungen, ihr Zugang bei den Vertragspartnern und das jeweilige Wirksamkeitsdatum."}
+    ]],
+  ["17-010", "withdrawn", ["speech7", "medicineSeatsHalle2026", "medicineSeatsMagdeburg2026"],
+    "Das Wahlprogramm setzt eine Untergrenze von mindestens 20 Prozent. Die Regierungserklärung nennt für Human- und Zahnmedizin rund 20 Prozent und strebt die Umsetzung über den Doppelhaushalt 2028/29 an.",
+    "Der Monitor kennzeichnet die striktere Wahlzusage wegen der amtlich belegten Abschwächung als zurückgenommen. Eine förmliche Rücknahme ist nicht belegt. Der vor dem Regierungswechsel festgesetzte Anstieg in Humanmedizin bleibt als Ausgangsstand dokumentiert.",
+    "Für die Nachfolgezusage sind das Referenzjahr, die Kapazitäten je Fach, die Berechnung, Haushaltsmittel und neue amtliche Zulassungszahlen offen.",
+    undefined, "Zielformulierung der Landesregierung"],
+  ["17-011", "partial", ["speech7", "medicalScholarshipTerms", "ruralDoctorQuota"],
+    "Die Regierung strebt eine höhere Landarztquote von möglichst 30 Prozent an.",
+    "Die Quote betrifft den Zugang zum Studium. Die Rede ändert die Bedingungen für das getrennte Landarztstipendium nicht.",
+    "Eine wirksame Richtlinie und Vergaben mit zehnjähriger Tätigkeitspflicht sowie verzinster Rückzahlung im selben Stipendienprogramm."],
+  ["17-017", "noEvidence", ["speech4", "decemberAgenda"],
+    "Die Regierung nennt die Einsetzung eines Corona-Untersuchungsausschusses als nächsten Schwerpunkt. Der Justizminister prüft zusätzlich ein Aufarbeitungsgesetz.",
+    "Die Absicht ist bestätigt. Die Gesetzesprüfung ist ein eigener Vorgang und setzt keinen Untersuchungsausschuss ein.",
+    "Ein förmlicher Einsetzungsantrag dieser Wahlperiode und ein Einsetzungsbeschluss mit Untersuchungsauftrag.",
+    undefined, "Regierungserklärung", [
+      {title: "Förmlicher Einsetzungsantrag eingereicht", detail: "Für die laufende 9. Wahlperiode fehlt zum Prüfstand ein Antrag mit Untersuchungsauftrag."},
+      {title: "Untersuchungsausschuss eingesetzt", detail: "Der Einsetzungsbeschluss des Landtags und der beschlossene Untersuchungsauftrag fehlen."}
+    ]],
+  ["17-018", "noEvidence", ["speech7", "medicineSeatsHalle2026", "medicineSeatsMagdeburg2026"],
+    "Die Landesregierung nennt rund 20 Prozent mehr Studienplätze in Human- und Zahnmedizin und den Doppelhaushalt 2028/29 als angestrebten Finanzierungszeitraum.",
+    "Die fünf zusätzlichen Humanmedizinplätze in Halle und Magdeburg wurden bereits vor dem Regierungswechsel festgesetzt. Sie zählen zum Ausgangsstand.",
+    "Festgelegtes Referenzjahr, Haushaltsansätze und amtliche Zulassungszahlen je Fach und Standort. Offen ist auch, ob der Zielwert pro Studiengang oder zusammen berechnet werden soll."],
+  ["17-019", "noEvidence", ["speech7", "ruralDoctorQuota"],
+    "Die Regierung kündigt eine höhere Landarztquote an und nennt möglichst 30 Prozent als angestrebten Wert.",
+    "Eine Landarztquote besteht bereits. Die Rede belegt die Absicht, sie zu erhöhen. Eine wirksame Neuregelung ist in den geprüften Quellen nicht belegt.",
+    "Eine wirksame Regelung mit Quotenhöhe und Geltungsbereich sowie Zulassungszahlen, die ihre Anwendung zeigen."]
 ];
 
 const publishedReviews = {};
-for (const [rows, reviewed, defaultType] of [
+for (const [rows, reviewed, defaultType, eventDate = reviewed] of [
   [stReviewRows, stReviewDate, "Bestandsprüfung"],
-  [stReviewRechecks, "2026-12-13", "Bestandsprüfung"]
+  [stReviewRechecks, "2026-12-13", "Bestandsprüfung"],
+  [stSpeechReviews, "2026-12-16", "Regierungserklärung", "2026-12-15"]
 ]) {
   for (const [id, status, sources, evidence, reason, open, date, type, checklist] of rows) {
     const [main, ...related] = sources.map(source => stReviewSources[source]);
     const [sourceTitle, url] = main;
     (publishedReviews["ST26-" + id] ??= []).push({
-      date: date ?? reviewed,
+      date: date ?? eventDate,
       reviewed,
       type: type ?? defaultType,
       text: evidence,
