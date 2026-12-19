@@ -200,6 +200,9 @@ for (const item of coreItems) {
 }
 
 const pdf = readFileSync(new URL("koalitionsvertrag-mv-2026-2031.pdf", import.meta.url));
+const validHighlightBoxes = boxes => Array.isArray(boxes) && boxes.length > 0 && boxes.every(box =>
+  Array.isArray(box) && box.length === 4 && box.every(value => Number.isFinite(value) && value >= 0 && value <= 1) &&
+  box[0] < box[2] && box[1] < box[3]);
 const digest = createHash("sha256").update(pdf).digest("hex");
 if (read("vertragsfundstellen.js").split(/\r?\n/, 1)[0] !==
     `// Erzeugt mit erstelle-vertragsfundstellen.py. PDF-SHA256: ${digest}`) {
@@ -216,8 +219,7 @@ for (const [id, pages] of Object.entries(contractHighlights)) {
     if (!/^\d+$/.test(pageNumber) || !ranges.some(([from, to = from]) => pageNumber >= from && pageNumber <= to)) {
       errors.push(`${id}: Markierung auf Seite ${pageNumber} außerhalb der Vertragsfundstellen.`);
     }
-    if (!Array.isArray(boxes) || !boxes.length || boxes.some(box => !Array.isArray(box) || box.length !== 4 ||
-        box.some(value => !Number.isFinite(value) || value < 0 || value > 1) || box[0] >= box[2] || box[1] >= box[3])) {
+    if (!validHighlightBoxes(boxes)) {
       errors.push(`${id}: Ungültige Markierungsfläche auf Seite ${pageNumber}.`);
     }
   }
@@ -249,8 +251,7 @@ for (const [id, chapter, ref, page, last, type, measurement, title, criterion] o
   if (!marks.length) errors.push(`${id}: Markierung im Wahlprogramm fehlt.`);
   for (const [markedPage, boxes] of marks) {
     if (!/^[1-9]\d*$/u.test(markedPage) || Number(markedPage) < page || Number(markedPage) > last ||
-        !Array.isArray(boxes) || !boxes.length || boxes.some(box => !Array.isArray(box) || box.length !== 4 ||
-          box.some(value => !Number.isFinite(value) || value < 0 || value > 1) || box[0] >= box[2] || box[1] >= box[3])) {
+        !validHighlightBoxes(boxes)) {
       errors.push(`${id}: Ungültige Markierung im Wahlprogramm auf Seite ${markedPage}.`);
     }
   }
@@ -264,6 +265,26 @@ if (stCoveredChapters.size !== 17 || stRefs.size !== 323) {
 }
 if (Object.keys(stGoalMarks).length !== stIds.size || Object.keys(stExplanations).length !== stIds.size) {
   errors.push("Sachsen-Anhalt: PDF-Markierungen und Erklärtexte müssen genau den Einträgen im Wahlprogrammregister entsprechen.");
+}
+
+const speechMarksFile = "st26/regierungserklaerung-fundstellen.js";
+const speechMarks = read(speechMarksFile);
+const speechPdf = readFileSync(new URL("st26/regierungserklaerung-2026-12-15.pdf", import.meta.url));
+const speechDigest = createHash("sha256").update(speechPdf).digest("hex");
+const {stSpeechHighlights, stSpeechPageCount} = runInContext(
+  speechMarks + "\n;({stSpeechHighlights, stSpeechPageCount})",
+  createContext({}), {filename: speechMarksFile, timeout: 5000}
+);
+if (speechMarks.split(/\r?\n/, 1)[0] !== "// PDF-SHA256: " + speechDigest ||
+    !Number.isInteger(stSpeechPageCount) || stSpeechPageCount < 1 || !Object.keys(stSpeechHighlights).length) {
+  errors.push("Sachsen-Anhalt: PDF-Fassung oder Fundstellen der Regierungserklärung fehlen oder stimmen nicht überein.");
+}
+for (const [id, pages] of Object.entries(stSpeechHighlights)) {
+  const marks = Object.entries(pages);
+  if (!stIds.has(id) || !marks.length || marks.some(([page, boxes]) =>
+    !/^[1-9]\d*$/u.test(page) || Number(page) > stSpeechPageCount || !validHighlightBoxes(boxes))) {
+    errors.push(`${id}: Ungültige Fundstelle in der Regierungserklärung.`);
+  }
 }
 
 const mvSourceCount = sourceCount;

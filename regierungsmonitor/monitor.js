@@ -38,9 +38,12 @@ function element(tag, value, className) {
 
 function link(title, href, contractItemId) {
   const node = element("a", title);
-  if (href === contractUrl || href?.startsWith(contractUrl + "#")) {
-    const page = href.match(/#page=(\d+)/u)?.[1] ?? "3";
-    href = "#vertrag/" + page + (contractItemId ? "/" + contractItemId : "");
+  const supplemental = Object.entries(project.supplementalDocuments ?? {}).find(([, source]) =>
+    href === source.originalUrl || href?.startsWith(source.originalUrl + "#"));
+  if (supplemental || href === contractUrl || href?.startsWith(contractUrl + "#")) {
+    const page = href.match(/#page=(\d+)/u)?.[1] ?? (supplemental ? "1" : "3");
+    const prefix = supplemental ? `#vertrag/${supplemental[0]}/` : "#vertrag/";
+    href = prefix + page + (contractItemId ? "/" + contractItemId : "");
   }
   node.href = href;
   return node;
@@ -240,6 +243,17 @@ function renderDetail(id) {
     sourceList.append(row);
   }
   source.append(element("h2", project.sourceHeading ?? "Vertragsfundstellen"), sourceList);
+  for (const [key, supplemental] of Object.entries(project.supplementalDocuments ?? {})) {
+    const pages = Object.keys(supplemental.highlights[item.id] ?? {});
+    if (!pages.length) continue;
+    const references = element("ul", "", "source-list");
+    for (const page of pages) {
+      const row = element("li");
+      row.append(link(supplemental.title + " · S. " + page, `#vertrag/${key}/${page}/${item.id}`));
+      references.append(row);
+    }
+    source.append(element("h3", supplemental.heading), references);
+  }
   if (item.sources?.length) {
     const additionalSources = element("ul", "", "source-list");
     for (const [label, url] of item.sources) {
@@ -1174,6 +1188,7 @@ $("more").addEventListener("click", () => {
 });
 
 const overview = document.querySelectorAll("[data-overview]");
+const defaultContractTitle = $("contract-title").textContent;
 let contractReader;
 let contractReturn;
 let currentContractHash;
@@ -1195,11 +1210,16 @@ function restoreContractSource(section) {
 }
 
 function showContract(hash) {
-  const [, page, itemId] = hash.split("/");
+  const [, documentOrPage, ...rest] = hash.split("/");
+  const supplemental = Object.hasOwn(project.supplementalDocuments ?? {}, documentOrPage)
+    ? project.supplementalDocuments[documentOrPage] : undefined;
+  const [page, itemId] = supplemental ? rest : [documentOrPage, ...rest];
   const item = itemId && byId.get(itemId);
   const opening = !currentContractHash;
   currentContractHash = hash;
-  document.title = documentName + " · Regierungsmonitor";
+  const name = supplemental?.title ?? documentName;
+  document.title = name + " · Regierungsmonitor";
+  $("contract-title").textContent = supplemental?.title ?? defaultContractTitle;
   $("contract-back").href = contractReturn?.hash ?? (item ? `#vorhaben/${item.id}` : "#start");
   const origin = contractReturn?.section.id;
   $("contract-back-label").textContent = origin === "entwicklungen" ? "Zurück zur Zeitachse"
@@ -1207,16 +1227,19 @@ function showContract(hash) {
       : origin === "grundlagen" ? "Zurück zu den Grundlagen" : "Zurück zum Regierungsmonitor";
   $("contract-item").hidden = !item;
   $("contract-item").textContent = item ? item.title : "";
-  const number = Math.max(1, Number.parseInt(page, 10) || project.documentStartPage || 3);
-  $("contract-original").href = contractUrl + "#page=" + number;
+  const number = Math.max(1, Number.parseInt(page, 10) || (supplemental ? 1 : project.documentStartPage || 3));
+  $("contract-original").href = (supplemental?.originalUrl ?? contractUrl) + "#page=" + number;
   if (opening) {
     $("contract-title").focus({preventScroll: true});
     $("vertrag").scrollIntoView();
   }
-  $("contract-status").textContent = documentName + " wird geladen …";
-  contractReader ??= import("./vertragsansicht.mjs");
+  $("contract-status").textContent = name + " wird geladen …";
+  contractReader ??= import("./vertragsansicht.mjs?v=pdf-quellen-1");
   contractReader.then(({showPage}) => {
-    if (location.hash === hash) showPage(number, item?.id, contractHighlights[item?.id] ?? {}, opening, project.documentOptions);
+    if (location.hash !== hash) return;
+    const highlights = supplemental?.highlights ?? contractHighlights;
+    const options = supplemental ? {...supplemental.options, pageRoute: `#vertrag/${documentOrPage}/`} : project.documentOptions;
+    showPage(number, item?.id, highlights[item?.id] ?? {}, opening, options);
   }).catch(() => {
     if (location.hash === hash) $("contract-status").textContent = "Die Leseansicht konnte nicht geladen werden. Die Fundstelle lässt sich im Original-PDF öffnen.";
   });

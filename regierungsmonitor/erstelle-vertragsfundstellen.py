@@ -1,11 +1,13 @@
 """Erzeugt die Markierungen aus dem Zielregister und der hinterlegten PDF-Fassung.
 
 Aufruf mit installiertem pdfplumber: python regierungsmonitor/erstelle-vertragsfundstellen.py
+Für die Regierungserklärung Sachsen-Anhalt zusätzlich --regierungserklaerung angeben.
 """
 
 import hashlib
 import json
 import re
+import sys
 import unicodedata
 from collections import defaultdict
 from pathlib import Path
@@ -15,6 +17,7 @@ import pdfplumber
 
 ROOT = Path(__file__).resolve().parent
 PDF = ROOT / "koalitionsvertrag-mv-2026-2031.pdf"
+ST_SPEECH = ROOT / "st26" / "regierungserklaerung-2026-12-15.pdf"
 
 
 def normalize(text):
@@ -127,5 +130,48 @@ def main():
     print(f"{len(markings)} von {len(entries)} Einträgen mit Markierung")
 
 
+def mark_st_speech():
+    passages = {
+        "ST26-02-014": (4, "Einführung einer flächendeckenden Arbeitspflicht für Asylbewerber"),
+        "ST26-02-030": (5, "Über alle Ressorts hinweg sollen Maßnahmen entwickelt werden, um Fehlanreize für illegale Migration abzuschaffen, bestehende Möglichkeiten konsequent auszuschöpfen und die Rückführung vollziehbar ausreisepflichtiger Personen zu beschleunigen."),
+        "ST26-02-035": (5, "Wir werden unverzüglich eine Koordinierungsstelle für Remigration in der Staatskanzlei einrichten."),
+        "ST26-03-011": (6, "Ideologische Einflüsse wie Gendersprache werden wir im Verwaltungshandeln unterbinden, damit wir uns wieder aufs Wesentliche konzentrieren können."),
+        "ST26-04-008": (6, "Wir werden deshalb die Lehrpläne überprüfen und können uns bereits zum kommenden Schuljahr erste Korrekturen vorstellen."),
+        "ST26-04-023": (7, "Dazu gehört auch, dass wir unsere Lehrer stärken, ihnen den Rücken freihalten und sie von unnötiger Bürokratie entlasten."),
+        "ST26-07-013": (4, "Ergänzend prüft unser Justizminister die Möglichkeiten eines entsprechenden Aufarbeitungsgesetzes."),
+        "ST26-09-008": (4, "einem Zuschuss zum Führerschein für Auszubildende"),
+        "ST26-14-002": (3, "Dort wurde unter anderem der neue Ressortzuschnitt beschlossen, mit dem wir ein Ministerium vollständig einsparen."),
+        "ST26-14-006": (6, "Wir werden die ersten Bereiche aus dem Landesverwaltungsamt herauslösen und gemeinsam mit den Kommunen neu strukturieren."),
+        "ST26-15-003": (4, "die eingeleiteten Schritte zur Beendigung des Medienstaatsvertrages"),
+        "ST26-16-004": (6, "Der Bereich Restrukturierung im Finanzministerium arbeitet auf, was falsch lief, was wir besser machen können und welche Fehler wir in Zukunft vermeiden müssen."),
+        "ST26-17-005": (7, "Ich möchte eine flächendeckende Grundversorgung im ganzen Land und dazu braucht man nicht immer gleich ein ganzes Krankenhaus. Schnelle Hilfe vor Ort, aber spezialisierte Zentralisierung, das ist der Schlüssel für eine gute medizinische Versorgung."),
+        "ST26-17-010": (7, "In diesem Zusammenhang planen wir circa 20 % mehr Studienplätze in der Human- und auch Zahnmedizin, was wir bestmöglich mit dem Doppelhaushalt 2028/2029 schon umsetzen können."),
+        "ST26-17-017": (4, "der Einsetzung eines Corona-Untersuchungsausschusses"),
+    }
+    markings = {}
+    with pdfplumber.open(ST_SPEECH) as pdf:
+        page_count = len(pdf.pages)
+        sizes = {page.page_number: (page.width, page.height) for page in pdf.pages}
+        words = {page.page_number: page_words(page) for page in pdf.pages}
+        for item, (page, phrase) in passages.items():
+            marks = mark_passage(words[page], phrase, sizes)
+            if not marks:
+                raise SystemExit(f"{item}: Fundstelle auf Seite {page} fehlt oder ist nicht eindeutig.")
+            markings[item] = marks
+
+    digest = hashlib.sha256(ST_SPEECH.read_bytes()).hexdigest()
+    lines = ",\n".join(f"  {json.dumps(key)}: {json.dumps(value, separators=(',', ':'))}" for key, value in markings.items())
+    ST_SPEECH.with_name("regierungserklaerung-fundstellen.js").write_text(
+        f"// PDF-SHA256: {digest}\n"
+        f"const stSpeechPageCount = {page_count};\n"
+        f"const stSpeechHighlights = {{\n{lines}\n}};\n",
+        encoding="utf-8",
+        newline="\n",
+    )
+
+
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["--regierungserklaerung"]:
+        mark_st_speech()
+    else:
+        main()

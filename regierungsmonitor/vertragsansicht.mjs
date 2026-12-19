@@ -9,7 +9,7 @@ const next = document.getElementById("contract-next");
 const paper = document.getElementById("contract-paper");
 const status = document.getElementById("contract-status");
 const zoom = document.getElementById("contract-zoom");
-let documentPromise;
+const documentPromises = new Map();
 let current;
 let resize;
 
@@ -17,7 +17,7 @@ function goTo(number) {
   if (!current || location.hash !== current.hash || !Number.isInteger(number) || number < 1 || number > current.total ||
       number === current.number) return;
   const suffix = current.itemId ? "/" + current.itemId : "";
-  location.replace("#vertrag/" + number + suffix);
+  location.replace(current.pageRoute + number + suffix);
 }
 
 form.addEventListener("submit", event => {
@@ -45,10 +45,10 @@ function highlight(page, rectangles) {
 }
 
 export async function showPage(requested, itemId, highlights, opening, {
-  pdfUrl = defaultPdfUrl, markLabel = "Vertragsstelle gelb markiert"
+  pdfUrl = defaultPdfUrl, markLabel = "Vertragsstelle gelb markiert", pageRoute = "#vertrag/"
 } = {}) {
   const hash = location.hash;
-  const view = {hash, itemId};
+  const view = {hash, itemId, pageRoute};
   current = view;
   const isCurrent = () => current === view && location.hash === hash;
   if (opening) {
@@ -57,8 +57,14 @@ export async function showPage(requested, itemId, highlights, opening, {
   }
   paper.setAttribute("aria-busy", "true");
   try {
-    documentPromise ??= getDocument({url: pdfUrl, useWasm: false, isEvalSupported: false}).promise;
-    const pdf = await documentPromise;
+    if (!documentPromises.has(pdfUrl)) {
+      const pending = getDocument({url: pdfUrl, useWasm: false, isEvalSupported: false}).promise.catch(error => {
+        documentPromises.delete(pdfUrl);
+        throw error;
+      });
+      documentPromises.set(pdfUrl, pending);
+    }
+    const pdf = await documentPromises.get(pdfUrl);
     if (!isCurrent()) return;
     const number = Math.min(requested, pdf.numPages);
     Object.assign(view, {number, total: pdf.numPages});
