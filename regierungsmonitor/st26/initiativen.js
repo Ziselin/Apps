@@ -86,15 +86,15 @@ const termInitiatives = [
     topics: ["finance", "parliament"],
     origins: ["opposition"],
     actors: ["SPD-Fraktion"],
-    date: "2026-12-11",
-    stage: "Beratung für den 16. Dezember vorgesehen",
+    date: "2026-12-16",
+    stage: "Landtag lehnt Antrag ab",
     summary: "Die SPD-Fraktion will die tatsächlichen Einnahmen und Ausgaben des Landes jeden Monat veröffentlichen und den digitalen Landeshaushalt ausbauen. Dadurch soll leichter nachvollziehbar sein, wie der beschlossene Haushalt umgesetzt wird.",
-    result: "open",
-    resultNote: "Der Landtag hat den Antrag auf die Tagesordnung gesetzt. Eine Entscheidung und die Einführung der monatlichen Veröffentlichung stehen aus.",
+    result: "unsuccessful",
+    resultNote: "Der Landtag lehnte den Antrag 9/190 am 16. Dezember ab. Damit entfiel der beantragte Auftrag zur monatlichen Veröffentlichung und zum Ausbau des digitalen Landeshaushalts.",
     relatedItem: "ST26-16-009",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/190", stPrintRoot + "d0190san.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 21", stDecemberAgenda]
+      ["Landtag Sachsen-Anhalt · Abstimmung vom 16. Dezember, TOP 21", stDecemberAgenda + "#section-inner-tops110-4800"]
     ]
   },
   {
@@ -522,15 +522,15 @@ const termInitiatives = [
     topics: ["culture", "parliament"],
     origins: ["beforeGovernment"],
     actors: ["Fraktion Die Linke"],
-    date: "2026-12-11",
-    stage: "Entscheidung des Plenums für den 16. Dezember vorgesehen",
+    date: "2026-12-16",
+    stage: "Plenum folgt ablehnendem Ausschussvotum nicht",
     summary: "Der zuständige Ausschuss hat sich gegen den Entwurf des Digitalen Medien-Staatsvertrags ausgesprochen. Die Linke verlangt, dass das Plenum darüber entscheidet.",
-    result: "open",
-    resultNote: "Das Entscheidungsverlangen steht auf der Tagesordnung. Die Stellungnahme des Ausschusses nimmt die Entscheidung des Plenums nicht vorweg.",
+    result: "successful",
+    resultNote: "Das Entscheidungsverlangen erreichte sein Ziel: Das Plenum stimmte am 16. Dezember über die Stellungnahme ab und verweigerte dem ablehnenden Ausschussvotum die Zustimmung. Die Abstimmung betraf die Ausschussstellungnahme. Eine Ratifizierung des Staatsvertrags ist damit nicht belegt.",
     sources: [
       ["Landtag Sachsen-Anhalt · Entscheidungsverlangen, Drucksache 9/127", stPrintRoot + "d0127dev.pdf"],
       ["Landtag Sachsen-Anhalt · Stellungnahme, Drucksache 9/98", stPrintRoot + "d0098vun.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 16", stDecemberAgenda + "#section-inner-tops15-4795"]
+      ["Landtag Sachsen-Anhalt · Abstimmung vom 16. Dezember, TOP 16", stDecemberAgenda + "#section-inner-tops15-4795"]
     ]
   },
   {
@@ -572,14 +572,14 @@ const termInitiatives = [
     topics: ["culture"],
     origins: ["beforeGovernment"],
     actors: ["Fraktion Bündnis 90/Die Grünen"],
-    date: "2026-12-11",
-    stage: "Beratung für den 16. Dezember vorgesehen",
+    date: "2026-12-16",
+    stage: "Landtag lehnt Antrag ab",
     summary: "Die Grünen wollen eine Kommission mit Beteiligung aller Landtagsfraktionen. Sie soll Vorschläge zur journalistischen Qualität, zum Einsatz der Beitragsmittel und zu effizienteren Strukturen machen.",
-    result: "open",
-    resultNote: "Über die Einsetzung der Kommission ist noch nicht entschieden.",
+    result: "unsuccessful",
+    resultNote: "Der Landtag lehnte den Antrag 9/159 am 16. Dezember ab. Die darin vorgeschlagene Reformkommission wurde daher nicht eingesetzt.",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/159", stPrintRoot + "d0159gan.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 11 b", stDecemberAgenda + "#section-inner-tops14-4790"]
+      ["Landtag Sachsen-Anhalt · Abstimmung vom 16. Dezember, TOP 11 b", stDecemberAgenda + "#section-inner-tops14-4790"]
     ]
   },
   {
@@ -588,14 +588,15 @@ const termInitiatives = [
     topics: ["culture", "parliament"],
     origins: ["beforeGovernment"],
     actors: ["Fraktion Bündnis 90/Die Grünen"],
-    date: "2026-12-11",
-    stage: "Beratung für den 16. Dezember vorgesehen",
+    date: "2026-12-16",
+    stage: "Antrag abgelehnt, Alternativantrag angenommen",
     summary: "Die Grünen wollen Kulturförderung fachlich und transparent vergeben und vor parteipolitischer Einflussnahme schützen. Staatlich vorgegebene Bekenntniserklärungen sollen keine Fördervoraussetzung sein.",
-    result: "open",
-    resultNote: "Der Antrag steht zur Beratung an. Ein Landtagsbeschluss liegt noch nicht vor.",
+    result: "unsuccessful",
+    resultNote: "Der Landtag lehnte den Grünen-Antrag 9/160 am 16. Dezember mehrheitlich ab und nahm den gesonderten Alternativantrag 9/205 mehrheitlich an.",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/160", stPrintRoot + "d0160gan.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 9", stDecemberAgenda + "#section-inner-tops12-4788"]
+      ["Landtag Sachsen-Anhalt · Alternativantrag, Drucksache 9/205", stPrintRoot + "d0205caa.pdf"],
+      ["Landtag Sachsen-Anhalt · Beide Abstimmungen vom 16. Dezember, TOP 9", stDecemberAgenda + "#section-inner-tops12-4788"]
     ]
   },
   {
