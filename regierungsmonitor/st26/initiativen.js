@@ -595,14 +595,15 @@ const termInitiatives = [
     origins: ["government"],
     actors: ["Landesregierung unter Sven Schulze"],
     actorLabel: "Vorgelegt von",
-    date: "2026-12-15",
-    stage: "An den Ausschuss für Infrastruktur und Digitales überwiesen",
+    date: "2026-12-18",
+    stage: "Ausschusstermin am 8. Januar 2027 angesetzt",
     summary: "Die frühere Landesregierung will die kostenpflichtige Vermessungspflicht für Eigentümer aufheben. Das Land soll Gebäudeänderungen für das Kataster von Amts wegen erfassen, vor allem mit hochaufgelösten Luftbildern.",
     result: "open",
-    resultNote: "Der Landtag überwies den Gesetzentwurf am 15. Dezember nach erster Beratung. Die Ausschussberatung und ein Gesetzesbeschluss stehen aus.",
+    resultNote: "Nach der Überweisung am 15. Dezember setzte der Ausschuss für Infrastruktur und Digitales den Entwurf auf die Tagesordnung seiner Sitzung am 8. Januar 2027 um 10:15 Uhr. Unter TOP 3 soll er das weitere Verfahren abstimmen. Eine Beschlussempfehlung und ein Gesetzesbeschluss stehen aus.",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/139", stPrintRoot + "d0139lge.pdf"],
-      ["Landtag Sachsen-Anhalt · Überweisung, TOP 12", stDecemberAgenda + "#section-inner-tops09-4791"]
+      ["Landtag Sachsen-Anhalt · Überweisung, TOP 12", stDecemberAgenda + "#section-inner-tops09-4791"],
+      ["Landtag Sachsen-Anhalt · Ausschusseinladung vom 18. Dezember, 9/AID/3, TOP 3", "https://padoka.landtag.sachsen-anhalt.de/files/aussch/wp9/AID/einlad/aid003e9.pdf#page=1"]
     ]
   },
   {
