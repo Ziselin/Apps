@@ -1,5 +1,9 @@
 # Changelog – Andere
 
+## 0.3.0 – 2026-12-20
+
+- Constructor mit Windows-Download und Sandkasten für den Argumentationsaufbau aufgenommen.
+
 ## 0.2.0 – 2026-12-20
 
 - Bereichsübersicht vollständig auf die aktuelle Struktur und Gestaltung der Ziselin-Startseite umgestellt.

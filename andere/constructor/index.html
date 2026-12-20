@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3efe6">
+  <title>Constructor · Ziselin</title>
+  <link rel="icon" href="./constructor-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/ui/buttons.css">
+  <link rel="stylesheet" href="./constructor.css">
+  <script src="./constructor.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <nav aria-label="Bereichsnavigation">
+      <a href="../index.html">← Ziselin / Andere</a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro">
+      <img src="./constructor-icon.svg" width="80" height="80" alt="">
+      <div>
+        <h1>Constructor</h1>
+        <p>Fragen klären, Thesen begründen und daraus Texte entwickeln.</p>
+      </div>
+    </div>
+    <section class="panel" aria-labelledby="desktop-title">
+      <h2 id="desktop-title">Desktop-Download</h2>
+      <p><a class="z-ui-button download-link" href="https://github.com/Ziselin/Apps/releases/download/constructor-v0.1.0/Constructor-Setup-0.1.0-win-x64.exe">Constructor für Windows herunterladen</a></p>
+      <p>Version 0.1.0 · Windows x64 · 124 MB · unsignierter Prototyp</p>
+    </section>
+    <section class="panel" aria-labelledby="sandbox-title">
+      <h2 id="sandbox-title">Sandkasten für den Argumentationsaufbau</h2>
+      <p id="save-hint">Deine Eingaben werden nicht automatisch gespeichert. Lade die Kette als Markdown-Datei herunter, wenn du sie behalten möchtest.</p>
+      <form id="argument-form" aria-describedby="save-hint">
+        <label>Fragestellung<textarea name="question" rows="2" placeholder="Welche Frage willst du klären?"></textarea></label>
+        <label>These<textarea name="thesis" rows="2" placeholder="Was ist deine vorläufige Antwort?"></textarea></label>
+        <label>Begründung<textarea name="reason" rows="3" placeholder="Was spricht für deine These?"></textarea></label>
+        <label>Einwand<textarea name="objection" rows="2" placeholder="Was könnte dagegen sprechen?"></textarea></label>
+        <label>Erwiderung<textarea name="response" rows="2" placeholder="Wie antwortest du auf den Einwand?"></textarea></label>
+        <div class="form-actions">
+          <button type="submit" class="z-ui-button" id="export-argument" disabled>Markdown herunterladen</button>
+          <span role="status" id="export-status"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Constructor – Engineering-Manifest
+
+## Präambel
+
+Constructor unterstützt die strukturierte Vorbereitung von Texten. Der Eintrag im Bereich Andere ist die Anlaufstelle für die geplante lokale Desktop-App und bietet einen kleinen Sandkasten für Argumentationsketten.
+
+## Zuständigkeit
+
+- Der Webbereich liegt unter `andere/constructor` und folgt den Ziselin- und Andere-Manifesten.
+- Der Sandkasten arbeitet ohne automatische Browser-Persistenz. Eingaben können als Markdown-Datei mitgenommen werden.
+- Der Desktop-Bereich weist den tatsächlichen Veröffentlichungsstand aus. Downloadlinks setzen verfügbare Installationsdateien voraus.
+- Die Electron-App speichert Manuskript und Planung zusammen in einer versionierten lokalen Projektdatei im JSON-Format. Dateizugriffe erfolgen im Hauptprozess über native Dialoge.
+- Die Desktop-App bindet den lokalen TypeMap-Editor und seine Vorschau direkt ein. Constructor speichert den Markdowntext im bestehenden Projektformat.
+- Windows-Installationspakete übernehmen die gemeinsamen TypeMap-Quellen beim Build und legen sie mit den benötigten Ziselin-Ressourcen als Bestandteil der Installation ab.
