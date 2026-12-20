@@ -7,8 +7,8 @@
   <title>Constructor · Ziselin</title>
   <link rel="icon" href="./constructor-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/ui/buttons.css">
-  <link rel="stylesheet" href="./constructor.css">
-  <script src="./constructor.js" defer></script>
+  <link rel="stylesheet" href="./constructor.css?v=2">
+  <script src="./constructor.js?v=2" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -31,18 +31,41 @@
     </section>
     <section class="panel" aria-labelledby="sandbox-title">
       <h2 id="sandbox-title">Sandkasten für den Argumentationsaufbau</h2>
-      <p id="save-hint">Deine Eingaben werden nicht automatisch gespeichert. Lade die Kette als Markdown-Datei herunter, wenn du sie behalten möchtest.</p>
-      <form id="argument-form" aria-describedby="save-hint">
+      <p>Pro stützt den zugeordneten Punkt, Contra widerspricht ihm. Ein Contra zu einem Einwand ist also eine Erwiderung.</p>
+      <div id="topic">
         <label>Fragestellung<textarea name="question" rows="2" placeholder="Welche Frage willst du klären?"></textarea></label>
         <label>These<textarea name="thesis" rows="2" placeholder="Was ist deine vorläufige Antwort?"></textarea></label>
-        <label>Begründung<textarea name="reason" rows="3" placeholder="Was spricht für deine These?"></textarea></label>
-        <label>Einwand<textarea name="objection" rows="2" placeholder="Was könnte dagegen sprechen?"></textarea></label>
-        <label>Erwiderung<textarea name="response" rows="2" placeholder="Wie antwortest du auf den Einwand?"></textarea></label>
+      </div>
+      <div class="sandbox-layout">
+        <section aria-labelledby="tree-title">
+          <h3 id="tree-title">Argumentationsbaum</h3>
+          <div class="tree-root"><strong>These</strong><p id="tree-thesis">Noch keine These erfasst</p></div>
+          <div id="argument-tree"></div>
+          <form id="argument-form">
+            <h4 id="form-title">Punkt hinzufügen</h4>
+            <label>Bezugspunkt<select name="parent"></select></label>
+            <label>Beziehung<select name="relation"><option value="pro">Pro · stützt den Bezugspunkt</option><option value="contra">Contra · widerspricht dem Bezugspunkt</option></select></label>
+            <label>Argument oder Einwand<textarea name="argument" rows="3" required></textarea></label>
+            <div class="form-actions">
+              <button type="submit" class="z-ui-button" id="commit-point">Punkt hinzufügen</button>
+              <button type="button" class="z-ui-button" id="cancel-edit" hidden>Abbrechen</button>
+            </div>
+          </form>
+        </section>
+        <section class="outline" aria-labelledby="outline-title">
+          <h3 id="outline-title">Aufbau</h3>
+          <p>Übernimm Punkte aus dem Baum und bringe sie in die Reihenfolge deines Textes.</p>
+          <p id="outline-empty">Noch keine Punkte übernommen.</p>
+          <ol id="outline-list"></ol>
+        </section>
+      </div>
+      <div class="sandbox-export">
+        <p>Deine Eingaben werden nicht automatisch gespeichert. Der Markdown-Download enthält die These, den Baum und den geordneten Aufbau.</p>
         <div class="form-actions">
-          <button type="submit" class="z-ui-button" id="export-argument" disabled>Markdown herunterladen</button>
+          <button type="button" class="z-ui-button" id="export-argument" disabled>Markdown herunterladen</button>
           <span role="status" id="export-status"></span>
         </div>
-      </form>
+      </div>
     </section>
   </main>
 </body>

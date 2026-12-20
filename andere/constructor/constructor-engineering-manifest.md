@@ -8,6 +8,7 @@ Constructor unterstützt die strukturierte Vorbereitung von Texten. Der Eintrag 
 
 - Der Webbereich liegt unter `andere/constructor` und folgt den Ziselin- und Andere-Manifesten.
 - Der Sandkasten arbeitet ohne automatische Browser-Persistenz. Eingaben können als Markdown-Datei mitgenommen werden.
+- Pro und Contra beziehen sich auf den jeweiligen Elternpunkt. Verstrebungen mit mehreren Eltern und zyklische Zuordnungen sind im Argumentationsbaum ausgeschlossen. Der Aufbau verweist in frei gewählter Reihenfolge auf Punkte aus diesem Baum.
 - Der Desktop-Bereich weist den tatsächlichen Veröffentlichungsstand aus. Downloadlinks setzen verfügbare Installationsdateien voraus.
 - Die Electron-App speichert Manuskript und Planung zusammen in einer versionierten lokalen Projektdatei im JSON-Format. Dateizugriffe erfolgen im Hauptprozess über native Dialoge.
 - Die Desktop-App bindet den lokalen TypeMap-Editor und seine Vorschau direkt ein. Constructor speichert den Markdowntext im bestehenden Projektformat.
