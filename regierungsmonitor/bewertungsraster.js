@@ -24,7 +24,8 @@ const statuses = {
   noEvidence: ["Kein Schritt belegt", "Bei der letzten redaktionellen Prüfung lag kein Beleg für einen konkreten Schritt vor."],
   active: ["In Arbeit", "Ein konkreter Schritt ist belegt."],
   partial: ["Teilweise erfüllt", "Ein abgrenzbarer Teil ist nachweislich erfüllt."],
-  done: ["Kriterium erfüllt", "Der Beleg erfüllt das Prüfkriterium der jeweiligen Zusage."],
+  fulfilledSoFar: ["Bislang erfüllt", "Eine laufende Zusage ist für den ausgewiesenen Zeitraum belegt. Die nächste Prüfung steht auf der Detailkarte."],
+  done: ["Kriterium erfüllt", "Der Beleg erfüllt das gesamte Prüfkriterium der Zusage, einschließlich eines gegebenenfalls verlangten Zeitraums."],
   withdrawn: ["Aufgegeben oder zurückgenommen", "Eine Quelle belegt die Aufgabe oder Rücknahme."]
 };
 

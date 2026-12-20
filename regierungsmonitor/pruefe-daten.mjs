@@ -75,6 +75,18 @@ function checkSourceList(sources, label) {
   }
 }
 
+function checkFulfillment(review, label) {
+  if (review.status === "fulfilledSoFar") {
+    if (!isRecord(review.fulfillment)) {
+      errors.push(`${label}: Bei „Bislang erfüllt“ fehlen der belegte Zeitraum und die nächste Prüfung.`);
+      return;
+    }
+    requireText(review.fulfillment, ["period", "nextCheck"], label);
+  } else if (review.fulfillment !== undefined) {
+    errors.push(`${label}: Der belegte Erfüllungszeitraum gehört zum Status „Bislang erfüllt“.`);
+  }
+}
+
 function checkChecklist(review, label) {
   const {checklist} = review;
   if (checklist === undefined) return;
@@ -216,6 +228,7 @@ for (const [id, reviews] of Object.entries(publishedReviews)) {
     checkSource(review.sourceTitle, review.url, `${label}, Hauptquelle`);
     checkSourceList(review.relatedSources, `${label}, ergänzende Belege`);
     checkChecklist(review, label);
+    checkFulfillment(review, label);
 
     if (review.status === undefined) continue;
     if (!publishableStatuses.has(review.status) || item?.type === "L") {
@@ -372,6 +385,7 @@ for (const [id, reviews] of Object.entries(stReviews)) {
     checkSource(review.sourceTitle, review.url, `${label}, Hauptquelle`);
     checkSourceList(review.relatedSources, `${label}, ergänzende Belege`);
     checkChecklist(review, label);
+    checkFulfillment(review, label);
     if (["noEvidence", "active", "partial"].includes(review.status)) requireText(review, ["open"], label);
   }
 }

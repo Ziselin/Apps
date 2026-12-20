@@ -344,6 +344,9 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
 .detail-status-open strong { display: block; font-size: .88rem; }
 .detail-status-meta { justify-content: space-between; border-top: 1px solid var(--line); padding-top: .5rem; }
 .detail-status-meta a { font-size: .88rem; font-weight: 650; }
+.detail-fulfillment { display: grid; gap: .15rem; margin-block: .7rem; }
+.detail-fulfillment dt { font-weight: 700; }
+.detail-fulfillment dd { margin: 0 0 .4rem; }
 #detail-evidence-title { scroll-margin-block-start: 1.2rem; }
 .reform-timeline, .reform-related { margin-block: 1.75rem; }
 .reform-steps { margin: 0; padding: 0; list-style: none; }
@@ -404,8 +407,11 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
 .graphic-steps p { margin: .3rem 0 0; }
 .badge { display: inline-flex; gap: .38em; align-items: baseline; padding: .15rem .5rem; background: #e7e5df; color: #414f57; font-size: .81rem; font-weight: 720; }
 .badge::before { content: "○"; font-weight: 750; }
-.badge.done, .progress-cell.done { background: #d7ecdf; color: #10513c; }
+.badge.done { background: #126544; color: #fff; }
+.progress-cell.done { background: #187554; color: #104c36; }
 .badge.done::before { content: "✓"; }
+.badge.fulfilledSoFar, .progress-cell.fulfilledSoFar { background: #d8efdf; color: #236043; }
+.badge.fulfilledSoFar::before { content: "◷"; }
 .badge.active, .progress-cell.active { background: #e0e9fa; color: #254681; }
 .badge.active::before { content: "→"; }
 .badge.partial, .progress-cell.partial { background: #e5c7ee; color: #563077; }
@@ -441,6 +447,7 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
   aspect-ratio: 1;
   border: 1px solid #96968c;
   border-radius: 2px;
+  padding: 0;
   background: #e7e5df;
 }
 .progress-cell:hover { box-shadow: inset 0 0 0 2px var(--ink); }
@@ -449,7 +456,17 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
 .progress-cell.notApplicable {
   background: repeating-linear-gradient(135deg, var(--sheet) 0 3px, #d6d3ca 3px 4px);
 }
-.progress-cell:is(.done, .active, .partial, .withdrawn) { border-color: currentColor; }
+.progress-cell:is(.done, .fulfilledSoFar, .active, .partial, .withdrawn) { border-color: currentColor; }
+.progress-cell.fulfilledSoFar::after {
+  content: "";
+  display: block;
+  width: .55rem;
+  max-width: 40%;
+  aspect-ratio: 1;
+  margin: auto;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
 .progress-cell.withdrawn {
   background-image:
     linear-gradient(to bottom right, transparent calc(50% - 1px), currentColor calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px)),
@@ -468,7 +485,8 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
   border: 1px solid var(--line);
   background: var(--sheet);
 }
-.progress-status.done { --progress-track: #d7ecdf; --progress-fill: #10513c; }
+.progress-status.done { --progress-track: #d7ecdf; --progress-fill: #126544; }
+.progress-status.fulfilledSoFar { --progress-track: #d8efdf; --progress-fill: #588b6b; }
 .progress-status.partial { --progress-track: #e5c7ee; --progress-fill: #713383; }
 .progress-status.active { --progress-track: #e0e9fa; --progress-fill: #3c65a4; }
 .progress-status.withdrawn { --progress-track: #f6e1de; --progress-fill: #842e24; }

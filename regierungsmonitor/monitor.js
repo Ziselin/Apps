@@ -108,6 +108,7 @@ function renderEvent(event, showDate = true) {
   if (event.status) {
     article.append(badge(event.status, byId.get(event.item)));
     if (event.reason !== event.evidence) article.append(element("p", event.reason));
+    if (event.fulfillment) article.append(element("p", "Belegter Zeitraum · " + event.fulfillment.period, "meta"));
   }
   return article;
 }
@@ -379,6 +380,12 @@ function renderDetailStatus(item, hasEvidence) {
   summary.append(header);
   summary.append(element("p", review.reason));
   if (review.status === "unchecked" || review.status === "notApplicable") return summary;
+  if (review.fulfillment) {
+    const coverage = element("dl", "", "detail-fulfillment");
+    coverage.append(element("dt", "Belegter Zeitraum"), element("dd", review.fulfillment.period),
+      element("dt", "Nächste Prüfung"), element("dd", review.fulfillment.nextCheck));
+    summary.append(coverage);
+  }
   if (review.open && review.status !== "done") {
     const open = element("p", "", "detail-status-open");
     open.append(element("strong", "Offen"), element("span", review.open));
@@ -527,7 +534,7 @@ function renderTouchStatus(status, label, items, total) {
 }
 
 function renderProgress(entries, hasReforms) {
-  const ratedStatuses = ["done", "partial", "active", "withdrawn", "noEvidence"];
+  const ratedStatuses = ["done", "fulfilledSoFar", "partial", "active", "withdrawn", "noEvidence"];
   const openStatuses = ["unchecked", "notApplicable"];
   const order = [...ratedStatuses, ...openStatuses];
   const byStatus = new Map(order.map(status => [status, []]));
@@ -697,9 +704,11 @@ function summarizeChapter(title, chapter) {
     const count = items.length;
     const checked = items.filter(item => !["unchecked", "notApplicable"].includes(current(item).status)).length;
     const fulfilled = items.filter(item => current(item).status === "done").length;
-    const result = {core: "umgesetzt oder Zielwert erreicht", B: "für den Prüfzeitraum belegt",
+    const fulfilledSoFar = items.filter(item => current(item).status === "fulfilledSoFar").length;
+    const result = {core: "umgesetzt oder Zielwert erreicht", B: "vollständig erfüllt",
       P: "Prüfungen abgeschlossen", I: "Schritte des Landes belegt"}[kind];
-    const outcome = result ? formatNumber.format(fulfilled) + "/" + formatNumber.format(count) + " " + result : "";
+    const completed = result ? formatNumber.format(fulfilled) + "/" + formatNumber.format(count) + " " + result : "";
+    const outcome = [completed, fulfilledSoFar ? formatNumber.format(fulfilledSoFar) + "/" + formatNumber.format(count) + " bislang erfüllt" : ""].filter(Boolean).join(" · ");
     const heading = title + " · " + label;
     const description = formatNumber.format(count) + (count === 1 ? " Eintrag" : " Einträge") +
       " · " + (outcome || (kind === "L" ? "Leitbild" : "Entwicklung ohne festen Zielwert")) +
