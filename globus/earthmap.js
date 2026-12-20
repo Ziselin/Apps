@@ -62,7 +62,7 @@ const EARTHMAP_PROJECT_DISPLAY_STYLE_VERSION = "boundary-hierarchy-v1";
 const EARTHMAP_MAX_ACTIVE_ADMIN_LEVEL = 1;
 // EarthMap-Manifest: Diese App wird über normalisierte Boundary-Sets,
 // GearBoxes und robuste Render-Commits erweitert. Neue Datenquellen oder
-// Matchingpfade müssen die Regeln in `earthmap/earthmap-engineering-manifest.md`
+// Matchingpfade müssen die Regeln in `globus/globus-engineering-manifest.md`
 // einhalten: keine zweite Geometriewahrheit, keine Parent-Codes als Identität,
 // keine doppelten Einheiten durch getrennte Geometrieteile, keine UI-Blockade
 // durch Hydrierung. Das allgemeine App-Manifest liegt unter
@@ -914,7 +914,7 @@ function createOsmTopographicMapItem() {
   };
 }
 
-function createEarthMapProject(title = "Neues Earth-Map-Projekt") {
+function createEarthMapProject(title = "Neues Globus-Projekt") {
   return {
     id: `earthmap-${Date.now()}`,
     title,
@@ -1080,7 +1080,7 @@ function normalizeSearchDataLayerProvenance(layer) {
   const commonSearchNote = layer.gearBox?.source?.note || [...new Set(rowNotes)][0] || layer.title || "";
   layer.gearBox = layer.gearBox || {};
   layer.gearBox.source = {
-    label: "EarthMap-Suche",
+    label: "Globus-Suche",
     url: "",
     accessed_at: layer.gearBox.source?.accessed_at || layer.importedAt?.slice?.(0, 10) || new Date().toISOString().slice(0, 10),
     ...(layer.gearBox.source || {}),
@@ -1099,7 +1099,7 @@ function normalizeSearchDataLayerProvenance(layer) {
     ...match,
     source: {
       ...(match?.source || {}),
-      label: match?.source?.label || table.rows[index]?.source_label || "EarthMap-Suche",
+      label: match?.source?.label || table.rows[index]?.source_label || "Globus-Suche",
       accessed_at: match?.source?.accessed_at || table.rows[index]?.source_accessed_at || layer.gearBox.source.accessed_at,
       note: commonSearchNote,
     },
@@ -1133,7 +1133,7 @@ function sanitizeProjectForStorage(project) {
 
 function normalizeProject(project) {
   const normalized = {
-    ...createEarthMapProject(project?.title || "Earth-Map-Projekt"),
+    ...createEarthMapProject(project?.title || "Globus-Projekt"),
     ...project,
     boundarySets: Array.isArray(project?.boundarySets) && project.boundarySets.length ? project.boundarySets : createDefaultBoundarySets(),
     libraryFolders: normalizeLibraryFolders(project?.libraryFolders),
@@ -3713,7 +3713,7 @@ function toggleTheme() {
 }
 
 function getEarthMapExportTitle() {
-  return getActiveProject()?.title || "Earth Map";
+  return getActiveProject()?.title || "Globus";
 }
 
 function getLiveRenderBackgroundColor() {
@@ -4060,7 +4060,7 @@ function buildEarthMapHtmlExport() {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Earth Map</title>
+  <title>Globus</title>
   <style>
     :root { color-scheme: light; }
     * { box-sizing: border-box; }
@@ -4582,7 +4582,7 @@ function getEarthMapMapLibreStyle() {
   const style = getContinentalRenderStyle();
   return {
     version: 8,
-    name: "EarthMap MapLibre Pilot",
+    name: "Globus MapLibre",
     sources: {},
     layers: [
       {

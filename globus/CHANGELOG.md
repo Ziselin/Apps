@@ -1,4 +1,10 @@
-# Changelog – EarthMap
+# Changelog – Globus
+
+## 2026-12-20 · Umbenennung
+
+- Die App heißt jetzt „Globus“.
+- Die Hauptadresse lautet `globus/`; die bisherige Adresse `earthmap/` leitet kompatibel weiter.
+- Seitentitel, Kopfzeile, Startseitenkachel und sichtbare App-Texte wurden auf „Globus“ umgestellt.
 
 ## 2026-12-20
 

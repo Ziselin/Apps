@@ -1,14 +1,14 @@
-# EarthMap Engineering Manifest
+# Globus Engineering Manifest
 
 ## Präambel
 
-EarthMap ist eine kartenbasierte Anwendung zur räumlichen Darstellung, Suche und Einordnung historischer und gegenwärtiger Orte, Grenzen und zugehöriger Fachdaten.
+Globus ist eine kartenbasierte Anwendung zur räumlichen Darstellung, Suche und Einordnung historischer und gegenwärtiger Orte, Grenzen und zugehöriger Fachdaten.
 
-Dieses Manifest bündelt die Regeln, die sich beim Aufbau der EarthMap herausgebildet haben. Es soll verhindern, dass spätere Datenimporte, Suchlogiken oder Rendering-Umbauten alte Fehler wieder einschleppen.
+Dieses Manifest bündelt die Regeln, die sich beim Aufbau von Globus herausgebildet haben. Es soll verhindern, dass spätere Datenimporte, Suchlogiken oder Rendering-Umbauten alte Fehler wieder einschleppen.
 
 ## Stellung in der Manifestordnung
 
-Dieses Manifest regelt den spezifischen Kompetenzbereich von EarthMap. Es ergänzt das Ziselin-Organisationsmanifest und das Atlas-Projektmanifest. Erkannte Widersprüche werden vor einer Implementierungsänderung gemeinsam geklärt und nicht stillschweigend überschrieben.
+Dieses Manifest regelt den spezifischen Kompetenzbereich von Globus. Es ergänzt das Ziselin-Organisationsmanifest und das Atlas-Projektmanifest. Erkannte Widersprüche werden vor einer Implementierungsänderung gemeinsam geklärt und nicht stillschweigend überschrieben.
 
 ## 1. Boundary-Sets sind die räumliche Wahrheit
 

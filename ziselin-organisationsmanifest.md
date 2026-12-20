@@ -137,7 +137,7 @@ Dieses Manifest beschreibt verbindliche organisatorische Regeln für das gesamte
 ## Manifestbestand
 
 - `atlas-engineering-manifest.md` – Projekt Atlas
-- `earthmap/earthmap-engineering-manifest.md` – EarthMap
+- `globus/globus-engineering-manifest.md` – Globus
 - `sourcerer/sourcerer-engineering-manifest.md` – Sourcerer
 - `timemap/timemap-engineering-manifest.md` – TimeMap
 - `typemap/typemap-engineering-manifest.md` – TypeMap

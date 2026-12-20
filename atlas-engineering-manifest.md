@@ -2,9 +2,9 @@
 
 ## Präambel
 
-Atlas verbindet Werkzeuge zur räumlichen, zeitlichen, textuellen und quellenbezogenen Erschließung von Wissen. EarthMap, TimeMap, TypeMap und Sourcerer sollen Inhalte strukturiert erfassen, nachvollziehbar verknüpfen und anschaulich darstellen.
+Atlas verbindet Werkzeuge zur räumlichen, zeitlichen, textuellen und quellenbezogenen Erschließung von Wissen. Globus, TimeMap, TypeMap und Sourcerer sollen Inhalte strukturiert erfassen, nachvollziehbar verknüpfen und anschaulich darstellen.
 
-Dieses Manifest hält die gemeinsamen Architekturregeln des Projekts Atlas fest. Es gilt für EarthMap, Sourcerer, TimeMap und TypeMap. Es ist kein Produkttext, sondern eine Arbeitsgrundlage für künftige Eingriffe am Atlas-Code.
+Dieses Manifest hält die gemeinsamen Architekturregeln des Projekts Atlas fest. Es gilt für Globus, Sourcerer, TimeMap und TypeMap. Es ist kein Produkttext, sondern eine Arbeitsgrundlage für künftige Eingriffe am Atlas-Code.
 
 ## Stellung in der Manifestordnung
 
