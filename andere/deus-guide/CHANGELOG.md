@@ -7,6 +7,7 @@
 - Goldtöne auf fachliche Akzente und die Metallvisualisierung begrenzt; Assistent und gespeichertes Finetuning bleiben funktional unverändert.
 - Versionierte Browser-Schnittstelle für Agentenempfehlungen, Erklärungen, Finetuning, Vor-Ort-Hilfe und Zurücksetzen ergänzt.
 - Maschinenlesbaren Agentenvertrag als Grundlage für eine spätere Electron- oder MCP-Anbindung aufgenommen.
+- Versionskennungen für Stylesheet und Programmlogik ergänzt, damit veröffentlichte Aktualisierungen nicht durch alte Browser-Caches verdeckt werden.
 
 ## 0.3.1 – 2026-11-21
 
