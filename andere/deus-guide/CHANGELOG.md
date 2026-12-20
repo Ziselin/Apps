@@ -1,5 +1,13 @@
 # Changelog – Deus Guide
 
+## 0.5.0 – 2026-12-20
+
+- Oberfläche an die gemeinsame Gestaltung der Ziselin-Apps angeglichen.
+- Helles Ziselin-Farbsystem, App-Kopf mit Ziselin-Vogel sowie einheitliche Karten, Schaltflächen und Fokuszustände eingeführt.
+- Goldtöne auf fachliche Akzente und die Metallvisualisierung begrenzt; Assistent und gespeichertes Finetuning bleiben funktional unverändert.
+- Versionierte Browser-Schnittstelle für Agentenempfehlungen, Erklärungen, Finetuning, Vor-Ort-Hilfe und Zurücksetzen ergänzt.
+- Maschinenlesbaren Agentenvertrag als Grundlage für eine spätere Electron- oder MCP-Anbindung aufgenommen.
+
 ## 0.3.1 – 2026-11-21
 
 - Irreführenden Bodenquerschnitt mit vermeintlich erkannten tiefen Münzen aus dem Finetuning entfernt.

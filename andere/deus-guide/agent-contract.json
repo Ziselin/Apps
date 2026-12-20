@@ -1,0 +1,22 @@
+{
+  "name": "ziselin-deus-guide",
+  "version": "1.0.0",
+  "description": "Lokale, deterministische Agentenschnittstelle für Empfehlungen und Finetuning des XP Deus II.",
+  "browserGlobal": "DeusGuideAgent",
+  "events": { "deusguide:change": { "detail": ["reason", "current"] } },
+  "operations": {
+    "getCapabilities": { "mutates": false },
+    "recommend": { "mutates": false, "input": ["terrain", "target", "trash", "priority"] },
+    "setCurrent": { "mutates": true, "input": ["terrain", "target", "trash", "priority"] },
+    "getCurrent": { "mutates": false },
+    "applyFineTuning": { "mutates": true, "input": ["sensitivity", "reactivity", "discrimination", "bottle", "salt", "iron"] },
+    "explainSetting": { "mutates": false, "input": ["label"] },
+    "getTunerAdvice": { "mutates": false, "input": ["noise", "iron", "caps", "depth", "salt", "coil"] },
+    "reset": { "mutates": true }
+  },
+  "safety": [
+    "Empfehlungen versprechen weder eine bestimmte Ortungstiefe noch eine sichere Materialerkennung.",
+    "Gold, Folie und andere niedrig leitende Ziele können sich im Leitwert überlappen.",
+    "Rechtslage und Suchgenehmigungen müssen unabhängig von der App geprüft werden."
+  ]
+}

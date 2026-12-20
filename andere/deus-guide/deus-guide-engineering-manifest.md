@@ -1,5 +1,17 @@
 # Deus Guide – Engineering-Manifest
 
+## Gestaltungsprinzip
+
+Die App folgt der gemeinsamen Ziselin-Anwendungssprache: heller milchfarbener Arbeitsraum, dunkelgrüne Typografie, Ziselin-Vogel als Rücksprung zur Startseite, zurückhaltende halbtransparente Karten und feine Konturen. Fachliche Goldtöne werden nur für Metallbezug, aktive Messwerte und notwendige Hervorhebungen eingesetzt.
+
+## Agentenschnittstelle
+
+- `window.DeusGuideAgent` stellt die deterministische Fachlogik unabhängig von einer konkreten KI bereit.
+- Empfehlungen verändern den App-Zustand nur über `setCurrent`; `recommend` und alle Erklärfunktionen bleiben lesend.
+- Mutationen lösen das Ereignis `deusguide:change` aus und werden wie manuelle Änderungen lokal gespeichert.
+- Der maschinenlesbare Vertrag liegt in `agent-contract.json`. Eine spätere Electron-Preload-Bridge oder ein MCP-Server darf ausschließlich diese definierte Oberfläche freigeben.
+- API-Schlüssel dürfen niemals im Renderer oder im Browser-Storage gespeichert werden. Ein integriertes Modell benötigt einen abgesicherten Backend- oder Electron-Main-Prozess.
+
 ## Präambel
 
 Deus Guide ist ein mobiler, einsteigerfreundlicher Einstellungsassistent für den XP Deus II. Die Anwendung übersetzt Suchort, Zielart und Platzbedingungen in nachvollziehbare Ausgangseinstellungen, ohne eine technisch unmögliche sichere Materialbestimmung zu versprechen.
