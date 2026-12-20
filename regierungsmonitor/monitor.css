@@ -133,6 +133,7 @@ strong, .chapter-total, .timeline-date { font-variant-numeric: tabular-nums; }
 [data-kind="I"] { --kind: #275b83; --kind-pale: #e1edf4; }
 [data-kind="E"] { --kind: #bd8a37; --kind-pale: #f4e8cc; }
 [data-kind="L"] { --kind: #827369; --kind-pale: #ece6dc; }
+[data-kind="R"] { --kind: #8c3d5a; --kind-pale: #f3e5eb; }
 .chapter-legend {
   display: flex;
   flex-wrap: wrap;
@@ -344,6 +345,18 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
 .detail-status-meta { justify-content: space-between; border-top: 1px solid var(--line); padding-top: .5rem; }
 .detail-status-meta a { font-size: .88rem; font-weight: 650; }
 #detail-evidence-title { scroll-margin-block-start: 1.2rem; }
+.reform-timeline, .reform-related { margin-block: 1.75rem; }
+.reform-steps { margin: 0; padding: 0; list-style: none; }
+.reform-steps li { padding: .8rem 0 .85rem 1rem; border-inline-start: 2px solid #bf8ba0; }
+.reform-steps li + li { border-top: 1px solid var(--line); }
+.reform-steps h3 { margin: .15rem 0 .3rem; font-size: 1.1rem; }
+.reform-steps p { margin: 0 0 .35rem; }
+.reform-steps a { font-size: .88rem; font-weight: 650; }
+.reform-outcomes { background: #f3e5eb; border-top-color: #8c3d5a; }
+.reform-outcomes dl { margin: 0; }
+.reform-outcomes dt { font-weight: 700; }
+.reform-outcomes dd { margin: .15rem 0 .75rem; }
+.reform-outcomes dd:last-child { margin-bottom: 0; }
 #detail .measurement { margin-block: 1.6rem; padding: 1rem 1.15rem; border: 1px solid var(--rule); border-left: .3rem solid var(--violet); background: #f3edf6; }
 .measurement h3 { font-size: 1.05rem; }
 .measure-level { margin-block: .4rem; font-weight: 750; color: var(--violet); }

@@ -14,9 +14,9 @@ const context = createContext({});
 for (const file of scripts.slice(0, monitor)) {
   runInContext(read(file), context, {filename: file, timeout: 5000});
 }
-const {items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights,
-  pressCoverage, pressTypes} = runInContext(
-  "({items: project.items, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights, pressCoverage, pressTypes})", context
+const {items, reforms, contractChapters, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews,
+  contractHighlights, pressCoverage, pressTypes} = runInContext(
+  "({items: project.items, reforms: project.reforms ?? [], contractChapters, chapterTexts, types, measurements, statuses, isCoreItem, publishedReviews, contractHighlights, pressCoverage, pressTypes})", context
 );
 const stRegister = read("st26/zielregister.js");
 const stGovernmentGoalsFile = "st26/regierungserklaerung-ziele.js";
@@ -157,6 +157,37 @@ for (const item of items) {
 
 for (const id of Object.keys(chapterTexts)) {
   if (!itemsById.has(id)) errors.push(`${id}: Erklärtext ohne passenden Registereintrag.`);
+}
+
+const reformIds = new Set();
+for (const reform of reforms) {
+  const {id, chapter, type, reviewed, milestones, openQuestions, relatedIds} = reform;
+  requireText(reform, ["id", "title", "explanation", "responsibility"], id);
+  if (!/^MV26-R-[A-Z0-9]+(?:-[A-Z0-9]+)*$/u.test(id) || reformIds.has(id) || itemsById.has(id) ||
+      type !== "R" || !Number.isInteger(chapter) || !contractChapters[chapter] || !validDate(reviewed)) {
+    errors.push(`${id}: Ungültige Reform-ID, Zuordnung oder Prüfdatum.`);
+  }
+  reformIds.add(id);
+  if (!Array.isArray(relatedIds) || relatedIds.length < 2 || new Set(relatedIds).size !== relatedIds.length ||
+      relatedIds.some(ref => !itemsById.has(ref))) {
+    errors.push(`${id}: Eine Reform braucht mindestens zwei eindeutig verknüpfte Vorhaben.`);
+  }
+  if (!Array.isArray(milestones) || !milestones.some(step => !step.planned) ||
+      !Array.isArray(openQuestions) || !openQuestions.length) {
+    errors.push(`${id}: Belegte Etappen oder offene Folgen fehlen.`);
+    continue;
+  }
+  let latest = "";
+  for (const step of milestones) {
+    requireText(step, ["title", "text"], id);
+    const date = /^\d{4}-\d{2}$/u.test(step.date) ? step.date + "-01" : step.date;
+    if (!validDate(date) || date < latest || (!step.planned && date > reviewed)) {
+      errors.push(`${id}: Etappe hat ein ungültiges oder falsch eingeordnetes Datum.`);
+    }
+    latest = date;
+    checkSourceList([step.source], `${id}, Etappe ${step.title}`);
+  }
+  for (const question of openQuestions) requireText(question, ["title", "text"], id);
 }
 
 for (const [id, reviews] of Object.entries(publishedReviews)) {
@@ -398,6 +429,7 @@ if (errors.length) {
   process.exitCode = 1;
 } else {
   console.log(`Mecklenburg-Vorpommern: ${items.length} Registereinträge mit Erklärtexten und Vertragsmarkierungen, ${coreItems.length} konkrete Vorhaben, ${reviewCount} Prüfungen und ${mvSourceCount} Quellenverweise geprüft.`);
+  console.log(`Reformkarten: ${reforms.length} mit Etappen, Quellen und verknüpften Vorhaben geprüft.`);
   console.log(`Sachsen-Anhalt: ${stIds.size} Einträge aus ${stRefs.size} Programmabschnitten und ${stGovernmentGoals.length} Regierungszusagen, ${stReviewCount} Prüfungen und ${stSourceCount} Quellenverweise geprüft.`);
   console.log(`Presselinks: ${mvPressCount} in Mecklenburg-Vorpommern und ${stPressCount} in Sachsen-Anhalt geprüft.`);
   console.log(`Initiativen: ${mvInitiativeCount} in Mecklenburg-Vorpommern und ${stInitiativeCount} in Sachsen-Anhalt geprüft.`);

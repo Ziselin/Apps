@@ -63,6 +63,7 @@ const project = {
   id: "mv-2026",
   title: "Mecklenburg-Vorpommern 2026–2031",
   target: "2031-10-20T00:00:00+02:00",
+  reforms: mvReforms,
   items: registerEntries.map(([id, chapter, section, promise, type, measurement, criterion, pages, references, note]) => ({
     id, chapter, section, promise, type, measurement, pages, references, note,
     title: registerTitle(promise), criterion, ...editorialText(id)

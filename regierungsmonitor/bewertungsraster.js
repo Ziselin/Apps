@@ -7,7 +7,8 @@ const types = {
   P: {name: "Prüfauftrag", group: "Prüfaufträge", meaning: "Die Zusage umfasst eine Prüfung. Deren Ergebnis kann auch gegen die geprüfte Maßnahme sprechen.", question: "Woran erkennt man, dass die Prüfung abgeschlossen ist?"},
   I: {name: "Politische Initiative", group: "Initiativen", meaning: "Das Land will sich für etwas einsetzen. Der Schritt des Landes und die Entscheidung anderer Stellen werden getrennt betrachtet.", question: "Woran erkennt man, dass das Land gehandelt hat?"},
   E: {name: "Entwicklungsabsicht", group: "Entwicklungsabsichten", meaning: "Die Zusage gibt eine Richtung vor. Belege können zeigen, was sich entwickelt hat.", question: "Welche Entwicklung lässt sich beobachten?"},
-  L: {name: "Leitbild", group: "Leitbilder", meaning: "Diese Aussage beschreibt eine politische Grundrichtung.", question: "Lässt sich die Erfüllung überprüfen?"}
+  L: {name: "Leitbild", group: "Leitbilder", meaning: "Diese Aussage beschreibt eine politische Grundrichtung.", question: "Lässt sich die Erfüllung überprüfen?"},
+  R: {name: "Reform", group: "Reformen"}
 };
 
 const measurements = {

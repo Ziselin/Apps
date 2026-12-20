@@ -3,7 +3,9 @@
 const $ = id => document.getElementById(id);
 const pilotAliases = typeof legacyIds === "undefined" ? {} : legacyIds;
 const documentName = project.documentName ?? "Koalitionsvertrag";
-const byId = new Map(project.items.map(item => [item.id, item]));
+const reforms = project.reforms ?? [];
+const registerItems = reforms.length ? [...project.items, ...reforms].toSorted((a, b) => a.chapter - b.chapter) : project.items;
+const byId = new Map(registerItems.map(item => [item.id, item]));
 const publishedEvents = Object.entries(publishedReviews).flatMap(([item, reviews]) =>
   reviews.map(review => ({...review, item})));
 const reviewTypes = new Set(["Dokumentenprüfung", "Quellenprüfung", "Haushalts- und Quellenprüfung", "Bestandsprüfung"]);
@@ -12,14 +14,16 @@ const monitorStatuses = {...statuses,
 const groups = [
   ["core", "Konkrete Vorhaben", isCoreItem],
   ...["B", "P", "I", "E", "L"].map(type => [type, types[type].group, item => item.type === type]),
+  ...(reforms.length ? [["R", types.R.group, item => item.type === "R"]] : []),
   ["all", "Alle Einträge", () => true]
 ];
 const searchText = value => value.normalize("NFC").toLocaleLowerCase("de");
 const searchTerms = value => value.match(/(?<![\p{L}\p{M}\p{N}])(?:mv|st)26(?:-[a-z0-9]+)*-?(?![\p{L}\p{M}\p{N}])|\d+\/\d+|[\p{L}\p{M}\p{N}]+/gu) ?? [];
 const indexTerms = (...parts) => new Set(searchTerms(searchText(parts.join(" "))));
-const searchIndex = new Map(project.items.map(item => {
+const searchIndex = new Map(registerItems.map(item => {
   return [item.id, indexTerms(item.title, item.promise, item.explanation, item.section,
-    contractChapters[item.chapter], item.criterion)];
+    contractChapters[item.chapter], item.criterion, item.responsibility,
+    item.relatedIds ? types.R.name : "", ...(item.relatedIds ?? []).map(id => byId.get(id).title))];
 }));
 const formatNumber = new Intl.NumberFormat("de-DE");
 const pageSize = 24;
@@ -201,6 +205,55 @@ function detailGraphic(item) {
   }
 }
 
+function renderReformDetail(panel, reform, heading) {
+  const intro = element("div", "", "detail-intro");
+  intro.append(element("p", contractChapters[reform.chapter], "eyebrow"), heading,
+    element("p", types.R.name + " · Stand " + formatDate(reform.reviewed), "meta"));
+
+  const content = element("div", "", "detail-content");
+  content.append(element("h2", "Worum geht es?"), element("p", reform.explanation),
+    element("p", reform.responsibility));
+  const timeline = element("section", "", "reform-timeline");
+  const evidenceHeading = element("h2", "Etappen der Reform");
+  evidenceHeading.id = "detail-evidence-title";
+  evidenceHeading.tabIndex = -1;
+  const steps = element("ol", "", "reform-steps");
+  for (const step of reform.milestones) {
+    const row = element("li");
+    const dateLabel = step.date.length === 7
+      ? new Intl.DateTimeFormat("de-DE", {month: "long", year: "numeric", timeZone: "Europe/Berlin"}).format(new Date(step.date))
+      : formatDate(step.date);
+    const date = element("time", dateLabel);
+    date.dateTime = step.date;
+    const meta = element("p", "", "meta");
+    meta.append(date, step.planned ? " · Geplant" : " · Belegt");
+    row.append(meta, element("h3", step.title), element("p", step.text), link(...step.source));
+    steps.append(row);
+  }
+  timeline.append(evidenceHeading, steps);
+  const related = element("section", "", "reform-related");
+  const links = element("ul", "", "source-list");
+  for (const id of reform.relatedIds) {
+    const item = byId.get(id);
+    const row = element("li");
+    row.append(link(item.title, "#vorhaben/" + item.id));
+    links.append(row);
+  }
+  related.append(element("h2", "Verknüpfte Vorhaben"), links);
+  content.append(timeline, related);
+
+  const consequences = element("section", "", "detail-status reform-outcomes");
+  const openHeading = element("h2", "Welche Folgen sind noch offen?");
+  openHeading.id = "reform-outcomes-title";
+  consequences.setAttribute("aria-labelledby", openHeading.id);
+  const questions = element("dl");
+  for (const question of reform.openQuestions) {
+    questions.append(element("dt", question.title), element("dd", question.text));
+  }
+  consequences.append(openHeading, questions);
+  panel.append(intro, consequences, content);
+}
+
 function renderDetail(id) {
   const panel = $("detail");
   panel.replaceChildren();
@@ -218,6 +271,10 @@ function renderDetail(id) {
     return heading;
   }
   lastDetailId = item.id;
+  if (item.type === "R") {
+    renderReformDetail(panel, item, heading);
+    return heading;
+  }
   const events = publishedEvents.filter(event => event.item === item.id);
   const measurement = element("section", "", "measurement");
   const [level, meaning] = measurements[item.measurement];
@@ -272,9 +329,11 @@ function renderDetail(id) {
   content.append(element("h2", "Worum geht es?"));
   const explanation = item.explanation ?? item.promise;
   if (explanation && explanation !== item.title) content.append(element("p", explanation));
-  if (item.goalLinks?.length) {
+  const goalLinks = [...(item.goalLinks ?? []),
+    ...reforms.filter(reform => reform.relatedIds.includes(item.id)).map(reform => [types.R.name, reform.id])];
+  if (goalLinks.length) {
     const related = element("ul", "", "source-list");
-    for (const [label, id] of item.goalLinks) {
+    for (const [label, id] of goalLinks) {
       const row = element("li");
       row.append(link(label + ": " + byId.get(id).title, "#vorhaben/" + id));
       related.append(row);
@@ -344,7 +403,7 @@ function renderCard(item) {
   const card = link("", "#vorhaben/" + item.id);
   card.id = "card-" + item.id;
   card.className = "card";
-  const type = element("p", types[item.type].name + " · " + item.measurement, "meta");
+  const type = element("p", item.type === "R" ? types.R.name : types[item.type].name + " · " + item.measurement, "meta");
   type.id = "type-" + item.id;
   const title = element("h4", item.title, "card-title");
   title.id = "title-" + item.id;
@@ -353,6 +412,10 @@ function renderCard(item) {
   arrow.setAttribute("aria-hidden", "true");
   card.append(type, title, arrow);
   card.dataset.kind = ["U", "Z"].includes(item.type) ? "core" : item.type;
+  if (item.type === "R") {
+    card.setAttribute("aria-describedby", type.id);
+    return card;
+  }
   const descriptions = [type.id];
   const review = current(item);
   const stateBadge = badge(review.status, item);
@@ -370,8 +433,8 @@ function renderPublic(focusNew = false) {
   renderRegisterChapter(chapter);
   const status = $("status").value;
   const [, groupLabel, matchesGroup] = groups.find(([id]) => id === group);
-  const matching = project.items.filter(item => (chapter === "" || chapter === String(item.chapter)) &&
-    (!status || current(item).status === status));
+  const matching = registerItems.filter(item => (chapter === "" || chapter === String(item.chapter)) &&
+    (!status || (item.type !== "R" && current(item).status === status)));
   const filtered = matching.filter(matchesGroup);
   const results = filtered.filter(item => matchesSearch(terms, item.id));
   if (!focusNew) {
@@ -381,7 +444,7 @@ function renderPublic(focusNew = false) {
     $("register-matches").textContent = formatNumber.format(results.length) + (results.length === 1 ? " Eintrag" : " Einträge");
     $("timeline-matches").textContent = formatNumber.format(timelineCount) + (timelineCount === 1 ? " Zeitachseneintrag" : " Zeitachseneinträge");
     $("press-matches").textContent = formatNumber.format(pressCount) + (pressCount === 1 ? " Pressebeitrag" : " Pressebeiträge");
-    renderProgress(results);
+    renderProgress(results.filter(item => item.type !== "R"), results.some(item => item.type === "R"));
   }
   const visible = results.slice(0, limit);
   const count = formatNumber.format(results.length);
@@ -463,7 +526,7 @@ function renderTouchStatus(status, label, items, total) {
   return details;
 }
 
-function renderProgress(entries) {
+function renderProgress(entries, hasReforms) {
   const ratedStatuses = ["done", "partial", "active", "withdrawn", "noEvidence"];
   const openStatuses = ["unchecked", "notApplicable"];
   const order = [...ratedStatuses, ...openStatuses];
@@ -482,7 +545,8 @@ function renderProgress(entries) {
   $("progress-desktop").hidden = entries.length === 0;
   touch.hidden = entries.length === 0;
   if (!entries.length) {
-    $("progress-coverage").textContent = "Keine Einträge in dieser Auswahl.";
+    $("progress-coverage").textContent = hasReforms
+      ? "Die belegten Etappen stehen auf der jeweiligen Reformkarte." : "Keine Einträge in dieser Auswahl.";
     return;
   }
   const assessable = entries.length - byStatus.get("notApplicable").length;
@@ -650,17 +714,20 @@ function renderRegisterChapter(chapter) {
   if (bar.dataset.chapter !== chapter) {
     bar.dataset.chapter = chapter;
     const summary = chapter === "" ? undefined : chapterRows[Number(chapter)];
+    const reformCount = summary ? reforms.filter(reform => reform.chapter === summary.chapter).length : reforms.length;
+    const reformNote = reformCount ? " · " + formatNumber.format(reformCount) + (reformCount === 1 ? " Reform" : " Reformen") : "";
     $("list-title").textContent = summary?.title ?? "Das Register";
-    $("coverage").textContent = summary
+    $("coverage").textContent = (summary
       ? formatNumber.format(summary.total) + (summary.total === 1 ? " Eintrag im Kapitel" : " Einträge im Kapitel")
-      : formatNumber.format(project.items.length) + " Einträge im " + (project.registerName ?? "Vertragsregister");
+      : formatNumber.format(project.items.length) + " Einträge im " + (project.registerName ?? "Vertragsregister")) + reformNote;
     const segments = summary?.segments.filter(segment => segment.count) ?? [];
     bar.hidden = !segments.length;
     bar.replaceChildren(...segments.map(segment =>
       renderChapterSegment(segment, () => selectGroup(segment.kind))));
     for (const [kind, title] of groups) {
       const control = groupButtons.get(kind);
-      const count = kind === "all" ? summary?.total : summary?.segments.find(segment => segment.kind === kind)?.count;
+      const count = kind === "R" ? reformCount : kind === "all" && summary
+        ? summary.total + reformCount : summary?.segments.find(segment => segment.kind === kind)?.count;
       control.textContent = title + " · " + formatNumber.format(count ?? Number(control.dataset.total));
     }
   }
@@ -969,7 +1036,7 @@ $("hero-total").textContent = formatNumber.format(project.items.length);
 $("hero-core").textContent = formatNumber.format(project.items.filter(groups[0][2]).length);
 const groupButtons = new Map(groups.map(([id, title, matches]) => {
   const control = button(title, () => selectGroup(id));
-  control.dataset.total = project.items.filter(matches).length;
+  control.dataset.total = registerItems.filter(matches).length;
   control.dataset.kind = id;
   $("counts").append(control);
   return [id, control];
@@ -985,6 +1052,8 @@ for (const [code, [label, meaning]] of Object.entries(measurements).reverse()) {
 }
 function selectGroup(kind) {
   group = groupButtons.has(kind) ? kind : "all";
+  $("status").disabled = group === "R";
+  if (group === "R") $("status").value = "";
   for (const [key, control] of groupButtons) control.setAttribute("aria-pressed", String(key === group));
   resetList();
 }
@@ -1335,7 +1404,7 @@ window.addEventListener("popstate", () => {
   if (location.search !== filterSearch) restoreFilters();
 });
 window.addEventListener("hashchange", route);
-const chapterCategories = groups.filter(([id]) => id !== "all");
+const chapterCategories = groups.filter(([id]) => id !== "all" && id !== "R");
 const chapterRows = shortChapters.map(summarizeChapter);
 const renderChapterSegment = createChapterSegmentRenderer();
 const updateTimeline = initTimeline();
