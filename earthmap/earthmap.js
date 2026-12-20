@@ -56,6 +56,10 @@ const NATURAL_EARTH_ARCHIVE_ID = "natural-earth-10m-archive";
 const EARTHMAP_BOUNDARY_SET_SCHEMA = "ziselin-boundary-set-v1";
 const EARTHMAP_GEARBOX_SCHEMA = "ziselin-gearbox-v1";
 const EARTHMAP_PROJECT_DISPLAY_STYLE_VERSION = "boundary-hierarchy-v1";
+// Stabiler Kernbetrieb: EarthMap lädt nur Länder (ADM0) und Gliedstaaten
+// (ADM1). Die wesentlich schwereren Regionalarchive ADM2–ADM5 bleiben als
+// Offline-Archiv erhalten, sind aber weder Teil der Suche noch des Renderpfads.
+const EARTHMAP_MAX_ACTIVE_ADMIN_LEVEL = 1;
 // EarthMap-Manifest: Diese App wird über normalisierte Boundary-Sets,
 // GearBoxes und robuste Render-Commits erweitert. Neue Datenquellen oder
 // Matchingpfade müssen die Regeln in `earthmap/earthmap-engineering-manifest.md`
@@ -68,22 +72,7 @@ const EARTHMAP_ENGINE_ADMIN1_BASE = "../assets/earthmap-engine/boundary-sets/nat
 const EARTHMAP_ENGINE_ADMIN2_BASE = "../assets/earthmap-engine/boundary-sets/natural-earth/10m/admin2/";
 const EARTHMAP_ENGINE_GEOB_CURRENT_BASE = "../assets/earthmap-engine/boundary-sets/geoboundaries/current/";
 const EARTHMAP_ENGINE_OSM_EUROPE_BASE = "../assets/earthmap-engine/boundary-sets/osm/europe/";
-const EARTHMAP_ENGINE_PROVIDER_BOUNDARY_LEVELS = (
-  Array.isArray(window.EarthMapBoundarySetRegistryGeoBoundaries?.levels)
-  && window.EarthMapBoundarySetRegistryGeoBoundaries.levels.length
-)
-  ? window.EarthMapBoundarySetRegistryGeoBoundaries.levels.map((entry) => ({
-    provider: entry.provider || "geoboundaries",
-    iso3: String(entry.iso3 || "").toUpperCase(),
-    adm: String(entry.adm || "").toUpperCase(),
-    base: EARTHMAP_ENGINE_GEOB_CURRENT_BASE,
-    windowIndex: "EarthMapBoundarySetIndexesGeoBoundaries",
-    windowChunks: "EarthMapBoundarySetChunksGeoBoundaries",
-  }))
-  : [
-    { provider: "geoboundaries", iso3: "DEU", adm: "ADM2", base: EARTHMAP_ENGINE_GEOB_CURRENT_BASE, windowIndex: "EarthMapBoundarySetIndexesGeoBoundaries", windowChunks: "EarthMapBoundarySetChunksGeoBoundaries" },
-    { provider: "geoboundaries", iso3: "DEU", adm: "ADM3", base: EARTHMAP_ENGINE_GEOB_CURRENT_BASE, windowIndex: "EarthMapBoundarySetIndexesGeoBoundaries", windowChunks: "EarthMapBoundarySetChunksGeoBoundaries" },
-  ];
+const EARTHMAP_ENGINE_PROVIDER_BOUNDARY_LEVELS = [];
 const EARTHMAP_RENDER_ENGINE_V2 = "maplibre-pilot";
 const MAPLIBRE_LAND_SOURCE_ID = "earthmap-natural-earth-land";
 const MAPLIBRE_LAND_FILL_LAYER_ID = "earthmap-natural-earth-land-fill";
@@ -139,13 +128,6 @@ const NATURAL_EARTH_ARCHIVE_DATASETS = [
     detail: "10m",
     path: `${EARTHMAP_ENGINE_ADMIN1_BASE}index.json`,
     status: "Boundary-Set-v1 nach ISO-3 gekachelt · Küsten an Grundkarte ausgerichtet",
-  },
-  {
-    id: "admin_2_counties",
-    label: "Counties / Kreise",
-    detail: "10m",
-    path: `${EARTHMAP_ENGINE_ADMIN2_BASE}index.json`,
-    status: "Boundary-Set-v1 nach ISO-3 gekachelt · Natural-Earth-Pilot, derzeit vor allem USA",
   },
   {
     id: "lakes",
@@ -2163,6 +2145,12 @@ function toNaturalEarthAdmin1EngineMetadataFeature(entry = {}) {
 }
 
 async function loadNaturalEarthAdmin2Dataset() {
+  if (EARTHMAP_MAX_ACTIVE_ADMIN_LEVEL < 2) {
+    state.naturalEarthAdmin2Dataset = null;
+    state.naturalEarthAdmin2Loading = false;
+    state.naturalEarthAdmin2Error = "";
+    return null;
+  }
   if (state.naturalEarthAdmin2Dataset) return;
   if (state.naturalEarthAdmin2Loading) {
     await earthMapLazyAssetPromises.get("earthmap-engine-natural-earth-admin2-index");
@@ -2194,6 +2182,7 @@ function getNaturalEarthAdmin2MetadataFeatures() {
 }
 
 async function loadNaturalEarthAdmin2EngineIndex() {
+  if (EARTHMAP_MAX_ACTIVE_ADMIN_LEVEL < 2) return null;
   if (state.naturalEarthAdmin2EngineIndex?.chunks?.length) return state.naturalEarthAdmin2EngineIndex;
   await loadEarthMapScriptAsset(
     "earthmap-engine-natural-earth-admin2-index",
@@ -2293,6 +2282,9 @@ function loadNaturalEarthAdmin2CountryChunkScript(iso3, entry) {
 }
 
 async function loadNaturalEarthAdmin2CountryChunk(iso3) {
+  if (EARTHMAP_MAX_ACTIVE_ADMIN_LEVEL < 2) {
+    return { type: "FeatureCollection", features: [] };
+  }
   const normalizedIso = String(iso3 || "").toUpperCase();
   if (!normalizedIso) return { type: "FeatureCollection", features: [] };
   if (state.naturalEarthAdmin2CountryChunkCache.has(normalizedIso)) {
@@ -2579,6 +2571,7 @@ function getProviderBoundarySearchValues(props, feature = null) {
 }
 
 async function findProviderBoundaryFeature(query, scopeFeature = null, options = {}) {
+  if (EARTHMAP_MAX_ACTIVE_ADMIN_LEVEL < 2) return null;
   const scopeIso = String(
     options.iso3
     || getProviderBoundaryFeatureCountryIso3(scopeFeature)
@@ -17235,6 +17228,13 @@ async function resolveEarthMapBoundaryTerm(query, options = {}) {
     const exactUnionAlias = findExactMapSearchUnionAlias(temporalQuery.entityQuery || trimmed);
     if (exactUnionAlias) {
       if (!unionAliasAppliesToTemporalQuery(exactUnionAlias, temporalQuery)) return null;
+      // Für aktuelle, bekannte Bündnisse ist die lokal kuratierte Liste der
+      // schnelle und robuste Primärpfad. Historische Jahresabfragen bleiben
+      // Wikidata-gestützt, weil dort zeitliche Mitgliedschaften nötig sind.
+      if (!temporalQuery.year && exactUnionAlias.requiresTemporalQuery !== true) {
+        const unionFeature = await findMapSearchUnionFeature(trimmed);
+        if (unionFeature) return createEarthMapBoundaryEntry("union", unionFeature, { label: unionFeature.properties?.name || trimmed, source: "local-curated" });
+      }
       const wikidataQuery = temporalQuery.year
         ? `${exactUnionAlias.names[0]} (${temporalQuery.year})`
         : exactUnionAlias.names[0];
@@ -17259,14 +17259,10 @@ async function resolveEarthMapBoundaryTerm(query, options = {}) {
       if (context.kind === "country") {
         const admin1Feature = await findNaturalEarthAdmin1Feature(trimmed, context.feature);
         if (admin1Feature) return createEarthMapBoundaryEntry("admin1", admin1Feature);
-        const admin2Feature = await findNaturalEarthAdmin2Feature(trimmed, context.feature);
-        if (admin2Feature) return createEarthMapBoundaryEntry("admin2", admin2Feature);
         const providerFeature = await findProviderBoundaryFeature(trimmed, context.feature);
         if (providerFeature) return createEarthMapBoundaryEntry("provider", providerFeature);
       }
       if (context.kind === "admin1") {
-        const admin2Feature = await findNaturalEarthAdmin2Feature(trimmed, context.feature);
-        if (admin2Feature) return createEarthMapBoundaryEntry("admin2", admin2Feature);
         const providerFeature = await findProviderBoundaryFeature(trimmed, context.feature, { levels: ["ADM3", "ADM4", "ADM5"] });
         if (providerFeature) return createEarthMapBoundaryEntry("provider", providerFeature);
       }
@@ -17284,8 +17280,6 @@ async function resolveEarthMapBoundaryTerm(query, options = {}) {
           if (!countryFeature) continue;
           const admin1Feature = await findNaturalEarthAdmin1Feature(trimmed, countryFeature);
           if (admin1Feature) return createEarthMapBoundaryEntry("admin1", admin1Feature);
-          const admin2Feature = await findNaturalEarthAdmin2Feature(trimmed, countryFeature);
-          if (admin2Feature) return createEarthMapBoundaryEntry("admin2", admin2Feature);
           const providerFeature = await findProviderBoundaryFeature(trimmed, countryFeature);
           if (providerFeature) return createEarthMapBoundaryEntry("provider", providerFeature);
         }
@@ -17298,8 +17292,6 @@ async function resolveEarthMapBoundaryTerm(query, options = {}) {
   if (countryFeature) return createMapSearchCountryBoundaryEntry(countryFeature);
   const provinceFeature = await findNaturalEarthAdmin1Feature(trimmed);
   if (provinceFeature) return createEarthMapBoundaryEntry("admin1", provinceFeature);
-  const admin2Feature = await findNaturalEarthAdmin2Feature(trimmed);
-  if (admin2Feature) return createEarthMapBoundaryEntry("admin2", admin2Feature);
   const providerFeature = await findProviderBoundaryFeature(trimmed);
   if (providerFeature) return createEarthMapBoundaryEntry("provider", providerFeature);
   if (options.includeUnions !== false) {
@@ -17419,25 +17411,7 @@ function populateMapSearchOptions(query = "") {
   const includeAdmin1 = !isSmallScreen
     && needles.some((needle) => needle.length >= 3)
     && getNaturalEarthAdmin1MetadataFeatures().length > 0;
-  const includeAdmin2 = !isSmallScreen
-    && needles.some((needle) => needle.length >= 4)
-    && getNaturalEarthAdmin2MetadataFeatures().length > 0;
-  if (!isSmallScreen && needles.some((needle) => needle.length >= 4) && !getNaturalEarthAdmin2MetadataFeatures().length && !earthMapLazyAssetPromises.has("earthmap-engine-natural-earth-admin2-index")) {
-    void loadNaturalEarthAdmin2Dataset().then(() => {
-      resetMapSearchOptionCache();
-      populateMapSearchOptions(ui.mapSearchInput?.value || "");
-    });
-  }
-  if (!isSmallScreen && needles.some((needle) => needle.length >= 4)) {
-    EARTHMAP_ENGINE_PROVIDER_BOUNDARY_LEVELS.forEach((config) => {
-      const cacheKey = getProviderBoundaryKey(config.provider, config.iso3, config.adm);
-      if (state.providerBoundaryDatasetCache.has(cacheKey) || state.providerBoundaryIndexPromises.has(cacheKey)) return;
-      void loadProviderBoundaryDataset(config.provider, config.iso3, config.adm).then(() => {
-        resetMapSearchOptionCache();
-        populateMapSearchOptions(ui.mapSearchInput?.value || "");
-      });
-    });
-  }
+  const includeAdmin2 = false;
   const matches = getMapSearchOptionCache({ includeAdmin1, includeAdmin2 })
     .filter((option) => needles.some((needle) => option.needles.some((value) => value.startsWith(needle) || value.includes(needle))))
     .slice(0, 28);
