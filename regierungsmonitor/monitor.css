@@ -450,6 +450,15 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
   background: repeating-linear-gradient(135deg, var(--sheet) 0 3px, #d6d3ca 3px 4px);
 }
 .progress-cell:is(.done, .active, .partial, .withdrawn) { border-color: currentColor; }
+.progress-cell.withdrawn {
+  background-image:
+    linear-gradient(to bottom right, transparent calc(50% - 1px), currentColor calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px)),
+    linear-gradient(to top right, transparent calc(50% - 1px), currentColor calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px));
+}
+@media (forced-colors: active) {
+  .progress-cell.withdrawn { forced-color-adjust: none; background-color: Canvas; color: ButtonText; }
+  .progress-cell.withdrawn:focus-visible { outline-color: Highlight; }
+}
 .progress-cell.noEvidence { background: #f0d7a1; border-color: #8d6320; }
 .progress-readout { min-height: 1.6em; margin: .5rem 0 0; }
 .progress-touch { display: none; }
