@@ -1,4 +1,4 @@
-function mountArgumentation(root, { thesis, question, onChange = () => {}, exportButton = null, status = null }) {
+function mountArgumentation(root, { thesis, question, onChange = () => {}, exportButton = null, status = null, outlineExtras }) {
   root.innerHTML = `
 <div class="sandbox-layout">
   <section aria-labelledby="tree-title">
@@ -167,6 +167,7 @@ function mountArgumentation(root, { thesis, question, onChange = () => {}, expor
         document.getElementById(`include-${id}`).focus();
       }, `Punkt ${id} aus dem Aufbau entfernen`));
       item.append(element("p", point.text), tools);
+      if (outlineExtras) item.append(...outlineExtras(id));
       return item;
     }));
   }
@@ -244,6 +245,7 @@ function mountArgumentation(root, { thesis, question, onChange = () => {}, expor
   edit();
   render();
   return {
+    refreshOutline: renderOutline,
     hasPendingEdit: () => editing !== null || Boolean(argument.value.trim()),
     snapshot: () => ({ points: [...points.values()], outline: [...outline] }),
     load(data) {

@@ -1,5 +1,9 @@
 # Changelog – Constructor
 
+## Desktop 0.3.0
+
+- Kapitelfunktion in Planung und Buchgliederung ergänzt. Aufbauschritte lassen sich mit markierten TypeMap-Textstellen verknüpfen und direkt anspringen.
+
 ## Desktop 0.2.0
 
 - Buchgliederung mit mehreren Kapiteln, separater Planung, Argumentation und TypeMap-Text je Kapitel sowie Markdown-Export in Buchreihenfolge ergänzt. Projektformate 1 und 2 werden als Einzelkapitel übernommen.
