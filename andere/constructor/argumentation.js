@@ -1,4 +1,4 @@
-function mountArgumentation(root, { thesis, question, onChange = () => {}, exportButton = null, status = null, outlineExtras }) {
+function mountArgumentation(root, { thesis, question, onChange = () => {}, exportButton = null, status = null, outlineExtras, pointExtras }) {
   root.innerHTML = `
 <div class="sandbox-layout">
   <section aria-labelledby="tree-title">
@@ -133,6 +133,7 @@ function mountArgumentation(root, { thesis, question, onChange = () => {}, expor
         remove.title = "Ordne die untergeordneten Punkte zuerst einem anderen Bezugspunkt zu.";
       }
       tools.append(remove);
+      if (pointExtras) tools.append(...pointExtras(point));
       card.append(heading, element("p", point.text), tools);
       item.append(card);
       if (childrenOf(point.id).length) item.append(renderBranch(point.id));

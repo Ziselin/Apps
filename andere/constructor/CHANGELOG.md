@@ -1,5 +1,9 @@
 # Changelog – Constructor
 
+## Desktop 0.4.0
+
+- Kapitelbezogene Annotationen für TypeMap-Textstellen und Argumente ergänzt. Ausgewählte Hinweise lassen sich als Überarbeitungsauftrag prüfen und kopieren.
+
 ## Desktop 0.3.0
 
 - Kapitelfunktion in Planung und Buchgliederung ergänzt. Aufbauschritte lassen sich mit markierten TypeMap-Textstellen verknüpfen und direkt anspringen.
