@@ -1,5 +1,9 @@
 # Changelog – Constructor
 
+## Desktop 0.5.0
+
+- Import strukturierter Überarbeitungsantworten mit Einzelvergleich, geprüfter Übernahme und Verwerfen ergänzt.
+
 ## Desktop 0.4.0
 
 - Kapitelbezogene Annotationen für TypeMap-Textstellen und Argumente ergänzt. Ausgewählte Hinweise lassen sich als Überarbeitungsauftrag prüfen und kopieren.

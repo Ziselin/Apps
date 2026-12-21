@@ -246,6 +246,13 @@ function mountArgumentation(root, { thesis, question, onChange = () => {}, expor
   edit();
   render();
   return {
+    replacePointText(id, expected, replacement) {
+      const point = points.get(id);
+      if (!point || point.text !== expected || !replacement.trim()) return false;
+      points.set(id, { ...point, text: replacement });
+      changed();
+      return true;
+    },
     refreshOutline: renderOutline,
     hasPendingEdit: () => editing !== null || Boolean(argument.value.trim()),
     snapshot: () => ({ points: [...points.values()], outline: [...outline] }),
