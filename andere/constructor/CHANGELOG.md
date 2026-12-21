@@ -1,5 +1,11 @@
 # Changelog – Constructor
 
+## Desktop 0.2.0
+
+- Buchgliederung mit mehreren Kapiteln, separater Planung, Argumentation und TypeMap-Text je Kapitel sowie Markdown-Export in Buchreihenfolge ergänzt. Projektformate 1 und 2 werden als Einzelkapitel übernommen.
+
+- Gemeinsamen Pro-/Contra-Baum und sortierbaren Aufbau in die Desktop-App integriert. Projektformat 2 speichert beide zusammen mit Manuskript und Planung und liest weiterhin Projektformat 1.
+
 ## Web-Sandkasten – Unveröffentlicht
 
 - Mehrere Pro- und Contra-Punkte mit verschachtelter Zuordnung, Bearbeitung und geordnetem Textaufbau ergänzt.

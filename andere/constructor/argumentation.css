@@ -1,0 +1,38 @@
+h3, h4 { margin: 0 0 0.6rem; }
+h4 { margin: 0; }
+.sandbox-layout { display: grid; gap: 1.25rem; margin-top: 1rem; }
+.sandbox-layout { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: start; }
+.tree-root, .point, .outline, #argument-form {
+  padding: 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.tree-root, .outline, #argument-form { background: #f5f4ed; }
+.tree-root p, .point p, #outline-list p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.branches { margin: 0; padding: 0 0 0 clamp(0.35rem, 1.35vw, 0.85rem); list-style: none; }
+.branches > li { position: relative; padding-top: 0.6rem; padding-left: 0.65rem; border-left: 1px solid #87978a; }
+.branches > li::before {
+  content: "";
+  position: absolute;
+  top: 1.65rem;
+  left: 0;
+  width: 0.65rem;
+  border-top: 1px solid #87978a;
+}
+/* Keep very deep threads readable on small screens. */
+.branches .branches .branches .branches .branches { padding-left: 0; }
+.branches .branches .branches .branches .branches > li { padding-left: 0.25rem; }
+.branches .branches .branches .branches .branches > li::before { width: 0.25rem; }
+.point { border-left: 4px solid; }
+.point.pro { background: #eef5eb; border-left-color: #3c6e4a; }
+.point.contra { background: #fcf0e9; border-left-color: #9c4a31; }
+.point .form-actions, .outline .form-actions { margin-top: 0.55rem; gap: 0.35rem; }
+.compact { min-height: 34px; padding: 0.25rem 0.5rem; border-color: #697c6f; font-size: 0.86rem; }
+#outline-list { padding-left: 1.5rem; }
+#outline-list li + li { margin-top: 0.8rem; }
+@media (max-width: 760px) {
+  .sandbox-layout { grid-template-columns: minmax(0, 1fr); }
+}
