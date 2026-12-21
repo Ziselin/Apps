@@ -193,12 +193,13 @@ const termInitiatives = [
     stage: "Landtag hat den Antrag angenommen",
     summary: "Die beiden Fraktionen wollten die Entlastung für Familien mit mehreren Kindern zunächst fortführen. Ab 2029 soll beitragsfreie Kinderbetreuung für alle Familien eingeführt werden, wobei das Land die Einnahmeausfälle der Kommunen ausgleichen soll.",
     result: "successful",
-    resultNote: "Der Landtag beschloss den beantragten Auftrag am 18. November. Der gesonderte Gesetzentwurf 9/63 zur Fortführung des Bonus bis Ende 2028 steht zur zweiten Beratung an. Für die Beitragsfreiheit ab 2029 fehlen noch eine gesetzliche Regelung und eine gesicherte Finanzierung.",
+    resultNote: "Der Landtag beschloss den beantragten Auftrag am 18. November. Am 15. Dezember nahm er auch die gesonderte Verlängerung des Geschwisterbonus bis Ende 2028 an. Für Beitragsfreiheit ab dem ersten Kind fehlen weiterhin eine gesetzliche Regelung und die gesicherte Finanzierung.",
     relatedItem: "ST26-01-013",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/62", stPrintRoot + "d0062ran.pdf"],
       ["Landtag Sachsen-Anhalt · Beschluss zum Geschwisterbonus, Drucksache 9/121", stPrintRoot + "d0121vbs.pdf"],
       ["Landtag Sachsen-Anhalt · Abstimmung über den Geschwisterbonus und den Übergang zur Beitragsfreiheit", "https://www.landtag.sachsen-anhalt.de/artikel/kita-gebuehren"],
+      ["Landtag Sachsen-Anhalt · Beschluss zur Verlängerung am 15. Dezember, TOP 3 d", stDecemberAgenda + "#section-inner-tops03-4782"],
       ["Landtag Sachsen-Anhalt · Zweite Beratung zum Gesetzentwurf, TOP 3 d", stDecemberAgenda + "#section-inner-tops03-4782"]
     ]
   },
@@ -442,16 +443,17 @@ const termInitiatives = [
     topics: ["education", "social", "finance"],
     origins: ["beforeGovernment"],
     actors: ["AfD-Fraktion", "BSW-Fraktion"],
-    date: "2026-12-15",
+    date: "2026-12-17",
     stage: "Landtag beschließt Verlängerung bis Ende 2028",
     summary: "AfD und BSW wollen die befristete Entlastung von Familien mit mehreren Kindern bis Ende 2028 im Kinderförderungsgesetz fortschreiben. Der Entwurf regelt den Übergang, während der gesonderte Antrag 9/62 auch die Beitragsfreiheit ab 2029 zum Ziel hat.",
     result: "successful",
-    resultNote: "Der Landtag stimmte am 15. Dezember der Beschlussempfehlung 9/155 zu. Damit ist das Gesetz parlamentarisch beschlossen. Verkündung und Inkrafttreten werden gesondert nachgewiesen.",
+    resultNote: "Der Landtag nahm die Beschlussempfehlung 9/155 am 15. Dezember an. Die Stadt Nienburg nennt den 1. Januar 2027 als Beginn der Verlängerung und den 31. Dezember 2028 als Ende. Die Fundstelle im Gesetz- und Verordnungsblatt ist noch nachzutragen.",
     relatedItem: "ST26-01-013",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/63", stPrintRoot + "d0063rge.pdf"],
       ["Landtag Sachsen-Anhalt · Beschlussempfehlung, Drucksache 9/155", stPrintRoot + "d0155vbe.pdf"],
-      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 3 d", stDecemberAgenda + "#section-inner-tops03-4782"]
+      ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 3 d", stDecemberAgenda + "#section-inner-tops03-4782"],
+      ["Stadt Nienburg (Saale) · Auskunft zur verlängerten Geschwisterkindermäßigung", "https://www.stadt-nienburg-saale.de/news/1/1326419"]
     ]
   },
   {

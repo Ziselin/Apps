@@ -22,6 +22,12 @@ const stMedicalPlacesPress = {
   url: "https://www.sueddeutsche.de/politik/landtag-sachsen-anhalt-plant-20-prozent-mehr-medizinstudienplaetze-dpa.urn-newsml-dpa-com-20090101-261215-930-150605"
 };
 
+const mvHospitalAllocationsPress = {
+  date: "2026-12-15", type: "report", publisher: "NDR",
+  title: "Kliniken in MV erhalten ihre neuen Leistungszuweisungen",
+  url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/krankenhausreform-kliniken-in-mv-bekommen-post%2Ckrankenhausreform-170.html"
+};
+
 const pressCoverage = {
   "MV26-00-001": [
     {
@@ -143,12 +149,42 @@ const pressCoverage = {
       context: "Das Wissenschaftsministerium begrüßt die Einigung der Gemeinsamen Wissenschaftskonferenz. Es hebt verlässlich steigende Mittel für Studium und Lehre hervor."
     }
   ],
+  "MV26-05-008": [
+    {...mvHospitalAllocationsPress, context: "Der NDR berichtet über die Zuweisungen und die Zusage, alle 37 Standorte zu erhalten. Welche Angebote sich vor Ort ändern, hängt von den einzelnen Zuweisungen ab."}
+  ],
   "MV26-05-009": [
     {
       date: "2026-11-06", type: "report", publisher: "NDR",
       title: "Kliniken kritisieren die Folgen der Krankenhausreform",
       url: "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/krankenhaus-reform-kliniken-ueben-heftige-kritik-an-plaenen,krankenhausreform-166.html",
       context: "Klinikvertreter kritisieren die kurze Frist zur neuen Zuteilung von Leistungen. Das Land verweist auf Versorgungsqualität in der Fläche, während der NDR mögliche längere Anfahrten beschreibt."
+    }
+  ],
+  "MV26-05-010": [
+    {...mvHospitalAllocationsPress, context: "Der NDR erklärt, wie Land und beteiligte Stellen die Leistungsgruppen zugeordnet haben. Für die Spezialisierung bleibt entscheidend, welche Behandlungen die Häuser anschließend tatsächlich anbieten."}
+  ],
+  "MV26-05-039": [
+    {
+      date: "2026-12-17", type: "release", publisher: "Sozialministerium MV",
+      title: "Pflegeministerin fordert Begrenzung der Eigenanteile",
+      url: "https://land-mv.de/aktuelles/presse/pressemitteilung/mieth-finanzielle-schieflage-der-pflegeversicherung-darf-nicht-zu",
+      context: "Die Ministerin begrüßt den Erhalt der Verhinderungspflege im Bundesentwurf und fordert Änderungen bei Eigenanteilen und Finanzierung."
+    }
+  ],
+  "MV26-06-124": [
+    {
+      date: "2026-12-17", type: "release", publisher: "Sozialministerium MV",
+      title: "Sozialministerium kündigt Gespräche mit der GEMA an",
+      url: "https://land-mv.de/aktuelles/presse/pressemitteilung/musik-soll-verbinden-nicht-die-vereinskassen-belasten",
+      context: "Das Ministerium schlägt vor, Lizenzgebühren für bis zu drei nichtkommerzielle Veranstaltungen mit freiem Eintritt pro Jahr zu übernehmen. Die Bedingungen des Pauschalvertrags stehen noch aus."
+    }
+  ],
+  "MV26-20-087": [
+    {
+      date: "2026-12-16", type: "report", publisher: "NDR",
+      title: "Schwesig kündigt jährlich ausgelosten Bürgerrat an",
+      url: "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/regierungserklaerung-im-landtag-rot-rot-gruen-und-die-ziele-fuer-diese-legislatur%2Clandtagmv-134.html",
+      context: "Der NDR ordnet ein, wie die Ministerpräsidentin mit Bürgergesprächen und einem Bürgerrat mehr Beteiligung ermöglichen will."
     }
   ],
   "MV26-05-058": [
@@ -894,6 +930,12 @@ const pressCoverage = {
     }
   ],
   "ST26-15-003": [
+    {
+      date: "2026-12-16", type: "statement", publisher: "MDR",
+      title: "MDR reagiert auf den Landtagsbeschluss zur Kündigung der Staatsverträge",
+      url: "https://www.mdr.de/presse/landtagsdebatte-beschluss-sachsen-anhalt%2Creaktion-stellungnahme-mdr-kuendigung-medienstaatsvertraege-100.html",
+      context: "Der MDR nimmt als betroffene Rundfunkanstalt Stellung zum Beschluss. Der Auftrag des Landtags richtet sich an die Landesregierung, die die Kündigungen erklären müsste."
+    },
     {
       date: "2026-12-16", type: "report", publisher: "tagesschau.de",
       title: "Fragen und Antworten zur Kündigung der Medienstaatsverträge",

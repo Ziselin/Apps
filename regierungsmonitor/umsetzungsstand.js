@@ -1045,6 +1045,21 @@ const publishedReviews = {
     relatedSources: [
       ["Deutscher Olympischer Sportbund · GEMA-Pauschalvertrag 2026–2029", "https://cdn.dosb.de/user_upload/GEMA/GEMA-Pauschalvertrag_2026-2029_Auszug.pdf#page=3"]
     ]
+  }, {
+    date: "2026-12-17",
+    reviewed: "2026-12-21",
+    type: "Landtagsbeschluss",
+    text: "Der Landtag nahm Antrag 9/115 an. Die Sozialministerin kündigte Gespräche mit der GEMA über eine Pauschallösung für kleine gemeinnützige Vereine an.",
+    sourceTitle: "Landtag MV · Annahme der Drucksache 9/115, TOP 17",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72687#page=7",
+    evidence: "Das Sozialministerium plant die Übernahme der Lizenzgebühren für bis zu drei nichtkommerzielle Veranstaltungen mit freiem Eintritt im Jahr. Die Fraktionen nennen in ihrer Darstellung des Antrags bis zu vier Veranstaltungen. Die verbindlichen Bedingungen stehen noch aus.",
+    status: "active",
+    reason: "Der Landtagsbeschluss und die angekündigten Vertragsgespräche belegen einen konkreten Schritt. Eine wirksame Regelung und die tatsächliche Entlastung stehen aus.",
+    open: "Veröffentlichter Vertrag oder Landesregelung mit Förderkreis, Zahl der Veranstaltungen und Finanzierung. Danach Nachweise, welche Gebühren das Land tatsächlich übernimmt.",
+    relatedSources: [
+      ["Sozialministerium MV · Geplante Übernahme der Gebühren","https://land-mv.de/aktuelles/presse/pressemitteilung/musik-soll-verbinden-nicht-die-vereinskassen-belasten"],
+      ["SPD-Fraktion · Darstellung des Antrags mit bis zu vier Veranstaltungen","https://www.spd-fraktion-mv.de/aktuelles/pressemitteilungen/vom-landtag-beschlossen-spd-fraktion-will-vereine-von-gema-gebuehren-und-steuerlicher-unsicherheit-entlasten"]
+    ]
   }],
   "MV26-06-136": [{
     date: "2026-12-11",
@@ -1939,6 +1954,17 @@ const publishedReviews = {
     relatedSources: [
       ["Landesregierung · Klimaanpassungsstrategie, Handlungsfeld Bevölkerungsschutz", "https://land-mv.de/sites/default/files/2026-10/Klimaanpassungstrategie_MV_26_0.pdf#page=78"]
     ]
+  }, {
+    date: "2026-12-17",
+    reviewed: "2026-12-21",
+    type: "Wahl im Landtag",
+    text: "Der Landtag wählte den Vorsitz und die beiden Stellvertretungen der Enquete-Kommission zur Krisenvorsorge und zum Bevölkerungsschutz.",
+    sourceTitle: "Landtag MV · Wahl des Kommissionsvorsitzes, TOP 9",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72687#page=3",
+    evidence: "Die Wahl schafft eine organisatorische Voraussetzung für die Arbeit der Kommission, deren Erkenntnisse in das Zukunftspapier einfließen sollen.",
+    status: "active",
+    reason: "Die Einrichtung und die Besetzung des Vorsitzes sind belegt. Das zugesagte Zukunftspapier steht noch aus.",
+    open: "Empfehlungen der Kommission und ein veröffentlichtes Zukunftspapier mit den zugesagten Risikobereichen und Verantwortlichkeiten."
   }],
   "MV26-12-085-B": [{
     date: "2026-12-11",
@@ -2566,6 +2592,17 @@ const publishedReviews = {
     relatedSources: [
       ["Bürgerräte für MV · Unterstützung für losbasierte Beteiligung", "https://buergerraete-mv.de/"]
     ]
+  }, {
+    date: "2026-12-16",
+    reviewed: "2026-12-21",
+    type: "Regierungserklärung",
+    text: "Die Ministerpräsidentin kündigte im Landtag einen bei ihr angesiedelten Bürgerrat mit jährlich ausgelosten Mitgliedern an.",
+    sourceTitle: "Staatskanzlei MV · Regierungserklärung zum Beginn der Wahlperiode",
+    url: "https://land-mv.de/seite/regierungserklaerung-zu-beginn-der-9-wahlperiode",
+    evidence: "Die Erklärung bestätigt das Vorhaben. Ein veröffentlichtes Gründungsdokument, eine erfolgte Auslosung oder Sitzungen des Rates gehen daraus bisher nicht hervor.",
+    status: "noEvidence",
+    reason: "Die Ankündigung liefert noch keinen Nachweis eines eingerichteten Bürgerrats oder eines begonnenen Losverfahrens.",
+    open: "Einsetzungsbeschluss oder veröffentlichte Regeln, anschließend für jedes Jahr Unterlagen zum Losverfahren, Beratungen und Empfehlungen."
   }],
   "MV26-21-N001": [{
     date: "2026-12-11",
@@ -5727,6 +5764,26 @@ const publishedReviews = {
       { title: "Eigener Bundesratsvorstoß für eine strukturelle Reform dokumentiert", detail: "Mecklenburg-Vorpommern brachte die Entschließung im September 2024 ein.", source: 0 },
       { title: "Forderungen zu Eigenanteilen, Unterstützung der Angehörigen und Finanzierung öffentlich vertreten", detail: "Die Ministerin nannte im September 2026 die drei Anliegen aus Sicht des Landes.", source: 1 },
       { title: "Konkreter Verhandlungsbeitrag der jetzigen Landesregierung für alle Pflegeformen dokumentiert", detail: "Benötigt wird ein eigener dokumentierter Beitrag des Landes im laufenden Bundesverfahren." }
+    ]
+  }, {
+    date: "2026-12-17",
+    reviewed: "2026-12-21",
+    type: "Landtagsbeschluss",
+    text: "Der Landtag nahm die Entschließung 9/113 zur Pflegereform an. Die Sozialministerin nannte im Plenum die Begrenzung der Eigenanteile in ambulanter und stationärer Pflege sowie Finanzierungsvorschläge.",
+    sourceTitle: "Landtag MV · Beschluss zu Drucksache 9/113, TOP 13 b",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72687#page=5",
+    evidence: "Die Ministerin hob die Verhinderungspflege als Unterstützung für pflegende Angehörige hervor. Das belegt eine öffentliche Position der aktuellen Landesregierung. Ein eigener Verhandlungsbeitrag zur dauerhaft solidarischen Finanzierung über alle Pflegeformen steht noch aus.",
+    status: "partial",
+    reason: "Der Landesvorstoß und die erneuerte Landesposition belegen Fortschritte. Für alle drei Anliegen zusammen fehlt weiterhin ein konkreter Beitrag im laufenden Bundesverfahren.",
+    open: "Einen konkreten Verhandlungsbeitrag der Landesregierung zu Eigenanteilen, pflegenden Angehörigen und solidarischer Finanzierung über alle Pflegeformen nachweisen. Den Fortgang des Bundesgesetzes gesondert dokumentieren.",
+    relatedSources: [
+      ["Sozialministerium MV · Position im Landtag zur Pflegereform","https://land-mv.de/aktuelles/presse/pressemitteilung/mieth-finanzielle-schieflage-der-pflegeversicherung-darf-nicht-zu"],
+      ["Bundesrat · Frühere Initiative des Landes, Drucksache 446/24","https://dserver.bundestag.de/brd/2024/0446-24.pdf#page=1"]
+    ],
+    checklist: [
+      {"title":"Eigener früherer Bundesratsvorstoß dokumentiert","detail":"Mecklenburg-Vorpommern brachte die Entschließung 2024 ein.","source":2},
+      {"title":"Landesposition zu Eigenanteilen, Angehörigen und Finanzierung öffentlich vertreten","detail":"Das Sozialministerium dokumentiert die Position im Landtag vom 17. Dezember.","source":1},
+      {"title":"Konkreter Verhandlungsbeitrag der aktuellen Landesregierung für alle Pflegeformen belegt","detail":"Ein solcher Beitrag im laufenden Bundesverfahren ist noch nachzuweisen."}
     ]
   }],
   "MV26-05-046": [{
@@ -13115,6 +13172,18 @@ const publishedReviews = {
       ["Auf dem Weg zur 35. Ostseeparlamentarierkonferenz vom 30. August bis 2. September 2026 in Lübeck - Landtag Mecklenburg-Vorpommern", "https://www.landtag-mv.de/aktuelles/artikel/auf-dem-weg-zur-35-ostseeparlamentarierkonferenz-vom-30-august-bis-2-september-2026-in-luebeck"],
       ["Landtag MV · Ostseeparlamentarierkonferenz 2026", "https://www.landtag-mv.de/aktuelles/artikel/die-35-ostseeparlamentarierkonferenz-in-luebeck-jugendbeteiligung-informationssicherheit-und-meeresumweltschutz"]
     ]
+  }, {
+    date: "2026-12-17",
+    reviewed: "2026-12-21",
+    type: "Landtagsbeschluss",
+    text: "Der Landtag nahm die Entschließungen 9/111 und 9/112 zu den Beschlüssen beider Ostseeformate an.",
+    sourceTitle: "Landtag MV · Beschlüsse zu beiden Entschließungen, TOP 20",
+    url: "https://www.dokumentation.landtag-mv.de/parldok/dokument/72687#page=8",
+    evidence: "Die beiden Entschließungen belegen, dass der Landtag die Ergebnisse der beiden Zusammenarbeitstreffen 2026 aufgegriffen hat.",
+    status: "fulfilledSoFar",
+    reason: "Mitwirkung und parlamentarische Nachbereitung sind für beide Formate im Jahr 2026 belegt.",
+    fulfillment: {period: "Tagungsjahr 2026 einschließlich der Landtagsbeschlüsse vom 17. Dezember.", nextCheck: "Nach den Tagungen 2027 Beteiligung, Beiträge und parlamentarische Nachbereitung für beide Formate abgleichen."},
+    open: "Beiträge, Beschlüsse und Beteiligung in beiden Formaten für den nächsten Prüfzeitraum nachhalten."
   }],
   "MV26-19-045": [{
     date: "2026-12-16",

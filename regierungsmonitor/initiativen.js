@@ -5,7 +5,10 @@ const initiativeTopics = commonInitiativeTopics;
 const coalitionApplicants = ["SPD", "Die Linke", "Bündnis 90/Die Grünen"];
 const octoberPlenary = "https://www.dokumentation.landtag-mv.de/parldok/dokument/72331";
 const decemberAgenda = "https://www.landtag-mv.de/fileadmin/1.Abteilung_P/PD1_Parlamentssekretariat_Aeltestenrat/Tagesordnungen_9._WP/TO-3-4-Sitzung.pdf";
+const decemberThird = "https://www.dokumentation.landtag-mv.de/parldok/dokument/72662";
+const decemberFourth = "https://www.dokumentation.landtag-mv.de/parldok/dokument/72687";
 const federalMotion = "https://dserver.bundestag.de/brd/2026/0741-26.pdf";
+const federalDecision = "https://dserver.bundestag.de/brd/2026/0741-26B.pdf#page=3";
 const oppositionApplicants = ["AfD"];
 
 const covidInquiryApplicants = [
@@ -25,17 +28,39 @@ const fundingInquiryApplicants = [
   "Hennis Herbst", "Sebastian Höller", "Ole Krüger", "Maya Tischler", "Jutta Wegner"
 ];
 
-function scheduledLandtagMotion({number, page, origin, topics, title, summary, names, relatedItem}) {
+const decemberDecisions = {
+  109: [5, "open", "An den Agrarausschuss überwiesen", "Der Landtag überwies den Regierungsentwurf nach der ersten Lesung an den Agrarausschuss."],
+  110: [6, "successful", "Untersuchungsausschuss beschlossen", "Der Landtag nahm den geänderten Einsetzungsantrag mit 35 zu 30 Stimmen an."],
+  111: [8, "successful", "Entschließung angenommen", "Der Landtag nahm den Antrag zur Ostseeparlamentarierkonferenz an. Die Umsetzung der einzelnen Beschlüsse steht gesondert an."],
+  112: [8, "successful", "Entschließung angenommen", "Der Landtag nahm den Antrag zum Parlamentsforum Südliche Ostsee an. Die Umsetzung der einzelnen Beschlüsse steht gesondert an."],
+  113: [5, "successful", "Entschließung angenommen", "Der Landtag nahm die Ziffern I, II und III Nummern 1 bis 6 an. Die Bundesreform ist ein eigenes Gesetzgebungsverfahren."],
+  114: [7, "successful", "Antrag angenommen", "Der Landtag nahm den Antrag an. Eine neue bundesrechtliche Absicherung des Mutterschutzes ist damit noch nicht wirksam."],
+  115: [7, "successful", "Antrag angenommen", "Der Landtag nahm den Antrag an. Das Sozialministerium kündigte Gespräche mit der GEMA an. Vertrag und tatsächliche Entlastung stehen aus."],
+  116: [5, "open", "Zweite Lesung steht aus", "Der Landtag lehnte die Überweisung ab. Der Gesetzentwurf selbst ist damit nicht entschieden und wird spätestens nach drei Monaten zur zweiten Lesung aufgerufen."],
+  117: [5, "open", "Zweite Lesung steht aus", "Der Landtag lehnte die Überweisung ab. Der Gesetzentwurf selbst ist damit nicht entschieden und wird spätestens nach drei Monaten zur zweiten Lesung aufgerufen."],
+  118: [9, "unsuccessful", "Antrag abgelehnt"],
+  119: [8, "unsuccessful", "Antrag abgelehnt"],
+  120: [9, "unsuccessful", "Antrag abgelehnt"],
+  121: [9, "unsuccessful", "Antrag abgelehnt"],
+  122: [5, "unsuccessful", "Antrag abgelehnt"],
+  123: [2, "open", "Auf Januar 2027 verschoben", "Der Landtag setzte den Antrag von der Dezember-Tagesordnung ab und beschloss, ihn im Januar erneut aufzurufen."],
+  124: [10, "unsuccessful", "Antrag abgelehnt"]
+};
+
+function decemberLandtagMotion({number, page, origin, topics, title, summary, names, relatedItem}) {
   const actors = origin === "coalition" ? coalitionApplicants : origin === "opposition"
     ? oppositionApplicants : ["Landesregierung Mecklenburg-Vorpommern"];
+  const [decisionPage, result, stage, resultNote = "Der Landtag lehnte den Antrag am 17. Dezember ab."] = decemberDecisions[number];
+  const firstDay = [109, 116, 117].includes(number);
+  const protocol = firstDay ? decemberThird : decemberFourth;
   return {
     id: `landtag-9-${number}`, title, origins: [origin], topics, actors, individualApplicants: names, relatedItem,
-    date: "2026-12-11",
-    stage: "Auf der vorläufigen Tagesordnung",
-    summary,
-    result: "open",
-    resultNote: "Der Vorgang ist für die Plenarsitzungen am 16. und 17. Dezember vorgesehen. Ein Beschluss liegt zum Stand der Tagesordnung noch nicht vor.",
-    sources: [[`Landtag M-V · Drucksache 9/${number} auf der vorläufigen Tagesordnung, S. ${page}`, `${decemberAgenda}#page=${page}`]]
+    date: firstDay ? "2026-12-16" : "2026-12-17",
+    stage, summary, result, resultNote,
+    sources: [
+      [`Landtag M-V · Beschlussprotokoll, S. ${decisionPage}`, `${protocol}#page=${decisionPage}`],
+      [`Landtag M-V · Drucksache 9/${number} auf der Tagesordnung, S. ${page}`, `${decemberAgenda}#page=${page}`]
+    ]
   };
 }
 
@@ -47,12 +72,13 @@ const termInitiatives = [
     origins: ["government"],
     actors: ["Hamburg", "Baden-Württemberg", "Berlin", "Bremen", "Landesregierung Mecklenburg-Vorpommern",
       "Niedersachsen", "Nordrhein-Westfalen", "Rheinland-Pfalz", "Saarland", "Schleswig-Holstein"],
-    date: "2026-12-10",
-    stage: "Gemeinsamer Antrag beim Bundesrat eingereicht",
+    date: "2026-12-18",
+    stage: "Bundesrat beschließt Entschließung",
     summary: "Eine Arbeitsgruppe von Bund und Ländern soll ergebnisoffen prüfen, welche rechtlichen Schritte gegenüber der AfD in Betracht kommen.",
-    result: "open",
-    resultNote: "Zehn Länder haben den Antrag eingereicht und um Behandlung am 18. Dezember gebeten. Die Entscheidung über die Einrichtung der Arbeitsgruppe steht aus.",
+    result: "partial",
+    resultNote: "Der Bundesrat forderte am 18. Dezember die Bundesregierung auf, die Arbeitsgruppe gemeinsam mit den Ländern einzurichten. Ob die Gruppe eingesetzt wird, ist offen. Die Entschließung nennt den 1. November 2027 als Termin für das Prüfergebnis.",
     sources: [
+      ["Bundesrat · Beschlossene Entschließung vom 18. Dezember, Drucksache 741/26", federalDecision],
       ["Bundesrat · Antrag und vollständige Liste der Antragsteller, Drucksache 741/26", federalMotion + "#page=1"],
       ["Staatskanzlei M-V · Gemeinsame Bundesratsinitiative vom 8. Dezember 2026", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/bundesratsinitiative-voraussetzungen-fuer-afd-verbot"]
     ]
@@ -63,12 +89,13 @@ const termInitiatives = [
     topics: ["parliament"],
     origins: ["coalition"],
     actors: coalitionApplicants,
-    date: "2026-12-11",
-    stage: "Schlussabstimmung für das Dezemberplenum vorgesehen",
+    date: "2026-12-16",
+    stage: "Landtag beschließt Gesetz",
     summary: "Der Gesetzentwurf sieht strengere Verhaltensregeln, Ordnungsgelder sowie Änderungen bei Rechenschaftspflichten, Entschädigung und Kostenpauschalen vor.",
-    result: "open",
-    resultNote: "Nach Anhörung und Ausschussberatung setzt die vorläufige Tagesordnung die zweite Lesung und Schlussabstimmung an. Die Entscheidung des Landtages steht aus.",
+    result: "successful",
+    resultNote: "Der Landtag nahm den Entwurf in der Fassung der Beschlussempfehlung 9/132 an und lehnte die Änderungsanträge 9/146 bis 9/153 ab. Die Verkündung ist gesondert zu prüfen.",
     sources: [
+      ["Landtag M-V · Schlussabstimmung, TOP 3", decemberThird + "#page=4"],
       ["Landtag M-V · Zweite Lesung und Schlussabstimmung auf der vorläufigen Tagesordnung, S. 2", decemberAgenda + "#page=2"],
       ["Landtag M-V · Erste Lesung der Drucksache 9/12, Plenarprotokoll 9/1, S. 17", octoberPlenary + "#page=17"],
       ["Rechtsausschuss · Anhörung vom 25. November 2026", "https://www.landtag-mv.de/plenum-und-ausschuesse/staendige-ausschuesse/rechtsausschuss/anhoerungen"],
@@ -131,27 +158,30 @@ const termInitiatives = [
     topics: ["interior"],
     origins: ["coalition"],
     actors: coalitionApplicants,
-    date: "2026-10-20",
-    stage: "Einsetzung vom Landtag beschlossen",
+    date: "2026-12-17",
+    stage: "Vorsitz und Stellvertretungen gewählt",
     summary: "Eine Enquete-Kommission soll untersuchen, wie Mecklenburg-Vorpommern sich besser auf Krisen und Katastrophen vorbereiten kann.",
     result: "successful",
-    resultNote: "Der Landtag hat den Einsetzungsantrag angenommen. Für den 17. Dezember steht die Wahl des Vorsitzes auf der vorläufigen Tagesordnung. Die Empfehlungen der Kommission stehen noch aus.",
+    resultNote: "Nach der Einsetzung im Oktober wählte der Landtag Hannes Möller zum Vorsitzenden sowie Nadine Julitz und Jannik Schreiber zu seinen Stellvertretungen. Die Empfehlungen der Kommission stehen noch aus.",
     relatedItem: "MV26-12-084",
     sources: [
       ["Landtag M-V · Beschluss zum Einsetzungsantrag 9/13, Plenarprotokoll 9/1, S. 33", octoberPlenary + "#page=33"],
-      ["Landtag M-V · Vorgesehene Wahl des Kommissionsvorsitzes, S. 4", decemberAgenda + "#page=4"]
+      ["Landtag M-V · Wahl des Kommissionsvorsitzes, TOP 9", decemberFourth + "#page=3"]
     ]
   },
   {
-    ...scheduledLandtagMotion({number: 79, page: 3, origin: "opposition", topics: ["health", "parliament"], names: covidInquiryApplicants,
-      title: "Die Corona-Krisenpolitik des Landes parlamentarisch untersuchen",
-      summary: "32 Abgeordnete der AfD beantragen einen Untersuchungsausschuss zu Entscheidungen und Maßnahmen der Landesregierung während der Corona-Pandemie."}),
-    stage: "Überwiesen an den Rechtsausschuss, erneut fürs Plenum vorgesehen",
-    resultNote: "Der Landtag überwies den Antrag am 16. November an den Rechtsausschuss. Die Beratung im Plenum steht erneut auf der vorläufigen Tagesordnung. Die Einsetzung ist noch offen.",
+    id: "landtag-9-79",
+    title: "Die Corona-Krisenpolitik des Landes parlamentarisch untersuchen",
+    topics: ["health", "parliament"], origins: ["opposition"], actors: oppositionApplicants, individualApplicants: covidInquiryApplicants,
+    date: "2026-12-16",
+    stage: "Im Dezemberplenum von der Tagesordnung abgesetzt",
+    summary: "32 Abgeordnete der AfD beantragen einen Untersuchungsausschuss zu Entscheidungen und Maßnahmen der Landesregierung während der Corona-Pandemie.",
+    result: "open",
+    resultNote: "Der Landtag überwies den Antrag am 16. November an den Rechtsausschuss. Am 16. Dezember wurde der Punkt von der Tagesordnung abgesetzt, weil die Beschlussempfehlung noch ausstand.",
     sources: [
       ["Landtag M-V · Einsetzungsantrag, Drucksache 9/79", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72410"],
       ["Landtag M-V · Überweisung an den Rechtsausschuss, Plenarprotokoll 9/2, S. 18", "https://www.dokumentation.landtag-mv.de/parldok/dokument/72417#page=18"],
-      ["Landtag M-V · Erneute Plenarberatung, vorläufige Tagesordnung, S. 3", decemberAgenda + "#page=3"]
+      ["Landtag M-V · Absetzung von der Tagesordnung, TOP 7", decemberThird + "#page=6"]
     ]
   },
   {
@@ -161,14 +191,14 @@ const termInitiatives = [
     origins: ["civic", "associations"],
     actorLabel: "Petition gestartet von",
     actors: ["PRÜF MV und weitere Bündnispartner"],
-    date: "2026-12-10",
-    stage: "Petition übergeben, Land trägt Bundesratsantrag mit",
+    date: "2026-12-18",
+    stage: "Petition übergeben, Bundesrat fasst Entschließung",
     summary: "Ein zivilgesellschaftliches Bündnis fordert, dass Mecklenburg-Vorpommern sich für die Prüfung eines AfD-Verbotsverfahrens einsetzt.",
     result: "partial",
-    resultNote: "Die Übergabe an Vertreter der späteren Koalitionsfraktionen ist belegt. Mecklenburg-Vorpommern hat einen Bundesratsantrag zur ergebnisoffenen Prüfung mitgetragen. Über die Arbeitsgruppe ist noch nicht entschieden. Aus den Quellen geht kein ursächlicher Zusammenhang mit der Petition hervor.",
+    resultNote: "Die Übergabe an Vertreter der späteren Koalitionsfraktionen ist belegt. Mecklenburg-Vorpommern trug den Antrag mit. Der Bundesrat hat die Bundesregierung aufgefordert, die Arbeitsgruppe gemeinsam mit den Ländern einzurichten. Die Einsetzung und ein ursächlicher Zusammenhang mit der Petition sind offen.",
     sources: [
       ["NDR · Anliegen und Übergabe der Petition, 3. November", "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/kundgebung-in-schwerin-initiative-fordert-afd-verbot,mvregioschwerin-6358.html"],
-      ["Bundesrat · Antrag zur Einrichtung einer Arbeitsgruppe, Drucksache 741/26", federalMotion]
+      ["Bundesrat · Entschließung vom 18. Dezember, Drucksache 741/26", federalDecision]
     ]
   },
   {
@@ -256,5 +286,5 @@ const termInitiatives = [
       summary: "Die AfD-Fraktion beantragt, auf ausreichende Schlachtkapazitäten in Mecklenburg-Vorpommern hinzuwirken."},
     {number: 124, page: 7, origin: "opposition", topics: ["culture"], title: "Den NDR-Staatsvertrag kündigen",
       summary: "Die AfD-Fraktion beantragt, den Staatsvertrag über den Norddeutschen Rundfunk zu kündigen."}
-  ].map(scheduledLandtagMotion)
+  ].map(decemberLandtagMotion)
 ];

@@ -39,6 +39,7 @@ const stReviewSources = {
   kita: ["Landtag · Beschluss zum Antrag auf einen Stufenplan für beitragsfreie Kitas", "https://www.landtag.sachsen-anhalt.de/artikel/kita-gebuehren"],
   kitaExtensionRecommendation: ["Landtag · Beschlussempfehlung zum Geschwisterbonus, Drucksache 9/155", "https://www.landtag.sachsen-anhalt.de/fileadmin/files/drs/wp9/drs/d0155vbe.pdf"],
   kitaDecemberAgenda: ["Landtag · Zweite Beratung am 15. Dezember, TOP 3 d", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops03-4782"],
+  kitaMunicipalNotice: ["Stadt Nienburg (Saale) · Auskunft zur verlängerten Geschwisterkindermäßigung", "https://www.stadt-nienburg-saale.de/news/1/1326419"],
   agenda: ["Landtag · Tagesordnung für den 15. und 16. Dezember 2026", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1"],
   meals: ["Sozialministerium · Arbeitshilfe Bildung und Teilhabe: gemeinschaftliche Mittagsverpflegung", "https://ms.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MS/MS/5_BuT/21-06-_Arbeitshilfe_BuT_AEnderungsfassung.pdf#page=13"],
   museum: ["Stiftsberg Quedlinburg · Eintrittsregelung des Schlossmuseums", "https://www.stiftsberg-quedlinburg.de/stiftsberg/aktuelles/meldungen/Das-Herz-des-Welterbes-oeffnet-wieder.php"],
@@ -772,7 +773,19 @@ for (const [rows, reviewed, defaultType, eventDate = reviewed] of [
   [stReviewRows, stReviewDate, "Bestandsprüfung"],
   [stReviewRechecks, "2026-12-13", "Bestandsprüfung"],
   [stSpeechReviews, "2026-12-16", "Regierungserklärung", "2026-12-15"],
-  [stDecemberDecisionReviews, "2026-12-19", "Landtagsbeschluss"]
+  [stDecemberDecisionReviews, "2026-12-19", "Landtagsbeschluss"],
+  [[
+    ["01-013", "active", ["kitaMunicipalNotice", "kita", "kitaDecemberAgenda"],
+      "Die Stadt Nienburg informiert über die beschlossene Verlängerung der erweiterten Geschwisterkindermäßigung vom 1. Januar 2027 bis Ende 2028. Der Beitrag für das älteste betreute Kind fällt bei der erweiterten Regelung weiterhin an, ebenso für weitere betreute Schulkinder.",
+      "Der Auftrag für einen Stufenplan ab 2029 bleibt der belegte Schritt hin zur Beitragsfreiheit. Der Bonus erleichtert Beiträge für Familien mit mehreren Kindern und lässt die Pflicht zur Zahlung ab dem ersten Kind bestehen.",
+      "Eine wirksame Landesregelung ab dem ersten Kind, gesicherte Finanzierung und Anwendung durch die Träger. Für die Übergangsregelung fehlt weiterhin die amtliche Verkündungsfundstelle.",
+      "2026-12-17", "Kommunale Auskunft zur Beitragsregelung", [
+        {title: "Vorbereitung beitragsfreier Kitas beschlossen", detail: "Der Landtag beauftragte die Landesregierung am 18. November mit der Vorbereitung.", source: 1},
+        {title: "Beitragsfreiheit ab dem ersten Kind wirksam geregelt", detail: "Der verlängerte Bonus lässt den Beitrag für das älteste betreute Kind bestehen."},
+        {title: "Landesfinanzierung gesichert", detail: "Für Beitragsfreiheit ab dem ersten Kind fehlen Haushalts- oder Finanzierungsunterlagen."},
+        {title: "Anwendung durch die Träger belegt", detail: "Die kommunale Auskunft betrifft die Geschwisterermäßigung. Nachweise für die Anwendung allgemeiner Beitragsfreiheit fehlen."}
+      ]]
+  ], "2026-12-21", "Quellenprüfung"]
 ]) {
   for (const [id, status, sources, evidence, reason, open, date, type, checklist] of rows) {
     const [main, ...related] = sources.map(source => stReviewSources[source]);
