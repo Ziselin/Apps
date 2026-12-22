@@ -457,16 +457,6 @@ input, select { font: inherit; color: inherit; min-width: 0; width: 100%; paddin
   background: repeating-linear-gradient(135deg, var(--sheet) 0 3px, #d6d3ca 3px 4px);
 }
 .progress-cell:is(.done, .fulfilledSoFar, .active, .partial, .withdrawn) { border-color: currentColor; }
-.progress-cell.fulfilledSoFar::after {
-  content: "";
-  display: block;
-  width: .55rem;
-  max-width: 40%;
-  aspect-ratio: 1;
-  margin: auto;
-  border: 1.5px solid currentColor;
-  border-radius: 50%;
-}
 .progress-cell.withdrawn {
   background-image:
     linear-gradient(to bottom right, transparent calc(50% - 1px), currentColor calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px)),
