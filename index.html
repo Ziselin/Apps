@@ -441,17 +441,20 @@
       position: relative;
       display: grid;
       justify-items: start;
-      margin: 0 auto clamp(48px, 7vw, 78px);
+      margin: 0 auto clamp(30px, 5vw, 54px);
       width: min(960px, 100%);
     }
+
+    .claim-note { margin: 0.65rem 0 0; color: var(--ink-soft); }
+    .app-status { font-size: 0.76rem; font-weight: 700; color: var(--ink-soft); }
 
     .claim-text {
       margin: 0;
       color: var(--ink-soft);
       font-family: Arial, Helvetica, sans-serif;
-      font-size: clamp(3.6rem, 6.1vw, 5.75rem);
+      font-size: clamp(1.45rem, 3vw, 2.4rem);
       font-weight: 700;
-      line-height: 1.03;
+      line-height: 1.2;
       letter-spacing: 0;
       text-wrap: normal;
     }
@@ -615,11 +618,7 @@
       }
 
       .hero {
-        margin-bottom: 48px;
-      }
-
-      .claim-text {
-        font-size: clamp(3rem, 8.6vw, 4.8rem);
+        margin-bottom: 30px;
       }
     }
 
@@ -653,10 +652,6 @@
 
       .brand-name {
         font-size: clamp(1.32rem, 2.05vw, 1.82rem);
-      }
-
-      .claim-text {
-        font-size: clamp(2.65rem, 14vw, 4.25rem);
       }
 
       .app-tile {
@@ -752,7 +747,8 @@
 
   <main class="page-shell">
     <section class="hero">
-      <h1 class="claim-text" id="homeClaim">Ziselin</h1>
+      <h1 class="claim-text" id="homeClaim">Ziselin.com versammelt digitale Werkzeuge für Schule und Bildung.</h1>
+      <p class="claim-note">Einige Anwendungen sind experimentell und werden noch weiterentwickelt.</p>
     </section>
 
     <section class="app-section" aria-label="App-Sammlungen">
@@ -769,7 +765,8 @@
           <img class="app-icon" src="./assets/typemap-icon.svg" alt="" aria-hidden="true">
           <span class="app-copy">
             <span class="app-title">TypeMap</span>
-            <span class="app-description">Textsetzung (experimentell)</span>
+            <span class="app-description">Textsetzung</span>
+            <span class="app-status">Experimentell</span>
           </span>
         </a>
         <a class="app-tile" href="./globus/index.html" data-search-card data-app-link data-office-app data-search-text="globus earth map earthmap karte grenzen geodaten statistik choropleth daten visualisierung">
