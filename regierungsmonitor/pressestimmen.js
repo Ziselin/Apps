@@ -681,6 +681,12 @@ const pressCoverage = {
   ],
   "ST26-04-023": [
     {
+      date: "2026-12-22", type: "report", publisher: "MDR",
+      title: "Bildungsminister erläutert Einstellungen trotz Haushaltssperre",
+      url: "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/neue-regierung-kuendigung-staatsvertraege,landespressekonferenz-kabinett-100.html",
+      context: "Der Bildungsminister erklärt, der Einstellungsstopp erfasse Lehrkräfte einschließlich Quereinsteiger nicht. Einstellungszahlen nennt der Bericht dazu nicht."
+    },
+    {
       ...stPersonnelPress,
       context: "Laut MDR kündigt der Bildungsminister an, Referendarinnen und Referendare in Halle und Magdeburg trotz Haushaltssperre zu übernehmen."
     },
@@ -936,6 +942,12 @@ const pressCoverage = {
     }
   ],
   "ST26-15-003": [
+    {
+      date: "2026-12-22", type: "report", publisher: "epd medien",
+      title: "Siegmund nennt Zeitplan für das Zustimmungsgesetz",
+      url: "https://medien.epd.de/article/5748",
+      context: "Der Bericht nennt Januar für die geplante Einbringung und Februar für den angestrebten Beschluss. Er dokumentiert auch die Reaktion des MDR auf das geplante Verfahren."
+    },
     {
       date: "2026-12-22", type: "report", publisher: "Deutschlandfunk",
       title: "Landesregierung unterzeichnet Arbeitsauftrag zur Kündigung der Staatsverträge",

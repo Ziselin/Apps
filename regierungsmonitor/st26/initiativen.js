@@ -12,6 +12,7 @@ const stNovemberPlenary = "https://www.landtag.sachsen-anhalt.de/3-sitzungsperid
 const stDecemberAgenda = "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1";
 const stPrintRoot = "https://www.landtag.sachsen-anhalt.de/fileadmin/files/drs/wp9/drs/";
 const stPersonnelReport = "https://www.mdr.de/nachrichten/deutschland/politik/afd-lehrer-polizisten-reichardt-buettner,video-klartext-haushaltssperre-einstellungsstopp-100.html";
+const stCabinetPressReport = "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/neue-regierung-kuendigung-staatsvertraege,landespressekonferenz-kabinett-100.html";
 
 const termInitiatives = [
   {
@@ -124,13 +125,14 @@ const termInitiatives = [
     stage: "Kabinett beauftragt Vorbereitung der Kündigungen",
     summary: "Die AfD-Fraktion fordert die Landesregierung auf, die Rundfunkstaatsverträge zum nächstmöglichen Zeitpunkt zu kündigen. Aus ihrer Sicht soll das eine grundlegende Neuordnung des öffentlich-rechtlichen Rundfunks ermöglichen.",
     result: "successful",
-    resultNote: "Nach dem Landtagsbeschluss vom 16. Dezember beauftragte der Ministerpräsident auf Grundlage eines Kabinettsbeschlusses den Chef der Staatskanzlei mit der Einleitung der Kündigungen. Die Regierung will zuvor eine gesetzliche Grundlage schaffen. Kündigungserklärungen und Wirksamkeitsdaten stehen aus.",
+    resultNote: "Nach dem Landtagsbeschluss vom 16. Dezember erteilte der Ministerpräsident am 22. Dezember den Arbeitsauftrag. Auf der Pressekonferenz kündigte er ein Zustimmungsgesetz an. Nach Angaben von epd medien strebt er die Einbringung im Januar und den Beschluss im Februar 2027 an. Ein veröffentlichter Gesetzentwurf und Kündigungserklärungen stehen aus. Ende 2029 ist der im Antrag angestrebte Beendigungstermin.",
     relatedItem: "ST26-15-003",
     sources: [
       ["Staatskanzlei · Kabinettsbeschluss und Arbeitsauftrag vom 22. Dezember", "https://sachsen-anhalt.de/staatskanzlei-und-ministerium-fuer-kultur/2026/12/22/ministerpraesident-siegmund-bringt-kuendigung-der-medienstaatsvertraege-auf-den-weg-705049"],
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/184", stPrintRoot + "d0184aan.pdf"],
       ["Landtag Sachsen-Anhalt · Beschluss vom 16. Dezember, TOP 11 a", stDecemberAgenda + "#section-inner-tops14-4790"],
-      ["Regierungserklärung · Ankündigung zu den Medienstaatsverträgen", "https://sachsen-anhalt.de/api/media/12-15-Regierungserkla%CC%88rung-00005ca0.pdf?collection=document#page=4"]
+      ["Regierungserklärung · Ankündigung zu den Medienstaatsverträgen", "https://sachsen-anhalt.de/api/media/12-15-Regierungserkla%CC%88rung-00005ca0.pdf?collection=document#page=4"],
+      ["epd medien · Bericht über den angekündigten Zeitplan und die Reaktion des MDR", "https://medien.epd.de/article/5748"]
     ]
   },
   {
@@ -734,14 +736,33 @@ const termInitiatives = [
     origins: ["government"],
     actors: ["Matthias Büttner, Minister für Inneres und Heimat"],
     actorLabel: "Angestoßen von",
-    date: "2026-12-11",
-    stage: "Akten nach Angaben des Innenministers angefordert",
+    date: "2026-12-22",
+    stage: "Akten übergeben, Sichtung läuft",
     summary: "Innenminister Matthias Büttner erklärte am 11. Dezember, er habe beim Landesverfassungsschutz die Akten zur Beobachtung des AfD-Landesverbands angefordert. Er wolle die Unterlagen sichten und bewerten.",
-    result: "open",
-    resultNote: "Büttner sagte, er erwarte die Akten bis zum 17. Dezember. Ob die Unterlagen übergeben wurden und welche Schritte daraus folgen, ist bisher nicht belegt.",
+    result: "partial",
+    resultNote: "Das Innenministerium bestätigte am 17. Dezember den Eingang der Akten. Am 22. Dezember kündigte Büttner laut MDR an, die Prüfung spätestens Anfang Februar 2027 abzuschließen. Ein Ergebnis und eine daraus folgende Entscheidung zur Einstufung stehen aus.",
     sources: [
+      ["Innenministerium · Bestätigung der Aktenübergabe vom 17. Dezember", "https://sachsen-anhalt.de/ministerium-fuer-inneres-und-sport/2026/12/17/innenminister-sichtet-unterlagen-des-verfassungsschutzes-zur-afd-704118"],
+      ["MDR · Bericht zur angekündigten Frist für die Aktensichtung", stCabinetPressReport],
       ["ZDFheute · Angaben zur Aktenanforderung auf der Pressekonferenz vom 11. Dezember", "https://www.zdfheute.de/politik/deutschland/afd-sachsen-anhalt-verfassungsschutz-akten-100.html"],
       ["MDR · Bericht zur Pressekonferenz der Landesregierung", "https://www.mdr.de/nachrichten/sachsen-anhalt/politik/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"]
+    ]
+  },
+  {
+    id: "landesregierung-waffenrecht-verfahren-2026",
+    title: "Laufende waffenrechtliche Verfahren mit Bezug zur AfD-Einstufung ruhen lassen",
+    topics: ["interior"],
+    origins: ["government"],
+    actors: ["Matthias Büttner, Minister für Inneres und Heimat"],
+    actorLabel: "Veranlasst von",
+    date: "2026-12-22",
+    stage: "Runderlass auf der Pressekonferenz bekanntgegeben",
+    summary: "Der Innenminister gab einen Runderlass bekannt, nach dem die unteren Waffenbehörden laufende Verfahren im Zusammenhang mit der nachrichtendienstlichen Einstufung des AfD-Landesverbands vorerst ruhen lassen sollen.",
+    result: "partial",
+    resultNote: "Die Bekanntgabe des Runderlasses ist durch MDR und dpa dokumentiert. Der vollständige Wortlaut und die tatsächliche Anwendung durch die Behörden sind noch nachzuweisen. Das Ergebnis der Aktenprüfung steht gesondert aus.",
+    sources: [
+      ["MDR · Bericht zum Runderlass bei der Kabinettspressekonferenz", stCabinetPressReport],
+      ["dpa / Express · Bericht zur Unterzeichnung und zum Zusammenhang mit der Aktenprüfung", "https://www.express.de/politik-und-wirtschaft/sachsen-anhalt-innenminister-stoppt-entwaffnung-von-afd-leuten-1446730"]
     ]
   },
   {
@@ -769,17 +790,19 @@ const termInitiatives = [
     origins: ["government"],
     actors: ["Peter Kurth, Minister für Finanzen und Wirtschaft"],
     actorLabel: "Erlassen von",
-    date: "2026-12-15",
-    stage: "Erlass gilt, geplante Personalübernahmen konkretisiert",
+    date: "2026-12-22",
+    stage: "Erlass gilt, Minister erläutern Personal und Sparziel",
     summary: "Das Finanzministerium hat die Haushaltsführung am 10. Dezember weiter eingeschränkt. Grundsätzlich sind nur rechtlich zwingende Ausgaben zulässig. Der Minister kann in begründeten Fällen Ausnahmen zulassen.",
     result: "successful",
-    resultNote: "Die Regierung kündigte am 15. Dezember die Übernahme von Referendaren in Halle und Magdeburg sowie von Polizeianwärtern im Jahr 2027 an. Ab März sind außerdem 150 neue Polizeianwärter vorgesehen. Schriftliche Einzelfreigaben, tatsächliche Einstellungen und die Höhe der Einsparungen bleiben offen.",
+    resultNote: "Am 15. Dezember kündigte die Regierung Personalübernahmen bei Schulen und Polizei an. Am 22. Dezember erklärte der Bildungsminister laut MDR, auch Quereinsteiger seien vom Einstellungsstopp ausgenommen. Das Landesschulamt weist beim Vorbereitungsdienst weiterhin auf eine Prüfung möglicher Ausnahmen hin. Der Finanzminister nannte ein Sparziel in dreistelliger Millionenhöhe. Weitere schriftliche Freigaben, tatsächliche Einstellungen und nachgewiesene Einsparungen bleiben offen.",
     sources: [
       ["Finanzministerium Sachsen-Anhalt · Erlass zur Haushaltsführung vom 10. Dezember", "https://mf.sachsen-anhalt.de/news/article/landeshaushalt-weitere-einschraenkungen-in-der-haushaltsfuehrung"],
       ["MDR · Bericht zur Pressekonferenz und zu den Ausnahmen", "https://www.mdr.de/nachrichten/sachsen-anhalt/politik/landtagswahl/afd-siegmund-buettner-verfassungsschutz-haushaltssperre,pressekonferenz-regierung-akt-100.html"],
       ["Staatskanzlei · Kabinettsmitteilung vom 11. Dezember zu Bildung und Polizei", "https://presse.sachsen-anhalt.de/staatskanzlei/2026/12/11/kabinett-haushaltssperre-wird-nicht-zu-sachwidrigen-ergebnissen-im-personalbereich-bildung-und-polizei-fuehren"],
       ["Landtag Sachsen-Anhalt · Regierungsbefragung vom 15. Dezember, TOP 1", stDecemberAgenda + "#section-inner-tops01-4780"],
-      ["MDR · Übernahmen von Referendaren und Polizeianwärtern", stPersonnelReport]
+      ["MDR · Übernahmen von Referendaren und Polizeianwärtern", stPersonnelReport],
+      ["MDR · Aussagen des Bildungs- und Finanzministers vom 22. Dezember", stCabinetPressReport],
+      ["Landesschulamt · Hinweise zum Vorbereitungsdienst und zur Haushaltssperre", "https://landesschulamt.sachsen-anhalt.de/personalgewinnung/vorbereitungsdienst"]
     ]
   },
   {

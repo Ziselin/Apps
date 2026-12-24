@@ -41,6 +41,10 @@ const stReviewSources = {
   kitaDecemberAgenda: ["Landtag · Zweite Beratung am 15. Dezember, TOP 3 d", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops03-4782"],
   kitaMunicipalNotice: ["Stadt Nienburg (Saale) · Auskunft zur verlängerten Geschwisterkindermäßigung", "https://www.stadt-nienburg-saale.de/news/1/1326419"],
   mediaCabinetInstruction: ["Staatskanzlei · Kabinettsbeschluss und Arbeitsauftrag vom 22. Dezember", "https://sachsen-anhalt.de/staatskanzlei-und-ministerium-fuer-kultur/2026/12/22/ministerpraesident-siegmund-bringt-kuendigung-der-medienstaatsvertraege-auf-den-weg-705049"],
+  mediaCabinetSchedule: ["epd medien · Bericht über den angekündigten Zeitplan des Zustimmungsgesetzes", "https://medien.epd.de/article/5748"],
+  cabinetPressDecember22: ["MDR · Bericht zur Kabinettspressekonferenz vom 22. Dezember", "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/neue-regierung-kuendigung-staatsvertraege,landespressekonferenz-kabinett-100.html"],
+  teachersPreparatoryService: ["Landesschulamt · Hinweise zur Haushaltssperre beim Vorbereitungsdienst", "https://landesschulamt.sachsen-anhalt.de/personalgewinnung/vorbereitungsdienst"],
+  teachersDecemberVacancies: ["Landesschulamt · Stellenausschreibung für Grund- und Förderschulen", "https://landesschulamt.sachsen-anhalt.de/fileadmin/Bibliothek/Landesjournal/Bildung_und_Wissenschaft/02_Personalgewinnung/02_01_Lehrkraefte_-_unbefristet/101226LK_Ausschreibung_Dezember_2026_Januar_2027_GuF.pdf#page=1"],
   agenda: ["Landtag · Tagesordnung für den 15. und 16. Dezember 2026", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1"],
   meals: ["Sozialministerium · Arbeitshilfe Bildung und Teilhabe: gemeinschaftliche Mittagsverpflegung", "https://ms.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MS/MS/5_BuT/21-06-_Arbeitshilfe_BuT_AEnderungsfassung.pdf#page=13"],
   museum: ["Stiftsberg Quedlinburg · Eintrittsregelung des Schlossmuseums", "https://www.stiftsberg-quedlinburg.de/stiftsberg/aktuelles/meldungen/Das-Herz-des-Welterbes-oeffnet-wieder.php"],
@@ -788,15 +792,24 @@ for (const [rows, reviewed, defaultType, eventDate = reviewed] of [
       ]]
   ], "2026-12-21", "Quellenprüfung"],
   [[
-    ["15-003", "active", ["mediaCabinetInstruction", "decemberMediaTOP", "mediaTerminationProcedure"],
-      "Der Ministerpräsident unterzeichnete am 22. Dezember auf Grundlage eines Kabinettsbeschlusses den Arbeitsauftrag an den Chef der Staatskanzlei. Vor der Erklärung der Kündigungen will die Landesregierung einen Gesetzentwurf einbringen.",
+    ["15-003", "active", ["mediaCabinetInstruction", "decemberMediaTOP", "mediaTerminationProcedure", "mediaCabinetSchedule"],
+      "Der Ministerpräsident unterzeichnete am 22. Dezember den Arbeitsauftrag an den Chef der Staatskanzlei. Für das angekündigte Zustimmungsgesetz nannte er laut epd medien Januar 2027 für die Einbringung und Februar für den angestrebten Beschluss. Der Landtagsantrag nennt das Ende des Jahres 2029 als Zieltermin für die Kündigungen.",
       "Nach dem Landtagsauftrag gibt es nun einen belegten vorbereitenden Schritt der Landesregierung. Unterzeichnet wurde der Arbeitsauftrag. Die Kündigungserklärungen stehen nach Angaben der Staatskanzlei noch aus.",
       "Veröffentlichter Gesetzentwurf, die erforderlichen parlamentarischen Entscheidungen sowie Kündigungserklärungen mit Zugang bei den Vertragspartnern und dem jeweiligen Wirksamkeitsdatum.",
       "2026-12-22", "Kabinettsbeschluss und Arbeitsauftrag", [
         {title: "Auftrag des Landtags belegt", detail: "Der Landtag nahm Antrag 9/184 am 16. Dezember an.", source: 1},
         {title: "Vorbereitung der Kündigungen beauftragt", detail: "Der Ministerpräsident unterzeichnete den Arbeitsauftrag am 22. Dezember.", source: 0},
-        {title: "Parlamentarische Zustimmung zu den konkreten Kündigungen belegt", detail: "Die Landesregierung will zunächst einen Gesetzentwurf einbringen."},
+        {title: "Parlamentarische Zustimmung zu den konkreten Kündigungen belegt", detail: "Ein Entwurf wurde für Januar angekündigt. Eine veröffentlichte Drucksache und die Zustimmung des Landtags stehen aus."},
         {title: "Kündigungen und Wirksamkeit nachgewiesen", detail: "Es fehlen die Kündigungserklärungen, ihr Zugang und die jeweiligen Wirksamkeitsdaten."}
+      ]],
+    ["04-023", "partial", ["cabinetPressDecember22", "teachersPreparatoryService", "teachersDecemberVacancies", "teacherHiringExceptions"],
+      "Der Bildungsminister erklärte laut MDR, dass es bei Lehrkräften einschließlich Quereinsteigern keinen Einstellungsstopp gebe. Das Landesschulamt veröffentlicht Stellen an Grund- und Förderschulen und weist für den Vorbereitungsdienst weiterhin auf eine Prüfung möglicher Ausnahmen von der Haushaltssperre hin.",
+      "Einzelne Einstellungen und ein laufendes Stellenangebot sind belegt. Die Aussage des Ministers und die Hinweise zum Vorbereitungsdienst betreffen unterschiedliche Einstellungswege. Für die landesweite Wirkung fehlen Einstellungszahlen.",
+      "Start und Ergebnisse der bundesweiten Anwerbekampagne, tatsächlich erfolgte Übernahmen und dokumentierte Änderungen, die Lehrkräfte von Verwaltungsarbeit entlasten.",
+      "2026-12-22", "Kabinettspressekonferenz", [
+        {title: "Ein konkreter Einstellungsfall belegt", detail: "Laut Stadt hat eine Lehrkraft in Gardelegen ihren Arbeitsvertrag erhalten.", source: 3},
+        {title: "Bundesweite Anwerbekampagne gestartet", detail: "Eine laufende Stellenausschreibung belegt keine bundesweite Anwerbekampagne."},
+        {title: "Lehrkräfte im Schulalltag bürokratisch entlastet", detail: "Nachweise zu geänderten Arbeitsabläufen oder ihrer Anwendung stehen aus."}
       ]]
   ], "2026-12-24", "Quellenprüfung"]
 ]) {
