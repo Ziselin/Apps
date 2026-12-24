@@ -120,13 +120,14 @@ const termInitiatives = [
     topics: ["culture"],
     origins: ["governing"],
     actors: ["AfD-Fraktion"],
-    date: "2026-12-16",
-    stage: "Landtag nimmt Aufforderungsantrag an",
+    date: "2026-12-22",
+    stage: "Kabinett beauftragt Vorbereitung der Kündigungen",
     summary: "Die AfD-Fraktion fordert die Landesregierung auf, die Rundfunkstaatsverträge zum nächstmöglichen Zeitpunkt zu kündigen. Aus ihrer Sicht soll das eine grundlegende Neuordnung des öffentlich-rechtlichen Rundfunks ermöglichen.",
     result: "successful",
-    resultNote: "Die Landesregierung bestätigte ihr Vorhaben am 15. Dezember. Am 16. Dezember beschloss der Landtag den Aufforderungsantrag. Der parlamentarische Antrag war damit erfolgreich. Kündigungserklärungen und das tatsächliche Wirksamwerden der Kündigungen sind gesondert nachzuweisen.",
+    resultNote: "Nach dem Landtagsbeschluss vom 16. Dezember beauftragte der Ministerpräsident auf Grundlage eines Kabinettsbeschlusses den Chef der Staatskanzlei mit der Einleitung der Kündigungen. Die Regierung will zuvor eine gesetzliche Grundlage schaffen. Kündigungserklärungen und Wirksamkeitsdaten stehen aus.",
     relatedItem: "ST26-15-003",
     sources: [
+      ["Staatskanzlei · Kabinettsbeschluss und Arbeitsauftrag vom 22. Dezember", "https://sachsen-anhalt.de/staatskanzlei-und-ministerium-fuer-kultur/2026/12/22/ministerpraesident-siegmund-bringt-kuendigung-der-medienstaatsvertraege-auf-den-weg-705049"],
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/184", stPrintRoot + "d0184aan.pdf"],
       ["Landtag Sachsen-Anhalt · Beschluss vom 16. Dezember, TOP 11 a", stDecemberAgenda + "#section-inner-tops14-4790"],
       ["Regierungserklärung · Ankündigung zu den Medienstaatsverträgen", "https://sachsen-anhalt.de/api/media/12-15-Regierungserkla%CC%88rung-00005ca0.pdf?collection=document#page=4"]
@@ -177,10 +178,12 @@ const termInitiatives = [
     stage: "An Sozial-, Rechts- und Finanzausschuss überwiesen",
     summary: "Die SPD-Fraktion will Frauenhäuser, Beratungsstellen und weitere Hilfen für von Gewalt betroffene Frauen und Mädchen dauerhaft finanzieren und nach Bedarf ausbauen.",
     result: "open",
-    resultNote: "Der Ausschuss für Arbeit, Soziales, Gesundheit und Gleichstellung führt die Beratung. Rechts- und Finanzausschuss beraten mit. Ein Sachbeschluss und eine gesicherte Finanzierung stehen aus.",
+    resultNote: "Der Sozialausschuss führt die Beratung, Rechts- und Finanzausschuss beraten mit. Das Sozialministerium sagte dem epd zu, dass in der vorläufigen Haushaltsführung notwendige Förderungen möglich sind. Förderbescheide, die dauerhafte Finanzierung und der Sachbeschluss zum Antrag stehen gesondert aus.",
     sources: [
       ["Landtag Sachsen-Anhalt · Antrag, Drucksache 9/187", stPrintRoot + "d0187san.pdf"],
-      ["Landtag Sachsen-Anhalt · Überweisung vom 16. Dezember, TOP 8", stDecemberAgenda + "#section-inner-tops11-4787"]
+      ["Landtag Sachsen-Anhalt · Überweisung vom 16. Dezember, TOP 8", stDecemberAgenda + "#section-inner-tops11-4787"],
+      ["Medienbericht · epd vom 18. Dezember zur Auskunft des Sozialministeriums", "https://www.evangelisch.de/inhalte/262140/18-12-2026/frauenhaeuser-sachsen-anhalt-erhalten-finanzierungszusage"],
+      ["Stellungnahme · Frauenhauskoordinierung und Landesarbeitsgemeinschaft Frauenhäuser vom 18. Dezember", "https://www.frauenhauskoordinierung.de/fileadmin/redakteure/Publikationen/Pressemeldungen/Pressemitteilung_18.12.2026.pdf#page=1"]
     ]
   },
   {

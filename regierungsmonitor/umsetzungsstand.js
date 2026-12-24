@@ -5785,6 +5785,26 @@ const publishedReviews = {
       {"title":"Landesposition zu Eigenanteilen, Angehörigen und Finanzierung öffentlich vertreten","detail":"Das Sozialministerium dokumentiert die Position im Landtag vom 17. Dezember.","source":1},
       {"title":"Konkreter Verhandlungsbeitrag der aktuellen Landesregierung für alle Pflegeformen belegt","detail":"Ein solcher Beitrag im laufenden Bundesverfahren ist noch nachzuweisen."}
     ]
+  }, {
+    date: "2026-12-18",
+    reviewed: "2026-12-24",
+    type: "Bundesratsbeschluss",
+    text: "Der Bundesrat rief zum Pflegeneuordnungsgesetz den Vermittlungsausschuss nicht an. In einer begleitenden Entschließung bat er den Bund, bei weiteren Reformschritten die Folgen für Pflegebedürftige und die Hilfe zur Pflege zu berücksichtigen.",
+    sourceTitle: "Bundesrat · Beschluss zum Pflegeneuordnungsgesetz, Drucksache 727/26",
+    url: "https://dserver.bundestag.de/brd/2026/0727-26B.pdf#page=1",
+    evidence: "Der Bundesratsbeschluss dokumentiert den Fortgang des Bundesgesetzes. Der NDR berichtet über das Werben Mecklenburg-Vorpommerns für Nachverhandlungen vor der Abstimmung.",
+    status: "partial",
+    reason: "Der Einsatz des Landes und einzelne Forderungen sind dokumentiert. Ein konkreter Beitrag der aktuellen Landesregierung mit Vorschlägen für alle drei Anliegen ist weiterhin offen.",
+    open: "In der nächsten Stufe der Bundesreform einen konkreten Landesbeitrag zu Eigenanteilen, pflegenden Angehörigen und solidarischer Finanzierung in allen Pflegeformen prüfen.",
+    relatedSources: [
+      ["Sozialministerium MV · Position im Landtag zur Pflegereform", "https://land-mv.de/aktuelles/presse/pressemitteilung/mieth-finanzielle-schieflage-der-pflegeversicherung-darf-nicht-zu"],
+      ["Bundesrat · Frühere Initiative des Landes, Drucksache 446/24", "https://dserver.bundestag.de/brd/2024/0446-24.pdf#page=1"]
+    ],
+    checklist: [
+      {title: "Eigener früherer Bundesratsvorstoß dokumentiert", detail: "Mecklenburg-Vorpommern brachte die Entschließung 2024 ein.", source: 2},
+      {title: "Landesposition zu Eigenanteilen, Angehörigen und Finanzierung öffentlich vertreten", detail: "Das Sozialministerium dokumentiert die Position im Landtag vom 17. Dezember.", source: 1},
+      {title: "Konkreter Verhandlungsbeitrag der aktuellen Landesregierung für alle Pflegeformen belegt", detail: "Ein solcher Beitrag ist für die nächste Stufe der Bundesreform nachzuweisen."}
+    ]
   }],
   "MV26-05-046": [{
     date: "2026-12-15",

@@ -40,6 +40,7 @@ const stReviewSources = {
   kitaExtensionRecommendation: ["Landtag · Beschlussempfehlung zum Geschwisterbonus, Drucksache 9/155", "https://www.landtag.sachsen-anhalt.de/fileadmin/files/drs/wp9/drs/d0155vbe.pdf"],
   kitaDecemberAgenda: ["Landtag · Zweite Beratung am 15. Dezember, TOP 3 d", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1#section-inner-tops03-4782"],
   kitaMunicipalNotice: ["Stadt Nienburg (Saale) · Auskunft zur verlängerten Geschwisterkindermäßigung", "https://www.stadt-nienburg-saale.de/news/1/1326419"],
+  mediaCabinetInstruction: ["Staatskanzlei · Kabinettsbeschluss und Arbeitsauftrag vom 22. Dezember", "https://sachsen-anhalt.de/staatskanzlei-und-ministerium-fuer-kultur/2026/12/22/ministerpraesident-siegmund-bringt-kuendigung-der-medienstaatsvertraege-auf-den-weg-705049"],
   agenda: ["Landtag · Tagesordnung für den 15. und 16. Dezember 2026", "https://www.landtag.sachsen-anhalt.de/5-sitzungsperiode-1"],
   meals: ["Sozialministerium · Arbeitshilfe Bildung und Teilhabe: gemeinschaftliche Mittagsverpflegung", "https://ms.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MS/MS/5_BuT/21-06-_Arbeitshilfe_BuT_AEnderungsfassung.pdf#page=13"],
   museum: ["Stiftsberg Quedlinburg · Eintrittsregelung des Schlossmuseums", "https://www.stiftsberg-quedlinburg.de/stiftsberg/aktuelles/meldungen/Das-Herz-des-Welterbes-oeffnet-wieder.php"],
@@ -785,7 +786,19 @@ for (const [rows, reviewed, defaultType, eventDate = reviewed] of [
         {title: "Landesfinanzierung gesichert", detail: "Für Beitragsfreiheit ab dem ersten Kind fehlen Haushalts- oder Finanzierungsunterlagen."},
         {title: "Anwendung durch die Träger belegt", detail: "Die kommunale Auskunft betrifft die Geschwisterermäßigung. Nachweise für die Anwendung allgemeiner Beitragsfreiheit fehlen."}
       ]]
-  ], "2026-12-21", "Quellenprüfung"]
+  ], "2026-12-21", "Quellenprüfung"],
+  [[
+    ["15-003", "active", ["mediaCabinetInstruction", "decemberMediaTOP", "mediaTerminationProcedure"],
+      "Der Ministerpräsident unterzeichnete am 22. Dezember auf Grundlage eines Kabinettsbeschlusses den Arbeitsauftrag an den Chef der Staatskanzlei. Vor der Erklärung der Kündigungen will die Landesregierung einen Gesetzentwurf einbringen.",
+      "Nach dem Landtagsauftrag gibt es nun einen belegten vorbereitenden Schritt der Landesregierung. Unterzeichnet wurde der Arbeitsauftrag. Die Kündigungserklärungen stehen nach Angaben der Staatskanzlei noch aus.",
+      "Veröffentlichter Gesetzentwurf, die erforderlichen parlamentarischen Entscheidungen sowie Kündigungserklärungen mit Zugang bei den Vertragspartnern und dem jeweiligen Wirksamkeitsdatum.",
+      "2026-12-22", "Kabinettsbeschluss und Arbeitsauftrag", [
+        {title: "Auftrag des Landtags belegt", detail: "Der Landtag nahm Antrag 9/184 am 16. Dezember an.", source: 1},
+        {title: "Vorbereitung der Kündigungen beauftragt", detail: "Der Ministerpräsident unterzeichnete den Arbeitsauftrag am 22. Dezember.", source: 0},
+        {title: "Parlamentarische Zustimmung zu den konkreten Kündigungen belegt", detail: "Die Landesregierung will zunächst einen Gesetzentwurf einbringen."},
+        {title: "Kündigungen und Wirksamkeit nachgewiesen", detail: "Es fehlen die Kündigungserklärungen, ihr Zugang und die jeweiligen Wirksamkeitsdaten."}
+      ]]
+  ], "2026-12-24", "Quellenprüfung"]
 ]) {
   for (const [id, status, sources, evidence, reason, open, date, type, checklist] of rows) {
     const [main, ...related] = sources.map(source => stReviewSources[source]);

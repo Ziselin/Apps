@@ -165,6 +165,12 @@ const pressCoverage = {
   ],
   "MV26-05-039": [
     {
+      date: "2026-12-18", type: "report", publisher: "NDR",
+      title: "Mecklenburg-Vorpommern wirbt für den Vermittlungsausschuss",
+      url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/umstrittene-pflegereform-mv-will-fuer-vermittlungsausschuss-werben,pflegereform-234.html",
+      context: "Der NDR dokumentiert, warum das Land vor der Bundesratssitzung Änderungen an der Pflegereform erreichen wollte. Die Ministerin verwies auf mögliche Mehrkosten für Länder und Kommunen."
+    },
+    {
       date: "2026-12-17", type: "release", publisher: "Sozialministerium MV",
       title: "Pflegeministerin fordert Begrenzung der Eigenanteile",
       url: "https://land-mv.de/aktuelles/presse/pressemitteilung/mieth-finanzielle-schieflage-der-pflegeversicherung-darf-nicht-zu",
@@ -930,6 +936,18 @@ const pressCoverage = {
     }
   ],
   "ST26-15-003": [
+    {
+      date: "2026-12-22", type: "report", publisher: "Deutschlandfunk",
+      title: "Landesregierung unterzeichnet Arbeitsauftrag zur Kündigung der Staatsverträge",
+      url: "https://www.deutschlandfunk.de/regierung-in-sachsen-anhalt-bringt-kuendigung-von-staatsvertraegen-auf-den-weg-102.html",
+      context: "Der Deutschlandfunk berichtet über den unterzeichneten Arbeitsauftrag und den angekündigten Gesetzentwurf. Die Kündigungen selbst stehen noch aus."
+    },
+    {
+      date: "2026-12-18", type: "statement", publisher: "Konferenz der Landessportbünde",
+      title: "Sportverbände wollen vielfältige regionale Berichterstattung sichern",
+      url: "https://www.lsb-sachsen-anhalt.de/aktuelles/detailansicht/organisierter-sport-in-deutschland-warnt-vor-folgen-einer-kuendigung-der-medienstaatsvertraege-1",
+      context: "Die Sportverbände fordern, dass in einer möglichen neuen Medienordnung auch kleinere Sportarten, Vereine und ehrenamtliches Engagement sichtbar bleiben."
+    },
     {
       date: "2026-12-16", type: "statement", publisher: "MDR",
       title: "MDR reagiert auf den Landtagsbeschluss zur Kündigung der Staatsverträge",

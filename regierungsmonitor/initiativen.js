@@ -72,15 +72,17 @@ const termInitiatives = [
     origins: ["government"],
     actors: ["Hamburg", "Baden-Württemberg", "Berlin", "Bremen", "Landesregierung Mecklenburg-Vorpommern",
       "Niedersachsen", "Nordrhein-Westfalen", "Rheinland-Pfalz", "Saarland", "Schleswig-Holstein"],
-    date: "2026-12-18",
-    stage: "Bundesrat beschließt Entschließung",
+    date: "2026-12-21",
+    stage: "Bundesregierung berät über das weitere Vorgehen",
     summary: "Eine Arbeitsgruppe von Bund und Ländern soll ergebnisoffen prüfen, welche rechtlichen Schritte gegenüber der AfD in Betracht kommen.",
     result: "partial",
-    resultNote: "Der Bundesrat forderte am 18. Dezember die Bundesregierung auf, die Arbeitsgruppe gemeinsam mit den Ländern einzurichten. Ob die Gruppe eingesetzt wird, ist offen. Die Entschließung nennt den 1. November 2027 als Termin für das Prüfergebnis.",
+    resultNote: "Der Bundesrat forderte am 18. Dezember die Einrichtung der Arbeitsgruppe. Am 21. Dezember bestätigte die Bundesregierung, dass sie das weitere Vorgehen einschließlich des Alternativvorschlags des Bundesinnenministers berät. Die Einsetzung bleibt offen. Der Bundesrat nennt den 1. November 2027 als gewünschten Termin für das Prüfergebnis.",
     sources: [
       ["Bundesrat · Beschlossene Entschließung vom 18. Dezember, Drucksache 741/26", federalDecision],
       ["Bundesrat · Antrag und vollständige Liste der Antragsteller, Drucksache 741/26", federalMotion + "#page=1"],
-      ["Staatskanzlei M-V · Gemeinsame Bundesratsinitiative vom 8. Dezember 2026", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/bundesratsinitiative-voraussetzungen-fuer-afd-verbot"]
+      ["Staatskanzlei M-V · Gemeinsame Bundesratsinitiative vom 8. Dezember 2026", "https://www.land-mv.de/aktuelles/presse/pressemitteilung/bundesratsinitiative-voraussetzungen-fuer-afd-verbot"],
+      ["Bundesregierung · Pressekonferenz vom 21. Dezember zum weiteren Vorgehen", "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-21-dezember-2026-2467578"],
+      ["Medienbericht · Tagesschau vom 21. Dezember zum Alternativvorschlag", "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"]
     ]
   },
   {
