@@ -16339,10 +16339,8 @@ function findExactMapSearchUnionAlias(query) {
   )) || null;
 }
 
-async function findMapSearchUnionFeature(query) {
-  const union = findMapSearchUnionAlias(query);
-  if (!union) return null;
-  const unionIso3 = [...new Set([
+function getLocalUnionDisplayIso3(union) {
+  return [...new Set([
     ...union.iso3,
     ...(union.id === "european-union"
       ? MAP_SEARCH_ADMIN0_RELATION_OVERRIDES
@@ -16350,6 +16348,12 @@ async function findMapSearchUnionFeature(query) {
         .map((relation) => String(relation.child_iso3 || "").toUpperCase())
       : []),
   ].filter(Boolean))];
+}
+
+async function findMapSearchUnionFeature(query) {
+  const union = findMapSearchUnionAlias(query);
+  if (!union) return null;
+  const unionIso3 = getLocalUnionDisplayIso3(union);
   const features = (await Promise.all(unionIso3.map(async (iso3) => {
     const feature = await getNaturalEarthCountryFeatureByIso3Async(iso3);
     const relation = MAP_SEARCH_ADMIN0_RELATION_OVERRIDES.find((candidate) => (
@@ -17441,6 +17445,7 @@ function getMapSearchSpecialOutlineColor() {
 
 function hasSavableMapSearchHighlight() {
   const highlight = state.mapSearchHighlight;
+  if (highlight?.overview) return false;
   const query = String(ui.mapSearchInput?.value || highlight?.query || "").trim();
   if (!query || isStatisticalMapActive()) return false;
   return Boolean(highlight && (
@@ -19344,6 +19349,52 @@ function orientGlobeToSearchResult(focusEntries, contextEntries, fallbackEntries
   rotation.lat = clamp(-center.lat, -latitudeLimit, latitudeLimit);
 }
 
+function loadCountrySearchOverview() {
+  return loadEarthMapScriptAsset(
+    "globus-country-search-overview",
+    `${EARTHMAP_ENGINE_ADMIN0_BASE}search-overview.js?v=1`,
+    () => Boolean(window.GlobusCountrySearchOverview),
+  );
+}
+
+async function showMapSearchUnionOverview(query, focusExpression, contextExpression, isCurrent) {
+  const alias = findExactMapSearchUnionAlias(contextExpression);
+  if (!alias?.iso3?.length || alias.requiresTemporalQuery) return;
+  if (!mapLibreEngineState.active || getMapLibreZoomFromGlobeZoom() >= MAPLIBRE_FULL_LAND_LOAD_ZOOM) return;
+  await Promise.all([loadCountrySearchOverview(), ensureNaturalEarthSearchBaseLoaded()]);
+  if (!isCurrent() || getMapLibreZoomFromGlobeZoom() >= MAPLIBRE_FULL_LAND_LOAD_ZOOM) return;
+  const overview = window.GlobusCountrySearchOverview;
+  if (!overview) return;
+  const makeFeature = iso3 => overview[iso3] && ({
+    type: "Feature",
+    properties: { ADM0_A3: iso3 },
+    geometry: overview[iso3],
+  });
+  const features = getLocalUnionDisplayIso3(alias).map(makeFeature);
+  if (features.some(feature => !feature)) return;
+  const focusQuery = normalizeSearchText(focusExpression);
+  const focusMatches = focusQuery
+    ? (getNaturalEarthAdmin0EngineIndex()?.chunks || []).filter(entry =>
+      getNaturalEarthAdmin0EngineSearchValues(entry).some(value => normalizeSearchText(value) === focusQuery))
+    : [];
+  if (focusQuery && focusMatches.length !== 1) return;
+  const focus = features.find(feature => feature.properties.ADM0_A3 === focusMatches[0]?.country_iso3);
+  if (focusQuery && !focus) return;
+  const focusFeatures = focus
+    ? getMapSearchAssociatedIso3s(focus.properties.ADM0_A3).map(makeFeature)
+    : [];
+  if (focusFeatures.some(feature => !feature)) return;
+  state.mapSearchHighlight = {
+    query,
+    overview: true,
+    selectedFeatures: features,
+    focusFeatures,
+  };
+  syncSaveSearchLayerButton();
+  orientGlobeToSearchResult(focus ? [{ feature: focus }] : [], [], []);
+  syncMapLibreSearchHighlight({ syncAdmin1: false });
+}
+
 async function applyMapSearchQuery(rawQuery) {
   const startedAt = performance.now();
   if (isStatisticalMapActive()) {
@@ -19365,6 +19416,14 @@ async function applyMapSearchQuery(rawQuery) {
   const [focusExpression = "", contextExpression = ""] = hasRelationSeparator
     ? query.split(";")
     : ["", query];
+  if (query.indexOf(";") === query.lastIndexOf(";")) {
+    void showMapSearchUnionOverview(query, focusExpression.trim(), contextExpression.trim(), () => (
+      requestSerial === mapSearchRequestSerial
+      && ui.mapSearchInput?.value.trim() === query
+      && state.mapSearchHighlight?.query !== query
+      && !isStatisticalMapActive()
+    )).catch((error) => console.warn("Globus-Suchvorschau konnte nicht geladen werden.", error));
+  }
 
   // Suchsyntax:
   //   links vom Semikolon = Fokus/Hervorhebung (rot)
@@ -19400,6 +19459,9 @@ async function applyMapSearchQuery(rawQuery) {
 
   ui.mapSearchInput?.classList.remove("has-search-error");
   ui.mapSearchInput?.removeAttribute("title");
+  const previewFocusIso3 = state.mapSearchHighlight?.overview && state.mapSearchHighlight.query === query
+    ? getNaturalEarthIso3(state.mapSearchHighlight.focusFeatures[0])
+    : "";
   state.mapSearchHighlight = {
     query,
     selectedFeatures: contextEntries.length
@@ -19409,7 +19471,9 @@ async function applyMapSearchQuery(rawQuery) {
   };
   mapLibreEngineState.searchResolveMs = performance.now() - startedAt;
   syncSaveSearchLayerButton();
-  orientGlobeToSearchResult(focusEntries, contextEntries, fallbackEntries);
+  if (!previewFocusIso3 || previewFocusIso3 !== getMapSearchFeatureIso3(focusEntries[0])) {
+    orientGlobeToSearchResult(focusEntries, contextEntries, fallbackEntries);
+  }
   syncMapLibreSearchHighlight();
   scheduleGlobeRender();
 }
@@ -20634,6 +20698,7 @@ ui.mapSearchInput?.addEventListener("change", () => {
 });
 ui.mapSearchInput?.addEventListener("input", () => {
   const query = ui.mapSearchInput.value.trim();
+  mapSearchRequestSerial += 1;
   populateMapSearchOptions(query);
   if (!query) {
     clearTimeout(mapSearchDebounceTimer);
@@ -20644,6 +20709,9 @@ ui.mapSearchInput?.addEventListener("input", () => {
   // jedem Tastendruck, aber nach einer kurzen Pause. Enter bleibt der präzise
   // Weg für bewusst gesetzte Suchbegriffe.
   clearTimeout(mapSearchDebounceTimer);
+  if (query.includes(";") && getMapLibreZoomFromGlobeZoom() < MAPLIBRE_FULL_LAND_LOAD_ZOOM) {
+    void loadCountrySearchOverview();
+  }
   mapSearchDebounceTimer = setTimeout(() => {
     if (ui.mapSearchInput.value.trim().length < 2) return;
     void applyMapSearchQuery(ui.mapSearchInput.value);
