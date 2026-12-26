@@ -18,7 +18,6 @@ let mapSearchRequestSerial = 0;
 let mapLibreAdmin1RequestSerial = 0;
 let mapLibreAdmin1ViewportTimer = null;
 let mapLibreAdmin1PendingSignature = "";
-let mapLibreInitialFullLandTimer = null;
 let mapSearchOptionCache = null;
 const mapSearchSegmentResolveCache = new Map();
 let wikidataMapSearchLoadingCount = 0;
@@ -4621,12 +4620,7 @@ function cloneGeoJsonForMapLibre(geojson) {
 }
 
 function getMapLibrePilotLandDataset(detail = "start") {
-  // Pilotregel: Die Engine startet mit einer sehr kleinen Natural-Earth-
-  // Startgeometrie und ersetzt sie nachgelagert durch die vollständige
-  // 10m-Landfläche. Die Vollgeometrie wird kontrolliert geladen: zuerst als
-  // GeoJSON-Datei, bei blockiertem fetch() als Script-Fallback. Erst danach
-  // wird sie als MapLibre-Source gesetzt, sodass klar diagnostizierbar bleibt,
-  // welche Geometrie wirklich aktiv ist.
+  // Die vereinfachte Startgeometrie bleibt bis zum Detailzoom aktiv.
   if (detail === "full") {
     if (!mapLibreEngineState.fullLandGeoJson?.features?.length) return null;
     return {
@@ -4999,7 +4993,10 @@ function installMapLibrePilotLandLayer(detail = "start") {
   if (!map) return false;
   if (!map.isStyleLoaded?.()) {
     mapLibreEngineState.status = "land-waiting-for-style";
-    map.once("idle", installMapLibrePilotLandLayer);
+    map.once("idle", () => {
+      const zoom = getMapLibreZoomFromGlobeZoom();
+      installMapLibrePilotLandLayer(zoom < MAPLIBRE_FULL_LAND_LOAD_ZOOM ? "start" : detail);
+    });
     renderMapEngineDiagnostics();
     return false;
   }
@@ -6478,6 +6475,10 @@ function requestMapLibrePilotFullLandLayer() {
   if (mapLibreEngineState.fullLandRequested && mapLibreEngineState.landSource === "natural-earth-10m-land") return;
   mapLibreEngineState.fullLandPending = true;
   runWhenIdle(() => {
+    if (getMapLibreZoomFromGlobeZoom() < MAPLIBRE_FULL_LAND_LOAD_ZOOM) {
+      mapLibreEngineState.fullLandPending = false;
+      return;
+    }
     mapLibreEngineState.status = "loading-full-land";
     mapLibreEngineState.error = "vollständige Natural-Earth-10m-Landfläche wird nachgeladen";
     renderMapEngineDiagnostics();
@@ -6489,6 +6490,7 @@ function requestMapLibrePilotFullLandLayer() {
           renderMapEngineDiagnostics();
           return;
         }
+        if (getMapLibreZoomFromGlobeZoom() < MAPLIBRE_FULL_LAND_LOAD_ZOOM) return;
         const installed = installMapLibrePilotLandLayer("full");
         mapLibreEngineState.fullLandRequested = installed;
         maybeRequestMapLibrePilotWaterLayer();
@@ -6505,25 +6507,13 @@ function requestMapLibrePilotFullLandLayer() {
   }, 400);
 }
 
-function scheduleMapLibreInitialFullLandPreload(delay = 1400) {
-  if (mapLibreInitialFullLandTimer) return;
-  if (mapLibreEngineState.fullLandRequested || mapLibreEngineState.fullLandPending) return;
-  // Startdramaturgie: Die kleine globale Startfläche muss sofort erscheinen,
-  // die vollständige 10m-Küstengeometrie darf aber nicht erst durch Zoom oder
-  // Mausbewegung ausgelöst werden. Deshalb wird sie einmalig nach dem ersten
-  // stabilen Start im Idle-Pfad geladen.
-  mapLibreInitialFullLandTimer = window.setTimeout(() => {
-    mapLibreInitialFullLandTimer = null;
-    if (!mapLibreEngineState.map || !mapLibreEngineState.styleLoaded) {
-      scheduleMapLibreInitialFullLandPreload(800);
-      return;
-    }
-    requestMapLibrePilotFullLandLayer();
-  }, delay);
-}
-
 function maybeRequestMapLibrePilotFullLandLayer(zoom = getMapLibreZoomFromGlobeZoom()) {
-  if (zoom < MAPLIBRE_FULL_LAND_LOAD_ZOOM) return;
+  if (zoom < MAPLIBRE_FULL_LAND_LOAD_ZOOM) {
+    if (mapLibreEngineState.landSource === "natural-earth-10m-land") {
+      installMapLibrePilotLandLayer("start");
+    }
+    return;
+  }
   requestMapLibrePilotFullLandLayer();
 }
 
@@ -7154,7 +7144,6 @@ function initializeMapLibreEnginePilot() {
       requestMapLibrePilotWaterLayer("major");
       requestMapLibrePilotAdmin0Layer();
       syncMapLibreCamera();
-      scheduleMapLibreInitialFullLandPreload(window.matchMedia?.("(max-width: 760px)")?.matches ? 2200 : 900);
       updateMapLibreDiagnosticsFrame();
     });
     mapLibreEngineState.map.on("render", updateMapLibreDiagnosticsFrame);
@@ -8111,7 +8100,7 @@ function requestNaturalEarthDetailForZoom() {
     const index = getNaturalEarth10mTileIndex();
     if (!index) return;
     const threshold = getNaturalEarth10mDetailThreshold();
-    const startupGlobal = threshold >= 0.52 && globeZoom < 1.35
+    const startupGlobal = getMapLibreZoomFromGlobeZoom() < MAPLIBRE_FULL_LAND_LOAD_ZOOM
       ? getNaturalEarthGlobalTile()
       : null;
     const tiles = startupGlobal ? [] : getVisibleNaturalEarth10mTiles();
