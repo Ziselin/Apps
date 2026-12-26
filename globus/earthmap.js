@@ -111,6 +111,7 @@ const MAPLIBRE_ADMIN1_VIEWPORT_CHUNK_LIMIT = 6;
 const MAPLIBRE_ADMIN1_PERMANENT_VIEWPORT_ZOOM = 3.5;
 const MAPLIBRE_SWISS_CANTON_BOUNDARY_ZOOM = 6.5;
 const MAPLIBRE_FULL_LAND_LOAD_ZOOM = 2.15;
+const MAPLIBRE_ADMIN0_DETAIL_LOAD_ZOOM = 2.25;
 const MAPLIBRE_WATER_LOAD_ZOOM = 2.35;
 const MAPLIBRE_BAIKONUR_BBOX = [62.75, 45.52, 64.02, 46.44];
 const NATURAL_EARTH_ARCHIVE_DATASETS = [
@@ -5134,7 +5135,8 @@ function installMapLibrePilotAdmin0Layer() {
     return false;
   }
   const admin0Boundaries = mapLibreEngineState.admin0BoundaryGeoJson;
-  if (!admin0Boundaries?.features?.length) {
+  const overview = window.GlobusAdmin0Overview;
+  if (!admin0Boundaries?.features?.length && !overview?.features?.length) {
     renderMapEngineDiagnostics();
     return false;
   }
@@ -5142,7 +5144,7 @@ function installMapLibrePilotAdmin0Layer() {
     const boundaryColor = isEarthMapDarkMode()
       ? "rgba(74,82,80,.96)"
       : "rgba(66,72,68,.86)";
-    const admin0LowBoundaries = createLowZoomBoundaryLineCollection(admin0Boundaries, {
+    const admin0LowBoundaries = overview || createLowZoomBoundaryLineCollection(admin0Boundaries, {
       // Low-Zoom darf beruhigen, aber keine politischen Linien verschlucken:
       // Die erste Version war zu grob und ließ z.B. in Afrika ganze
       // Grenzabschnitte verschwinden. Diese Werte halten Kleinstfragmente
@@ -5184,7 +5186,8 @@ function installMapLibrePilotAdmin0Layer() {
         ? MAPLIBRE_WATER_OUTLINE_LAYER_ID
         : (map.getLayer(MAPLIBRE_COASTLINE_LAYER_ID) ? MAPLIBRE_COASTLINE_LAYER_ID : undefined));
     }
-    map.addSource(MAPLIBRE_ADMIN0_BOUNDARY_SOURCE_ID, {
+    if (admin0Boundaries?.features?.length) {
+      map.addSource(MAPLIBRE_ADMIN0_BOUNDARY_SOURCE_ID, {
       type: "geojson",
       data: cloneGeoJsonForMapLibre(admin0Boundaries),
     });
@@ -5192,7 +5195,7 @@ function installMapLibrePilotAdmin0Layer() {
       id: MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID,
       type: "line",
       source: MAPLIBRE_ADMIN0_BOUNDARY_SOURCE_ID,
-      minzoom: 2.25,
+      minzoom: MAPLIBRE_ADMIN0_DETAIL_LOAD_ZOOM,
       layout: {
         "line-cap": "round",
         "line-join": "round",
@@ -5217,6 +5220,7 @@ function installMapLibrePilotAdmin0Layer() {
     }, map.getLayer(MAPLIBRE_WATER_OUTLINE_LAYER_ID)
       ? MAPLIBRE_WATER_OUTLINE_LAYER_ID
       : (map.getLayer(MAPLIBRE_COASTLINE_LAYER_ID) ? MAPLIBRE_COASTLINE_LAYER_ID : undefined));
+    }
     if (mapLibreEngineState.admin0SpecialBoundaryGeoJson?.features?.length) {
       map.addSource(MAPLIBRE_ADMIN0_SPECIAL_BOUNDARY_SOURCE_ID, {
         type: "geojson",
@@ -5266,6 +5270,12 @@ function installMapLibrePilotAdmin0Layer() {
 }
 
 function requestMapLibrePilotAdmin0Layer() {
+  if (getMapLibreZoomFromGlobeZoom() < MAPLIBRE_ADMIN0_DETAIL_LOAD_ZOOM && window.GlobusAdmin0Overview) {
+    if (!mapLibreEngineState.map?.getSource(MAPLIBRE_ADMIN0_BOUNDARY_LOW_SOURCE_ID)) {
+      installMapLibrePilotAdmin0Layer();
+    }
+    return;
+  }
   if (mapLibreEngineState.admin0BoundaryGeoJson?.features?.length || mapLibreEngineState.admin0BoundaryPromise) return;
   mapLibreEngineState.status = "loading-admin0";
   mapLibreEngineState.error = "Natural-Earth-10m-Admin-0-Grenzen werden geladen";
@@ -6851,6 +6861,7 @@ function syncMapLibreCamera() {
     });
     document.body.classList.toggle("earthmap-globe-outline-visible", false);
     maybeRequestMapLibrePilotFullLandLayer(zoom);
+    if (zoom >= MAPLIBRE_ADMIN0_DETAIL_LOAD_ZOOM) requestMapLibrePilotAdmin0Layer();
     maybeRequestMapLibrePilotWaterLayer(zoom);
     scheduleMapLibreAdmin1ViewportSync();
     updateMapLibreValueLabelOverlay();
