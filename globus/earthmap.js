@@ -3670,7 +3670,7 @@ function setAdmin1BoundariesVisible(isVisible) {
   renderGlobe();
 }
 
-function setTheme(theme, persist = true) {
+function setTheme(theme, persist = true, { render = true } = {}) {
   const isDark = theme === "dark";
   document.body.classList.toggle("earthmap-theme-dark", isDark);
   ui.themeToggleButton?.setAttribute("aria-pressed", isDark ? "true" : "false");
@@ -3689,7 +3689,7 @@ function setTheme(theme, persist = true) {
   if (mapLibreEngineState.map) {
     requestThemeDataLayerSync({ forceNow: true });
   }
-  if (ui.globeCanvas) renderGlobe();
+  if (render && ui.globeCanvas) renderGlobe();
   if (persist) {
     try {
       window.localStorage.setItem(THEME_STORAGE_KEY, isDark ? "dark" : "light");
@@ -17317,8 +17317,9 @@ async function resolveMapSearchTermList(rawList, options = {}) {
 }
 
 function getMapSearchOptionLabelForAdmin1Feature(feature) {
-  const country = getNaturalEarthCountryFeatureByIso3(getNaturalEarthAdmin1CountryIso3(feature));
-  const countryName = country ? getNaturalEarthCountryName(country) : repairLegacyText(feature?.properties?.admin || "");
+  // Autovervollständigung benötigt nur Namen, keine Ländergeometrien.
+  const country = getNaturalEarthAdmin0EngineEntryByIso3(getNaturalEarthAdmin1CountryIso3(feature));
+  const countryName = repairLegacyText(country?.title || feature?.properties?.admin || "");
   return [getNaturalEarthAdmin1Name(feature), countryName].filter(Boolean).join("; ");
 }
 
@@ -20850,7 +20851,7 @@ window.addEventListener("resize", () => {
   syncMapLibreCamera();
   scheduleGlobeRender();
 });
-setTheme(getStoredTheme(), false);
+setTheme(getStoredTheme(), false, { render: false });
 syncViewToolsControls();
 setViewToolsDrawerOpen(false);
 populateMapSearchOptions();
