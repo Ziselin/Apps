@@ -1,6 +1,6 @@
 const ui = Object.fromEntries([
   "globeApp", "menuButton", "menuButtonIcon", "menuCloseButton", "menuOverlay", "sideMenu",
-  "themeToggleButton", "themeToggleIcon", "exportProjectButton", "exportMenu", "fullscreenButton",
+  "themeToggleButton", "themeToggleIcon", "exportProjectButton", "exportMenu", "fullscreenButton", "mapDiagnosticsToggle",
   "saveSearchLayerButton",
   "mapSearchInput", "mapSearchOptions", "mapSearchInfoButton", "mapSearchInfoPopup",
   "openWorkspaceButton", "returnPreviewButton", "globe", "mapLibreContainer", "globeCanvas", "mapDiagnosticsStack", "mapEngineDiagnostics", "mapHarmonyDiagnostics",
@@ -20657,12 +20657,20 @@ ui.mapSearchInput?.addEventListener("focus", () => {
 
 ui.openWorkspaceButton.addEventListener("click", () => setWorkspaceMode("details"));
 ui.openWorkspaceButton.addEventListener("keydown", (event) => {
+  if (event.target === ui.mapDiagnosticsToggle) return;
   if (event.key === "Enter" || event.key === " ") {
     event.preventDefault();
     setWorkspaceMode("details");
   }
 });
 ui.returnPreviewButton.addEventListener("click", () => setWorkspaceMode("preview"));
+ui.mapDiagnosticsToggle?.addEventListener("click", (event) => {
+  event.stopPropagation();
+  const visible = ui.mapDiagnosticsStack.hidden;
+  ui.mapDiagnosticsStack.hidden = !visible;
+  ui.mapDiagnosticsToggle.setAttribute("aria-pressed", String(visible));
+  ui.mapDiagnosticsToggle.classList.toggle("is-active", visible);
+});
 ui.fullscreenButton?.addEventListener("pointerup", (event) => {
   event.stopPropagation();
 });

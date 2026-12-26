@@ -601,6 +601,14 @@ body.earthmap-theme-dark .earthmap-value-label {
   max-width: min(620px, calc(100% - 28px));
   pointer-events: none;
 }
+.earthmap-diagnostics-stack[hidden] {
+  display: none;
+}
+
+.workspace-fullscreen-button.globus-diagnostics-toggle {
+  right: 56px;
+}
+
 .earthmap-engine-diagnostics {
   --diagnostics-text: var(--ink);
   --diagnostics-soft-text: var(--ink-soft);
@@ -2456,9 +2464,6 @@ body.earthmap-theme-dark .boundary-feature-row {
   :root {
     --earthmap-topbar-height: 128px;
     --earthmap-footer-height: calc(52px + env(safe-area-inset-bottom, 0px));
-  }
-  .earthmap-diagnostics-stack {
-    display: none;
   }
   .topbar { padding: 18px 10px 10px 12px; }
   .brand-plate { gap: 8px; padding: 0 4px; }
