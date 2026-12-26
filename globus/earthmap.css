@@ -605,6 +605,24 @@ body.earthmap-theme-dark .earthmap-value-label {
   display: none;
 }
 
+.globus-relief-icon {
+  background: none;
+  text-align: center;
+  line-height: 1;
+}
+
+.globus-relief-attribution {
+  position: absolute;
+  right: 14px;
+  top: calc(var(--earthmap-topbar-height) + 10px);
+  z-index: 4;
+  padding: 3px 7px;
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: .73rem;
+}
+
 .workspace-fullscreen-button.globus-diagnostics-toggle {
   right: 56px;
 }

@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="../assets/ui/app-render-shell.css?v=20260715a">
   <link rel="stylesheet" href="../assets/ui/browser-tree.css?v=20260709b">
   <link rel="stylesheet" href="../assets/vendor/maplibre-gl.v5.css?v=20260715a">
-  <link rel="stylesheet" href="earthmap.css?v=diagnostics-toggle">
+  <link rel="stylesheet" href="earthmap.css?v=relief">
   <link rel="stylesheet" href="../assets/ui/buttons.css?v=20260815a">
 </head>
 <body>
@@ -133,9 +133,15 @@
             <span class="app-view-drawer-option-label">Provinzgrenzen anzeigen</span>
             <span class="app-view-drawer-option-check" aria-hidden="true"></span>
           </button>
+          <button type="button" id="reliefToggle" class="app-view-drawer-option" aria-pressed="false" title="Höhenrelief wird beim Reinzoomen eingeblendet" disabled>
+            <span class="app-view-drawer-option-icon globus-relief-icon" aria-hidden="true">▲</span>
+            <span class="app-view-drawer-option-label">Relief anzeigen</span>
+            <span class="app-view-drawer-option-check" aria-hidden="true"></span>
+          </button>
         </div>
       </aside>
 
+      <a id="reliefAttribution" class="globus-relief-attribution" href="https://mapterhorn.com/attribution" target="_blank" rel="noopener noreferrer" hidden>Höhendaten © Mapterhorn</a>
       <div id="openWorkspaceButton" class="workspace-strip" role="button" tabindex="0" aria-label="Browser und Editor öffnen">
         <span>Browser/Editor</span>
         <button type="button" id="mapDiagnosticsToggle" class="workspace-fullscreen-button globus-diagnostics-toggle" aria-label="Protokollfenster umschalten" aria-controls="mapDiagnosticsStack" aria-pressed="false" title="Protokollfenster umschalten">☷</button>
@@ -227,6 +233,6 @@
   <script src="../assets/geojson/natural-earth/10m/ne_10m_admin_1_states_provinces.by-country-index.js?v=20260710b"></script>
   <script src="../assets/vendor/maplibre-gl.v5.js?v=20260715a"></script>
   <script src="../assets/geojson/natural-earth/10m/ne_10m_admin_0_boundaries.overview.js"></script>
-  <script src="earthmap.js?v=regional-land"></script>
+  <script src="earthmap.js?v=relief"></script>
 </body>
 </html>

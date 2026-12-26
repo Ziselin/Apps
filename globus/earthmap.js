@@ -5,6 +5,7 @@ const ui = Object.fromEntries([
   "mapSearchInput", "mapSearchOptions", "mapSearchInfoButton", "mapSearchInfoPopup",
   "openWorkspaceButton", "returnPreviewButton", "globe", "mapLibreContainer", "globeCanvas", "mapDiagnosticsStack", "mapEngineDiagnostics", "mapHarmonyDiagnostics",
   "viewToolsDrawer", "viewToolsDrawerTab", "viewToolsDrawerPanel", "projectionToggle", "graticuleToggle", "admin1Toggle",
+  "reliefToggle", "reliefAttribution",
   "browserActionsMenuButton", "browserActionsMenu",
   "editorBackButton",
   "newProjectButton", "importBoundarySetButton", "importBoundarySetFromFolderButton", "boundarySetImportInput", "projectBrowserList", "libraryBrowserList",
@@ -17,6 +18,7 @@ let mapSearchDebounceTimer = null;
 let mapSearchRequestSerial = 0;
 let mapLibreAdmin1RequestSerial = 0;
 let mapLibreAdmin1ViewportTimer = null;
+let showTerrainRelief = false;
 let mapLibreAdmin1PendingSignature = "";
 let mapSearchOptionCache = null;
 const mapSearchSegmentResolveCache = new Map();
@@ -74,6 +76,9 @@ const EARTHMAP_ENGINE_OSM_EUROPE_BASE = "../assets/earthmap-engine/boundary-sets
 const EARTHMAP_ENGINE_PROVIDER_BOUNDARY_LEVELS = [];
 const EARTHMAP_RENDER_ENGINE_V2 = "maplibre-pilot";
 const MAPLIBRE_LAND_SOURCE_ID = "earthmap-natural-earth-land";
+const MAPLIBRE_RELIEF_SOURCE_ID = "globus-elevation";
+const MAPLIBRE_RELIEF_LAYER_ID = "globus-relief";
+const MAPLIBRE_RELIEF_MIN_ZOOM = 3.5;
 const MAPLIBRE_COASTLINE_SOURCE_ID = "earthmap-natural-earth-coastline-lines";
 const MAPLIBRE_LAND_FILL_LAYER_ID = "earthmap-natural-earth-land-fill";
 const MAPLIBRE_COASTLINE_LAYER_ID = "earthmap-natural-earth-coastline";
@@ -3628,6 +3633,11 @@ function syncViewToolsControls() {
   ui.graticuleToggle?.classList.toggle("is-active", state.showGraticule === true);
   ui.admin1Toggle?.setAttribute("aria-pressed", state.showAdmin1Boundaries === true ? "true" : "false");
   ui.admin1Toggle?.classList.toggle("is-active", state.showAdmin1Boundaries === true);
+  if (ui.reliefToggle) {
+    ui.reliefToggle.disabled = !mapLibreEngineState.active;
+    ui.reliefToggle.setAttribute("aria-pressed", String(showTerrainRelief));
+    ui.reliefToggle.classList.toggle("is-active", showTerrainRelief);
+  }
 }
 
 function applyMapLibreProjection() {
@@ -6085,6 +6095,7 @@ function orderMapLibreReadableBoundaryLayers() {
     // Flächen ohne kartografische Struktur werden. Küsten/Gewässer bleiben oben.
     raiseMapLibreLayersInOrder([
       MAPLIBRE_LAND_FILL_LAYER_ID,
+      MAPLIBRE_RELIEF_LAYER_ID,
       MAPLIBRE_SEARCH_CONTEXT_FILL_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_FILL_LAYER_ID,
       MAPLIBRE_WATER_FILL_LAYER_ID,
@@ -6102,6 +6113,41 @@ function orderMapLibreReadableBoundaryLayers() {
   } catch (error) {
     console.warn("EarthMap-Layerreihenfolge konnte nicht nachgeschärft werden.", error);
   }
+}
+
+function syncMapLibreRelief(zoom = getMapLibreZoomFromGlobeZoom()) {
+  const map = mapLibreEngineState.map;
+  const visible = Boolean(mapLibreEngineState.styleLoaded && showTerrainRelief
+    && zoom >= MAPLIBRE_RELIEF_MIN_ZOOM && map?.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID));
+  if (ui.reliefAttribution) ui.reliefAttribution.hidden = !visible;
+  if (!map || !mapLibreEngineState.styleLoaded) return;
+  if (!visible) {
+    if (map.getLayer(MAPLIBRE_RELIEF_LAYER_ID)) map.removeLayer(MAPLIBRE_RELIEF_LAYER_ID);
+    if (map.getSource(MAPLIBRE_RELIEF_SOURCE_ID)) map.removeSource(MAPLIBRE_RELIEF_SOURCE_ID);
+    return;
+  }
+  if (map.getLayer(MAPLIBRE_RELIEF_LAYER_ID)) return;
+  if (!map.getSource(MAPLIBRE_RELIEF_SOURCE_ID)) {
+    map.addSource(MAPLIBRE_RELIEF_SOURCE_ID, {
+      type: "raster-dem",
+      url: "https://tiles.mapterhorn.com/tilejson.json",
+      encoding: "terrarium",
+      tileSize: 512,
+    });
+  }
+  map.addLayer({
+    id: MAPLIBRE_RELIEF_LAYER_ID,
+    type: "hillshade",
+    source: MAPLIBRE_RELIEF_SOURCE_ID,
+    minzoom: MAPLIBRE_RELIEF_MIN_ZOOM,
+    paint: {
+      "hillshade-exaggeration": 0.22,
+      "hillshade-shadow-color": "rgba(35,40,36,.65)",
+      "hillshade-highlight-color": "rgba(255,255,255,.55)",
+      "hillshade-accent-color": "rgba(45,50,45,.28)",
+    },
+  });
+  orderMapLibreReadableBoundaryLayers();
 }
 
 async function syncMapLibreAdmin1LayerForSearch(options = {}) {
@@ -6967,6 +7013,7 @@ function syncMapLibreCamera() {
     maybeRequestMapLibrePilotFullLandLayer(zoom);
     if (zoom >= MAPLIBRE_ADMIN0_DETAIL_LOAD_ZOOM) requestMapLibrePilotAdmin0Layer();
     maybeRequestMapLibrePilotWaterLayer(zoom);
+    syncMapLibreRelief(zoom);
     scheduleMapLibreAdmin1ViewportSync();
     updateMapLibreValueLabelOverlay();
   } catch (error) {
@@ -7259,6 +7306,7 @@ function initializeMapLibreEnginePilot() {
       requestMapLibrePilotWaterLayer("major");
       requestMapLibrePilotAdmin0Layer();
       syncMapLibreCamera();
+      syncViewToolsControls();
       updateMapLibreDiagnosticsFrame();
     });
     mapLibreEngineState.map.on("render", updateMapLibreDiagnosticsFrame);
@@ -20612,6 +20660,11 @@ ui.viewToolsDrawerTab?.addEventListener("pointercancel", () => {
   viewDrawerDrag = null;
 });
 ui.graticuleToggle?.addEventListener("click", () => setGraticuleVisible(state.showGraticule !== true));
+ui.reliefToggle?.addEventListener("click", () => {
+  showTerrainRelief = !showTerrainRelief;
+  syncViewToolsControls();
+  syncMapLibreRelief();
+});
 ui.admin1Toggle?.addEventListener("click", () => setAdmin1BoundariesVisible(state.showAdmin1Boundaries !== true));
 ui.projectionToggle?.addEventListener("click", toggleMapProjectionMode);
 
