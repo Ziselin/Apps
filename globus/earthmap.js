@@ -74,6 +74,7 @@ const EARTHMAP_ENGINE_OSM_EUROPE_BASE = "../assets/earthmap-engine/boundary-sets
 const EARTHMAP_ENGINE_PROVIDER_BOUNDARY_LEVELS = [];
 const EARTHMAP_RENDER_ENGINE_V2 = "maplibre-pilot";
 const MAPLIBRE_LAND_SOURCE_ID = "earthmap-natural-earth-land";
+const MAPLIBRE_COASTLINE_SOURCE_ID = "earthmap-natural-earth-coastline-lines";
 const MAPLIBRE_LAND_FILL_LAYER_ID = "earthmap-natural-earth-land-fill";
 const MAPLIBRE_COASTLINE_LAYER_ID = "earthmap-natural-earth-coastline";
 const MAPLIBRE_WATER_SOURCE_ID = "earthmap-natural-earth-water";
@@ -4030,6 +4031,7 @@ function getEarthMapHtmlExportState() {
 
   return {
     land: cloneFeatureCollectionForExport(land),
+    coastline: createLandCoastlineCollection(land),
     water: cloneFeatureCollectionForExport(getEarthMapWaterFeatureCollectionForExport()),
     landSamples: createLandSamples(landRings, 1.15),
     layers,
@@ -4191,6 +4193,12 @@ function buildEarthMapHtmlExport() {
       ctx.beginPath();
       let hasLine = false;
       for (const feature of features || []) {
+        if (feature?.geometry?.type === "MultiLineString") {
+          for (const line of feature.geometry.coordinates) {
+            if (drawRing(line)) hasLine = true;
+          }
+          continue;
+        }
         forEachPolygon(feature?.geometry || feature, (polygon) => {
           for (const ring of polygon) {
             if (drawRing(ring)) hasLine = true;
@@ -4308,10 +4316,13 @@ function buildEarthMapHtmlExport() {
           drawSurfaceSamples(highlight.samples, colorWithAlpha(highlight.color, highlight.role === "focus" ? .86 : .72), .0058, 1.15);
         }
       } else {
-        const d3Rendered = drawD3Feature(EXPORT_STATE.land, "rgba(184,184,180,.82)", "rgba(126,130,128,.44)", Math.max(.55, view.radius * .001));
+        const d3Rendered = drawD3Feature(EXPORT_STATE.land, "rgba(184,184,180,.82)", null, 0);
+        const coastlineWidth = Math.max(.55, view.radius * .001);
         if (!d3Rendered) {
           drawSurfaceSamples(EXPORT_STATE.landSamples, "rgba(184,184,180,.78)", .0068, 1.4);
-          drawFeatureLines(EXPORT_STATE.land, "rgba(126,130,128,.44)", Math.max(.55, view.radius * .001));
+          drawFeatureLines(EXPORT_STATE.coastline, "rgba(126,130,128,.44)", coastlineWidth);
+        } else {
+          drawD3Feature(EXPORT_STATE.coastline, "transparent", "rgba(126,130,128,.44)", coastlineWidth);
         }
         for (const layer of EXPORT_STATE.layers || []) {
           const layerRendered = drawD3Feature(layer.feature, colorWithAlpha(layer.color, .78), colorWithAlpha(layer.outlineColor || layer.color, .98), Math.max(.7, view.radius * .0013));
@@ -4620,6 +4631,59 @@ function cloneGeoJsonForMapLibre(geojson) {
   };
 }
 
+function isLandDatelineEdge(start, end) {
+  return Math.abs(start[0]) >= 179.99999 && Math.abs(end[0]) >= 179.99999;
+}
+
+function getLandCoastlineRuns(ring) {
+  const runs = [];
+  let run = [];
+  for (let index = 1; index < ring.length; index += 1) {
+    const start = ring[index - 1];
+    const end = ring[index];
+    // Natural Earth closes land polygons along the dateline and the pole.
+    // These edges are needed by the fill, but do not describe a coastline.
+    const pole = Math.abs(start[1]) >= 89.99999 && Math.abs(end[1]) >= 89.99999;
+    if (isLandDatelineEdge(start, end) || pole) {
+      if (run.length > 1) runs.push(run);
+      run = [];
+      continue;
+    }
+    if (!run.length) run.push(start);
+    run.push(end);
+  }
+  if (run.length > 1) runs.push(run);
+  return runs;
+}
+
+function createLandCoastlineCollection(land) {
+  const features = [];
+  for (const { geometry } of land.features || []) {
+    if (geometry?.type !== "Polygon" && geometry?.type !== "MultiPolygon") continue;
+    const polygons = geometry.type === "Polygon" ? [geometry.coordinates] : geometry.coordinates;
+    const coordinates = polygons.flatMap(polygon => polygon.flatMap(getLandCoastlineRuns));
+    if (coordinates.length) {
+      features.push({ type: "Feature", properties: {}, geometry: { type: "MultiLineString", coordinates } });
+    }
+  }
+  return { type: "FeatureCollection", features };
+}
+
+function removeWorldEdgesFromBoundaryLines(collection) {
+  return {
+    ...collection,
+    features: (collection.features || []).flatMap(feature => {
+      const { geometry } = feature;
+      if (geometry?.type !== "LineString" && geometry?.type !== "MultiLineString") return [feature];
+      const lines = geometry.type === "LineString" ? [geometry.coordinates] : geometry.coordinates;
+      const coordinates = lines.flatMap(getLandCoastlineRuns);
+      return coordinates.length
+        ? [{ ...feature, geometry: { type: "MultiLineString", coordinates } }]
+        : [];
+    }),
+  };
+}
+
 function getMapLibrePilotLandDataset(detail = "start") {
   // Die vereinfachte Startgeometrie bleibt bis zum Detailzoom aktiv.
   if (detail === "full") {
@@ -4683,6 +4747,7 @@ function removeMapLibrePilotLandLayer() {
     if (map.getLayer(MAPLIBRE_COASTLINE_LAYER_ID)) map.removeLayer(MAPLIBRE_COASTLINE_LAYER_ID);
     if (map.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID)) map.removeLayer(MAPLIBRE_LAND_FILL_LAYER_ID);
     if (map.getSource(MAPLIBRE_LAND_SOURCE_ID)) map.removeSource(MAPLIBRE_LAND_SOURCE_ID);
+    if (map.getSource(MAPLIBRE_COASTLINE_SOURCE_ID)) map.removeSource(MAPLIBRE_COASTLINE_SOURCE_ID);
   } catch (error) {
     mapLibreEngineState.status = "land-remove-error";
     mapLibreEngineState.error = error?.message || String(error);
@@ -4787,18 +4852,18 @@ function refreshMapLibrePilotLandPaint() {
 }
 
 function commitMapLibrePilotLandCollection(geojson, label = "natural-earth-10m-land-committed") {
-  // Engine-Regel: Landfüllung und Küstenlinie dürfen nie aus verschiedenen
-  // Detailständen stammen. Die Natural-Earth-Pipeline baut ihre 10m-Ableitungen
-  // in Commit-Schritten; jeder fertige Commit wird deshalb direkt auf dieselbe
-  // MapLibre-GeoJSON-Source geschrieben, die sowohl Fill als auch Line speist.
+  // Fill and coastline are updated from the same detail level.
   const map = mapLibreEngineState.map;
   if (!map || !mapLibreEngineState.styleLoaded || !geojson?.features?.length) return false;
   const source = map.getSource?.(MAPLIBRE_LAND_SOURCE_ID);
+  const coastline = map.getSource?.(MAPLIBRE_COASTLINE_SOURCE_ID);
   const hasLandLayers = Boolean(map.getLayer?.(MAPLIBRE_LAND_FILL_LAYER_ID))
     && Boolean(map.getLayer?.(MAPLIBRE_COASTLINE_LAYER_ID));
-  if (!source?.setData || !hasLandLayers) return false;
+  if (!source?.setData || !coastline?.setData || !hasLandLayers) return false;
   const startedAt = performance.now();
-  source.setData(cloneGeoJsonForMapLibre(geojson));
+  const land = cloneGeoJsonForMapLibre(geojson);
+  source.setData(land);
+  coastline.setData(createLandCoastlineCollection(land));
   refreshMapLibrePilotLandPaint();
   mapLibreEngineState.landSource = label;
   mapLibreEngineState.landFeatureCount = geojson.features.length;
@@ -4918,7 +4983,7 @@ function loadMapLibrePilotAdmin0BoundaryGeoJson() {
           : null;
       }
       mapLibreEngineState.admin0BoundaryGeoJson = source?.features?.length
-        ? removeBaikonurSegmentsFromAdmin0Boundaries(source)
+        ? removeWorldEdgesFromBoundaryLines(removeBaikonurSegmentsFromAdmin0Boundaries(source))
         : null;
       mapLibreEngineState.admin0BoundaryFeatureCount = mapLibreEngineState.admin0BoundaryGeoJson?.features?.length || 0;
       return mapLibreEngineState.admin0BoundaryGeoJson;
@@ -5014,9 +5079,10 @@ function installMapLibrePilotLandLayer(detail = "start") {
     const renderStyle = getContinentalRenderStyle();
     const coastlineWidth = isEarthMapDarkMode() ? 1.25 : 1;
     removeMapLibrePilotLandLayer();
-    map.addSource(MAPLIBRE_LAND_SOURCE_ID, {
+    map.addSource(MAPLIBRE_LAND_SOURCE_ID, { type: "geojson", data: land });
+    map.addSource(MAPLIBRE_COASTLINE_SOURCE_ID, {
       type: "geojson",
-      data: dataset.geojsonUrl || land,
+      data: createLandCoastlineCollection(land),
     });
     const landBeforeId = getFirstExistingMapLibreLayerId([
       MAPLIBRE_SEARCH_CONTEXT_FILL_LAYER_ID,
@@ -5039,7 +5105,7 @@ function installMapLibrePilotLandLayer(detail = "start") {
     map.addLayer({
       id: MAPLIBRE_COASTLINE_LAYER_ID,
       type: "line",
-      source: MAPLIBRE_LAND_SOURCE_ID,
+      source: MAPLIBRE_COASTLINE_SOURCE_ID,
       paint: {
         "line-color": renderStyle.outline,
         "line-width": coastlineWidth,
@@ -5824,7 +5890,7 @@ function installMapLibrePilotAdmin1Layer(geojson, iso3s = [], lineGeoJson = null
     // Layer zu entfernen und wieder anzulegen. Dadurch verschwinden Admin-1-
     // Grenzen beim Viewportwechsel nicht nervös aus der Karte.
     upsertMapLibreGeoJsonSource(MAPLIBRE_ADMIN1_SOURCE_ID, classifiedGeoJson);
-    upsertMapLibreGeoJsonSource(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID, preparedLineGeoJson);
+    upsertMapLibreGeoJsonSource(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID, removeWorldEdgesFromBoundaryLines(preparedLineGeoJson));
     addMapLibreLayerIfMissing({
       id: MAPLIBRE_ADMIN1_FILL_LAYER_ID,
       type: "fill",
@@ -7322,7 +7388,7 @@ function geoJsonToSphereVertices(geojson, radius = 1.003) {
 
 function geoJsonToSphereLineVertices(geojson, radius = 1.006) {
   const vertices = [];
-  extractLandRings(geojson).forEach((ring) => {
+  extractLandRings(geojson).flatMap(getLandCoastlineRuns).forEach((ring) => {
     const denseRing = densifyRing(ring, 0.85);
     for (let index = 0; index < denseRing.length - 1; index += 1) {
       vertices.push(
@@ -7758,7 +7824,7 @@ function createPreparedNaturalEarthSurface(source, density = getNaturalEarthSurf
   return {
     density,
     fillRings: rings.map((ring) => densifyRing(ring, density)),
-    outlineRings: rings.map((ring) => densifyRing(ring, globeZoom > 7 ? 0.45 : 0.85)),
+    outlineRings: rings.flatMap(getLandCoastlineRuns).map((ring) => densifyRing(ring, globeZoom > 7 ? 0.45 : 0.85)),
   };
 }
 
@@ -7771,7 +7837,9 @@ async function createPreparedNaturalEarthSurfaceInBatches(source, taskContext = 
     if (taskContext.shouldPause?.()) return null;
     const ring = rings[index];
     fillRings.push(densifyRing(ring, density));
-    outlineRings.push(densifyRing(ring, globeZoom > 7 ? 0.45 : 0.85));
+    for (const run of getLandCoastlineRuns(ring)) {
+      outlineRings.push(densifyRing(run, globeZoom > 7 ? 0.45 : 0.85));
+    }
     if (index % 24 === 0) await taskContext.yield?.();
   }
   return { density, fillRings, outlineRings };
@@ -9730,7 +9798,7 @@ function drawLand(radius, center) {
     });
   }
 
-  geoState.landRings.forEach((ring) => {
+  geoState.landRings.flatMap(getLandCoastlineRuns).forEach((ring) => {
     drawProjectedLine(densifyRing(ring, 1.2), radius, center, getContinentalRenderStyle().outline, getStableGlobeStrokeWidth(radius, 0.002, 0.7));
   });
 }
