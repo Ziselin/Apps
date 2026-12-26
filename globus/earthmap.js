@@ -112,6 +112,8 @@ const MAPLIBRE_ADMIN1_VIEWPORT_CHUNK_LIMIT = 6;
 const MAPLIBRE_ADMIN1_PERMANENT_VIEWPORT_ZOOM = 3.5;
 const MAPLIBRE_SWISS_CANTON_BOUNDARY_ZOOM = 6.5;
 const MAPLIBRE_FULL_LAND_LOAD_ZOOM = 2.15;
+const MAPLIBRE_REGIONAL_LAND_LOAD_ZOOM = 1.15;
+const MAPLIBRE_REGIONAL_LAND_SOURCE = "ne_10m_land_hierarchy_regional_surface";
 const MAPLIBRE_ADMIN0_DETAIL_LOAD_ZOOM = 2.25;
 const MAPLIBRE_WATER_LOAD_ZOOM = 2.35;
 const MAPLIBRE_BAIKONUR_BBOX = [62.75, 45.52, 64.02, 46.44];
@@ -3880,6 +3882,9 @@ function getHighestResolutionEarthMapExportLand(project) {
 
   return getInteractiveNaturalEarthSource()
     || activeNaturalEarthSource
+    || mapLibreEngineState.fullLandGeoJson
+    || window.GlobusRegionalLandSurface
+    || getMapLibrePilotLandDataset()?.geojson
     || { type: "FeatureCollection", features: [] };
 }
 
@@ -4540,6 +4545,7 @@ const mapLibreEngineState = {
   landFeatureCount: 0,
   landLoadMs: 0,
   fullLandRequested: false,
+  regionalLandPending: false,
   fullLandPending: false,
   fullLandGeoJson: null,
   fullLandPromise: null,
@@ -4685,7 +4691,14 @@ function removeWorldEdgesFromBoundaryLines(collection) {
 }
 
 function getMapLibrePilotLandDataset(detail = "start") {
-  // Die vereinfachte Startgeometrie bleibt bis zum Detailzoom aktiv.
+  if (detail === "regional") {
+    const surface = window.GlobusRegionalLandSurface;
+    return surface?.features?.length ? {
+      label: MAPLIBRE_REGIONAL_LAND_SOURCE,
+      geojson: surface,
+      featureCount: surface.features.length,
+    } : null;
+  }
   if (detail === "full") {
     if (!mapLibreEngineState.fullLandGeoJson?.features?.length) return null;
     return {
@@ -6567,7 +6580,8 @@ function requestMapLibrePilotFullLandLayer() {
           return;
         }
         if (getMapLibreZoomFromGlobeZoom() < MAPLIBRE_FULL_LAND_LOAD_ZOOM) return;
-        const installed = installMapLibrePilotLandLayer("full");
+        const installed = commitMapLibrePilotLandCollection(geojson, "natural-earth-10m-land")
+          || installMapLibrePilotLandLayer("full");
         mapLibreEngineState.fullLandRequested = installed;
         maybeRequestMapLibrePilotWaterLayer();
         syncMapLibreCamera();
@@ -6584,13 +6598,37 @@ function requestMapLibrePilotFullLandLayer() {
 }
 
 function maybeRequestMapLibrePilotFullLandLayer(zoom = getMapLibreZoomFromGlobeZoom()) {
-  if (zoom < MAPLIBRE_FULL_LAND_LOAD_ZOOM) {
-    if (mapLibreEngineState.landSource === "natural-earth-10m-land") {
-      installMapLibrePilotLandLayer("start");
-    }
+  if (!mapLibreEngineState.styleLoaded) return;
+  if (zoom >= MAPLIBRE_FULL_LAND_LOAD_ZOOM && mapLibreEngineState.fullLandGeoJson?.features?.length) {
+    if (mapLibreEngineState.landSource !== "natural-earth-10m-land") requestMapLibrePilotFullLandLayer();
     return;
   }
-  requestMapLibrePilotFullLandLayer();
+  if (zoom >= MAPLIBRE_REGIONAL_LAND_LOAD_ZOOM && window.GlobusRegionalLandSurface) {
+    if (mapLibreEngineState.landSource !== MAPLIBRE_REGIONAL_LAND_SOURCE) {
+      if (!commitMapLibrePilotLandCollection(window.GlobusRegionalLandSurface, MAPLIBRE_REGIONAL_LAND_SOURCE)) {
+        installMapLibrePilotLandLayer("regional");
+      }
+    }
+  } else if (zoom < MAPLIBRE_REGIONAL_LAND_LOAD_ZOOM && (
+    mapLibreEngineState.landSource === "natural-earth-10m-land"
+    || mapLibreEngineState.landSource === MAPLIBRE_REGIONAL_LAND_SOURCE
+  )) {
+    const start = getMapLibrePilotLandDataset("start");
+    if (start) commitMapLibrePilotLandCollection(start.geojson, start.label);
+  }
+  if (zoom >= MAPLIBRE_FULL_LAND_LOAD_ZOOM) {
+    requestMapLibrePilotFullLandLayer();
+  } else if (zoom >= MAPLIBRE_REGIONAL_LAND_LOAD_ZOOM && !window.GlobusRegionalLandSurface && !mapLibreEngineState.regionalLandPending) {
+    mapLibreEngineState.regionalLandPending = true;
+    void loadEarthMapScriptAsset(
+      "globus-regional-land-surface",
+      `../assets/geojson/natural-earth/10m/tiles-vector-hierarchy/${MAPLIBRE_REGIONAL_LAND_SOURCE}.js?v=1`,
+      () => Boolean(window.GlobusRegionalLandSurface),
+    ).then((loaded) => {
+      mapLibreEngineState.regionalLandPending = false;
+      if (loaded) maybeRequestMapLibrePilotFullLandLayer();
+    });
+  }
 }
 
 function escapeDiagnosticText(value) {
@@ -8159,16 +8197,13 @@ function installNaturalEarthDetail(level, geojson) {
   resetNaturalEarthSurfaceCache();
   geoState.detailLevel = level;
   installLandGeoJson(geojson);
-  if (mapLibreEngineState.active) {
-    commitMapLibrePilotLandCollection(
-      geojson,
-      geojson.name || `natural-earth-${level}-committed`,
-    );
-  }
   buildLandSamplesDeferred();
 }
 
 function requestNaturalEarthDetailForZoom() {
+  // MapLibre selects a complete surface for each zoom band. The old
+  // viewport pipeline is only used by the Canvas/WebGL fallback.
+  if (mapLibreEngineState.active) return;
   const desiredLevel = getDesiredNaturalEarthDetailLevel();
   if (desiredLevel === "10m" && isNavigatingGlobe) {
     scheduleNaturalEarthDetailUpdate(720);
