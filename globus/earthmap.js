@@ -97,7 +97,6 @@ const MAPLIBRE_ADMIN0_SPECIAL_BOUNDARY_LAYER_ID = "earthmap-natural-earth-admin0
 const MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID = "earthmap-natural-earth-admin1-boundaries";
 const MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID = "earthmap-natural-earth-admin1-boundary";
 const MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID = "earthmap-natural-earth-admin1-special-boundary";
-const MAPLIBRE_ADMIN1_SWISS_CANTON_BOUNDARY_LAYER_ID = "earthmap-natural-earth-admin1-swiss-canton-boundary";
 const MAPLIBRE_SEARCH_HIGHLIGHT_SOURCE_ID = "earthmap-search-highlight";
 const MAPLIBRE_SEARCH_CONTEXT_FILL_LAYER_ID = "earthmap-search-context-fill";
 const MAPLIBRE_SEARCH_FOCUS_FILL_LAYER_ID = "earthmap-search-focus-fill";
@@ -115,7 +114,6 @@ const MAPLIBRE_ADMIN1_VIEWPORT_LOAD_ZOOM = 2.75;
 const MAPLIBRE_ADMIN1_LOAD_BATCH_SIZE = 3;
 const MAPLIBRE_ADMIN1_WIDE_VIEW_ZOOM = 3.5;
 const MAPLIBRE_ADMIN1_WIDE_VIEW_LOAD_LIMIT = 18;
-const MAPLIBRE_SWISS_CANTON_BOUNDARY_ZOOM = 6.5;
 const MAPLIBRE_FULL_LAND_LOAD_ZOOM = 2.15;
 const MAPLIBRE_REGIONAL_LAND_LOAD_ZOOM = 1.15;
 const MAPLIBRE_REGIONAL_LAND_SOURCE = "ne_10m_land_hierarchy_regional_surface";
@@ -4814,7 +4812,6 @@ function removeMapLibrePilotAdmin1Layer() {
   const map = mapLibreEngineState.map;
   if (!map) return;
   try {
-    if (map.getLayer(MAPLIBRE_ADMIN1_SWISS_CANTON_BOUNDARY_LAYER_ID)) map.removeLayer(MAPLIBRE_ADMIN1_SWISS_CANTON_BOUNDARY_LAYER_ID);
     if (map.getLayer(MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID)) map.removeLayer(MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID);
     if (map.getLayer(MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID)) map.removeLayer(MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID);
     if (map.getSource(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID)) map.removeSource(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID);
@@ -5918,34 +5915,7 @@ function installMapLibrePilotAdmin1Layer(lineGeoJson, iso3s) {
       id: MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID,
       type: "line",
       source: MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID,
-      filter: [
-        "all",
-        ["==", ["get", "_earthMapAdmin1BoundaryClass"], "permanent"],
-        ["!=", ["get", "_earthMapAdmin1CountryIso3"], "CHE"],
-      ],
-      layout: {
-        "line-cap": "round",
-        "line-join": "round",
-        "visibility": state.showAdmin1Boundaries === true ? "visible" : "none",
-      },
-      paint: {
-        "line-color": boundaryColor,
-        "line-width": admin1BoundaryLineWidth,
-        "line-opacity": admin1BoundaryLineOpacity,
-      },
-    }, map.getLayer(MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID)
-      ? MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID
-      : (map.getLayer(MAPLIBRE_WATER_OUTLINE_LAYER_ID) ? MAPLIBRE_WATER_OUTLINE_LAYER_ID : undefined));
-    addMapLibreLayerIfMissing({
-      id: MAPLIBRE_ADMIN1_SWISS_CANTON_BOUNDARY_LAYER_ID,
-      type: "line",
-      source: MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID,
-      minzoom: MAPLIBRE_SWISS_CANTON_BOUNDARY_ZOOM,
-      filter: [
-        "all",
-        ["==", ["get", "_earthMapAdmin1BoundaryClass"], "permanent"],
-        ["==", ["get", "_earthMapAdmin1CountryIso3"], "CHE"],
-      ],
+      filter: ["==", ["get", "_earthMapAdmin1BoundaryClass"], "permanent"],
       layout: {
         "line-cap": "round",
         "line-join": "round",
@@ -5981,7 +5951,6 @@ function syncMapLibreAdmin1Visibility() {
     [
       MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID,
-      MAPLIBRE_ADMIN1_SWISS_CANTON_BOUNDARY_LAYER_ID,
     ].forEach((layerId) => {
       if (!map.getLayer(layerId)) return;
       map.setLayoutProperty(
@@ -6073,7 +6042,6 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_SEARCH_FOCUS_OUTLINE_LAYER_ID,
       MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID,
-      MAPLIBRE_ADMIN1_SWISS_CANTON_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN0_SPECIAL_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN0_BOUNDARY_LOW_LAYER_ID,
       MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID,
