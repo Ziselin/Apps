@@ -631,6 +631,12 @@ body.earthmap-theme-dark .earthmap-value-label {
   max-width: calc(100% - 112px);
 }
 
+.globus-boundary-date:not([hidden]) {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
 .workspace-fullscreen-button.globus-diagnostics-toggle {
   right: 56px;
 }

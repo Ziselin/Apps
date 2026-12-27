@@ -5,7 +5,7 @@ const ui = Object.fromEntries([
   "mapSearchInput", "mapSearchOptions", "mapSearchInfoButton", "mapSearchInfoPopup",
   "openWorkspaceButton", "returnPreviewButton", "globe", "mapLibreContainer", "globeCanvas", "mapDiagnosticsStack", "mapEngineDiagnostics", "mapHarmonyDiagnostics",
   "viewToolsDrawer", "viewToolsDrawerTab", "viewToolsDrawerPanel", "projectionToggle", "graticuleToggle", "admin1Toggle",
-  "reliefToggle", "reliefAttribution", "europePilotAttribution",
+  "reliefToggle", "reliefAttribution", "europePilotAttribution", "germanBoundaryDate", "germanBoundaryCredit",
   "browserActionsMenuButton", "browserActionsMenu",
   "editorBackButton",
   "newProjectButton", "importBoundarySetButton", "importBoundarySetFromFolderButton", "boundarySetImportInput", "projectBrowserList", "libraryBrowserList",
@@ -5811,6 +5811,12 @@ function normalizeEuropeBoundaryName(value) {
     .replace(/\p{M}/gu, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 }
 
+function getEuropeBoundaryStableId(iso3, level, id, filename) {
+  return filename === "../v3/deu-bkg-2026.geojson"
+    ? `bkg:vg-hist:${iso3}:${level}:${id}`
+    : `geoboundaries:europe-pilot-v1:${iso3}:${level}:${id}`;
+}
+
 function createEuropeBoundaryIndex(countries) {
   const entries = [];
   const parts = [];
@@ -5822,6 +5828,10 @@ function createEuropeBoundaryIndex(countries) {
     for (const [filename, bbox] of Object.entries(dataset.parts)) {
       const key = filename.startsWith("../") ? iso3.toLowerCase() : filename.replace(/\.geojson$/, "");
       parts.push({ iso3, filename, bbox, layerId: EUROPE_BOUNDARY_LAYER_PREFIX + key });
+    }
+    for (const [name, ids, filename] of dataset.legacyEntries || []) {
+      const stableId = getEuropeBoundaryStableId(iso3, dataset.level, ids[0], filename);
+      stableIds.set(normalizeSearchText(stableId), { iso3, ids, filename, label: name, stableId });
     }
     for (const [name, ids, filename, sourceAliases = [], location = ""] of dataset.entries) {
       const [place, classification] = name.split(", ");
@@ -5838,7 +5848,7 @@ function createEuropeBoundaryIndex(countries) {
         aliases.push(`${dataset.subdivision} ${safePlace}`);
       }
       const tokens = [...new Set(aliases.map(normalizeEuropeBoundaryName))].filter(Boolean);
-      const stableId = `geoboundaries:europe-pilot-v1:${iso3}:${dataset.level}:${ids[0]}`;
+      const stableId = getEuropeBoundaryStableId(iso3, dataset.level, ids[0], filename);
       const entry = { iso3, ids, filename, label, tokens, stableId };
       entries.push(entry);
       stableIds.set(normalizeSearchText(stableId), entry);
@@ -5859,7 +5869,7 @@ function ensureEuropeBoundaryIndex() {
   if (!europeBoundaryIndexPromise) {
     europeBoundaryIndexPromise = loadEarthMapScriptAsset(
       "europe-boundary-search-index",
-      "config/europe-pilot-index.js?v=3",
+      "config/europe-pilot-index.js?v=4",
       () => Boolean(window.EarthMapEuropePilotIndex),
     ).then(() => {
       if (!window.EarthMapEuropePilotIndex) {
@@ -5921,14 +5931,17 @@ function loadEuropePilotGeometry(iso3, filename) {
     .then(collection => {
       if (collection.type !== "FeatureCollection") throw new Error("Ungültige Grenzdaten");
       const features = new Map(collection.features.map(feature => {
-        const { sourceId, name } = feature.properties;
+        const { sourceId, name, validFrom, boundaryAsOf } = feature.properties;
+        const isBkg = Boolean(boundaryAsOf);
+        const stableId = getEuropeBoundaryStableId(iso3, dataset.level, sourceId, filename);
         return [sourceId, {
           ...feature,
-          stable_id: `geoboundaries:europe-pilot-v1:${iso3}:${dataset.level}:${sourceId}`,
+          stable_id: stableId,
+          ...(isBkg ? { valid_from: validFrom, version_id: createBoundaryVersionId(stableId, validFrom, "") } : {}),
           properties: {
             ...feature.properties,
             name,
-            ziselin_provider: "geoboundaries",
+            ziselin_provider: isBkg ? "bkg" : "geoboundaries",
             ziselin_admin_level: dataset.level,
             ziselin_country_iso3: iso3 === "XKX" ? "KOS" : iso3,
             ziselin_provider_boundary_id: sourceId,
@@ -5977,10 +5990,11 @@ function syncEuropePilotViewport() {
   }
   const bounds = visible ? getMapLibreExpandedBounds(1.05) : null;
   const retainedBounds = visible ? getMapLibreExpandedBounds(1.8) : null;
-  const highlight = state.mapSearchHighlight;
-  const hasSelection = [...(highlight?.selectedFeatures || []), ...(highlight?.focusFeatures || [])]
-    .some(feature => feature.stable_id?.startsWith("geoboundaries:europe-pilot-v1:"));
+  const selected = getLiveSearchBoundaryFeatures();
+  const germanSelection = selected.some(feature => feature.properties?.boundaryAsOf);
+  const hasSelection = germanSelection || selected.some(feature => feature.stable_id?.startsWith("geoboundaries:europe-pilot-v1:"));
   let hasVisibleBoundaries = false;
+  let hasGermanBoundaries = false;
   let available = EUROPE_VIEWPORT_REQUEST_LIMIT - europePilotRequests.size;
   let addedLayer = false;
   for (const { iso3, filename, bbox, layerId } of europeBoundaryIndex.parts) {
@@ -5994,6 +6008,7 @@ function syncEuropePilotViewport() {
         const visibility = retained ? "visible" : "none";
         if (map.getLayoutProperty(layerId, "visibility") !== visibility) map.setLayoutProperty(layerId, "visibility", visibility);
         hasVisibleBoundaries ||= wanted;
+        hasGermanBoundaries ||= wanted && iso3 === "DEU";
       }
       continue;
     }
@@ -6014,9 +6029,11 @@ function syncEuropePilotViewport() {
     });
     addedLayer = true;
     hasVisibleBoundaries = true;
+    hasGermanBoundaries ||= iso3 === "DEU";
   }
   if (addedLayer) orderMapLibreReadableBoundaryLayers();
   if (ui.europePilotAttribution) ui.europePilotAttribution.hidden = !(hasSelection || hasVisibleBoundaries);
+  if (ui.germanBoundaryCredit) ui.germanBoundaryCredit.hidden = !(germanSelection || hasGermanBoundaries);
 }
 
 function scheduleMapLibreAdmin1ViewportSync(delay = 180) {
@@ -17840,7 +17857,25 @@ function hasSavableMapSearchHighlight() {
   ));
 }
 
+function getLiveSearchBoundaryFeatures() {
+  const highlight = state.mapSearchHighlight;
+  return [...(highlight?.focusFeatures || []), ...(highlight?.selectedFeatures || [])];
+}
+
+function syncGermanBoundaryDate() {
+  if (!ui.germanBoundaryDate) return;
+  const districts = new Map(getLiveSearchBoundaryFeatures()
+    .filter(feature => feature.properties?.boundaryAsOf && feature.properties?.validFrom)
+    .map(feature => [feature.properties.officialCode, feature.properties]));
+  const labels = [...districts.values()].map(({ name, validFrom }) =>
+    `${name}: Grenzverlauf belegt seit ${validFrom.split("-").reverse().join(".")}`);
+  const message = labels.join(" · ");
+  if (ui.germanBoundaryDate.textContent !== message) ui.germanBoundaryDate.textContent = message;
+  ui.germanBoundaryDate.hidden = !message;
+}
+
 function syncSaveSearchLayerButton() {
+  syncGermanBoundaryDate();
   if (!ui.saveSearchLayerButton) return;
   const visible = hasSavableMapSearchHighlight();
   ui.saveSearchLayerButton.hidden = !visible;
@@ -19129,10 +19164,10 @@ async function findProviderSearchResultEntryForRow(row, taskContext = {}) {
   const levels = /^ADM[2-5]$/.test(level) ? [level] : ["ADM2", "ADM3", "ADM4", "ADM5"];
   const iso3s = new Set(getGearBoxRowIso3Candidates(row));
   const rowKeys = getSearchResultRowStrongEngineMatchKeys(row);
-  const pilotKey = [...rowKeys].find(key => key.startsWith("geoboundaries europe pilot v1 "));
-  if (pilotKey) {
+  const pilotKeys = [...rowKeys].filter(key => key.startsWith("geoboundaries europe pilot v1 ") || key.startsWith("bkg vg hist "));
+  if (pilotKeys.length) {
     const index = await ensureEuropeBoundaryIndex();
-    const pilot = index?.stableIds.get(pilotKey);
+    const pilot = pilotKeys.map(key => index?.stableIds.get(key)).find(Boolean);
     if (pilot && !taskContext.shouldPause?.()) return resolveEuropePilotSearchRecord(pilot);
   }
   for (const config of EARTHMAP_ENGINE_PROVIDER_BOUNDARY_LEVELS) {
