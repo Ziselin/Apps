@@ -5,7 +5,7 @@ const ui = Object.fromEntries([
   "mapSearchInput", "mapSearchOptions", "mapSearchInfoButton", "mapSearchInfoPopup",
   "openWorkspaceButton", "returnPreviewButton", "globe", "mapLibreContainer", "globeCanvas", "mapDiagnosticsStack", "mapEngineDiagnostics", "mapHarmonyDiagnostics",
   "viewToolsDrawer", "viewToolsDrawerTab", "viewToolsDrawerPanel", "projectionToggle", "graticuleToggle", "admin1Toggle",
-  "reliefToggle", "reliefAttribution", "europePilotAttribution", "germanBoundaryDate", "germanBoundaryCredit", "germanMapDetailCredit",
+  "reliefToggle", "reliefAttribution", "europePilotAttribution", "germanBoundaryDate", "germanBoundaryCredit", "germanMapDetailCredit", "europeMapDetailCredit",
   "browserActionsMenuButton", "browserActionsMenu",
   "editorBackButton",
   "newProjectButton", "importBoundarySetButton", "importBoundarySetFromFolderButton", "boundarySetImportInput", "projectBrowserList", "libraryBrowserList",
@@ -2001,7 +2001,7 @@ function requestNaturalEarthAdmin0EngineFeatureByIso3(iso3) {
 function loadNaturalEarthAdmin0BoundaryLayer() {
   return loadEarthMapScriptAsset(
     "natural-earth-admin0-boundaries-10m",
-    "../assets/geojson/natural-earth/10m/ne_10m_admin_0_countries.coastless.boundaries.js?v=vg250-switch-1",
+    "../assets/geojson/natural-earth/10m/ne_10m_admin_0_countries.coastless.boundaries.js?v=europe-detail-switch-1",
     () => Boolean(window.EarthMapNaturalEarthAdmin0Boundaries10m?.features?.length),
   ).then(() => {
     state.naturalEarthAdmin0BoundaryRings = null;
@@ -6120,22 +6120,179 @@ function syncGermanMapDetail() {
     const visibility = germanMapDetailActive && (always || showProvinces) ? "visible" : "none";
     if (map.getLayoutProperty(id, "visibility") !== visibility) map.setLayoutProperty(id, "visibility", visibility);
   }
-  for (const [id, layerFilter] of [
-    [MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID, null],
+  if (ui.germanMapDetailCredit) ui.germanMapDetailCredit.hidden = !germanMapDetailActive;
+  if (germanMapDetailActive && ui.europePilotAttribution) ui.europePilotAttribution.hidden = false;
+}
+
+const EUROPE_MAP_DETAIL_URL = "https://ziselin-globus-grenzen.pages.dev/v5/";
+const EUROPE_MAP_DETAIL_ZOOM = 5;
+const EUROPE_MAP_DISTRICT_ZOOM = 5.65;
+const europeMapDetailCache = new Map();
+const europeMapDetailRequests = new Map();
+const europeMapDetailRetry = new Map();
+const europeMapDetailInstalled = new Map();
+let europeMapDetailIndex;
+let europeMapDetailLoading = false;
+let europeMapDetailIndexRetryAt = 0;
+let europeMapDetailVisible = false;
+
+function loadEuropeMapDetailIndex() {
+  if (europeMapDetailIndex || europeMapDetailLoading || Date.now() < europeMapDetailIndexRetryAt) return;
+  europeMapDetailLoading = true;
+  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=1",
+    () => Boolean(window.GlobusEuropeMapDetailIndex)).then(() => {
+    const index = window.GlobusEuropeMapDetailIndex;
+    if (index) {
+      const parts = [];
+      for (const [iso3, country] of Object.entries(index.countries)) {
+        if (country.provinces) {
+          const [filename, bbox] = country.provinces;
+          parts.push({ filename, bbox, iso3, kind: "province" });
+        }
+        for (const [filename, bbox] of country.districts) parts.push({ filename, bbox, iso3, kind: "district" });
+      }
+      for (const [filename, bbox] of index.islands) parts.push({ filename, bbox, kind: "island" });
+      for (const [pair, filename, bbox] of index.international || []) parts.push({ filename, bbox, pair, kind: "country" });
+      europeMapDetailIndex = {
+        countries: new Set(parts.filter(part => part.iso3).map(part => part.iso3)),
+        parts: parts.map(part => ({ ...part, layer: `globus-europe-detail-${part.filename.replace(/\.geojson$/, "")}` })),
+      };
+    } else {
+      europeMapDetailIndexRetryAt = Date.now() + 15000;
+    }
+    europeMapDetailLoading = false;
+    scheduleMapLibreAdmin1ViewportSync(0);
+  });
+}
+
+function requestEuropeMapDetail(part) {
+  const { filename } = part;
+  if (europeMapDetailRequests.has(filename)) return;
+  const request = fetch(new URL(filename, EUROPE_MAP_DETAIL_URL))
+    .then(response => {
+      if (!response.ok) throw new Error(`Detailgrenzen: HTTP ${response.status}`);
+      return response.json();
+    })
+    .then(data => {
+      if (data.type !== "FeatureCollection") throw new Error("Ungültige Detailgrenzen");
+      europeMapDetailCache.set(filename, data);
+      europeMapDetailRetry.delete(filename);
+      if (europeMapDetailCache.size > 64) {
+        const old = [...europeMapDetailCache.keys()].find(key => !europeMapDetailInstalled.has(key));
+        if (old) europeMapDetailCache.delete(old);
+      }
+    })
+    .catch(error => {
+      europeMapDetailRetry.set(filename, Date.now() + 15000);
+      console.warn("Kartendetails für Europa konnten nicht geladen werden.", error);
+    })
+    .finally(() => {
+      europeMapDetailRequests.delete(filename);
+      scheduleMapLibreAdmin1ViewportSync(0);
+    });
+  europeMapDetailRequests.set(filename, request);
+}
+
+function installEuropeMapDetailPart(map, part, data) {
+  const { layer, kind } = part;
+  map.addSource(layer, { type: "geojson", data, tolerance: 0.15 });
+  if (kind === "island") {
+    const land = getContinentalRenderStyle();
+    map.addLayer({ id: layer, type: "fill", source: layer, paint: { "fill-color": land.land } });
+    map.addLayer({ id: `${layer}-coast`, type: "line", source: layer, paint: { "line-color": land.outline, "line-width": 0.75 } });
+    return;
+  }
+  const dark = isEarthMapDarkMode();
+  const color = kind === "country" ? (dark ? "rgba(74,82,80,.96)" : "rgba(66,72,68,.86)")
+    : kind === "province" ? (dark ? "rgba(92,98,96,.9)" : "rgba(78,84,80,.72)") : "#53626a";
+  const width = kind === "country" ? 1.35 : kind === "province" ? 0.9 : 0.65;
+  map.addLayer({
+    id: layer, type: "line", source: layer,
+    layout: { "line-join": "round", "line-cap": "round" },
+    paint: { "line-color": color, "line-width": width, "line-opacity": 0.88 },
+  });
+}
+
+function getEuropeDetailLayerIds(kind, coastline = false) {
+  return [...europeMapDetailInstalled.values()].filter(part => part.kind === kind)
+    .map(part => coastline ? `${part.layer}-coast` : part.layer);
+}
+
+function syncEuropeanLegacyBoundaryFilters(map, provinces, pairs) {
+  const countryFilters = [];
+  if (germanMapDetailActive) countryFilters.push(["!", ["has", "_ziselinReplaceInGermany"]]);
+  if (pairs.length) countryFilters.push(["!", ["in", ["coalesce", ["get", "_ziselinEuropeDetailPair"], ""], ["literal", pairs.sort()]]]);
+  if (germanMapDetailActive) provinces.push("DEU");
+  const provinceFilter = provinces.length
+    ? ["!", ["in", ["coalesce", ["get", "_earthMapAdmin1CountryIso3"], ""], ["literal", provinces.sort()]]]
+    : null;
+  for (const [id, filter] of [
+    [MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID, countryFilters.length > 1 ? ["all", ...countryFilters] : countryFilters[0] || null],
     [MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID, ["!=", ["get", "_earthMapAdmin1BoundaryClass"], "permanent"]],
     [MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID, ["==", ["get", "_earthMapAdmin1BoundaryClass"], "permanent"]],
   ]) {
     if (!map.getLayer(id)) continue;
-    const excludeGermany = id === MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID
-      ? ["!", ["has", "_ziselinReplaceInGermany"]]
-      : ["!=", ["get", "_earthMapAdmin1CountryIso3"], "DEU"];
-    const filter = germanMapDetailActive
-      ? (layerFilter ? ["all", layerFilter, excludeGermany] : excludeGermany)
-      : layerFilter;
-    if (JSON.stringify(map.getFilter(id) || null) !== JSON.stringify(filter)) map.setFilter(id, filter);
+    const next = id !== MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID && provinceFilter ? ["all", filter, provinceFilter] : filter;
+    if (JSON.stringify(map.getFilter(id) || null) !== JSON.stringify(next)) map.setFilter(id, next);
   }
-  if (ui.germanMapDetailCredit) ui.germanMapDetailCredit.hidden = !germanMapDetailActive;
-  if (germanMapDetailActive && ui.europePilotAttribution) ui.europePilotAttribution.hidden = false;
+}
+
+function syncEuropeMapDetail() {
+  const map = mapLibreEngineState.map;
+  const zoom = map.getZoom();
+  const enabled = zoom >= EUROPE_MAP_DETAIL_ZOOM;
+  const bounds = enabled ? getMapLibreExpandedBounds(0.35) : null;
+  const retained = enabled ? getMapLibreExpandedBounds(1.0) : null;
+  if (enabled && doesBboxIntersectMapLibreBounds([-33, 25, 70, 82], bounds)) loadEuropeMapDetailIndex();
+  const showProvinces = state.showAdmin1Boundaries === true;
+  const shouldShow = part => part.kind === "country" || part.kind === "island"
+    || (showProvinces && (part.kind !== "district" || zoom >= EUROPE_MAP_DISTRICT_ZOOM));
+  const pending = [];
+  let installChanged = false;
+  europeMapDetailVisible = false;
+  const provinces = [];
+  const pairs = [];
+  for (const part of europeMapDetailIndex?.parts || []) {
+    const { filename, layer, kind, iso3, pair, bbox } = part;
+    const needed = shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, bounds);
+    const keep = shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, retained);
+    if (!map.getLayer(layer)) europeMapDetailInstalled.delete(filename);
+    if (map.getLayer(layer) && enabled && !keep && !doesBboxIntersectMapLibreBounds(bbox, retained)) {
+      if (kind === "island") map.removeLayer(`${layer}-coast`);
+      map.removeLayer(layer);
+      map.removeSource(layer);
+      europeMapDetailInstalled.delete(filename);
+      continue;
+    }
+    if (!map.getLayer(layer) && needed) {
+      const cached = europeMapDetailCache.get(filename);
+      if (cached) {
+        installEuropeMapDetailPart(map, part, cached);
+        europeMapDetailInstalled.set(filename, part);
+        installChanged = true;
+      } else if (!europeMapDetailRequests.has(filename) && (europeMapDetailRetry.get(filename) || 0) <= Date.now()) {
+        pending.push(part);
+      }
+    }
+    if (!map.getLayer(layer)) continue;
+    const visibility = keep ? "visible" : "none";
+    for (const id of kind === "island" ? [layer, `${layer}-coast`] : [layer]) {
+      if (map.getLayoutProperty(id, "visibility") !== visibility) map.setLayoutProperty(id, "visibility", visibility);
+    }
+    if (!keep) continue;
+    europeMapDetailVisible = true;
+    if (kind === "province") provinces.push(iso3);
+    if (kind === "country") pairs.push(pair);
+  }
+  const center = map.getCenter();
+  const distance = ({ bbox: [w, s, e, n] }) =>
+    Math.hypot(Math.max(w - center.lng, 0, center.lng - e) * 0.7, Math.max(s - center.lat, 0, center.lat - n));
+  const budget = Math.max(0, 3 - europeMapDetailRequests.size);
+  pending.sort((a, b) => distance(a) - distance(b)).slice(0, budget).forEach(requestEuropeMapDetail);
+  syncEuropeanLegacyBoundaryFilters(map, provinces, pairs);
+  if (installChanged) orderMapLibreReadableBoundaryLayers();
+  if (ui.europeMapDetailCredit) ui.europeMapDetailCredit.hidden = !europeMapDetailVisible;
+  if (europeMapDetailVisible && ui.europePilotAttribution) ui.europePilotAttribution.hidden = false;
 }
 
 function syncEuropePilotViewport() {
@@ -6158,7 +6315,9 @@ function syncEuropePilotViewport() {
   let available = EUROPE_VIEWPORT_REQUEST_LIMIT - europePilotRequests.size;
   let addedLayer = false;
   for (const { iso3, filename, bbox, layerId } of europeBoundaryIndex.parts) {
-    const useExisting = iso3 !== "DEU" || (!germanMapDetailActive && !germanMapDetailPending);
+    const useExisting = iso3 === "DEU"
+      ? !germanMapDetailActive && !germanMapDetailPending
+      : !europeMapDetailLoading && !europeMapDetailIndex?.countries.has(iso3);
     const wanted = useExisting && doesBboxIntersectMapLibreBounds(bbox, bounds);
     if (map.getLayer(layerId)) {
       const retained = useExisting && doesBboxIntersectMapLibreBounds(bbox, retainedBounds);
@@ -6193,7 +6352,7 @@ function syncEuropePilotViewport() {
     hasGermanBoundaries ||= iso3 === "DEU";
   }
   if (addedLayer) orderMapLibreReadableBoundaryLayers();
-  if (ui.europePilotAttribution) ui.europePilotAttribution.hidden = !(hasSelection || hasVisibleBoundaries || germanMapDetailActive);
+  if (ui.europePilotAttribution) ui.europePilotAttribution.hidden = !(hasSelection || hasVisibleBoundaries || germanMapDetailActive || europeMapDetailVisible);
   if (ui.germanBoundaryCredit) ui.germanBoundaryCredit.hidden = !(germanSelection || hasGermanBoundaries);
 }
 
@@ -6433,6 +6592,7 @@ function orderMapLibreReadableBoundaryLayers() {
     // Flächen ohne kartografische Struktur werden. Küsten/Gewässer bleiben oben.
     raiseMapLibreLayersInOrder([
       MAPLIBRE_LAND_FILL_LAYER_ID,
+      ...getEuropeDetailLayerIds("island"),
       GERMAN_MAP_DETAIL_ISLANDS,
       MAPLIBRE_SEARCH_CONTEXT_FILL_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_FILL_LAYER_ID,
@@ -6442,6 +6602,8 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_OUTLINE_LAYER_ID,
       ...(europeBoundaryIndex?.parts || []).map(part => part.layerId),
+      ...getEuropeDetailLayerIds("district"),
+      ...getEuropeDetailLayerIds("province"),
       GERMAN_MAP_DETAIL_DISTRICTS,
       GERMAN_MAP_DETAIL_STATES,
       MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID,
@@ -6449,8 +6611,10 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_ADMIN0_SPECIAL_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN0_BOUNDARY_LOW_LAYER_ID,
       MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID,
+      ...getEuropeDetailLayerIds("country"),
       GERMAN_MAP_DETAIL_COUNTRY,
       MAPLIBRE_COASTLINE_LAYER_ID,
+      ...getEuropeDetailLayerIds("island", true),
       GERMAN_MAP_DETAIL_COAST,
       MAPLIBRE_WATER_OUTLINE_LAYER_ID,
     ]);
@@ -6540,6 +6704,7 @@ async function syncMapLibreAdmin1LayerForSearch() {
   const map = mapLibreEngineState.map;
   if (!map || !mapLibreEngineState.styleLoaded || !map.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID)) return;
   syncGermanMapDetail();
+  syncEuropeMapDetail();
   syncEuropePilotViewport();
   if (state.showAdmin1Boundaries !== true) {
     syncMapLibreAdmin1Visibility();
