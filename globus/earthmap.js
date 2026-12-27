@@ -6148,7 +6148,7 @@ let europeMapDetailVisible = false;
 function loadEuropeMapDetailIndex() {
   if (europeMapDetailIndex || europeMapDetailLoading || Date.now() < europeMapDetailIndexRetryAt) return;
   europeMapDetailLoading = true;
-  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=4",
+  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=5",
     () => Boolean(window.GlobusEuropeMapDetailIndex)).then(() => {
     const index = window.GlobusEuropeMapDetailIndex;
     if (index) {
@@ -6162,10 +6162,12 @@ function loadEuropeMapDetailIndex() {
       }
       for (const [filename, bbox] of index.islands) parts.push({ filename, bbox, kind: "island" });
       for (const [pair, filename, bbox] of index.international || []) parts.push({ filename, bbox, pair, kind: "country" });
+      const displayParts = parts.map(part => ({ ...part, layer: "globus-europe-detail-" + part.filename.split("/").at(-1).replace(/\.geojson$/, "") }));
       europeMapDetailIndex = {
         countries: new Set(parts.filter(part => part.iso3).map(part => part.iso3)),
         districtsReplaceLegacyProvince: index.districtsReplaceLegacyProvince || {},
-        parts: parts.map(part => ({ ...part, layer: `globus-europe-detail-${part.filename.split("/").at(-1).replace(/\.geojson$/, "")}` })),
+        parts: displayParts,
+        provinces: new Map(displayParts.filter(part => part.kind === "province").map(part => [part.iso3, part])),
       };
     } else {
       europeMapDetailIndexRetryAt = Date.now() + 15000;
@@ -6266,8 +6268,12 @@ function syncEuropeMapDetail() {
   const pairs = [];
   for (const part of europeMapDetailIndex?.parts || []) {
     const { filename, layer, kind, iso3, pair, bbox } = part;
-    const needed = shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, bounds);
-    const keep = shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, retained);
+    // The audited district files omit strokes supplied by the province
+    // layer. Install that layer first whenever it covers the same view.
+    const parent = kind === "district" && filename.startsWith("../v9/") && europeMapDetailIndex.provinces.get(iso3);
+    const parentReady = !parent || !doesBboxIntersectMapLibreBounds(parent.bbox, bounds) || Boolean(map.getLayer(parent.layer));
+    const needed = parentReady && shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, bounds);
+    const keep = parentReady && shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, retained);
     if (!map.getLayer(layer)) europeMapDetailInstalled.delete(filename);
     if (map.getLayer(layer) && enabled && !keep && !doesBboxIntersectMapLibreBounds(bbox, retained)) {
       if (kind === "island") map.removeLayer(`${layer}-coast`);
