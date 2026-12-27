@@ -17454,6 +17454,47 @@ function boundaryFeatureBboxCenterIsInside(feature, parentFeature) {
   return cx >= parentBbox[0] && cx <= parentBbox[2] && cy >= parentBbox[1] && cy <= parentBbox[3];
 }
 
+function boundaryPolygonContains(lon, lat, polygon) {
+  const [outer, ...holes] = polygon;
+  return Boolean(outer?.length && pointInPolygon(lon, lat, outer)
+    && !holes.some(ring => pointInPolygon(lon, lat, ring)));
+}
+
+function isRegionalBoundaryInsideContext(feature, parentFeature) {
+  const parentPolygons = getFeaturePolygonCoordinates(parentFeature);
+  const focusPolygons = getFeaturePolygonCoordinates(feature)
+    .map(polygon => ({ polygon, area: Math.abs(getRingPlanarArea(polygon[0])) }))
+    .filter(part => part.area > 0)
+    .sort((a, b) => b.area - a.area);
+  if (!parentPolygons.length || !focusPolygons.length) return false;
+
+  // Provider and base maps can disagree slightly along shared edges. Compare
+  // interior samples instead of requiring exact coastline or border vertices.
+  // Include significant islands and enclaves in the area-weighted result.
+  let sampledArea = 0;
+  let containedArea = 0;
+  for (const { polygon, area } of focusPolygons) {
+    if (area < focusPolygons[0].area * 0.02) break;
+    const { minLon, minLat, maxLon, maxLat } = getRingBounds(polygon[0]);
+    const gridSize = 9;
+    let pointsInFocus = 0;
+    let pointsInBoth = 0;
+    for (let row = 0; row < gridSize; row += 1) {
+      const lat = minLat + (maxLat - minLat) * (row + 0.5) / gridSize;
+      for (let column = 0; column < gridSize; column += 1) {
+        const lon = minLon + (maxLon - minLon) * (column + 0.5) / gridSize;
+        if (!boundaryPolygonContains(lon, lat, polygon)) continue;
+        pointsInFocus += 1;
+        if (parentPolygons.some(parent => boundaryPolygonContains(lon, lat, parent))) pointsInBoth += 1;
+      }
+    }
+    if (!pointsInFocus) continue;
+    sampledArea += area;
+    containedArea += area * pointsInBoth / pointsInFocus;
+  }
+  return sampledArea > 0 && containedArea >= sampledArea * 0.6;
+}
+
 function isMapSearchFocusInsideContext(focus, contextEntries) {
   if (!contextEntries.length) return true;
   return contextEntries.some((context) => {
@@ -17472,15 +17513,16 @@ function isMapSearchFocusInsideContext(focus, contextEntries) {
       }
       if (isProviderBoundaryFeature(focus.feature)) {
         return getProviderBoundaryFeatureCountryIso3(focus.feature) === getNaturalEarthAdmin1CountryIso3(context.feature)
-          && boundaryFeatureBboxCenterIsInside(focus.feature, context.feature);
+          && isRegionalBoundaryInsideContext(focus.feature, context.feature);
       }
       return false;
     }
     if (isProviderBoundaryFeature(context.feature)) {
-      if (!isProviderBoundaryFeature(focus.feature)) return false;
-      return getProviderBoundaryFeatureCountryIso3(focus.feature) === getProviderBoundaryFeatureCountryIso3(context.feature)
-        && getBoundaryAdminLevelNumber(getProviderBoundaryFeatureAdminLevel(focus.feature)) > getBoundaryAdminLevelNumber(getProviderBoundaryFeatureAdminLevel(context.feature))
-        && boundaryFeatureBboxCenterIsInside(focus.feature, context.feature);
+      if (focus.stableId && focus.stableId === context.stableId) return true;
+      if (!["admin1", "admin2", "provider"].includes(focus.kind)) return false;
+      return getMapSearchFeatureIso3(focus) === getMapSearchFeatureIso3(context)
+        && getBoundaryAdminLevelNumber(focus.level) > getBoundaryAdminLevelNumber(context.level)
+        && isRegionalBoundaryInsideContext(focus.feature, context.feature);
     }
     return false;
   });
