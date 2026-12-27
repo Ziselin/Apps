@@ -362,7 +362,6 @@ const MAP_SEARCH_ADMIN0_RELATION_OVERRIDES = [
     applies_to: {
       search_parent_context: true,
       search_parent_display: true,
-      eu_scope: true,
       organization_scope: ["european-union"],
     },
   },
@@ -16463,24 +16462,24 @@ function findExactMapSearchUnionAlias(query) {
 function getLocalUnionDisplayIso3(union) {
   return [...new Set([
     ...union.iso3,
-    ...(union.id === "european-union"
-      ? MAP_SEARCH_ADMIN0_RELATION_OVERRIDES
-        .filter((relation) => relation.applies_to?.eu_scope === true)
-        .map((relation) => String(relation.child_iso3 || "").toUpperCase())
-      : []),
+    ...getLocalUnionTerritorialScope(union).map(relation => relation.child_iso3),
   ].filter(Boolean))];
+}
+
+function getLocalUnionTerritorialScope(union) {
+  const members = new Set(union.iso3);
+  return getOrganizationTerritorialScopeRelations(union)
+    .filter(relation => members.has(relation.parent_iso3));
 }
 
 async function findMapSearchUnionFeature(query) {
   const union = findMapSearchUnionAlias(query);
   if (!union) return null;
   const unionIso3 = getLocalUnionDisplayIso3(union);
+  const scope = getLocalUnionTerritorialScope(union);
   const features = (await Promise.all(unionIso3.map(async (iso3) => {
     const feature = await getNaturalEarthCountryFeatureByIso3Async(iso3);
-    const relation = MAP_SEARCH_ADMIN0_RELATION_OVERRIDES.find((candidate) => (
-      candidate.applies_to?.eu_scope === true
-      && String(candidate.child_iso3 || "").toUpperCase() === String(iso3 || "").toUpperCase()
-    ));
+    const relation = scope.find(candidate => candidate.child_iso3 === iso3);
     return relation ? applyMapSearchBoundaryClassification(feature, relation) : feature;
   }))).filter(Boolean);
   if (!features.length) return null;
@@ -16744,9 +16743,10 @@ async function resolveOrganizationMemberFeaturesForMap(iso3List, temporalQuery, 
     }
   }
   const scopeRelations = getOrganizationTerritorialScopeRelations(unionAlias, temporalQuery);
+  const memberIso3 = new Set(iso3List.map(iso3 => String(iso3 || "").toUpperCase()));
   for (const relation of scopeRelations) {
     const childIso3 = String(relation.child_iso3 || "").toUpperCase();
-    if (!childIso3 || resolvedIso3.includes(childIso3)) continue;
+    if (!memberIso3.has(relation.parent_iso3) || !childIso3 || resolvedIso3.includes(childIso3)) continue;
     const feature = await getNaturalEarthCountryFeatureByIso3Async(childIso3);
     if (feature) {
       features.push(applyMapSearchBoundaryClassification(feature, relation));
@@ -17079,21 +17079,27 @@ function getEarthMapBoundaryMatchKeys(feature, preferredPath = "") {
   return keys;
 }
 
+function getMapSearchCountryScopeIso3(feature) {
+  // Territorial relations use the Natural Earth archive code (e.g. ALD).
+  return String(feature?.properties?.ADM0_A3 || getNaturalEarthIso3(feature)).toUpperCase();
+}
+
 function getMapSearchFeatureIso3(entry) {
   if (!entry) return "";
   if (isProviderBoundaryFeature(entry.feature)) return getProviderBoundaryFeatureCountryIso3(entry.feature);
   if (entry.kind === "admin2") return getNaturalEarthAdmin2CountryIso3(entry.feature);
   if (entry.kind === "admin1") return getNaturalEarthAdmin1CountryIso3(entry.feature);
-  if (entry.kind === "country") return getNaturalEarthIso3(entry.feature).toUpperCase();
+  if (entry.kind === "country") return getMapSearchCountryScopeIso3(entry.feature);
   return "";
 }
 
-function getMapSearchAdmin0RelationOverridesForParent(iso3) {
+function getMapSearchAdmin0RelationOverridesForParent(iso3, purpose = "search_parent_context") {
   const normalizedIso = String(iso3 || "").toUpperCase();
   if (!normalizedIso) return [];
   return MAP_SEARCH_ADMIN0_RELATION_OVERRIDES.filter((entry) => (
     String(entry.parent_iso3 || "").toUpperCase() === normalizedIso
-    && entry.applies_to?.search_parent_context !== false
+    && entry.applies_to?.[purpose] === true
+    && relationAppliesToTemporalQuery(entry)
   ));
 }
 
@@ -17101,8 +17107,7 @@ function getMapSearchAssociatedIso3s(iso3) {
   const normalizedIso = String(iso3 || "").toUpperCase();
   return [...new Set([
     normalizedIso,
-    ...getMapSearchAdmin0RelationOverridesForParent(normalizedIso)
-      .filter((entry) => entry.applies_to?.search_parent_display !== false)
+    ...getMapSearchAdmin0RelationOverridesForParent(normalizedIso, "search_parent_display")
       .map((entry) => String(entry.child_iso3 || "").toUpperCase()),
   ].filter(Boolean))];
 }
@@ -17135,9 +17140,8 @@ function applyMapSearchBoundaryClassification(feature, relation = null) {
 async function createMapSearchCountryBoundaryEntry(feature, meta = {}) {
   const entry = createEarthMapBoundaryEntry("country", feature, meta);
   if (!entry) return null;
-  const iso = getNaturalEarthIso3(feature).toUpperCase();
-  const relations = getMapSearchAdmin0RelationOverridesForParent(iso)
-    .filter((relation) => relation.applies_to?.search_parent_display !== false);
+  const iso = getMapSearchCountryScopeIso3(feature);
+  const relations = getMapSearchAdmin0RelationOverridesForParent(iso, "search_parent_display");
   if (relations.length) {
     entry.associatedFeatures = (await Promise.all(relations.map(async (relation) => {
       const associatedFeature = await getNaturalEarthCountryFeatureByIso3Async(relation.child_iso3);
@@ -17159,7 +17163,29 @@ function getMapSearchContextIso3Set(entry) {
   if (!entry) return new Set();
   if (entry.kind === "union") return new Set((entry.feature?.properties?.iso3 || []).map((iso) => String(iso).toUpperCase()));
   const iso = getMapSearchFeatureIso3(entry);
-  return new Set(getMapSearchAssociatedIso3s(iso));
+  return new Set([iso, ...getMapSearchAdmin0RelationOverridesForParent(iso).map(relation => relation.child_iso3)].filter(Boolean));
+}
+
+function getMapSearchFocusRenderFeatures(entry, contexts) {
+  const features = getMapSearchEntryRenderFeatures(entry);
+  if (entry.kind !== "country" || !contexts.length) return features;
+  const iso = getMapSearchFeatureIso3(entry);
+  const matchingContexts = contexts.filter(context => getMapSearchContextIso3Set(context).has(iso));
+  const allowed = new Set(matchingContexts.flatMap(context => [...getMapSearchContextIso3Set(context)]));
+  const result = features.filter(feature => allowed.has(getMapSearchCountryScopeIso3(feature)));
+  const seen = new Set(result.map(getMapSearchCountryScopeIso3));
+  // An archived union can include a territory through its parent at that date.
+  // Reuse only the territorial features already resolved for that union.
+  for (const context of matchingContexts) {
+    if (context.kind !== "union") continue;
+    for (const feature of context.feature.features || []) {
+      const child = getMapSearchCountryScopeIso3(feature);
+      if (!allowed.has(child) || seen.has(child) || feature.properties?.ziselin_parent_id !== iso) continue;
+      result.push(feature);
+      seen.add(child);
+    }
+  }
+  return result;
 }
 
 function getMapSearchAdmin1Id(feature) {
@@ -19491,7 +19517,8 @@ async function showMapSearchUnionOverview(query, focusExpression, contextExpress
     properties: { ADM0_A3: iso3 },
     geometry: overview[iso3],
   });
-  const features = getLocalUnionDisplayIso3(alias).map(makeFeature);
+  const allowed = new Set(getLocalUnionDisplayIso3(alias));
+  const features = [...allowed].map(makeFeature);
   if (features.some(feature => !feature)) return;
   const focusQuery = normalizeSearchText(focusExpression);
   const focusMatches = focusQuery
@@ -19502,7 +19529,7 @@ async function showMapSearchUnionOverview(query, focusExpression, contextExpress
   const focus = features.find(feature => feature.properties.ADM0_A3 === focusMatches[0]?.country_iso3);
   if (focusQuery && !focus) return;
   const focusFeatures = focus
-    ? getMapSearchAssociatedIso3s(focus.properties.ADM0_A3).map(makeFeature)
+    ? getMapSearchAssociatedIso3s(focus.properties.ADM0_A3).filter(iso3 => allowed.has(iso3)).map(makeFeature)
     : [];
   if (focusFeatures.some(feature => !feature)) return;
   state.mapSearchHighlight = {
@@ -19588,7 +19615,7 @@ async function applyMapSearchQuery(rawQuery) {
     selectedFeatures: contextEntries.length
       ? contextEntries.flatMap(getMapSearchEntryRenderFeatures)
       : fallbackEntries.flatMap(getMapSearchEntryRenderFeatures),
-    focusFeatures: focusEntries.flatMap(getMapSearchEntryRenderFeatures),
+    focusFeatures: focusEntries.flatMap(entry => getMapSearchFocusRenderFeatures(entry, contextEntries)),
   };
   mapLibreEngineState.searchResolveMs = performance.now() - startedAt;
   syncSaveSearchLayerButton();
