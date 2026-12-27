@@ -19727,11 +19727,23 @@ function orientGlobeToSearchResult(focusEntries, contextEntries, fallbackEntries
   // Suchinteraktion: Eine gefundene Fläche muss nach der Suche sichtbar sein.
   // Bei "Texas; Vereinigte Staaten" liegt Texas sonst auf der Rückseite der
   // aktuellen Kugelrotation und wirkt fälschlich wie ein nicht erkannter Fokus.
+  if (focusEntries[0] === targetEntry && targetEntry.kind === "provider") {
+    const { ring } = collectLargestExteriorRingFromGeometry(targetEntry.feature.geometry);
+    if (ring) {
+      const { minLon, minLat, maxLon, maxLat } = getRingBounds(ring);
+      const { width, height } = getApproxFeaturePixelMetrics({ bbox: [minLon, minLat, maxLon, maxLat] });
+      const visibleSize = Math.sqrt(width * height);
+      // A focused region must remain visible when selected from the world view.
+      // Keep automatic framing below the viewport's regional download threshold.
+      const framingLimit = 2 ** (EUROPE_PILOT_BOUNDARY_ZOOM - 0.85);
+      if (visibleSize > 0 && visibleSize < 28) {
+        globeZoom = Math.max(globeZoom, Math.min(framingLimit, globeZoom * 28 / visibleSize));
+      }
+    }
+  }
   const latitudeLimit = getLatitudeNavigationLimit();
   if (mapLibreEngineState.active) {
-    // MapLibre arbeitet mit einem echten Kartenmittelpunkt. Die Suche darf
-    // deshalb nur den Mittelpunkt verschieben, aber den aktuellen Zoom nicht
-    // verändern; genau dieser Zoom bleibt in syncMapLibreCamera() erhalten.
+    // MapLibre arbeitet mit einem echten Kartenmittelpunkt.
     rotation.lon = center.lon;
     rotation.lat = clamp(center.lat, -latitudeLimit, latitudeLimit);
     syncMapLibreCamera();
