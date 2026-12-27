@@ -2001,7 +2001,7 @@ function requestNaturalEarthAdmin0EngineFeatureByIso3(iso3) {
 function loadNaturalEarthAdmin0BoundaryLayer() {
   return loadEarthMapScriptAsset(
     "natural-earth-admin0-boundaries-10m",
-    "../assets/geojson/natural-earth/10m/ne_10m_admin_0_countries.coastless.boundaries.js?v=europe-detail-switch-2",
+    "../assets/geojson/natural-earth/10m/ne_10m_admin_0_countries.coastless.boundaries.js?v=europe-detail-switch-3",
     () => Boolean(window.EarthMapNaturalEarthAdmin0Boundaries10m?.features?.length),
   ).then(() => {
     state.naturalEarthAdmin0BoundaryRings = null;
@@ -4985,10 +4985,14 @@ function loadMapLibrePilotAdmin0BoundaryGeoJson() {
   }
   if (mapLibreEngineState.admin0BoundaryPromise) return mapLibreEngineState.admin0BoundaryPromise;
   mapLibreEngineState.admin0BoundaryPromise = (async () => {
-      const pipelineLines = await loadNaturalEarthAdmin0EngineBoundaryLines().catch((error) => {
-        console.warn("EarthMap-Admin0-Pipeline-Linien konnten nicht geladen werden; Fallback auf Live-Ableitung.", error);
-        return null;
-      });
+      // Load the tagged shared geometry used by the close-zoom border filters.
+      await loadNaturalEarthAdmin0BoundaryLayer();
+      const overviewLines = window.EarthMapNaturalEarthAdmin0Boundaries10m;
+      const pipelineLines = overviewLines?.features?.length ? overviewLines
+        : await loadNaturalEarthAdmin0EngineBoundaryLines().catch(error => {
+          console.warn("Globus-Staatsgrenzen konnten nicht geladen werden.", error);
+          return null;
+        });
       const baikonurFeature = await loadMapLibreBaikonurAdmin0Feature();
       mapLibreEngineState.admin0SpecialBoundaryGeoJson = baikonurFeature
         ? { type: "FeatureCollection", features: [baikonurFeature] }
@@ -6139,7 +6143,7 @@ let europeMapDetailVisible = false;
 function loadEuropeMapDetailIndex() {
   if (europeMapDetailIndex || europeMapDetailLoading || Date.now() < europeMapDetailIndexRetryAt) return;
   europeMapDetailLoading = true;
-  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=2",
+  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=3",
     () => Boolean(window.GlobusEuropeMapDetailIndex)).then(() => {
     const index = window.GlobusEuropeMapDetailIndex;
     if (index) {
@@ -6155,6 +6159,7 @@ function loadEuropeMapDetailIndex() {
       for (const [pair, filename, bbox] of index.international || []) parts.push({ filename, bbox, pair, kind: "country" });
       europeMapDetailIndex = {
         countries: new Set(parts.filter(part => part.iso3).map(part => part.iso3)),
+        districtsReplaceLegacyProvince: index.districtsReplaceLegacyProvince || {},
         parts: parts.map(part => ({ ...part, layer: `globus-europe-detail-${part.filename.split("/").at(-1).replace(/\.geojson$/, "")}` })),
       };
     } else {
@@ -6219,7 +6224,9 @@ function getEuropeDetailLayerIds(kind, coastline = false) {
 }
 
 function syncEuropeanLegacyBoundaryFilters(map, provinces, pairs) {
-  const countryFilters = [];
+  const countryFilters = [
+    ["!=", ["coalesce", ["get", "_ziselinGermanJunction"], ""], germanMapDetailActive ? "legacy" : "detail"],
+  ];
   if (germanMapDetailActive) countryFilters.push(["!", ["has", "_ziselinReplaceInGermany"]]);
   if (pairs.length) countryFilters.push(["!", ["in", ["coalesce", ["get", "_ziselinEuropeDetailPair"], ""], ["literal", pairs.sort()]]]);
   if (germanMapDetailActive) provinces.push("DEU");
@@ -6282,6 +6289,8 @@ function syncEuropeMapDetail() {
     if (!keep) continue;
     europeMapDetailVisible = true;
     if (kind === "province") provinces.push(iso3);
+    const legacy = kind === "district" && europeMapDetailIndex.districtsReplaceLegacyProvince[iso3];
+    if (legacy && !provinces.includes(legacy)) provinces.push(legacy);
     if (kind === "country") pairs.push(pair);
   }
   const center = map.getCenter();
