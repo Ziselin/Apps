@@ -5811,8 +5811,78 @@ function normalizeEuropeBoundaryName(value) {
     .replace(/\p{M}/gu, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 }
 
+let germanDistrictHistory;
+let germanDistrictHistoryPromise;
+
+function ensureGermanDistrictHistory() {
+  if (!germanDistrictHistoryPromise) {
+    germanDistrictHistoryPromise = loadEarthMapScriptAsset(
+      "german-district-history",
+      "config/german-district-history.js?v=1",
+      () => Boolean(window.GlobusGermanDistrictHistory),
+    ).then(() => {
+      const index = window.GlobusGermanDistrictHistory;
+      if (!index) {
+        germanDistrictHistoryPromise = null;
+        return null;
+      }
+      const names = new Map();
+      const versions = new Map();
+      for (const [sourceId, filename, name, code, classification, from, until] of index.entries) {
+        const safeName = name.replace(/,/g, " –");
+        const label = `${safeName} (${classification} ${code})`;
+        const key = normalizeSearchText(sourceId);
+        const record = { sourceId, filename, name, code, classification, from, until, label };
+        const historicalVersions = versions.get(key) || [];
+        historicalVersions.push(record);
+        versions.set(key, historicalVersions);
+        for (const alias of new Set([safeName, code, `${classification} ${safeName}`, `${safeName} (${classification})`, label]
+          .map(normalizeEuropeBoundaryName).filter(Boolean))) {
+          const matches = names.get(alias) || [];
+          matches.push(record);
+          names.set(alias, matches);
+        }
+      }
+      germanDistrictHistory = { names, versions };
+      delete window.GlobusGermanDistrictHistory;
+      populateMapSearchOptions(ui.mapSearchInput?.value || "");
+      return germanDistrictHistory;
+    });
+  }
+  return germanDistrictHistoryPromise;
+}
+
+function getHistoricalDistrictMatches(entityQuery, year) {
+  const name = normalizeEuropeBoundaryName(entityQuery);
+  const candidates = germanDistrictHistory?.names.get(name) || [];
+  const matches = candidates.filter(record => record.from <= year && record.until >= year);
+  return { known: candidates.length > 0, matches };
+}
+
+async function resolveHistoricalDistrict(record, year) {
+  await ensureEuropeBoundaryIndex();
+  if (!europeBoundaryIndex) return null;
+  const features = await loadEuropePilotGeometry("DEU", record.filename);
+  const feature = features?.get(record.sourceId);
+  if (!feature) return null;
+  const id = record.sourceId.split("~")[0];
+  return createEarthMapBoundaryEntry("provider", {
+    ...feature,
+    stable_id: `bkg:vg-hist:DEU:ADM3:${id}`,
+    version_id: `bkg:vg-hist-archive:DEU:ADM3:${record.sourceId}:${year}`,
+    properties: {
+      ...feature.properties,
+      name: record.name,
+      officialCode: record.code,
+      districtType: record.classification,
+      ziselin_provider_boundary_id: id,
+      historicalDate: `${year}-12-31`,
+    },
+  }, { label: record.name });
+}
+
 function getEuropeBoundaryStableId(iso3, level, id, filename) {
-  return filename === "../v3/deu-bkg-2026.geojson"
+  return filename === "../v3/deu-bkg-2026.geojson" || filename.startsWith("../v4/deu/")
     ? `bkg:vg-hist:${iso3}:${level}:${id}`
     : `geoboundaries:europe-pilot-v1:${iso3}:${level}:${id}`;
 }
@@ -5900,6 +5970,12 @@ function getEuropeBoundarySuggestions(query) {
   if (!europeBoundaryIndex) return [];
   const start = Math.max(query.lastIndexOf(";"), query.lastIndexOf(",")) + 1;
   const prefix = query.slice(0, start);
+  const temporal = parseTemporalMapSearchQuery(query.slice(start));
+  if (temporal.year && !findExactMapSearchUnionAlias(temporal.entityQuery)) {
+    if (!germanDistrictHistory && !germanDistrictHistoryPromise) void ensureGermanDistrictHistory();
+    return getHistoricalDistrictMatches(temporal.entityQuery, temporal.year).matches.slice(0, 20)
+      .map(record => ({ value: `${prefix ? `${prefix} ` : ""}${record.label} (${temporal.year})` }));
+  }
   const token = normalizeEuropeBoundaryName(query.slice(start));
   if (token.length < 2 || europeBoundaryIndex.countryNames.has(token)) return [];
   const exact = [];
@@ -16814,6 +16890,15 @@ function getMapSearchSegmentCacheKey(segment, options = {}) {
 
 async function resolveMapSearchSegment(segment, options = {}) {
   if (!segment || segment.pending) return null;
+  const temporal = parseTemporalMapSearchQuery(segment.term);
+  if (temporal.year && !findExactMapSearchUnionAlias(temporal.entityQuery)) {
+    if (!germanDistrictHistory) await ensureGermanDistrictHistory();
+    const { known, matches } = getHistoricalDistrictMatches(temporal.entityQuery, temporal.year);
+    if (known) {
+      return options.allowEuropePilot && matches.length === 1
+        ? resolveHistoricalDistrict(matches[0], temporal.year) : null;
+    }
+  }
   if (!europeBoundaryIndex && segment.term.length >= 2 && options.allowEuropePilot) await ensureEuropeBoundaryIndex();
   const pilot = findEuropePilotSearchRecord(segment.term, options.contextEntries);
   if (pilot) return options.allowEuropePilot ? resolveEuropePilotSearchRecord(pilot) : null;
@@ -17866,12 +17951,18 @@ function syncGermanBoundaryDate() {
   if (!ui.germanBoundaryDate) return;
   const districts = new Map(getLiveSearchBoundaryFeatures()
     .filter(feature => feature.properties?.boundaryAsOf && feature.properties?.validFrom)
-    .map(feature => [feature.properties.officialCode, feature.properties]));
-  const labels = [...districts.values()].map(({ name, validFrom }) =>
-    `${name}: Grenzverlauf belegt seit ${validFrom.split("-").reverse().join(".")}`);
+    .map(feature => [feature.version_id || feature.properties.officialCode, feature.properties]));
+  const labels = [...districts.values()].map(({ name, validFrom, historicalDate }) => {
+    const format = value => value.split("-").reverse().join(".");
+    const since = validFrom < "1945-01-01" ? "1945" : format(validFrom);
+    const date = historicalDate ? ` (Stand ${format(historicalDate)})` : "";
+    return `${name}${date}: Grenzverlauf belegt seit ${since}`;
+  });
   const message = labels.join(" · ");
   if (ui.germanBoundaryDate.textContent !== message) ui.germanBoundaryDate.textContent = message;
   ui.germanBoundaryDate.hidden = !message;
+  if (message && ui.europePilotAttribution) ui.europePilotAttribution.hidden = false;
+  if (message && ui.germanBoundaryCredit) ui.germanBoundaryCredit.hidden = false;
 }
 
 function syncSaveSearchLayerButton() {
@@ -19164,6 +19255,14 @@ async function findProviderSearchResultEntryForRow(row, taskContext = {}) {
   const levels = /^ADM[2-5]$/.test(level) ? [level] : ["ADM2", "ADM3", "ADM4", "ADM5"];
   const iso3s = new Set(getGearBoxRowIso3Candidates(row));
   const rowKeys = getSearchResultRowStrongEngineMatchKeys(row);
+  const historicalKey = [...rowKeys].map(key => key.match(/^bkg vg hist archive deu adm3 (.+) (\d{4})$/)).find(Boolean);
+  if (historicalKey) {
+    const [, id, rawYear] = historicalKey;
+    const year = Number(rawYear);
+    const history = await ensureGermanDistrictHistory();
+    const match = history?.versions.get(id)?.find(record => record.from <= year && record.until >= year);
+    return match && !taskContext.shouldPause?.() ? resolveHistoricalDistrict(match, year) : null;
+  }
   const pilotKeys = [...rowKeys].filter(key => key.startsWith("geoboundaries europe pilot v1 ") || key.startsWith("bkg vg hist "));
   if (pilotKeys.length) {
     const index = await ensureEuropeBoundaryIndex();
@@ -19762,7 +19861,8 @@ function orientGlobeToSearchResult(focusEntries, contextEntries, fallbackEntries
   // Suchinteraktion: Eine gefundene Fläche muss nach der Suche sichtbar sein.
   // Bei "Texas; Vereinigte Staaten" liegt Texas sonst auf der Rückseite der
   // aktuellen Kugelrotation und wirkt fälschlich wie ein nicht erkannter Fokus.
-  if (focusEntries[0] === targetEntry && targetEntry.kind === "provider") {
+  if (targetEntry.kind === "provider"
+    && (focusEntries[0] === targetEntry || targetEntry.feature.properties?.historicalDate)) {
     const { ring } = collectLargestExteriorRingFromGeometry(targetEntry.feature.geometry);
     if (ring) {
       const { minLon, minLat, maxLon, maxLat } = getRingBounds(ring);
@@ -21141,8 +21241,11 @@ ui.mapSearchInput?.addEventListener("change", () => {
   populateMapSearchOptions(ui.mapSearchInput.value);
   const query = ui.mapSearchInput.value;
   const lastTerm = query.split(/[;,]/).at(-1).trim();
-  const isPilotSuggestion = (europeBoundaryIndex?.lookup.get(normalizeEuropeBoundaryName(lastTerm)) || [])
-    .some(record => record.label === lastTerm);
+  const temporal = parseTemporalMapSearchQuery(lastTerm);
+  const isPilotSuggestion = temporal.year
+    ? getHistoricalDistrictMatches(temporal.entityQuery, temporal.year).matches.some(record => record.label === temporal.entityQuery)
+    : (europeBoundaryIndex?.lookup.get(normalizeEuropeBoundaryName(lastTerm)) || [])
+      .some(record => record.label === lastTerm);
   void applyMapSearchQuery(query, { allowEuropePilot: isPilotSuggestion });
 });
 ui.mapSearchInput?.addEventListener("input", () => {
