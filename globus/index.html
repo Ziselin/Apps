@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="../assets/ui/app-render-shell.css?v=20260715a">
   <link rel="stylesheet" href="../assets/ui/browser-tree.css?v=20260709b">
   <link rel="stylesheet" href="../assets/vendor/maplibre-gl.v5.css?v=20260715a">
-  <link rel="stylesheet" href="earthmap.css?v=drawer-surface">
+  <link rel="stylesheet" href="earthmap.css?v=europe-pilot-1">
   <link rel="stylesheet" href="../assets/ui/buttons.css?v=20260815a">
 </head>
 <body>
@@ -142,6 +142,7 @@
       </aside>
 
       <a id="reliefAttribution" class="globus-relief-attribution" href="https://mapterhorn.com/attribution" target="_blank" rel="noopener noreferrer" hidden>Höhendaten © Mapterhorn</a>
+      <small id="europePilotAttribution" class="globus-relief-attribution globus-boundary-attribution" hidden>Grenzen: <a href="https://www.bkg.bund.de">BKG</a> (<a href="https://www.govdata.de/dl-de/by-2-0">dl-de/by-2-0</a>), <a href="https://geoservices.ign.fr/adminexpress">IGN</a>, aufbereitet durch <a href="https://www.geoboundaries.org/">geoBoundaries</a> &middot; <a href="https://ziselin-globus-grenzen.pages.dev/v1/manifest.json">Datenst&auml;nde und Lizenzen</a></small>
       <div id="openWorkspaceButton" class="workspace-strip" role="button" tabindex="0" aria-label="Browser und Editor öffnen">
         <span>Browser/Editor</span>
         <button type="button" id="mapDiagnosticsToggle" class="workspace-fullscreen-button globus-diagnostics-toggle" aria-label="Protokollfenster umschalten" aria-controls="mapDiagnosticsStack" aria-pressed="false" title="Protokollfenster umschalten">☷</button>
@@ -233,6 +234,7 @@
   <script src="../assets/geojson/natural-earth/10m/ne_10m_admin_1_states_provinces.by-country-index.js?v=20260710b"></script>
   <script src="../assets/vendor/maplibre-gl.v5.js?v=20260715a"></script>
   <script src="../assets/geojson/natural-earth/10m/ne_10m_admin_0_boundaries.overview.js"></script>
-  <script src="earthmap.js?v=uniform-province-zoom"></script>
+  <script src="config/europe-pilot-index.js?v=2"></script>
+  <script src="earthmap.js?v=europe-pilot-2"></script>
 </body>
 </html>

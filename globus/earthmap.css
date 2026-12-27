@@ -623,6 +623,14 @@ body.earthmap-theme-dark .earthmap-value-label {
   font-size: .73rem;
 }
 
+.globus-boundary-attribution {
+  top: auto;
+  right: auto;
+  bottom: 12px;
+  left: 12px;
+  max-width: calc(100% - 112px);
+}
+
 .workspace-fullscreen-button.globus-diagnostics-toggle {
   right: 56px;
 }

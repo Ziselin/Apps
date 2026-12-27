@@ -5,7 +5,7 @@ const ui = Object.fromEntries([
   "mapSearchInput", "mapSearchOptions", "mapSearchInfoButton", "mapSearchInfoPopup",
   "openWorkspaceButton", "returnPreviewButton", "globe", "mapLibreContainer", "globeCanvas", "mapDiagnosticsStack", "mapEngineDiagnostics", "mapHarmonyDiagnostics",
   "viewToolsDrawer", "viewToolsDrawerTab", "viewToolsDrawerPanel", "projectionToggle", "graticuleToggle", "admin1Toggle",
-  "reliefToggle", "reliefAttribution",
+  "reliefToggle", "reliefAttribution", "europePilotAttribution",
   "browserActionsMenuButton", "browserActionsMenu",
   "editorBackButton",
   "newProjectButton", "importBoundarySetButton", "importBoundarySetFromFolderButton", "boundarySetImportInput", "projectBrowserList", "libraryBrowserList",
@@ -5796,9 +5796,139 @@ function getMapLibreViewportAdmin0Iso3s(paddingFactor = 1) {
     .filter(Boolean);
 }
 
+const EUROPE_PILOT_URL = "https://ziselin-globus-grenzen.pages.dev/v1/";
+const EUROPE_PILOT_BOUNDARY_ZOOM = 5;
+const EUROPE_PILOT_INDEX = window.EarthMapEuropePilotIndex || {};
+const europePilotCountries = Object.entries(EUROPE_PILOT_INDEX);
+const europePilotGeometry = new Map();
+const europePilotRequests = new Map();
+const europePilotRetryAfter = new Map();
+const europePilotSearchRecords = europePilotCountries.flatMap(([iso3, dataset]) =>
+  dataset.entries.map(([name, ids]) => {
+    const [place, classification] = name.split(", ");
+    const label = classification ? `${place} (${classification})`
+      : iso3 === "FRA" ? `Département ${place}` : `${place} (Kreisgebiet)`;
+    const aliases = [label, place];
+    if (iso3 === "DEU" && !classification && !/kreis/i.test(place)) aliases.push(`Landkreis ${place}`);
+    if (classification) aliases.push(`${classification} ${place}`);
+    if (["Berlin", "Bremen", "Hamburg"].includes(place)) aliases.splice(1, 1);
+    return { iso3, id: ids[0], ids, label, aliases };
+  }),
+);
+let europePilotSearchLookup;
+
+function findEuropePilotSearchRecord(term, contexts = []) {
+  if (!europePilotSearchLookup) {
+    europePilotSearchLookup = new Map();
+    for (const record of europePilotSearchRecords) {
+      for (const alias of new Set(record.aliases.map(normalizeSearchText))) {
+        const matches = europePilotSearchLookup.get(alias) || [];
+        matches.push(record);
+        europePilotSearchLookup.set(alias, matches);
+      }
+    }
+  }
+  const matches = europePilotSearchLookup.get(normalizeSearchText(term)) || [];
+  const allowed = new Set(contexts.flatMap(context => [...getMapSearchContextIso3Set(context)]));
+  const scoped = allowed.size ? matches.filter(record => allowed.has(record.iso3)) : matches;
+  return scoped.length === 1 ? scoped[0] : null;
+}
+
+function loadEuropePilotGeometry(iso3) {
+  if (europePilotGeometry.has(iso3)) return Promise.resolve(europePilotGeometry.get(iso3));
+  if (europePilotRequests.has(iso3)) return europePilotRequests.get(iso3);
+  const dataset = EUROPE_PILOT_INDEX[iso3];
+  const request = fetch(`${EUROPE_PILOT_URL}${iso3.toLowerCase()}.geojson`)
+    .then(response => {
+      if (!response.ok) throw new Error(`Grenzdaten ${iso3}: HTTP ${response.status}`);
+      return response.json();
+    })
+    .then(collection => {
+      if (collection.type !== "FeatureCollection") throw new Error("Ungültige Grenzdaten");
+      const features = new Map(collection.features.map(feature => {
+        const { sourceId, name } = feature.properties;
+        return [sourceId, {
+          ...feature,
+          stable_id: `geoboundaries:europe-pilot-v1:${iso3}:${dataset.level}:${sourceId}`,
+          properties: {
+            ...feature.properties,
+            name,
+            ziselin_provider: "geoboundaries",
+            ziselin_admin_level: dataset.level,
+            ziselin_country_iso3: iso3,
+            ziselin_provider_boundary_id: sourceId,
+          },
+        }];
+      }));
+      europePilotGeometry.set(iso3, features);
+      europePilotRetryAfter.delete(iso3);
+      scheduleMapLibreAdmin1ViewportSync(0);
+      return features;
+    })
+    .catch(error => {
+      europePilotRetryAfter.set(iso3, Date.now() + 15000);
+      console.warn("Europäische Kreisgrenzen konnten nicht geladen werden.", error);
+      return null;
+    })
+    .finally(() => europePilotRequests.delete(iso3));
+  europePilotRequests.set(iso3, request);
+  return request;
+}
+
+async function resolveEuropePilotSearchRecord(record) {
+  const features = await loadEuropePilotGeometry(record.iso3);
+  const feature = features?.get(record.id);
+  if (!feature) return null;
+  if (record.ids.length === 1) return createEarthMapBoundaryEntry("provider", feature, { label: record.label });
+  const coordinates = record.ids.flatMap(id => getFeaturePolygonCoordinates(features.get(id)));
+  return createEarthMapBoundaryEntry("provider", {
+    ...feature,
+    geometry: { type: "MultiPolygon", coordinates },
+  }, { label: record.label });
+}
+
+function syncEuropePilotViewport() {
+  const map = mapLibreEngineState.map;
+  if (!map || !mapLibreEngineState.styleLoaded || !map.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID)) return;
+  const layerId = "earthmap-europe-pilot-boundaries";
+  const visible = state.showAdmin1Boundaries === true && map.getZoom() >= EUROPE_PILOT_BOUNDARY_ZOOM;
+  const bounds = visible ? getMapLibreExpandedBounds(1.45) : null;
+  const highlight = state.mapSearchHighlight;
+  const hasPilotSelection = [...(highlight?.selectedFeatures || []), ...(highlight?.focusFeatures || [])]
+    .some(feature => feature.stable_id?.startsWith("geoboundaries:europe-pilot-v1:"));
+  const hasVisiblePilotBoundaries = europePilotCountries.some(([iso3, dataset]) =>
+    europePilotGeometry.has(iso3) && doesBboxIntersectMapLibreBounds(dataset.bbox, bounds));
+  if (ui.europePilotAttribution) ui.europePilotAttribution.hidden = !(hasPilotSelection || hasVisiblePilotBoundaries);
+  for (const [iso3, dataset] of europePilotCountries) {
+    const id = `${layerId}-${iso3.toLowerCase()}`;
+    if (map.getLayer(id)) {
+      const visibility = visible ? "visible" : "none";
+      if (map.getLayoutProperty(id, "visibility") !== visibility) map.setLayoutProperty(id, "visibility", visibility);
+      continue;
+    }
+    if (!doesBboxIntersectMapLibreBounds(dataset.bbox, bounds)) continue;
+    const cached = europePilotGeometry.get(iso3);
+    if (!cached) {
+      if (!europePilotRequests.has(iso3) && (europePilotRetryAfter.get(iso3) || 0) <= Date.now()) {
+        void loadEuropePilotGeometry(iso3).then(syncEuropePilotViewport);
+      } else if (europePilotRequests.has(iso3)) {
+        // Search and viewport share the request. Its result is installed on the next camera sync.
+        continue;
+      }
+      continue;
+    }
+    map.addSource(id, { type: "geojson", data: { type: "FeatureCollection", features: [...cached.values()] } });
+    map.addLayer({
+      id, source: id, type: "line",
+      layout: { visibility: "visible", "line-join": "round" },
+      paint: { "line-color": "#53626a", "line-width": 0.65, "line-opacity": 0.72 },
+    });
+    orderMapLibreReadableBoundaryLayers();
+  }
+}
+
 function scheduleMapLibreAdmin1ViewportSync(delay = 180) {
   if (!mapLibreEngineState.active) return;
-  if (state.showAdmin1Boundaries !== true) return;
   if (mapLibreAdmin1ViewportTimer) return;
   mapLibreAdmin1ViewportTimer = window.setTimeout(() => {
     mapLibreAdmin1ViewportTimer = null;
@@ -6040,6 +6170,8 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_GRATICULE_ID,
       MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_OUTLINE_LAYER_ID,
+      "earthmap-europe-pilot-boundaries-deu",
+      "earthmap-europe-pilot-boundaries-fra",
       MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN0_SPECIAL_BOUNDARY_LAYER_ID,
@@ -6133,6 +6265,7 @@ function syncMapLibreRelief(zoom = getMapLibreZoomFromGlobeZoom()) {
 async function syncMapLibreAdmin1LayerForSearch() {
   const map = mapLibreEngineState.map;
   if (!map || !mapLibreEngineState.styleLoaded || !map.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID)) return;
+  syncEuropePilotViewport();
   if (state.showAdmin1Boundaries !== true) {
     syncMapLibreAdmin1Visibility();
     return;
@@ -6388,7 +6521,7 @@ function refreshMapLibreSearchOutlineFilters() {
 
 function syncMapLibreSearchHighlight(options = {}) {
   const map = mapLibreEngineState.map;
-  if (!map || !map.isStyleLoaded?.()) return;
+  if (!map || !mapLibreEngineState.styleLoaded || !map.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID)) return;
   if (options.forceReinstall === true) {
     removeMapLibreSearchHighlightLayer();
   }
@@ -16573,6 +16706,8 @@ function getMapSearchSegmentCacheKey(segment, options = {}) {
 
 async function resolveMapSearchSegment(segment, options = {}) {
   if (!segment || segment.pending) return null;
+  const pilot = findEuropePilotSearchRecord(segment.term, options.contextEntries);
+  if (pilot) return options.allowEuropePilot ? resolveEuropePilotSearchRecord(pilot) : null;
   const cacheKey = getMapSearchSegmentCacheKey(segment, options);
   if (!cacheKey) return null;
   if (!mapSearchSegmentResolveCache.has(cacheKey)) {
@@ -17499,6 +17634,7 @@ function getMapSearchOptionCache(options = {}) {
       return [solo, scoped].filter(Boolean);
     })
     : [];
+  const pilotOptions = europePilotSearchRecords.map(record => record.label);
   const providerBoundaryOptions = includeAdmin2
     ? getLoadedProviderBoundaryMetadataFeatures().flatMap((feature) => {
       const solo = getProviderBoundaryFeatureName(feature);
@@ -17508,7 +17644,7 @@ function getMapSearchOptionCache(options = {}) {
     : [];
   const unionOptions = MAP_SEARCH_UNION_ALIASES.flatMap((union) => union.names.slice(0, 3));
   const countryAliasOptions = MAP_SEARCH_COUNTRY_ALIASES.flatMap((alias) => alias.names.slice(0, 3));
-  mapSearchOptionCache[cacheKey] = [...new Set([...unionOptions, ...countryAliasOptions, ...countryOptions, ...admin1Options, ...admin2Options, ...providerBoundaryOptions])]
+  mapSearchOptionCache[cacheKey] = [...new Set([...unionOptions, ...countryAliasOptions, ...countryOptions, ...admin1Options, ...admin2Options, ...providerBoundaryOptions, ...pilotOptions])]
     .map((value) => ({ value, needles: getSearchNeedles(value) }))
     .sort((a, b) => a.value.localeCompare(b.value, "de"));
   return mapSearchOptionCache[cacheKey];
@@ -18858,6 +18994,10 @@ async function findProviderSearchResultEntryForRow(row, taskContext = {}) {
   const levels = /^ADM[2-5]$/.test(level) ? [level] : ["ADM2", "ADM3", "ADM4", "ADM5"];
   const iso3s = new Set(getGearBoxRowIso3Candidates(row));
   const rowKeys = getSearchResultRowStrongEngineMatchKeys(row);
+  const pilot = europePilotSearchRecords.find(record => rowKeys.has(normalizeSearchText(
+    `geoboundaries:europe-pilot-v1:${record.iso3}:${EUROPE_PILOT_INDEX[record.iso3].level}:${record.id}`,
+  )));
+  if (pilot) return resolveEuropePilotSearchRecord(pilot);
   for (const config of EARTHMAP_ENGINE_PROVIDER_BOUNDARY_LEVELS) {
     if (!levels.includes(String(config.adm || "").toUpperCase())) continue;
     if (iso3s.size && !iso3s.has(String(config.iso3 || "").toUpperCase())) continue;
@@ -19511,7 +19651,7 @@ async function showMapSearchUnionOverview(query, focusExpression, contextExpress
   syncMapLibreSearchHighlight({ syncAdmin1: false });
 }
 
-async function applyMapSearchQuery(rawQuery) {
+async function applyMapSearchQuery(rawQuery, { allowEuropePilot = true } = {}) {
   const startedAt = performance.now();
   if (isStatisticalMapActive()) {
     state.mapSearchHighlight = null;
@@ -19552,11 +19692,11 @@ async function applyMapSearchQuery(rawQuery) {
   // Ohne Kontext gibt es keine Ausschlusslogik: Fokusobjekte können dann frei
   // nebeneinander stehen, weil kein fachlicher Bezugsraum ihre Zugehörigkeit
   // einschränkt.
-  const contextEntries = await resolveMapSearchTermList(contextExpression);
-  const rawFocusEntries = await resolveMapSearchTermList(focusExpression, { focus: true, contextEntries });
+  const contextEntries = await resolveMapSearchTermList(contextExpression, { allowEuropePilot });
+  const rawFocusEntries = await resolveMapSearchTermList(focusExpression, { focus: true, contextEntries, allowEuropePilot });
   const focusEntries = rawFocusEntries.filter((entry) => isMapSearchFocusInsideContext(entry, contextEntries));
   const fallbackEntries = !hasRelationSeparator && !contextEntries.length
-    ? await resolveMapSearchTermList(query)
+    ? await resolveMapSearchTermList(query, { allowEuropePilot })
     : [];
 
   if (requestSerial !== mapSearchRequestSerial) return;
@@ -20815,7 +20955,9 @@ ui.mapSearchInput?.addEventListener("keydown", (event) => {
 ui.mapSearchInput?.addEventListener("change", () => {
   clearTimeout(mapSearchDebounceTimer);
   populateMapSearchOptions(ui.mapSearchInput.value);
-  void applyMapSearchQuery(ui.mapSearchInput.value);
+  const query = ui.mapSearchInput.value;
+  const isPilotSuggestion = europePilotSearchRecords.some(record => record.label === query.trim());
+  void applyMapSearchQuery(query, { allowEuropePilot: isPilotSuggestion });
 });
 ui.mapSearchInput?.addEventListener("input", () => {
   const query = ui.mapSearchInput.value.trim();
@@ -20835,7 +20977,7 @@ ui.mapSearchInput?.addEventListener("input", () => {
   }
   mapSearchDebounceTimer = setTimeout(() => {
     if (ui.mapSearchInput.value.trim().length < 2) return;
-    void applyMapSearchQuery(ui.mapSearchInput.value);
+    void applyMapSearchQuery(ui.mapSearchInput.value, { allowEuropePilot: false });
   }, MAP_SEARCH_INPUT_DEBOUNCE_MS);
 });
 ui.mapSearchInput?.addEventListener("focus", () => {
