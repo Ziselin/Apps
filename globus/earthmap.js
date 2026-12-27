@@ -6148,7 +6148,7 @@ let europeMapDetailVisible = false;
 function loadEuropeMapDetailIndex() {
   if (europeMapDetailIndex || europeMapDetailLoading || Date.now() < europeMapDetailIndexRetryAt) return;
   europeMapDetailLoading = true;
-  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=6",
+  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=7",
     () => Boolean(window.GlobusEuropeMapDetailIndex)).then(() => {
     const index = window.GlobusEuropeMapDetailIndex;
     if (index) {
@@ -6257,7 +6257,7 @@ function syncEuropeMapDetail() {
   const enabled = zoom >= EUROPE_MAP_DETAIL_ZOOM;
   const bounds = enabled ? getMapLibreExpandedBounds(0.35) : null;
   const retained = enabled ? getMapLibreExpandedBounds(1.0) : null;
-  if (enabled && doesBboxIntersectMapLibreBounds([-33, 25, 70, 82], bounds)) loadEuropeMapDetailIndex();
+  if (enabled && doesBboxIntersectMapLibreBounds([-33, 25, 87, 82], bounds)) loadEuropeMapDetailIndex();
   const showProvinces = state.showAdmin1Boundaries === true;
   const shouldShow = part => part.kind === "country" || part.kind === "island"
     || (showProvinces && (part.kind !== "district" || zoom >= EUROPE_MAP_DISTRICT_ZOOM));
@@ -6270,7 +6270,8 @@ function syncEuropeMapDetail() {
     const { filename, layer, kind, iso3, pair, bbox } = part;
     // The audited district files omit strokes supplied by the province
     // layer. Install that layer first whenever it covers the same view.
-    const parent = kind === "district" && (filename.startsWith("../v9/") || filename.startsWith("../v10/")) && europeMapDetailIndex.provinces.get(iso3);
+    const parent = kind === "district" && /^\.\.\/v(?:9|10|11)\//.test(filename)
+      && europeMapDetailIndex.provinces.get(iso3);
     const parentReady = !parent || !doesBboxIntersectMapLibreBounds(parent.bbox, bounds) || Boolean(map.getLayer(parent.layer));
     const needed = parentReady && shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, bounds);
     const keep = parentReady && shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, retained);
