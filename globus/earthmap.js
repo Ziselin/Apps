@@ -6148,7 +6148,7 @@ let europeMapDetailVisible = false;
 function loadEuropeMapDetailIndex() {
   if (europeMapDetailIndex || europeMapDetailLoading || Date.now() < europeMapDetailIndexRetryAt) return;
   europeMapDetailLoading = true;
-  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=9",
+  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=10",
     () => Boolean(window.GlobusEuropeMapDetailIndex)).then(() => {
     const index = window.GlobusEuropeMapDetailIndex;
     if (index) {
@@ -6270,7 +6270,7 @@ function syncEuropeMapDetail() {
     const { filename, layer, kind, iso3, pair, bbox } = part;
     // The audited district files omit strokes supplied by the province
     // layer. Install that layer first whenever it covers the same view.
-    const parent = kind === "district" && /^\.\.\/v(?:9|10|11|12|13)\//.test(filename)
+    const parent = kind === "district" && /^\.\.\/v(?:9|10|11|12|13|14)\//.test(filename)
       && europeMapDetailIndex.provinces.get(iso3);
     const parentReady = !parent || !doesBboxIntersectMapLibreBounds(parent.bbox, bounds) || Boolean(map.getLayer(parent.layer));
     const needed = parentReady && shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, bounds);
