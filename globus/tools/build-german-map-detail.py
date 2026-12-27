@@ -63,6 +63,11 @@ def build(archive, repository):
         geometry = set_precision(transform(convert, merged.simplify(12, preserve_topology=True)), 0.00001)
         features.append({"type": "Feature", "properties": {"level": level}, "geometry": mapping(geometry)})
         sizes[level] = len(allowed)
+    provisional = [helpers.decode_geometry(row[0]) for row in db.execute(
+        "SELECT geom FROM vg250_li WHERE AGZ=2 AND GMK=0 AND RDG=2")]
+    if provisional:
+        geometry = set_precision(transform(convert, line_merge(MultiLineString(provisional))), 0.00001)
+        features.append({"type": "Feature", "properties": {"level": 2, "provisional": True}, "geometry": mapping(geometry)})
     # Supplement only independent, offshore islands absent from the full
     # Natural Earth land silhouette. Official maritime areas (GF 2) never
     # enter the land overlay. Existing water polygons render above this layer.

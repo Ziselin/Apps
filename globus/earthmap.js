@@ -6064,6 +6064,7 @@ const GERMAN_MAP_DETAIL_ISLANDS = "globus-vg250-islands";
 const GERMAN_MAP_DETAIL_COAST = "globus-vg250-island-coast";
 const GERMAN_MAP_DETAIL_COUNTRY = "globus-vg250-country";
 const GERMAN_MAP_DETAIL_STATES = "globus-vg250-states";
+const GERMAN_MAP_DETAIL_PROVISIONAL = "globus-vg250-provisional-states";
 const GERMAN_MAP_DETAIL_DISTRICTS = "globus-vg250-districts";
 let germanMapDetailActive = false;
 let germanMapDetailPending = false;
@@ -6079,7 +6080,7 @@ function syncGermanMapDetail() {
     germanMapDetailPending = true;
     void loadEarthMapScriptAsset(
       "german-map-detail-vg250",
-      "../assets/geojson/bkg/vg250/deu-detail-2026.js?v=1",
+      "../assets/geojson/bkg/vg250/deu-detail-2026.js?v=2",
       () => Boolean(window.GlobusGermanMapDetail),
     ).then(() => {
       germanMapDetailPending = false;
@@ -6101,15 +6102,19 @@ function syncGermanMapDetail() {
       id: GERMAN_MAP_DETAIL_COAST, source: GERMAN_MAP_DETAIL_SOURCE, type: "line",
       filter: isIsland, paint: { "line-color": land.outline, "line-width": 0.8 },
     });
-    for (const [id, filter, color, width] of [
+    for (const [id, filter, color, width, dash] of [
       [GERMAN_MAP_DETAIL_COUNTRY, ["==", ["get", "level"], 1], countryColor, 1.35],
-      [GERMAN_MAP_DETAIL_STATES, ["==", ["get", "level"], 2], stateColor, 0.9],
+      [GERMAN_MAP_DETAIL_STATES, ["all", ["==", ["get", "level"], 2], ["!", ["has", "provisional"]]], stateColor, 0.9],
+      [GERMAN_MAP_DETAIL_PROVISIONAL, ["==", ["get", "provisional"], true], stateColor, 0.9, [3, 2]],
       [GERMAN_MAP_DETAIL_DISTRICTS, ["in", ["get", "level"], ["literal", [3, 4]]], "#53626a", 0.65],
     ]) {
       map.addLayer({
         id, source: GERMAN_MAP_DETAIL_SOURCE, type: "line", filter,
         layout: { "line-cap": "round", "line-join": "round" },
-        paint: { "line-color": color, "line-width": width, "line-opacity": 0.88 },
+        paint: {
+          "line-color": color, "line-width": width, "line-opacity": 0.88,
+          ...(dash ? { "line-dasharray": dash } : {}),
+        },
       });
     }
     orderMapLibreReadableBoundaryLayers();
@@ -6118,7 +6123,7 @@ function syncGermanMapDetail() {
   const showProvinces = state.showAdmin1Boundaries === true;
   for (const [id, always] of [
     [GERMAN_MAP_DETAIL_COUNTRY, true], [GERMAN_MAP_DETAIL_ISLANDS, true], [GERMAN_MAP_DETAIL_COAST, true],
-    [GERMAN_MAP_DETAIL_STATES, false], [GERMAN_MAP_DETAIL_DISTRICTS, false],
+    [GERMAN_MAP_DETAIL_STATES, false], [GERMAN_MAP_DETAIL_PROVISIONAL, false], [GERMAN_MAP_DETAIL_DISTRICTS, false],
   ]) {
     if (!map.getLayer(id)) continue;
     const visibility = germanMapDetailActive && (always || showProvinces) ? "visible" : "none";
@@ -6143,7 +6148,7 @@ let europeMapDetailVisible = false;
 function loadEuropeMapDetailIndex() {
   if (europeMapDetailIndex || europeMapDetailLoading || Date.now() < europeMapDetailIndexRetryAt) return;
   europeMapDetailLoading = true;
-  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=3",
+  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=4",
     () => Boolean(window.GlobusEuropeMapDetailIndex)).then(() => {
     const index = window.GlobusEuropeMapDetailIndex;
     if (index) {
@@ -6615,6 +6620,7 @@ function orderMapLibreReadableBoundaryLayers() {
       ...getEuropeDetailLayerIds("province"),
       GERMAN_MAP_DETAIL_DISTRICTS,
       GERMAN_MAP_DETAIL_STATES,
+      GERMAN_MAP_DETAIL_PROVISIONAL,
       MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN0_SPECIAL_BOUNDARY_LAYER_ID,
