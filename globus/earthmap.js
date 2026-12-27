@@ -16,10 +16,10 @@ const ui = Object.fromEntries([
 let viewToolsDrawerCloseTimer = null;
 let mapSearchDebounceTimer = null;
 let mapSearchRequestSerial = 0;
-let mapLibreAdmin1RequestSerial = 0;
 let mapLibreAdmin1ViewportTimer = null;
 let showTerrainRelief = false;
 let mapLibreAdmin1PendingSignature = "";
+const mapLibreAdmin1RetryAfter = new Map();
 let mapSearchOptionCache = null;
 const mapSearchSegmentResolveCache = new Map();
 let wikidataMapSearchLoadingCount = 0;
@@ -94,9 +94,7 @@ const MAPLIBRE_ADMIN0_FILL_LAYER_ID = "earthmap-natural-earth-admin0-fill";
 const MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID = "earthmap-natural-earth-admin0-boundary";
 const MAPLIBRE_ADMIN0_BOUNDARY_LOW_LAYER_ID = "earthmap-natural-earth-admin0-boundary-low";
 const MAPLIBRE_ADMIN0_SPECIAL_BOUNDARY_LAYER_ID = "earthmap-natural-earth-admin0-special-boundary";
-const MAPLIBRE_ADMIN1_SOURCE_ID = "earthmap-natural-earth-admin1";
 const MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID = "earthmap-natural-earth-admin1-boundaries";
-const MAPLIBRE_ADMIN1_FILL_LAYER_ID = "earthmap-natural-earth-admin1-fill";
 const MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID = "earthmap-natural-earth-admin1-boundary";
 const MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID = "earthmap-natural-earth-admin1-special-boundary";
 const MAPLIBRE_ADMIN1_SWISS_CANTON_BOUNDARY_LAYER_ID = "earthmap-natural-earth-admin1-swiss-canton-boundary";
@@ -114,8 +112,9 @@ const MAPLIBRE_VALUE_LABEL_OVERLAY_CLASS = "earthmap-value-label-overlay";
 const NATURAL_EARTH_ADMIN1_BOUNDARY_LAYER_ZOOM = 3.15;
 const NATURAL_EARTH_ADMIN1_BOUNDARY_LOAD_ZOOM = 2.75;
 const MAPLIBRE_ADMIN1_VIEWPORT_LOAD_ZOOM = 2.75;
-const MAPLIBRE_ADMIN1_VIEWPORT_CHUNK_LIMIT = 6;
-const MAPLIBRE_ADMIN1_PERMANENT_VIEWPORT_ZOOM = 3.5;
+const MAPLIBRE_ADMIN1_LOAD_BATCH_SIZE = 3;
+const MAPLIBRE_ADMIN1_WIDE_VIEW_ZOOM = 3.5;
+const MAPLIBRE_ADMIN1_WIDE_VIEW_LOAD_LIMIT = 18;
 const MAPLIBRE_SWISS_CANTON_BOUNDARY_ZOOM = 6.5;
 const MAPLIBRE_FULL_LAND_LOAD_ZOOM = 2.15;
 const MAPLIBRE_REGIONAL_LAND_LOAD_ZOOM = 1.15;
@@ -2820,8 +2819,12 @@ async function loadNaturalEarthAdmin1LineChunk(iso3) {
   // weiterhin die vollständigen Flächen und Metadaten brauchen.
   const promise = loadNaturalEarthAdmin1LineChunkScript(normalizedIso)
     .then((dataset) => {
-      if (dataset.features?.length) state.naturalEarthAdmin1LineChunkCache.set(normalizedIso, dataset);
-      return dataset;
+      const prepared = removeWorldEdgesFromBoundaryLines(dataset);
+      prepared.features.forEach((feature, index) => {
+        feature.id = `${normalizedIso}:${index}`;
+      });
+      if (prepared.features.length) state.naturalEarthAdmin1LineChunkCache.set(normalizedIso, prepared);
+      return prepared;
     })
     .finally(() => {
       state.naturalEarthAdmin1LineChunkPromises.delete(normalizedIso);
@@ -4583,13 +4586,11 @@ const mapLibreEngineState = {
   admin0LoadedChunks: 0,
   admin0TotalChunks: 0,
   admin0LoadMs: 0,
-  admin1GeoJson: null,
   admin1Iso3: [],
   admin1ViewportIso3: [],
   admin1DemandMode: "none",
   admin1LayerVisible: false,
   admin1SourceReady: false,
-  admin1FeatureCount: 0,
   admin1LineFeatureCount: 0,
   admin1LoadMs: 0,
   searchResolveMs: 0,
@@ -4817,18 +4818,14 @@ function removeMapLibrePilotAdmin1Layer() {
     if (map.getLayer(MAPLIBRE_ADMIN1_SWISS_CANTON_BOUNDARY_LAYER_ID)) map.removeLayer(MAPLIBRE_ADMIN1_SWISS_CANTON_BOUNDARY_LAYER_ID);
     if (map.getLayer(MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID)) map.removeLayer(MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID);
     if (map.getLayer(MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID)) map.removeLayer(MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID);
-    if (map.getLayer(MAPLIBRE_ADMIN1_FILL_LAYER_ID)) map.removeLayer(MAPLIBRE_ADMIN1_FILL_LAYER_ID);
     if (map.getSource(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID)) map.removeSource(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID);
-    if (map.getSource(MAPLIBRE_ADMIN1_SOURCE_ID)) map.removeSource(MAPLIBRE_ADMIN1_SOURCE_ID);
   } catch (error) {
     mapLibreEngineState.status = "admin1-remove-error";
     mapLibreEngineState.error = error?.message || String(error);
   }
-  mapLibreEngineState.admin1GeoJson = null;
   mapLibreEngineState.admin1Iso3 = [];
   mapLibreEngineState.admin1ViewportIso3 = [];
   mapLibreEngineState.admin1DemandMode = "none";
-  mapLibreEngineState.admin1FeatureCount = 0;
   mapLibreEngineState.admin1LineFeatureCount = 0;
   mapLibreEngineState.admin1SourceReady = false;
   mapLibreEngineState.admin1LayerVisible = false;
@@ -5743,7 +5740,7 @@ function longitudeIntervalsIntersect(a, b) {
   return a.some(([aWest, aEast]) => b.some(([bWest, bEast]) => aWest <= bEast && aEast >= bWest));
 }
 
-function getMapLibreExpandedBounds() {
+function getMapLibreExpandedBounds(paddingFactor = 1) {
   const map = mapLibreEngineState.map;
   if (!map?.getBounds) return null;
   const bounds = map.getBounds();
@@ -5756,8 +5753,8 @@ function getMapLibreExpandedBounds() {
   // sondern mit einer kleinen Umgebung geladen. Die Umgebung schrumpft beim
   // Hineinzoomen, damit Bewegungen flüssig bleiben und nicht unnötig viele
   // Länder-Chunks angefordert werden.
-  const lonPad = clamp(20 / Math.max(1.35, zoom), 2.8, 9);
-  const latPad = clamp(14 / Math.max(1.35, zoom), 2.0, 6);
+  const lonPad = clamp(20 / Math.max(1.35, zoom), 2.8, 9) * paddingFactor;
+  const latPad = clamp(14 / Math.max(1.35, zoom), 2.0, 6) * paddingFactor;
   return {
     west: west - lonPad,
     east: east + lonPad,
@@ -5777,15 +5774,13 @@ function doesBboxIntersectMapLibreBounds(bbox, bounds) {
   );
 }
 
-function getMapLibreViewportAdmin0Iso3s(options = {}) {
+function getMapLibreViewportAdmin0Iso3s(paddingFactor = 1) {
   const map = mapLibreEngineState.map;
   const zoom = map?.getZoom?.() ?? getMapLibreZoomFromGlobeZoom();
-  const minZoom = Number.isFinite(options.minZoom) ? options.minZoom : MAPLIBRE_ADMIN1_VIEWPORT_LOAD_ZOOM;
-  if (zoom < minZoom) return [];
+  if (zoom < MAPLIBRE_ADMIN1_VIEWPORT_LOAD_ZOOM) return [];
   const index = getNaturalEarthAdmin0EngineIndex();
-  const bounds = getMapLibreExpandedBounds();
+  const bounds = getMapLibreExpandedBounds(paddingFactor);
   if (!index?.chunks?.length || !bounds) return [];
-  const limit = Number.isFinite(options.limit) ? Math.max(0, options.limit) : MAPLIBRE_ADMIN1_VIEWPORT_CHUNK_LIMIT;
   const center = map.getCenter?.();
   const centerLon = normalizeLongitude(center?.lng ?? rotation.lon);
   const centerLat = Number.isFinite(center?.lat) ? center.lat : rotation.lat;
@@ -5800,23 +5795,19 @@ function getMapLibreViewportAdmin0Iso3s(options = {}) {
   const visibleEntries = index.chunks
     .filter((entry) => doesBboxIntersectMapLibreBounds(entry.bbox, bounds))
     .sort((a, b) => getBboxCenterDistance(a) - getBboxCenterDistance(b));
-  return (limit > 0 ? visibleEntries.slice(0, limit) : visibleEntries)
+  return visibleEntries
     .map((entry) => String(entry.country_iso3 || entry.provider_boundary_id || "").toUpperCase())
     .filter(Boolean);
 }
 
-function scheduleMapLibreAdmin1ViewportSync(delay = 1200) {
+function scheduleMapLibreAdmin1ViewportSync(delay = 180) {
   if (!mapLibreEngineState.active) return;
   if (state.showAdmin1Boundaries !== true) return;
-  window.clearTimeout(mapLibreAdmin1ViewportTimer);
-  const quietDelay = Math.max(620, Number(delay) || 1200);
+  if (mapLibreAdmin1ViewportTimer) return;
   mapLibreAdmin1ViewportTimer = window.setTimeout(() => {
-    if (isNavigatingGlobe) {
-      scheduleMapLibreAdmin1ViewportSync(1200);
-      return;
-    }
-    void syncMapLibreAdmin1LayerForSearch({ includeViewport: true });
-  }, quietDelay);
+    mapLibreAdmin1ViewportTimer = null;
+    void syncMapLibreAdmin1LayerForSearch();
+  }, delay);
 }
 
 function getMapLibreAdmin1Iso3DemandSet(includeViewport = false) {
@@ -5851,11 +5842,12 @@ function getMapLibreAdmin1Iso3DemandSet(includeViewport = false) {
   }
 
   if (includeViewport) {
-    getMapLibreViewportAdmin0Iso3s().forEach((iso3) => iso3s.add(iso3));
-    getMapLibreViewportAdmin0Iso3s({
-      minZoom: MAPLIBRE_ADMIN1_PERMANENT_VIEWPORT_ZOOM,
-      limit: 0,
-    }).forEach((iso3) => iso3s.add(iso3));
+    const zoom = mapLibreEngineState.map?.getZoom?.() ?? getMapLibreZoomFromGlobeZoom();
+    const viewport = getMapLibreViewportAdmin0Iso3s();
+    const loadArea = zoom < MAPLIBRE_ADMIN1_WIDE_VIEW_ZOOM
+      ? viewport.filter(iso3 => getNaturalEarthAdmin1ChunkIndexEntry(iso3)).slice(0, MAPLIBRE_ADMIN1_WIDE_VIEW_LOAD_LIMIT)
+      : viewport;
+    loadArea.forEach(iso3 => iso3s.add(iso3));
   }
 
   // Baikonur wird von Natural Earth sowohl als Admin-0-Sondergebiet (KAB)
@@ -5866,13 +5858,9 @@ function getMapLibreAdmin1Iso3DemandSet(includeViewport = false) {
   return iso3s;
 }
 
-function installMapLibrePilotAdmin1Layer(geojson, iso3s = [], lineGeoJson = null) {
+function installMapLibrePilotAdmin1Layer(lineGeoJson, iso3s) {
   const map = mapLibreEngineState.map;
-  if (!map || !map.isStyleLoaded?.()) return false;
-  if (!geojson?.features?.length) {
-    updateMapLibreDiagnosticsFrame();
-    return false;
-  }
+  if (!map || !mapLibreEngineState.styleLoaded) return false;
   try {
     const boundaryColor = isEarthMapDarkMode()
       ? "rgba(92,98,96,.9)"
@@ -5895,38 +5883,20 @@ function installMapLibrePilotAdmin1Layer(geojson, iso3s = [], lineGeoJson = null
       3.2, 0.68,
       5, 0.78,
     ];
-    const classifiedGeoJson = {
-      ...geojson,
-      features: (geojson.features || []).map((feature) => ({
-        ...feature,
-        properties: {
-          ...(feature.properties || {}),
-          ziselin_constitutional_status: feature.constitutional_status || feature.classification?.constitutional_status || feature.properties?.ziselin_constitutional_status || feature.properties?.constitutional_status || "",
-          _earthMapAdmin1CountryIso3: getNaturalEarthAdmin1CountryIso3(feature),
-          _earthMapAdmin1BoundaryClass: isPermanentAdmin1BoundaryFeature(feature) ? "permanent" : "detail",
-        },
-      })),
-    };
-    const preparedLineGeoJson = lineGeoJson?.features?.length
-      ? lineGeoJson
-      : createUniqueAdmin1BoundaryLineCollection(classifiedGeoJson);
-    // Engine-Prinzip: Render-Layer bleiben stehen, während neue Daten
-    // nachladen. Wir aktualisieren GeoJSON-Sources per setData(), statt
-    // Layer zu entfernen und wieder anzulegen. Dadurch verschwinden Admin-1-
-    // Grenzen beim Viewportwechsel nicht nervös aus der Karte.
-    upsertMapLibreGeoJsonSource(MAPLIBRE_ADMIN1_SOURCE_ID, classifiedGeoJson);
-    upsertMapLibreGeoJsonSource(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID, removeWorldEdgesFromBoundaryLines(preparedLineGeoJson));
-    addMapLibreLayerIfMissing({
-      id: MAPLIBRE_ADMIN1_FILL_LAYER_ID,
-      type: "fill",
-      source: MAPLIBRE_ADMIN1_SOURCE_ID,
-      paint: {
-        "fill-color": "rgba(0,0,0,0)",
-        "fill-opacity": 0,
-      },
-    }, map.getLayer(MAPLIBRE_SEARCH_CONTEXT_FILL_LAYER_ID)
-      ? MAPLIBRE_SEARCH_CONTEXT_FILL_LAYER_ID
-      : (map.getLayer(MAPLIBRE_WATER_FILL_LAYER_ID) ? MAPLIBRE_WATER_FILL_LAYER_ID : undefined));
+    const source = map.getSource(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID);
+    if (source?.updateData) {
+      const previous = new Set(mapLibreEngineState.admin1Iso3);
+      const next = new Set(iso3s);
+      const cache = state.naturalEarthAdmin1LineChunkCache;
+      source.updateData({
+        add: iso3s.filter(iso3 => !previous.has(iso3)).flatMap(iso3 => cache.get(iso3).features),
+        remove: [...previous].filter(iso3 => !next.has(iso3)).flatMap(iso3 => cache.get(iso3).features.map(feature => feature.id)),
+      });
+    } else if (source) {
+      source.setData(lineGeoJson);
+    } else {
+      map.addSource(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID, { type: "geojson", data: lineGeoJson });
+    }
     addMapLibreLayerIfMissing({
       id: MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID,
       type: "line",
@@ -5990,10 +5960,8 @@ function installMapLibrePilotAdmin1Layer(geojson, iso3s = [], lineGeoJson = null
     }, map.getLayer(MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID)
       ? MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID
       : (map.getLayer(MAPLIBRE_WATER_OUTLINE_LAYER_ID) ? MAPLIBRE_WATER_OUTLINE_LAYER_ID : undefined));
-    mapLibreEngineState.admin1GeoJson = geojson;
     mapLibreEngineState.admin1Iso3 = iso3s;
-    mapLibreEngineState.admin1FeatureCount = geojson.features.length;
-    mapLibreEngineState.admin1LineFeatureCount = preparedLineGeoJson.features?.length || 0;
+    mapLibreEngineState.admin1LineFeatureCount = lineGeoJson.features.length;
     mapLibreEngineState.admin1SourceReady = true;
     mapLibreEngineState.admin1LayerVisible = true;
     orderMapLibreReadableBoundaryLayers();
@@ -6195,104 +6163,66 @@ function syncMapLibreRelief(zoom = getMapLibreZoomFromGlobeZoom()) {
   orderMapLibreReadableBoundaryLayers();
 }
 
-async function syncMapLibreAdmin1LayerForSearch(options = {}) {
+async function syncMapLibreAdmin1LayerForSearch() {
   const map = mapLibreEngineState.map;
-  if (!map || !map.isStyleLoaded?.()) return;
+  if (!map || !mapLibreEngineState.styleLoaded || !map.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID)) return;
   if (state.showAdmin1Boundaries !== true) {
     syncMapLibreAdmin1Visibility();
     return;
   }
-  const includeViewport = options.includeViewport === true;
+  if (mapLibreAdmin1PendingSignature) return;
+
   const zoom = map.getZoom?.() ?? getMapLibreZoomFromGlobeZoom();
-  if (includeViewport && zoom >= MAPLIBRE_ADMIN1_VIEWPORT_LOAD_ZOOM && !getNaturalEarthAdmin0EngineIndex()?.chunks?.length) {
-    await loadNaturalEarthAdmin0EngineIndex();
-  }
-  const viewportIso3s = includeViewport ? getMapLibreViewportAdmin0Iso3s() : [];
-  const permanentViewportIso3s = includeViewport ? getMapLibreViewportAdmin0Iso3s({
-    minZoom: MAPLIBRE_ADMIN1_PERMANENT_VIEWPORT_ZOOM,
-    limit: 0,
-  }) : [];
-  const iso3s = [...getMapLibreAdmin1Iso3DemandSet(includeViewport)].filter(Boolean).sort();
-  const signature = iso3s.join(",");
-  mapLibreEngineState.admin1ViewportIso3 = permanentViewportIso3s.length ? permanentViewportIso3s : viewportIso3s;
-  mapLibreEngineState.admin1DemandMode = permanentViewportIso3s.length
-    ? "permanent-viewport"
-    : (includeViewport ? "viewport" : (state.mapSearchHighlight ? "search" : "none"));
-  if (!signature) {
-    mapLibreEngineState.admin1ViewportIso3 = [];
-    mapLibreEngineState.admin1DemandMode = "none";
-    // Eine leere Admin-1-Anforderung darf nur dann aktiv löschen, wenn kein
-    // Such- oder Viewport-Kontext beteiligt ist. Sonst räumt eine große Suche
-    // wie "EU" die bereits sichtbaren politischen Boundaries weg, obwohl sie
-    // fachlich weiter gelten und nach der nächsten Viewport-Synchronisierung
-    // wieder gebraucht werden.
-    if (!includeViewport && !state.mapSearchHighlight) {
-      removeMapLibrePilotAdmin1Layer();
-    } else {
-      syncMapLibreAdmin1Visibility();
-      orderMapLibreReadableBoundaryLayers();
+  if (zoom >= MAPLIBRE_ADMIN1_VIEWPORT_LOAD_ZOOM && !getNaturalEarthAdmin0EngineIndex()?.chunks?.length) {
+    mapLibreAdmin1PendingSignature = "index";
+    try {
+      await loadNaturalEarthAdmin0EngineIndex();
+    } finally {
+      mapLibreAdmin1PendingSignature = "";
     }
-    updateMapLibreDiagnosticsFrame();
+    if (getNaturalEarthAdmin0EngineIndex()?.chunks?.length) scheduleMapLibreAdmin1ViewportSync(0);
     return;
   }
-  if (signature === mapLibreEngineState.admin1Iso3.join(",") && mapLibreEngineState.admin1SourceReady) {
-    syncMapLibreAdmin1Visibility();
-    orderMapLibreReadableBoundaryLayers();
-    return;
+
+  const viewport = getMapLibreViewportAdmin0Iso3s();
+  const demand = [...getMapLibreAdmin1Iso3DemandSet(true)]
+    .filter(iso3 => getNaturalEarthAdmin1ChunkIndexEntry(iso3));
+  const retainedArea = new Set(getMapLibreViewportAdmin0Iso3s(2.5));
+  const lineCache = state.naturalEarthAdmin1LineChunkCache;
+  const installed = mapLibreEngineState.admin1Iso3;
+  const next = [...new Set([...installed.filter(iso3 => retainedArea.has(iso3)), ...demand])]
+    .filter(iso3 => lineCache.has(iso3))
+    .sort();
+  mapLibreEngineState.admin1ViewportIso3 = viewport;
+  mapLibreEngineState.admin1DemandMode = viewport.length ? "viewport" : demand.length ? "search" : "none";
+  if (next.length && (next.join(",") !== installed.join(",")
+    || !map.getLayer(MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID))) {
+    installMapLibrePilotAdmin1Layer({
+      type: "FeatureCollection",
+      features: next.flatMap(iso3 => lineCache.get(iso3).features),
+    }, next);
+  } else if (!next.length && installed.length && !demand.length) {
+    removeMapLibrePilotAdmin1Layer();
   }
-  if (signature === mapLibreAdmin1PendingSignature) {
-    syncMapLibreAdmin1Visibility();
-    return;
-  }
-  mapLibreAdmin1PendingSignature = signature;
-  // Engine-Prinzip: Nur eine echte Signaturänderung erzeugt eine neue
-  // Admin-1-Arbeitseinheit. Kamera- oder Renderereignisse mit derselben
-  // Anforderung dürfen laufende Chunks nicht entwerten.
+
+  const batch = demand
+    .filter(iso3 => !lineCache.has(iso3) && (mapLibreAdmin1RetryAfter.get(iso3) || 0) <= Date.now())
+    .slice(0, MAPLIBRE_ADMIN1_LOAD_BATCH_SIZE);
+  if (!batch.length) return;
+  mapLibreAdmin1PendingSignature = batch.join(",");
   const startedAt = performance.now();
-  const requestSerial = ++mapLibreAdmin1RequestSerial;
-  mapLibreEngineState.status = "loading-admin1";
-  mapLibreEngineState.error = `Admin-1 wird geladen (${mapLibreEngineState.admin1DemandMode}): ${signature}`;
-  renderMapEngineDiagnostics();
-  const features = [];
-  const lineFeatures = [];
-  for (const iso3 of iso3s) {
-    if (requestSerial !== mapLibreAdmin1RequestSerial) {
-      if (mapLibreAdmin1PendingSignature === signature) mapLibreAdmin1PendingSignature = "";
-      return;
-    }
-    if (includeViewport && isNavigatingGlobe) {
-      if (mapLibreAdmin1PendingSignature === signature) mapLibreAdmin1PendingSignature = "";
-      scheduleMapLibreAdmin1ViewportSync(520);
-      return;
-    }
-    const [dataset, lineDataset] = await Promise.all([
-      loadNaturalEarthAdmin1CountryChunk(iso3),
-      loadNaturalEarthAdmin1LineChunk(iso3),
-    ]);
-    features.push(...(dataset?.features || []));
-    lineFeatures.push(...(lineDataset?.features || []));
-    // Die Chunk-Schleife gibt der UI bewusst Luft. Admin-1 bleibt reaktiv,
-    // bis MVT/PMTiles diese Zwischenstufe später ganz ersetzt.
-    await waitForNextFrame();
+  try {
+    await Promise.all(batch.map(async iso3 => {
+      const dataset = await loadNaturalEarthAdmin1LineChunk(iso3);
+      if (!dataset?.features?.length) mapLibreAdmin1RetryAfter.set(iso3, Date.now() + 15000);
+      else mapLibreAdmin1RetryAfter.delete(iso3);
+    }));
+  } finally {
+    mapLibreEngineState.admin1LoadMs = performance.now() - startedAt;
+    mapLibreAdmin1PendingSignature = "";
+    // Refresh against the current camera and commit this batch before loading more.
+    scheduleMapLibreAdmin1ViewportSync(0);
   }
-  if (requestSerial !== mapLibreAdmin1RequestSerial) {
-    if (mapLibreAdmin1PendingSignature === signature) mapLibreAdmin1PendingSignature = "";
-    return;
-  }
-  mapLibreEngineState.admin1LoadMs = performance.now() - startedAt;
-  installMapLibrePilotAdmin1Layer({
-    type: "FeatureCollection",
-    name: `earthmap-admin1-on-demand-${signature}`,
-    features,
-  }, iso3s, {
-    type: "FeatureCollection",
-    name: `earthmap-admin1-lines-on-demand-${signature}`,
-    features: lineFeatures,
-  });
-  mapLibreEngineState.status = "ready";
-  mapLibreEngineState.error = "";
-  if (mapLibreAdmin1PendingSignature === signature) mapLibreAdmin1PendingSignature = "";
-  renderMapEngineDiagnostics();
 }
 
 function getMapLibreSearchHighlightFeatureCollection() {
@@ -6958,7 +6888,7 @@ function renderMapEngineDiagnostics() {
           label: "Admin1",
           source: sourceText(mapLibreEngineState.admin1SourceReady),
           visible: visibleText(mapLibreEngineState.admin1LayerVisible),
-          features: `${mapLibreEngineState.admin1FeatureCount}/${mapLibreEngineState.admin1LineFeatureCount}`,
+          features: String(mapLibreEngineState.admin1LineFeatureCount),
           load: loadText(mapLibreEngineState.admin1LoadMs),
           note: `${mapLibreEngineState.admin1DemandMode} · ${mapLibreEngineState.admin1Iso3.join(",") || "—"}`,
         })}
@@ -7027,7 +6957,7 @@ function updateMapLibreDiagnosticsFrame() {
   const admin0Layer = mapLibreEngineState.map?.getLayer?.(MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID);
   const admin0Visibility = admin0Layer ? mapLibreEngineState.map?.getLayoutProperty?.(MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID, "visibility") : "none";
   mapLibreEngineState.admin0LayerVisible = Boolean(admin0Layer) && admin0Visibility !== "none";
-  mapLibreEngineState.admin1SourceReady = Boolean(mapLibreEngineState.map?.getSource?.(MAPLIBRE_ADMIN1_SOURCE_ID));
+  mapLibreEngineState.admin1SourceReady = Boolean(mapLibreEngineState.map?.getSource?.(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID));
   const admin1Layer = mapLibreEngineState.map?.getLayer?.(MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID);
   const admin1Visibility = admin1Layer ? mapLibreEngineState.map?.getLayoutProperty?.(MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID, "visibility") : "none";
   mapLibreEngineState.admin1LayerVisible = Boolean(admin1Layer) && admin1Visibility !== "none";
