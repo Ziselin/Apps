@@ -2001,7 +2001,7 @@ function requestNaturalEarthAdmin0EngineFeatureByIso3(iso3) {
 function loadNaturalEarthAdmin0BoundaryLayer() {
   return loadEarthMapScriptAsset(
     "natural-earth-admin0-boundaries-10m",
-    "../assets/geojson/natural-earth/10m/ne_10m_admin_0_countries.coastless.boundaries.js?v=europe-detail-switch-1",
+    "../assets/geojson/natural-earth/10m/ne_10m_admin_0_countries.coastless.boundaries.js?v=europe-detail-switch-2",
     () => Boolean(window.EarthMapNaturalEarthAdmin0Boundaries10m?.features?.length),
   ).then(() => {
     state.naturalEarthAdmin0BoundaryRings = null;
@@ -6139,7 +6139,7 @@ let europeMapDetailVisible = false;
 function loadEuropeMapDetailIndex() {
   if (europeMapDetailIndex || europeMapDetailLoading || Date.now() < europeMapDetailIndexRetryAt) return;
   europeMapDetailLoading = true;
-  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=1",
+  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=2",
     () => Boolean(window.GlobusEuropeMapDetailIndex)).then(() => {
     const index = window.GlobusEuropeMapDetailIndex;
     if (index) {
@@ -6155,7 +6155,7 @@ function loadEuropeMapDetailIndex() {
       for (const [pair, filename, bbox] of index.international || []) parts.push({ filename, bbox, pair, kind: "country" });
       europeMapDetailIndex = {
         countries: new Set(parts.filter(part => part.iso3).map(part => part.iso3)),
-        parts: parts.map(part => ({ ...part, layer: `globus-europe-detail-${part.filename.replace(/\.geojson$/, "")}` })),
+        parts: parts.map(part => ({ ...part, layer: `globus-europe-detail-${part.filename.split("/").at(-1).replace(/\.geojson$/, "")}` })),
       };
     } else {
       europeMapDetailIndexRetryAt = Date.now() + 15000;

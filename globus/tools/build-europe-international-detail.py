@@ -3,9 +3,9 @@ from collections import defaultdict
 import json
 from pathlib import Path
 
-from shapely import line_merge, make_valid, set_precision, union_all
-from shapely.geometry import LineString, MultiLineString, Point, mapping, shape
-from shapely.ops import nearest_points
+from shapely import STRtree, line_locate_point, line_merge, make_valid, points, set_precision, union_all
+from shapely.geometry import LineString, MultiLineString, mapping, shape
+from shapely.ops import substring
 
 
 def read(path):
@@ -43,13 +43,82 @@ def polygon_parts(geometry):
     return [polygon for part in getattr(geometry, "geoms", ()) for polygon in polygon_parts(part)]
 
 
+# Distances are in WGS84 degrees, as in the two published source datasets.
+# Keep the outline close to the existing border and retain its original nodes.
+MATCH_CORRIDOR = 0.018
+JOIN_LIMIT = 0.006
+END_MARGIN = 0.002
+
+
+def replace_border_chain(baseline, tree, crosses_other_border):
+    choices = []
+    nearby = tree.query(baseline.buffer(MATCH_CORRIDOR), predicate="intersects")
+    for index in nearby:
+        piece = tree.geometries[index]
+        # Never stretch a candidate across a different branch or border pair.
+        for candidate in get_lines(piece.intersection(baseline.buffer(MATCH_CORRIDOR, cap_style="flat"))):
+            if candidate.length < 0.012 or not candidate.is_simple:
+                continue
+            coordinates = list(candidate.coords)
+            measures = line_locate_point(baseline, points(coordinates))
+            if measures[-1] < measures[0]:
+                coordinates.reverse()
+                measures = measures[::-1]
+            inside = [i for i, measure in enumerate(measures)
+                      if END_MARGIN < measure < baseline.length - END_MARGIN]
+            if len(inside) < 2:
+                continue
+            first, last = inside[0], inside[-1]
+            coordinates = coordinates[first:last + 1]
+            measures = measures[first:last + 1]
+            candidate = LineString(coordinates)
+            lo, hi = float(measures[0]), float(measures[-1])
+            if hi - lo < 0.01:
+                continue
+            if (measures[1:] - measures[:-1]).min() < -0.003:
+                continue
+            if (measures.min() < lo - 0.002 or measures.max() > hi + 0.002
+                            or candidate.length > (hi - lo) * 1.65):
+                continue
+            old = substring(baseline, lo, hi)
+            if (candidate.hausdorff_distance(old) > MATCH_CORRIDOR
+                            or candidate.length < old.length * 0.85):
+                continue
+            head, tail = old.coords[0], old.coords[-1]
+            if LineString([head, coordinates[0]]).length > JOIN_LIMIT or LineString([tail, coordinates[-1]]).length > JOIN_LIMIT:
+                continue
+            # One continuous splice between exact points of the existing line.
+            coordinates[0], coordinates[-1] = head, tail
+            replacement = LineString(coordinates)
+            if replacement.is_simple and not crosses_other_border(replacement, old):
+                choices.append((lo, hi, replacement))
+    chosen = []
+    for lo, hi, replacement in sorted(choices, key=lambda item: -(item[1] - item[0])):
+        if all(hi + END_MARGIN < start or lo > stop + END_MARGIN for start, stop, _ in chosen):
+            chosen.append((lo, hi, replacement))
+    if not chosen:
+        return baseline, 0
+    coordinates = []
+    offset = 0
+    for lo, hi, replacement in sorted(chosen, key=lambda item: item[0]):
+        coordinates.extend(substring(baseline, offset, lo).coords[:-1])
+        coordinates.extend(replacement.coords[:-1])
+        offset = hi
+    coordinates.extend(substring(baseline, offset, baseline.length).coords)
+    route = LineString(coordinates)
+    if not route.is_simple:
+        return baseline, 0
+    return route, len(chosen)
+
+
 def build(stage, repo, index_filename):
     natural = repo / "assets/geojson/natural-earth/10m"
     path = natural / "ne_10m_admin_0_countries.coastless.boundaries.js"
     declaration, asset = path.read_text(encoding="utf-8").split("=", 1)
     original = json.loads(asset.strip().rstrip(";"))
     source = stage / "public/v2"
-    published = stage / "public/v5"
+    published = stage / "public/v6"
+    published.mkdir(exist_ok=True)
     profiles = read(source / "manifest.json")["datasets"]
     countries = set(profiles) - {"DEU"}
     owners = old_segment_owners(read(natural / "ne_10m_admin_0_countries.coast-aligned.geojson"), countries)
@@ -75,10 +144,20 @@ def build(stage, repo, index_filename):
             cached[iso] = union_all([polygon for geometry in valid for polygon in polygon_parts(geometry)]).boundary
         return cached[iso]
 
+    overview = [(None, LineString(run)) for run in remainder + german]
+    overview.extend((pair, LineString(run)) for pair, runs in pairs.items() for run in runs)
+    overview_tree = STRtree([line for _, line in overview])
+
+    def crosses_other_border(candidate, prior, pair):
+        return any(overview[index][0] != pair and not prior.crosses(overview[index][1])
+                   for index in overview_tree.query(candidate, predicate="crosses"))
+
     high = []
     split = []
+    installed = []
     # Keep the existing national depiction on explicitly disputed pairs.
     disputed = {("ARM", "AZE"), ("GEO", "RUS"), ("RUS", "UKR"), ("SRB", "XKX")}
+    replacement_count = 0
     for (a, b), runs in sorted(pairs.items()):
         if (a, b) in disputed:
             remainder.extend(runs)
@@ -87,34 +166,31 @@ def build(stage, repo, index_filename):
         if baseline.length < 0.015:
             remainder.extend(runs)
             continue
-        corridor = baseline.buffer(0.026)
+        corridor = baseline.buffer(0.023)
         left = coast(a).intersection(corridor)
         right = coast(b).intersection(corridor)
-        agree = left.intersection(right.buffer(0.012))
-        detailed = [line for line in get_lines(agree) if line.length >= 0.008]
-        if not detailed:
+        agree = left.intersection(right.buffer(0.008))
+        candidates = get_lines(line_merge(union_all(get_lines(agree)))) if not agree.is_empty else []
+        if not candidates or not baseline.is_simple:
             remainder.extend(runs)
             continue
-        detailed_geometry = MultiLineString(detailed)
-        coverage_buffer = detailed_geometry.buffer(0.013)
-        coverage = baseline.intersection(coverage_buffer).length / baseline.length
-        if coverage < 0.18 or detailed_geometry.length / baseline.length > 1.65:
+        tree = STRtree(candidates)
+        pair = (a, b)
+        chains = [replace_border_chain(line, tree, lambda route, old: crosses_other_border(route, old, pair))
+                  for line in get_lines(baseline)]
+        replacements = sum(count for _, count in chains)
+        if not replacements:
             remainder.extend(runs)
-            print(a, b, "ambiguous; overview kept", round(coverage, 3), flush=True)
             continue
-        # Keep small unmatched stretches of the existing line. The official
-        # polygon boundaries never fill territory or water.
-        fallback = get_lines(baseline.difference(coverage_buffer))
-        joints = []
-        for line in fallback:
-            for endpoint in (line.coords[0], line.coords[-1]):
-                point = Point(endpoint)
-                if point.distance(coverage_buffer.boundary) < 0.000015:
-                    _, nearest = nearest_points(point, detailed_geometry)
-                    if 0.00002 < point.distance(nearest) <= 0.01302:
-                        joints.append(LineString([endpoint, nearest.coords[0]]))
-        stitched = fallback + detailed + joints
-        geom = set_precision(MultiLineString(stitched), 0.00001)
+        geom = set_precision(MultiLineString([chain for chain, _ in chains]), 0.00001)
+        if (geom.is_empty or not geom.is_simple
+                        or len(get_lines(geom)) != len(get_lines(baseline))
+                        or crosses_other_border(geom, baseline, pair)
+                        or any(geom.crosses(detail) and not baseline.crosses(old) for old, detail in installed)):
+            remainder.extend(runs)
+            continue
+        installed.append((baseline, geom))
+        replacement_count += replacements
         code = a.lower() + "-" + b.lower()
         filename = "international-" + code + ".geojson"
         data = {"type": "FeatureCollection", "features": [
@@ -123,11 +199,11 @@ def build(stage, repo, index_filename):
         payload = compact(data)
         assert len(payload) < 25 * 1024 * 1024
         (published / filename).write_bytes(payload)
-        high.append([code, filename, [round(v, 5) for v in geom.bounds]])
+        high.append([code, "../v6/" + filename, [round(v, 5) for v in geom.bounds]])
         split.append({"type": "Feature",
                       "properties": {"_ziselinBoundaryRole": "admin-0-shared-international-only", "_ziselinEuropeDetailPair": code},
                       "geometry": {"type": "MultiLineString", "coordinates": runs}})
-        print(a, b, "matched", round(coverage, 3), flush=True)
+        print(a, b, replacements, "verified splices", flush=True)
     globals_ = [{"type": "Feature",
                 "properties": {"_ziselinBoundaryRole": "admin-0-shared-international-only", **extra},
                 "geometry": {"type": "MultiLineString", "coordinates": lines}}
@@ -139,9 +215,10 @@ def build(stage, repo, index_filename):
     updated = json.loads(data.strip().rstrip(";"))
     updated["international"] = high
     index_filename.write_bytes(header.encode() + b" = " + compact(updated) + b";\n")
-    manifest = read(published / "quellen.json")
+    manifest = read(stage / "public/v5/quellen.json")
     manifest["international"] = {"coveredPairs": [code for code, _, _ in high],
-                                 "method": "Checked adjacent administrative polygon edges against both countries and existing Natural Earth lines."}
+                                 "method": "Verified continuous, simple routes anchored to the existing Natural Earth lines.",
+                                 "verifiedSplices": replacement_count}
     (published / "quellen.json").write_bytes(compact(manifest))
     print("International pairs:", len(high))
 
