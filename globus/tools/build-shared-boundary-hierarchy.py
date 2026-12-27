@@ -7,11 +7,14 @@ from shapely import STRtree, make_valid, set_precision, union_all
 from shapely.geometry import MultiLineString, mapping, shape
 
 audit = __import__("build-europe-boundary-audit")
-COUNTRIES = ("AUT", "HUN", "KAZ")
-VERSION = "v11"
+RELEASES = {
+    "v11": ("v10", ("AUT", "HUN", "KAZ")),
+    "v12": ("v11", ("BIH", "BLR", "CHE", "FRA", "GBR", "ITA", "LTU", "NLD", "POL", "SVK", "TUR")),
+}
 
 
 def export_country(stage, output, manifest, iso, helper):
+    version = output.name
     full_source = stage / "audit-full" / f"{iso}.geojson"
     provinces = [make_valid(shape(f["geometry"])) for f in
                  helper.read(stage / "state-sources" / f"{iso}.geojson")["features"]]
@@ -65,25 +68,28 @@ def export_country(stage, output, manifest, iso, helper):
     print(iso, "district tiles", len(districts), "assigned provinces", len(groups),
           "province-only outlines", len(unmatched), flush=True)
     return {
-        "districts": [[f"../{VERSION}/{filename}", bounds] for filename, bounds in districts],
-        "provinces": [f"../{VERSION}/{province_file}", extent],
+        "districts": [[f"../{version}/{filename}", bounds] for filename, bounds in districts],
+        "provinces": [f"../{version}/{province_file}", extent],
     }
 
 
-def build(stage, repo):
+def build(stage, repo, version):
+    previous, countries = RELEASES[version]
     helper = audit.load_helper(repo)
-    output = stage / "public" / VERSION
+    output = stage / "public" / version
     output.mkdir(exist_ok=True)
     manifest = helper.read(stage / "public/v2/manifest.json")["datasets"]
     path = repo / "globus/config/europe-map-detail-index.js"
     declaration, asset = path.read_text(encoding="utf-8").split("=", 1)
     index = json.loads(asset.strip().rstrip(";"))
-    for iso in COUNTRIES:
+    for iso in countries:
         index["countries"][iso] = export_country(stage, output, manifest, iso, helper)
+    credits = helper.read(stage / "public" / previous / "quellen.json")
+    prior_countries = credits.get("sharedHierarchy", {}).get("countries", [])
     (output / "quellen.json").write_bytes(helper.compact({
-        **helper.read(stage / "public/v10/quellen.json"),
+        **credits,
         "sharedHierarchy": {
-            "countries": COUNTRIES,
+            "countries": sorted(set(prior_countries).union(countries)),
             "method": "Districts assigned by largest province intersection; shared district edges partitioned by province membership. Astana's distinct city outline is retained.",
         },
     }))
@@ -94,5 +100,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Build shared province and district edges for the repaired detail maps.")
     parser.add_argument("stage", type=Path)
     parser.add_argument("repo", type=Path)
+    parser.add_argument("--version", choices=RELEASES, required=True)
     args = parser.parse_args()
-    build(args.stage, args.repo)
+    build(args.stage, args.repo, args.version)
