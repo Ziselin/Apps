@@ -55,7 +55,14 @@ def remove_duplicates(low, high, helper):
                     removals.append(segment)
         remainder = unique.difference(union_all(removals)) if removals else unique
         approximate_total += max(0, unique.length-remainder.length)
-        kept.extend(helper.components(set_precision(remainder, 0.00001),"LineString"))
+        rounded = set_precision(remainder, 0.00001)
+        # Rounding can put a shortened stroke back on top of the upper line.
+        # Remove that exact overlap last and keep the resulting endpoints.
+        for part in helper.components(rounded, "LineString"):
+            peers = tree.query(part, predicate="intersects")
+            clean = part.difference(union_all([tree.geometries[i] for i in peers])) if len(peers) else part
+            exact_total += max(0, part.length-clean.length)
+            kept.extend(helper.components(clean, "LineString"))
     return kept, exact_total, approximate_total
 
 def find_missing(mesh, current, helper):
