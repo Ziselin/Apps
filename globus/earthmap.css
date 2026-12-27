@@ -804,6 +804,31 @@ body.earthmap-theme-dark .earthmap-engine-diagnostics {
 }
 .workspace-strip:hover span { color: #d9dee2; }
 
+/* The overlapping parts of the drawer and footer share one opaque surface. */
+.preview-view {
+  --z-render-shell-drawer-panel-bg: #2d353b;
+}
+
+.preview-view > .workspace-strip,
+.preview-view > .workspace-strip:hover {
+  background: var(--z-render-shell-drawer-panel-bg);
+  border-top: 0;
+  backdrop-filter: none;
+}
+
+.preview-view .app-view-drawer-tab,
+.preview-view .app-view-drawer-panel {
+  border: 0;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+.preview-view .app-view-drawer-tab:hover,
+.preview-view .app-view-drawer.is-open .app-view-drawer-tab,
+.preview-view:has(> .workspace-strip:hover) .app-view-drawer-tab {
+  box-shadow: none;
+}
+
 .workspace-stage { height: 100dvh; display: grid; grid-template-columns: minmax(330px,.86fr) minmax(430px,1.14fr); gap: 20px; padding: 72px 22px 22px; overflow: hidden; }
 .app-frame.details-layout-browser .workspace-stage,
 .app-frame.details-layout-editor .workspace-stage { grid-template-columns: minmax(0, 1fr); }
