@@ -79,6 +79,7 @@ const MAPLIBRE_LAND_SOURCE_ID = "earthmap-natural-earth-land";
 const MAPLIBRE_RELIEF_SOURCE_ID = "globus-elevation";
 const MAPLIBRE_RELIEF_LAYER_ID = "globus-relief";
 const MAPLIBRE_RELIEF_MIN_ZOOM = 3.5;
+const MAPLIBRE_GRATICULE_ID = "globus-graticule";
 const MAPLIBRE_COASTLINE_SOURCE_ID = "earthmap-natural-earth-coastline-lines";
 const MAPLIBRE_LAND_FILL_LAYER_ID = "earthmap-natural-earth-land-fill";
 const MAPLIBRE_COASTLINE_LAYER_ID = "earthmap-natural-earth-coastline";
@@ -3672,6 +3673,7 @@ function setGraticuleVisible(isVisible) {
   state.showGraticule = Boolean(isVisible);
   syncViewToolsControls();
   persistViewSettings();
+  syncMapLibreGraticule();
   renderGlobe();
 }
 
@@ -6099,6 +6101,7 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_SEARCH_FOCUS_FILL_LAYER_ID,
       MAPLIBRE_RELIEF_LAYER_ID,
       MAPLIBRE_WATER_FILL_LAYER_ID,
+      MAPLIBRE_GRATICULE_ID,
       MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_OUTLINE_LAYER_ID,
       MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID,
@@ -6113,6 +6116,48 @@ function orderMapLibreReadableBoundaryLayers() {
   } catch (error) {
     console.warn("EarthMap-Layerreihenfolge konnte nicht nachgeschärft werden.", error);
   }
+}
+
+function createGraticule(maxLatitude = 85.051129) {
+  const features = [];
+  function addLine(coordinates, axis) {
+    features.push({ type: "Feature", properties: { axis }, geometry: { type: "LineString", coordinates } });
+  }
+  for (let lon = -180; lon < 180; lon += 30) {
+    const points = [[lon, -maxLatitude]];
+    for (let lat = -84; lat <= 84; lat += 2) points.push([lon, lat]);
+    points.push([lon, maxLatitude]);
+    addLine(points, lon === 0);
+  }
+  for (let lat = -75; lat <= 75; lat += 15) {
+    const points = [];
+    for (let lon = -180; lon <= 180; lon += 2) points.push([lon, lat]);
+    addLine(points, lat === 0);
+  }
+  return { type: "FeatureCollection", features };
+}
+
+function syncMapLibreGraticule() {
+  const map = mapLibreEngineState.map;
+  if (!map || !mapLibreEngineState.styleLoaded || !map.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID)) return;
+  if (!state.showGraticule) {
+    if (map.getLayer(MAPLIBRE_GRATICULE_ID)) map.removeLayer(MAPLIBRE_GRATICULE_ID);
+    if (map.getSource(MAPLIBRE_GRATICULE_ID)) map.removeSource(MAPLIBRE_GRATICULE_ID);
+    return;
+  }
+  if (map.getLayer(MAPLIBRE_GRATICULE_ID)) return;
+  map.addSource(MAPLIBRE_GRATICULE_ID, { type: "geojson", data: createGraticule() });
+  map.addLayer({
+    id: MAPLIBRE_GRATICULE_ID,
+    type: "line",
+    source: MAPLIBRE_GRATICULE_ID,
+    paint: {
+      "line-color": isEarthMapDarkMode() ? "#28434d" : "#374b52",
+      "line-opacity": ["case", ["get", "axis"], 0.6, 0.33],
+      "line-width": ["case", ["get", "axis"], 1.15, 0.75],
+    },
+  });
+  orderMapLibreReadableBoundaryLayers();
 }
 
 function syncMapLibreRelief(zoom = getMapLibreZoomFromGlobeZoom()) {
@@ -7014,6 +7059,7 @@ function syncMapLibreCamera() {
     if (zoom >= MAPLIBRE_ADMIN0_DETAIL_LOAD_ZOOM) requestMapLibrePilotAdmin0Layer();
     maybeRequestMapLibrePilotWaterLayer(zoom);
     syncMapLibreRelief(zoom);
+    syncMapLibreGraticule();
     scheduleMapLibreAdmin1ViewportSync();
     updateMapLibreValueLabelOverlay();
   } catch (error) {
@@ -9834,19 +9880,13 @@ function ringIsFullyVisible(points, horizonPadding = 0.018) {
 }
 
 function drawGraticule(radius, center) {
-  const strokeStyle = "rgba(60,64,63,.26)";
-  const lineWidth = getStableGlobeStrokeWidth(radius, 0.0022, 0.75);
-  for (let lon = -180; lon <= 180; lon += 30) {
-    const points = [];
-    for (let lat = -84; lat <= 84; lat += 3) points.push([lon, lat]);
-    drawProjectedLine(points, radius, center, strokeStyle, lineWidth);
-  }
-  for (let lat = -60; lat <= 60; lat += 20) {
-    const points = [];
-    for (let lon = -180; lon <= 180; lon += 3) points.push([lon, lat]);
-    drawProjectedLine(points, radius, center, strokeStyle, lineWidth);
+  for (const { geometry, properties } of fallbackGraticule.features) {
+    const stroke = properties.axis ? "rgba(55,75,82,.6)" : "rgba(55,75,82,.33)";
+    drawProjectedLine(geometry.coordinates, radius, center, stroke, properties.axis ? 1.15 : 0.75);
   }
 }
+
+const fallbackGraticule = createGraticule(90);
 
 function drawLand(radius, center) {
   if (geoState.status !== "ready") {
