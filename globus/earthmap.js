@@ -6148,7 +6148,7 @@ let europeMapDetailVisible = false;
 function loadEuropeMapDetailIndex() {
   if (europeMapDetailIndex || europeMapDetailLoading || Date.now() < europeMapDetailIndexRetryAt) return;
   europeMapDetailLoading = true;
-  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=14",
+  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=15",
     () => Boolean(window.GlobusEuropeMapDetailIndex)).then(() => {
     const index = window.GlobusEuropeMapDetailIndex;
     if (index) {
