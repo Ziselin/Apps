@@ -161,6 +161,12 @@ const pressCoverage = {
     }
   ],
   "MV26-05-010": [
+    {
+      date: "2026-12-15", type: "report", publisher: "NDR",
+      title: "LUP-Kliniken erhalten ihre Leistungsgruppen",
+      url: "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/start-fuer-krankenhausreform-lup-kliniken-erhalten-leistungsgruppen,krankenhausreform-172.html",
+      context: "Der NDR berichtet über die Zuteilung für die LUP-Kliniken und nennt die Schlaganfallversorgung in Ludwigslust als Beispiel für die künftigen Aufgaben eines Standorts."
+    },
     {...mvHospitalAllocationsPress, context: "Der NDR erklärt, wie Land und beteiligte Stellen die Leistungsgruppen zugeordnet haben. Für die Spezialisierung bleibt entscheidend, welche Behandlungen die Häuser anschließend tatsächlich anbieten."}
   ],
   "MV26-05-039": [
@@ -345,6 +351,14 @@ const pressCoverage = {
       title: "Polizeigewerkschaft reagiert auf die Koalitionsverhandlungen",
       url: "https://www.gdp.de/mv/de/stories/2026/11/05112026-pm",
       context: "Die Gewerkschaft begrüßt die geplante Stärkung der Kontaktbeamtinnen und Kontaktbeamten."
+    }
+  ],
+  "MV26-12-034": [
+    {
+      date: "2026-12-22", type: "report", publisher: "NDR",
+      title: "Zwei neue Polizeihubschrauber sollen Anfang 2027 in den Einsatz gehen",
+      url: "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/polizei-in-mv-zwei-neue-hubschrauber-ab-2027-im-einsatz,hubschrauber-246.html",
+      context: "Der NDR berichtet über die Übernahme der zweiten Maschine und den angekündigten Beginn des regulären Einsatzes."
     }
   ],
   "MV26-12-039": [

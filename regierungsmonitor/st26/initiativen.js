@@ -452,12 +452,13 @@ const termInitiatives = [
     stage: "Landtag beschließt Verlängerung bis Ende 2028",
     summary: "AfD und BSW wollen die befristete Entlastung von Familien mit mehreren Kindern bis Ende 2028 im Kinderförderungsgesetz fortschreiben. Der Entwurf regelt den Übergang, während der gesonderte Antrag 9/62 auch die Beitragsfreiheit ab 2029 zum Ziel hat.",
     result: "successful",
-    resultNote: "Der Landtag nahm die Beschlussempfehlung 9/155 am 15. Dezember an. Die Stadt Nienburg nennt den 1. Januar 2027 als Beginn der Verlängerung und den 31. Dezember 2028 als Ende. Die Fundstelle im Gesetz- und Verordnungsblatt ist noch nachzutragen.",
+    resultNote: "Der Landtag nahm die Beschlussempfehlung 9/155 am 15. Dezember an. Laut Ausschussbericht umfasst die geänderte Fassung auch die Verlängerung der Schulgeldfreiheit in der Ausbildung von Erziehern, Kinderpflegern und Sozialassistenten bis zum Schuljahr 2028/29. Für den Geschwisterbonus nennt Nienburg den 1. Januar 2027 als Beginn der Verlängerung und den 31. Dezember 2028 als Ende. Die Fundstelle im Gesetz- und Verordnungsblatt ist noch nachzutragen.",
     relatedItem: "ST26-01-013",
     sources: [
       ["Landtag Sachsen-Anhalt · Gesetzentwurf, Drucksache 9/63", stPrintRoot + "d0063rge.pdf"],
       ["Landtag Sachsen-Anhalt · Beschlussempfehlung, Drucksache 9/155", stPrintRoot + "d0155vbe.pdf"],
       ["Landtag Sachsen-Anhalt · Dezemberplenum, TOP 3 d", stDecemberAgenda + "#section-inner-tops03-4782"],
+      ["Landtag Sachsen-Anhalt · Ausschussbericht zur geänderten Fassung im Plenartranskript", "https://www.landtag.sachsen-anhalt.de/plenarsitzungen/transkript?cHash=15e5eee5932e77cc9372f81d1f8f8b31&tx_lsasessions_transcript%5Bspeaker%5D=19580"],
       ["Stadt Nienburg (Saale) · Auskunft zur verlängerten Geschwisterkindermäßigung", "https://www.stadt-nienburg-saale.de/news/1/1326419"]
     ]
   },

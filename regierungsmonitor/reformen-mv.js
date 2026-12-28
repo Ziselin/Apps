@@ -8,7 +8,7 @@ const mvReforms = [
     title: "Krankenhausreform in Mecklenburg-Vorpommern",
     explanation: "Die Reform legt neu fest, welche Behandlungen die Krankenhäuser anbieten sollen. Die wohnortnahe Grund- und Notfallversorgung soll gesichert bleiben. Für komplexe Eingriffe sollen sich bestimmte Kliniken spezialisieren. Ein Krankenhaus kann bestehen bleiben, auch wenn sich sein Leistungsangebot ändert.",
     responsibility: "Der Bund legt die gesetzlichen Regeln für die Leistungsgruppen und die Finanzierung fest. Mecklenburg-Vorpommern plant die Versorgung und weist den Krankenhäusern ihre Leistungsgruppen zu. Die Kliniken organisieren das tatsächliche Angebot.",
-    reviewed: "2026-12-19",
+    reviewed: "2026-12-28",
     milestones: [
       {
         date: "2024-12-12",
@@ -34,6 +34,13 @@ const mvReforms = [
         title: "Die neuen Zuweisungen sollen wirksam werden",
         text: "Das Ministerium nennt den 1. Januar als Wirksamkeitsdatum der Bescheide. Übergangsfristen von einem bis drei Jahren geben den Häusern Zeit, ihren Betrieb anzupassen.",
         source: ["Landesregierung MV · Wirksamkeitsdatum und Übergangsfristen", "https://land-mv.de/aktuelles/presse/pressemitteilung/krankenhausreform-alle-37-haeuser-bleiben-erhalten"]
+      },
+      {
+        date: "2027-02",
+        planned: true,
+        title: "Versorgungsaufträge sollen öffentlich einsehbar sein",
+        text: "Das Gesundheitsministerium kündigt an, die Versorgungsaufträge der einzelnen Krankenhäuser spätestens ab Februar online zugänglich zu machen. Die Übersicht soll zeigen, welches Krankenhaus welche Behandlungen anbieten soll.",
+        source: ["Gesundheitsministerium MV · Fragen und Antworten zur Krankenhausreform", "https://www.land-mv.de/seite/faq-zur-krankenhausreform"]
       }
     ],
     openQuestions: [

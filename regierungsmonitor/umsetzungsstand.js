@@ -10238,6 +10238,17 @@ const publishedReviews = {
     relatedSources: [
       ["Landespolizei · Präsenz in Warnemünde, 10. November 2026", "https://www.polizei.mvnet.de/Presse/Pressemitteilungen/?id=224666&processor=processor.sa.pressemitteilung"]
     ]
+  }, {
+    date: "2026-12-22",
+    reviewed: "2026-12-28",
+    type: "Übernahme neuer Ausstattung",
+    text: "Das Innenministerium meldet die Übernahme des zweiten neuen Polizeihubschraubers. Damit ist die gemeinsame Beschaffung mit Niedersachsen abgeschlossen. Die beiden Maschinen sollen Anfang 2027 in den Einsatz gehen.",
+    sourceTitle: "Innenministerium MV · Übernahme des zweiten Polizeihubschraubers",
+    url: "https://land-mv.de/aktuelles/presse/pressemitteilung/zwei-moderne-polizeihubschrauber-fuer-die-sicherheit-mv",
+    evidence: "Die Übernahme beider Maschinen ist belegt. Der Beginn des regulären Betriebs ist angekündigt.",
+    status: "partial",
+    reason: "Die Übernahme belegt einen weiteren Teil der technischen Modernisierung der Landespolizei.",
+    open: "Nachweis über den Beginn des regulären Einsatzes beider Maschinen sowie Betriebsnachweise zu weiteren Modernisierungen von Technik, Gebäuden und Abläufen."
   }],
   "MV26-12-022": [{
     date: "2026-12-16",
