@@ -337,6 +337,36 @@ const MAP_SEARCH_UNION_ALIASES = [
   },
 ];
 
+// A year query includes members whose membership overlaps that calendar year.
+// https://www.consilium.europa.eu/en/policies/how-enlargement-works/timeline-accession-eu-member-states/
+// https://www.nato.int/en/about-us/organization/nato-member-countries
+const MAP_SEARCH_UNION_MEMBERSHIP_HISTORY = {
+  "european-union": [
+    [1958, ["BEL", "DEU", "FRA", "ITA", "LUX", "NLD"]],
+    [1973, ["DNK", "IRL"]],
+    [1973, ["GBR"], 2020],
+    [1981, ["GRC"]],
+    [1986, ["ESP", "PRT"]],
+    [1995, ["AUT", "FIN", "SWE"]],
+    [2004, ["CYP", "CZE", "EST", "HUN", "LTU", "LVA", "MLT", "POL", "SVK", "SVN"]],
+    [2007, ["BGR", "ROU"]],
+    [2013, ["HRV"]],
+  ],
+  nato: [
+    [1949, ["BEL", "CAN", "DNK", "FRA", "GBR", "ISL", "ITA", "LUX", "NLD", "NOR", "PRT", "USA"]],
+    [1952, ["GRC", "TUR"]],
+    [1955, ["DEU"]],
+    [1982, ["ESP"]],
+    [1999, ["CZE", "HUN", "POL"]],
+    [2004, ["BGR", "EST", "LTU", "LVA", "ROU", "SVK", "SVN"]],
+    [2009, ["ALB", "HRV"]],
+    [2017, ["MNE"]],
+    [2020, ["MKD"]],
+    [2023, ["FIN"]],
+    [2024, ["SWE"]],
+  ],
+};
+
 const MAP_SEARCH_ADMIN0_RELATION_OVERRIDES = [
   {
     child_iso3: "ALD",
@@ -17169,7 +17199,8 @@ function getMapSearchSegmentCacheKey(segment, options = {}) {
 async function resolveMapSearchSegment(segment, options = {}) {
   if (!segment || segment.pending) return null;
   const temporal = parseTemporalMapSearchQuery(segment.term);
-  if (temporal.year && !findExactMapSearchUnionAlias(temporal.entityQuery)) {
+  const historicalUnion = temporal.year && findExactMapSearchUnionAlias(temporal.entityQuery);
+  if (temporal.year && !historicalUnion) {
     if (!germanDistrictHistory) await ensureGermanDistrictHistory();
     const { known, matches } = getHistoricalDistrictMatches(temporal.entityQuery, temporal.year);
     if (known) {
@@ -17177,8 +17208,8 @@ async function resolveMapSearchSegment(segment, options = {}) {
         ? resolveHistoricalDistrict(matches[0], temporal.year) : null;
     }
   }
-  if (!europeBoundaryIndex && segment.term.length >= 2 && options.allowEuropePilot) await ensureEuropeBoundaryIndex();
-  const pilot = findEuropePilotSearchRecord(segment.term, options.contextEntries);
+  if (!historicalUnion && !europeBoundaryIndex && segment.term.length >= 2 && options.allowEuropePilot) await ensureEuropeBoundaryIndex();
+  const pilot = historicalUnion ? null : findEuropePilotSearchRecord(segment.term, options.contextEntries);
   if (pilot) return options.allowEuropePilot ? resolveEuropePilotSearchRecord(pilot) : null;
   const cacheKey = getMapSearchSegmentCacheKey(segment, options);
   if (!cacheKey) return null;
@@ -17186,7 +17217,10 @@ async function resolveMapSearchSegment(segment, options = {}) {
     mapSearchSegmentResolveCache.set(cacheKey, (options.focus
       ? resolveMapSearchFocusTerm(segment.term, options.contextEntries || [])
       : resolveMapSearchTerm(segment.term)
-    ).catch((error) => {
+    ).then((entry) => {
+      if (!entry && temporal.year) mapSearchSegmentResolveCache.delete(cacheKey);
+      return entry;
+    }).catch((error) => {
       mapSearchSegmentResolveCache.delete(cacheKey);
       throw error;
     }));
@@ -17485,6 +17519,7 @@ async function resolveWikidataMapSearchTerm(query) {
         },
       };
     } catch (error) {
+      wikidataMapSearchCache.delete(cacheKey);
       console.warn("Wikidata-Suche konnte nicht aufgelöst werden.", error);
       return null;
     } finally {
@@ -17996,9 +18031,29 @@ async function resolveEarthMapBoundaryTerm(query, options = {}) {
     const exactUnionAlias = findExactMapSearchUnionAlias(temporalQuery.entityQuery || trimmed);
     if (exactUnionAlias) {
       if (!unionAliasAppliesToTemporalQuery(exactUnionAlias, temporalQuery)) return null;
-      // Für aktuelle, bekannte Bündnisse ist die lokal kuratierte Liste der
-      // schnelle und robuste Primärpfad. Historische Jahresabfragen bleiben
-      // Wikidata-gestützt, weil dort zeitliche Mitgliedschaften nötig sind.
+      const history = MAP_SEARCH_UNION_MEMBERSHIP_HISTORY[exactUnionAlias.id];
+      if (temporalQuery.year && history) {
+        const members = history
+          .filter(([from, , until = Infinity]) => from <= temporalQuery.year && temporalQuery.year <= until)
+          .flatMap(([, iso3]) => iso3);
+        if (!members.length) return null;
+        const resolved = await resolveOrganizationMemberFeaturesForMap(members, temporalQuery, exactUnionAlias);
+        if (!resolved.features.length) return null;
+        const feature = {
+          type: "FeatureCollection",
+          properties: {
+            name: trimmed,
+            id: exactUnionAlias.wikidataId,
+            alias_id: exactUnionAlias.id,
+            iso3: resolved.iso3,
+            source_iso3: members,
+            temporal_query_year: temporalQuery.year,
+            source: "local-membership-history",
+          },
+          features: resolved.features,
+        };
+        return createEarthMapBoundaryEntry("union", feature, { label: trimmed, source: "local-membership-history" });
+      }
       if (!temporalQuery.year && exactUnionAlias.requiresTemporalQuery !== true) {
         const unionFeature = await findMapSearchUnionFeature(trimmed);
         if (unionFeature) return createEarthMapBoundaryEntry("union", unionFeature, { label: unionFeature.properties?.name || trimmed, source: "local-curated" });
@@ -18008,7 +18063,7 @@ async function resolveEarthMapBoundaryTerm(query, options = {}) {
         : exactUnionAlias.names[0];
       const wikidataFeature = await resolveWikidataMapSearchTerm(wikidataQuery);
       if (wikidataFeature) return createEarthMapBoundaryEntry(wikidataFeature.kind, wikidataFeature.feature, { label: trimmed, source: "wikidata" });
-      if (exactUnionAlias.requiresTemporalQuery === true && !temporalQuery.year) return null;
+      if (temporalQuery.year || exactUnionAlias.requiresTemporalQuery === true) return null;
       if (!temporalQuery.year) {
         const unionFeature = await findMapSearchUnionFeature(trimmed);
         if (unionFeature) return createEarthMapBoundaryEntry("union", unionFeature, { label: unionFeature.properties?.name || trimmed, source: "local-fallback" });
