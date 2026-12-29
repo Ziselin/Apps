@@ -6111,6 +6111,14 @@ function getMapAdministrativeDisplayTier(zoom) {
   return zoom >= MAPLIBRE_ADMIN_A2_ZOOM ? 2 : 1;
 }
 
+function getAdministrativeA1LinePaint() {
+  return {
+    "line-color": isEarthMapDarkMode() ? "rgba(92,98,96,.9)" : "rgba(78,84,80,.62)",
+    "line-width": 0.9,
+    "line-opacity": 0.88,
+  };
+}
+
 function syncGermanMapDetail(tier) {
   const map = mapLibreEngineState.map;
   const zoom = map.getZoom();
@@ -6133,7 +6141,7 @@ function syncGermanMapDetail(tier) {
     const land = getContinentalRenderStyle();
     const isIsland = ["==", ["get", "land"], true];
     const countryColor = isEarthMapDarkMode() ? "rgba(74,82,80,.96)" : "rgba(66,72,68,.86)";
-    const stateColor = isEarthMapDarkMode() ? "rgba(92,98,96,.9)" : "rgba(78,84,80,.62)";
+    const a1 = getAdministrativeA1LinePaint();
     map.addSource(GERMAN_MAP_DETAIL_SOURCE, { type: "geojson", data, tolerance: 0.1 });
     map.addLayer({
       id: GERMAN_MAP_DETAIL_ISLANDS, source: GERMAN_MAP_DETAIL_SOURCE, type: "fill",
@@ -6143,19 +6151,16 @@ function syncGermanMapDetail(tier) {
       id: GERMAN_MAP_DETAIL_COAST, source: GERMAN_MAP_DETAIL_SOURCE, type: "line",
       filter: isIsland, paint: { "line-color": land.outline, "line-width": 0.8 },
     });
-    for (const [id, filter, color, width, dash] of [
-      [GERMAN_MAP_DETAIL_COUNTRY, ["==", ["get", "level"], 1], countryColor, 1.35],
-      [GERMAN_MAP_DETAIL_STATES, ["all", ["==", ["get", "level"], 2], ["!", ["has", "provisional"]]], stateColor, 0.9],
-      [GERMAN_MAP_DETAIL_PROVISIONAL, ["==", ["get", "provisional"], true], stateColor, 0.9, [3, 2]],
-      [GERMAN_MAP_DETAIL_DISTRICTS, ["in", ["get", "level"], ["literal", [3, 4]]], "#53626a", 0.65],
+    for (const [id, filter, paint] of [
+      [GERMAN_MAP_DETAIL_COUNTRY, ["==", ["get", "level"], 1], { "line-color": countryColor, "line-width": 1.35, "line-opacity": 0.88 }],
+      [GERMAN_MAP_DETAIL_STATES, ["all", ["==", ["get", "level"], 2], ["!", ["has", "provisional"]]], a1],
+      [GERMAN_MAP_DETAIL_PROVISIONAL, ["==", ["get", "provisional"], true], { ...a1, "line-dasharray": [3, 2] }],
+      [GERMAN_MAP_DETAIL_DISTRICTS, ["in", ["get", "level"], ["literal", [3, 4]]], { "line-color": "#53626a", "line-width": 0.65, "line-opacity": 0.88 }],
     ]) {
       map.addLayer({
         id, source: GERMAN_MAP_DETAIL_SOURCE, type: "line", filter,
         layout: { "line-cap": "round", "line-join": "round" },
-        paint: {
-          "line-color": color, "line-width": width, "line-opacity": 0.88,
-          ...(dash ? { "line-dasharray": dash } : {}),
-        },
+        paint,
       });
     }
     orderMapLibreReadableBoundaryLayers();
@@ -6257,12 +6262,13 @@ function installEuropeMapDetailPart(map, part, data) {
   }
   const dark = isEarthMapDarkMode();
   const color = kind === "country" ? (dark ? "rgba(74,82,80,.96)" : "rgba(66,72,68,.86)")
-    : kind === "province" ? (dark ? "rgba(92,98,96,.9)" : "rgba(78,84,80,.72)") : "#53626a";
-  const width = kind === "country" ? 1.35 : kind === "province" ? 0.9 : 0.65;
+    : "#53626a";
+  const width = kind === "country" ? 1.35 : 0.65;
   map.addLayer({
     id: layer, type: "line", source: layer,
     layout: { "line-join": "round", "line-cap": "round" },
-    paint: { "line-color": color, "line-width": width, "line-opacity": 0.88 },
+    paint: kind === "province" ? getAdministrativeA1LinePaint()
+      : { "line-color": color, "line-width": width, "line-opacity": 0.88 },
   });
 }
 
@@ -6479,27 +6485,7 @@ function installMapLibrePilotAdmin1Layer(lineGeoJson, iso3s, tier) {
   const map = mapLibreEngineState.map;
   if (!map || !mapLibreEngineState.styleLoaded) return false;
   try {
-    const boundaryColor = isEarthMapDarkMode()
-      ? "rgba(92,98,96,.9)"
-      : "rgba(78,84,80,.62)";
-    // Alle Admin-1-Grenzen teilen dieselbe kartografische Strichdefinition.
-    // Autonome Regionen, Föderationssubjekte und Kantone dürfen fachlich
-    // gefiltert oder später eingeblendet werden, sollen aber nicht durch
-    // eigene Farbe oder Dicke als Sonderstil aus dem Provinzbild fallen.
-    const admin1BoundaryLineWidth = [
-      "interpolate", ["linear"], ["zoom"],
-      0, 0.82,
-      2.8, 0.88,
-      5.5, 0.82,
-      9, 0.94,
-    ];
-    const admin1BoundaryLineOpacity = [
-      "interpolate", ["linear"], ["zoom"],
-      0, 0.54,
-      2.4, 0.62,
-      3.2, 0.68,
-      5, 0.78,
-    ];
+    const paint = getAdministrativeA1LinePaint();
     const source = map.getSource(MAPLIBRE_ADMIN1_BOUNDARY_SOURCE_ID);
     if (source?.updateData) {
       const previous = new Set(mapLibreEngineState.admin1Iso3);
@@ -6524,11 +6510,7 @@ function installMapLibrePilotAdmin1Layer(lineGeoJson, iso3s, tier) {
         "line-join": "round",
         "visibility": tier > 0 ? "visible" : "none",
       },
-      paint: {
-        "line-color": boundaryColor,
-        "line-width": admin1BoundaryLineWidth,
-        "line-opacity": admin1BoundaryLineOpacity,
-      },
+      paint,
     }, map.getLayer(MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID)
       ? MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID
       : (map.getLayer(MAPLIBRE_WATER_OUTLINE_LAYER_ID) ? MAPLIBRE_WATER_OUTLINE_LAYER_ID : undefined));
@@ -6542,11 +6524,7 @@ function installMapLibrePilotAdmin1Layer(lineGeoJson, iso3s, tier) {
         "line-join": "round",
         "visibility": tier > 0 ? "visible" : "none",
       },
-      paint: {
-        "line-color": boundaryColor,
-        "line-width": admin1BoundaryLineWidth,
-        "line-opacity": admin1BoundaryLineOpacity,
-      },
+      paint,
     }, map.getLayer(MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID)
       ? MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID
       : (map.getLayer(MAPLIBRE_WATER_OUTLINE_LAYER_ID) ? MAPLIBRE_WATER_OUTLINE_LAYER_ID : undefined));
