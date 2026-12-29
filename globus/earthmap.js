@@ -115,7 +115,7 @@ const MAPLIBRE_ADMIN_A2_ZOOM = 5.65;
 const MAPLIBRE_ADMIN_A3_ZOOM = 6.7;
 
 // Display tiers describe what the user sees, independent of source ADM tags.
-const EARLY_DETAIL_A1_COUNTRIES = new Set(["BEL", "ESP", "FRA", "GBR", "HUN", "ITA"]);
+const EARLY_DETAIL_A1_COUNTRIES = new Set(["BEL", "ESP", "FRA", "GBR", "HUN", "ITA", "LVA"]);
 const SINGLE_TIER_DISTRICT_SOURCES = new Set(["AZE", "GRC", "MCO", "SVN", "XKX"]);
 // The country outline represents A1 here. Its stored subdivisions start at A2.
 const NATIONAL_A1_COUNTRIES = new Set(["IRL", "PRT", "CHE", "SVN", "MDA", "XKX", "NLD", "LUX", "MKD"]);
