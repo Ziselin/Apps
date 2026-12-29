@@ -110,7 +110,13 @@ const MAPLIBRE_VALUE_LABEL_OVERLAY_CLASS = "earthmap-value-label-overlay";
 // versehentlich zur zweiten Kartenwahrheit.
 const NATURAL_EARTH_ADMIN1_BOUNDARY_LAYER_ZOOM = 3.15;
 const NATURAL_EARTH_ADMIN1_BOUNDARY_LOAD_ZOOM = 2.75;
-const MAPLIBRE_ADMIN1_VIEWPORT_LOAD_ZOOM = 2.75;
+const MAPLIBRE_ADMIN_A1_ZOOM = 2.75;
+const MAPLIBRE_ADMIN_A2_ZOOM = 5.65;
+
+// Display tiers describe what the user sees, independent of source ADM tags.
+const EARLY_DETAIL_A1_COUNTRIES = new Set(["BEL", "ESP", "FRA", "GBR", "ITA", "MKD"]);
+const SINGLE_TIER_DISTRICT_SOURCES = new Set(["AZE", "GRC", "MCO", "SVN", "XKX"]);
+const INCOMPATIBLE_LEGACY_A1_COUNTRIES = [...EARLY_DETAIL_A1_COUNTRIES, "SVN", "KOS"];
 const MAPLIBRE_ADMIN1_LOAD_BATCH_SIZE = 3;
 const MAPLIBRE_ADMIN1_WIDE_VIEW_ZOOM = 3.5;
 const MAPLIBRE_ADMIN1_WIDE_VIEW_LOAD_LIMIT = 18;
@@ -5807,7 +5813,7 @@ function doesBboxIntersectMapLibreBounds(bbox, bounds) {
 function getMapLibreViewportAdmin0Iso3s(paddingFactor = 1) {
   const map = mapLibreEngineState.map;
   const zoom = map?.getZoom?.() ?? getMapLibreZoomFromGlobeZoom();
-  if (zoom < MAPLIBRE_ADMIN1_VIEWPORT_LOAD_ZOOM) return [];
+  if (zoom < MAPLIBRE_ADMIN_A1_ZOOM) return [];
   const index = getNaturalEarthAdmin0EngineIndex();
   const bounds = getMapLibreExpandedBounds(paddingFactor);
   if (!index?.chunks?.length || !bounds) return [];
@@ -6100,7 +6106,12 @@ let germanMapDetailActive = false;
 let germanMapDetailPending = false;
 let germanMapDetailRetryAfter = 0;
 
-function syncGermanMapDetail() {
+function getMapAdministrativeDisplayTier(zoom) {
+  if (state.showAdmin1Boundaries !== true || isStatisticalMapActive() || zoom < MAPLIBRE_ADMIN_A1_ZOOM) return 0;
+  return zoom >= MAPLIBRE_ADMIN_A2_ZOOM ? 2 : 1;
+}
+
+function syncGermanMapDetail(tier) {
   const map = mapLibreEngineState.map;
   const zoom = map.getZoom();
   const wanted = zoom >= GERMAN_MAP_DETAIL_ZOOM
@@ -6150,13 +6161,12 @@ function syncGermanMapDetail() {
     orderMapLibreReadableBoundaryLayers();
   }
   germanMapDetailActive = Boolean(wanted && map.getLayer(GERMAN_MAP_DETAIL_COUNTRY));
-  const showProvinces = state.showAdmin1Boundaries === true;
-  for (const [id, always] of [
-    [GERMAN_MAP_DETAIL_COUNTRY, true], [GERMAN_MAP_DETAIL_ISLANDS, true], [GERMAN_MAP_DETAIL_COAST, true],
-    [GERMAN_MAP_DETAIL_STATES, false], [GERMAN_MAP_DETAIL_PROVISIONAL, false], [GERMAN_MAP_DETAIL_DISTRICTS, false],
+  for (const [id, minimumTier] of [
+    [GERMAN_MAP_DETAIL_COUNTRY, 0], [GERMAN_MAP_DETAIL_ISLANDS, 0], [GERMAN_MAP_DETAIL_COAST, 0],
+    [GERMAN_MAP_DETAIL_STATES, 1], [GERMAN_MAP_DETAIL_PROVISIONAL, 1], [GERMAN_MAP_DETAIL_DISTRICTS, 2],
   ]) {
     if (!map.getLayer(id)) continue;
-    const visibility = germanMapDetailActive && (always || showProvinces) ? "visible" : "none";
+    const visibility = germanMapDetailActive && tier >= minimumTier ? "visible" : "none";
     if (map.getLayoutProperty(id, "visibility") !== visibility) map.setLayoutProperty(id, "visibility", visibility);
   }
   if (ui.germanMapDetailCredit) ui.germanMapDetailCredit.hidden = !germanMapDetailActive;
@@ -6165,7 +6175,6 @@ function syncGermanMapDetail() {
 
 const EUROPE_MAP_DETAIL_URL = "https://ziselin-globus-grenzen.pages.dev/v5/";
 const EUROPE_MAP_DETAIL_ZOOM = 5;
-const EUROPE_MAP_DISTRICT_ZOOM = 5.65;
 const europeMapDetailCache = new Map();
 const europeMapDetailRequests = new Map();
 const europeMapDetailRetry = new Map();
@@ -6186,18 +6195,20 @@ function loadEuropeMapDetailIndex() {
       for (const [iso3, country] of Object.entries(index.countries)) {
         if (country.provinces) {
           const [filename, bbox] = country.provinces;
-          parts.push({ filename, bbox, iso3, kind: "province" });
+          parts.push({ filename, bbox, iso3, kind: "province", tier: 1 });
         }
-        for (const [filename, bbox] of country.districts) parts.push({ filename, bbox, iso3, kind: "district" });
+        const topLevel = SINGLE_TIER_DISTRICT_SOURCES.has(iso3);
+        for (const [filename, bbox] of country.districts) {
+          parts.push({ filename, bbox, iso3, kind: topLevel ? "province" : "district", tier: topLevel ? 1 : 2 });
+        }
       }
       for (const [filename, bbox] of index.islands) parts.push({ filename, bbox, kind: "island" });
       for (const [pair, filename, bbox] of index.international || []) parts.push({ filename, bbox, pair, kind: "country" });
       const displayParts = parts.map(part => ({ ...part, layer: "globus-europe-detail-" + part.filename.split("/").at(-1).replace(/\.geojson$/, "") }));
       europeMapDetailIndex = {
         countries: new Set(parts.filter(part => part.iso3).map(part => part.iso3)),
-        districtsReplaceLegacyProvince: index.districtsReplaceLegacyProvince || {},
         parts: displayParts,
-        provinces: new Map(displayParts.filter(part => part.kind === "province").map(part => [part.iso3, part])),
+        provinces: new Map(displayParts.filter(part => part.kind === "province" && index.countries[part.iso3]?.provinces).map(part => [part.iso3, part])),
       };
     } else {
       europeMapDetailIndexRetryAt = Date.now() + 15000;
@@ -6266,10 +6277,10 @@ function syncEuropeanLegacyBoundaryFilters(map, provinces, pairs) {
   ];
   if (germanMapDetailActive) countryFilters.push(["!", ["has", "_ziselinReplaceInGermany"]]);
   if (pairs.length) countryFilters.push(["!", ["in", ["coalesce", ["get", "_ziselinEuropeDetailPair"], ""], ["literal", pairs.sort()]]]);
-  if (germanMapDetailActive) provinces.push("DEU");
-  const provinceFilter = provinces.length
-    ? ["!", ["in", ["coalesce", ["get", "_earthMapAdmin1CountryIso3"], ""], ["literal", provinces.sort()]]]
-    : null;
+  const excluded = new Set([...INCOMPATIBLE_LEGACY_A1_COUNTRIES, ...provinces]);
+  if (germanMapDetailActive) excluded.add("DEU");
+  const provinceFilter = ["!", ["in", ["coalesce", ["get", "_earthMapAdmin1CountryIso3"], ""],
+    ["literal", [...excluded].sort()]]];
   for (const [id, filter] of [
     [MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID, countryFilters.length > 1 ? ["all", ...countryFilters] : countryFilters[0] || null],
     [MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID, ["!=", ["get", "_earthMapAdmin1BoundaryClass"], "permanent"]],
@@ -6281,16 +6292,18 @@ function syncEuropeanLegacyBoundaryFilters(map, provinces, pairs) {
   }
 }
 
-function syncEuropeMapDetail() {
+function syncEuropeMapDetail(tier) {
   const map = mapLibreEngineState.map;
   const zoom = map.getZoom();
-  const enabled = zoom >= EUROPE_MAP_DETAIL_ZOOM;
+  const detailZoom = zoom >= EUROPE_MAP_DETAIL_ZOOM;
+  const enabled = detailZoom || tier > 0;
   const bounds = enabled ? getMapLibreExpandedBounds(0.35) : null;
   const retained = enabled ? getMapLibreExpandedBounds(1.0) : null;
   if (enabled && doesBboxIntersectMapLibreBounds([-33, 25, 87, 82], bounds)) loadEuropeMapDetailIndex();
-  const showProvinces = state.showAdmin1Boundaries === true;
-  const shouldShow = part => part.kind === "country" || part.kind === "island"
-    || (showProvinces && (part.kind !== "district" || zoom >= EUROPE_MAP_DISTRICT_ZOOM));
+  const shouldShow = part => part.tier
+    ? tier >= part.tier && (detailZoom || EARLY_DETAIL_A1_COUNTRIES.has(part.iso3)
+      || SINGLE_TIER_DISTRICT_SOURCES.has(part.iso3))
+    : detailZoom;
   const pending = [];
   let installChanged = false;
   europeMapDetailVisible = false;
@@ -6300,8 +6313,7 @@ function syncEuropeMapDetail() {
     const { filename, layer, kind, iso3, pair, bbox } = part;
     // The audited district files omit strokes supplied by the province
     // layer. Install that layer first whenever it covers the same view.
-    const parent = kind === "district" && /^\.\.\/v(?:9|10|11|12|13|14|15|16)\//.test(filename)
-      && europeMapDetailIndex.provinces.get(iso3);
+    const parent = kind === "district" && europeMapDetailIndex.provinces.get(iso3);
     const parentReady = !parent || !doesBboxIntersectMapLibreBounds(parent.bbox, bounds) || Boolean(map.getLayer(parent.layer));
     const needed = parentReady && shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, bounds);
     const keep = parentReady && shouldShow(part) && doesBboxIntersectMapLibreBounds(bbox, retained);
@@ -6330,9 +6342,7 @@ function syncEuropeMapDetail() {
     }
     if (!keep) continue;
     europeMapDetailVisible = true;
-    if (kind === "province") provinces.push(iso3);
-    const legacy = kind === "district" && europeMapDetailIndex.districtsReplaceLegacyProvince[iso3];
-    if (legacy && !provinces.includes(legacy)) provinces.push(legacy);
+    if (kind === "province") provinces.push(iso3 === "XKX" ? "KOS" : iso3);
     if (kind === "country") pairs.push(pair);
   }
   const center = map.getCenter();
@@ -6346,10 +6356,10 @@ function syncEuropeMapDetail() {
   if (europeMapDetailVisible && ui.europePilotAttribution) ui.europePilotAttribution.hidden = false;
 }
 
-function syncEuropePilotViewport() {
+function syncEuropePilotViewport(tier) {
   const map = mapLibreEngineState.map;
   if (!map || !mapLibreEngineState.styleLoaded || !map.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID)) return;
-  const visible = state.showAdmin1Boundaries === true && map.getZoom() >= EUROPE_PILOT_BOUNDARY_ZOOM;
+  const visible = tier >= 2;
   if (!europeBoundaryIndex) {
     if (visible && !europeBoundaryIndexPromise) {
       void ensureEuropeBoundaryIndex();
@@ -6460,11 +6470,12 @@ function getMapLibreAdmin1Iso3DemandSet(includeViewport = false) {
   // als auch als Admin-1-Chunk geführt. Gerendert wird es eindeutig über den
   // Admin-0-Sonderlayer; der Admin-1-Pfad würde sonst dieselbe Linie doppeln.
   iso3s.delete("KAB");
+  INCOMPATIBLE_LEGACY_A1_COUNTRIES.forEach(iso3 => iso3s.delete(iso3));
 
   return iso3s;
 }
 
-function installMapLibrePilotAdmin1Layer(lineGeoJson, iso3s) {
+function installMapLibrePilotAdmin1Layer(lineGeoJson, iso3s, tier) {
   const map = mapLibreEngineState.map;
   if (!map || !mapLibreEngineState.styleLoaded) return false;
   try {
@@ -6511,7 +6522,7 @@ function installMapLibrePilotAdmin1Layer(lineGeoJson, iso3s) {
       layout: {
         "line-cap": "round",
         "line-join": "round",
-        "visibility": state.showAdmin1Boundaries === true ? "visible" : "none",
+        "visibility": tier > 0 ? "visible" : "none",
       },
       paint: {
         "line-color": boundaryColor,
@@ -6529,7 +6540,7 @@ function installMapLibrePilotAdmin1Layer(lineGeoJson, iso3s) {
       layout: {
         "line-cap": "round",
         "line-join": "round",
-        "visibility": state.showAdmin1Boundaries === true ? "visible" : "none",
+        "visibility": tier > 0 ? "visible" : "none",
       },
       paint: {
         "line-color": boundaryColor,
@@ -6554,20 +6565,17 @@ function installMapLibrePilotAdmin1Layer(lineGeoJson, iso3s) {
   }
 }
 
-function syncMapLibreAdmin1Visibility() {
+function syncMapLibreAdmin1Visibility(tier) {
   const map = mapLibreEngineState.map;
   if (!map?.getLayer?.(MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID)) return;
+  const visibility = (tier ?? getMapAdministrativeDisplayTier(map.getZoom())) > 0 ? "visible" : "none";
   try {
     [
       MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID,
     ].forEach((layerId) => {
-      if (!map.getLayer(layerId)) return;
-      map.setLayoutProperty(
-        layerId,
-        "visibility",
-        state.showAdmin1Boundaries === true ? "visible" : "none",
-      );
+      if (!map.getLayer(layerId) || map.getLayoutProperty(layerId, "visibility") === visibility) return;
+      map.setLayoutProperty(layerId, "visibility", visibility);
     });
   } catch (error) {
     console.warn("EarthMap-Provinzgrenzen konnten nicht umgeschaltet werden.", error);
@@ -6755,17 +6763,15 @@ function syncMapLibreRelief(zoom = getMapLibreZoomFromGlobeZoom()) {
 async function syncMapLibreAdmin1LayerForSearch() {
   const map = mapLibreEngineState.map;
   if (!map || !mapLibreEngineState.styleLoaded || !map.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID)) return;
-  syncGermanMapDetail();
-  syncEuropeMapDetail();
-  syncEuropePilotViewport();
-  if (state.showAdmin1Boundaries !== true) {
-    syncMapLibreAdmin1Visibility();
-    return;
-  }
-  if (mapLibreAdmin1PendingSignature) return;
+  const zoom = map.getZoom();
+  const tier = getMapAdministrativeDisplayTier(zoom);
+  syncGermanMapDetail(tier);
+  syncEuropeMapDetail(tier);
+  syncEuropePilotViewport(tier);
+  syncMapLibreAdmin1Visibility(tier);
+  if (!tier || mapLibreAdmin1PendingSignature) return;
 
-  const zoom = map.getZoom?.() ?? getMapLibreZoomFromGlobeZoom();
-  if (zoom >= MAPLIBRE_ADMIN1_VIEWPORT_LOAD_ZOOM && !getNaturalEarthAdmin0EngineIndex()?.chunks?.length) {
+  if (zoom >= MAPLIBRE_ADMIN_A1_ZOOM && !getNaturalEarthAdmin0EngineIndex()?.chunks?.length) {
     mapLibreAdmin1PendingSignature = "index";
     try {
       await loadNaturalEarthAdmin0EngineIndex();
@@ -6792,7 +6798,8 @@ async function syncMapLibreAdmin1LayerForSearch() {
     installMapLibrePilotAdmin1Layer({
       type: "FeatureCollection",
       features: next.flatMap(iso3 => lineCache.get(iso3).features),
-    }, next);
+    }, next, tier);
+    syncEuropeMapDetail(tier);
   } else if (!next.length && installed.length && !demand.length) {
     removeMapLibrePilotAdmin1Layer();
   }
@@ -6889,7 +6896,8 @@ function getMapLibreSearchHighlightFeatureCollection() {
     );
   });
   const displayLayers = (getActiveProject()?.dataLayers || [])
-    .filter((layer) => layer?.kind === "gearbox-data-layer" && layer.visible !== false);
+    .filter((layer) => layer?.kind === "gearbox-data-layer" && layer.visible !== false
+      && (!liveSearchBlocked || layer.origin !== "search"));
   displayLayers.forEach((layer, layerIndex) => {
     layer._searchRenderSkipped = 0;
     layer._searchRenderSkippedExamples = [];
@@ -6982,22 +6990,11 @@ function setMapLibreSearchHighlightFeatureCounts(features = []) {
 }
 
 function getMapLibreSearchContextOutlineFilter() {
-  return [
-    "all",
-    ["!=", ["get", "_earthMapSearchRole"], "focus"],
-    // Statistikflächen sind thematische Füllungen. Ihre Grenzen dürfen nicht
-    // noch einmal in der Klassenfarbe gezeichnet werden; die politische
-    // Struktur kommt ausschließlich aus den normalen Admin0/Admin1-Layern.
-    ["!=", ["get", "_earthMapDisplaySource"], "statistics"],
-  ];
+  return ["!=", ["get", "_earthMapSearchRole"], "focus"];
 }
 
 function getMapLibreSearchFocusOutlineFilter() {
-  return [
-    "all",
-    ["==", ["get", "_earthMapSearchRole"], "focus"],
-    ["!=", ["get", "_earthMapDisplaySource"], "statistics"],
-  ];
+  return ["==", ["get", "_earthMapSearchRole"], "focus"];
 }
 
 function refreshMapLibreSearchOutlineFilters() {
@@ -7022,6 +7019,7 @@ function syncMapLibreSearchHighlight(options = {}) {
     if (!features.length) {
     removeMapLibreSearchHighlightLayer();
     orderMapLibreReadableBoundaryLayers();
+    if (options.syncAdmin1 !== false) scheduleMapLibreAdmin1ViewportSync(0);
     updateMapLibreDiagnosticsFrame();
     return;
   }
@@ -7051,6 +7049,8 @@ function syncMapLibreSearchHighlight(options = {}) {
     map.addSource(MAPLIBRE_SEARCH_HIGHLIGHT_SOURCE_ID, {
       type: "geojson",
       data: cloneGeoJsonForMapLibre(collection),
+      // Preserve small thematic areas in the overview tiles.
+      tolerance: 0.1,
     });
     map.addLayer({
       id: MAPLIBRE_SEARCH_CONTEXT_FILL_LAYER_ID,
@@ -9676,7 +9676,7 @@ function drawNaturalEarthAdmin0BoundaryLayer(radius, center) {
 
 function drawNaturalEarthAdmin1BoundaryLayer(radius, center) {
   requestNaturalEarthAdmin1BoundaryLayerForZoom();
-  if (globeZoom < NATURAL_EARTH_ADMIN1_BOUNDARY_LAYER_ZOOM) return false;
+  if (globeZoom < NATURAL_EARTH_ADMIN1_BOUNDARY_LAYER_ZOOM || isStatisticalMapActive()) return false;
   if (!state.naturalEarthAdmin1BoundaryLoaded) return false;
   const rings = getNaturalEarthAdmin1BoundaryRings();
   if (!rings.length) return false;
@@ -9876,14 +9876,14 @@ function getActiveStatisticalDataLayer(project = getActiveProject(), options = {
         && candidate.origin !== "search"
         && candidate.visible !== false
         && Array.isArray(candidate.valueMatches)
-        && candidate.valueMatches.some((match) => hasDrawableBoundaryFeature(match?.feature) && match.fill)) || null;
+        && candidate.valueMatches.some((match) => hasDrawableBoundaryFeature(match?.feature) && match.fill && !isGearBoxValueBlank(match.value))) || null;
   }
   const layers = Array.isArray(project?.dataLayers) ? project.dataLayers : [];
   const visibleLayers = [...layers].reverse()
     .filter((candidate) => candidate?.kind === "gearbox-data-layer" && candidate.origin !== "search" && candidate.visible !== false);
   for (const layer of visibleLayers) {
     let hasDrawableMatches = Array.isArray(layer.valueMatches)
-      && layer.valueMatches.some((match) => hasDrawableBoundaryFeature(match?.feature) && match.fill);
+      && layer.valueMatches.some((match) => hasDrawableBoundaryFeature(match?.feature) && match.fill && !isGearBoxValueBlank(match.value));
     const hasTableRows = Array.isArray(layer.table?.rows) && layer.table.rows.length;
     if (!hasDrawableMatches && hasTableRows) {
       if (layer._gearBoxGeometryHydrationPending) continue;
