@@ -4893,19 +4893,19 @@ function addMapLibreLayerIfMissing(layerDefinition, beforeLayerId = undefined) {
   return true;
 }
 
-const VORPOMMERN_COAST_SOURCE = "globus-vorpommern-coast";
-const VORPOMMERN_COAST_BOUNDS = [11.9, 53.94, 14.08, 54.83];
-const vorpommernCoast = new Map();
-const vorpommernCoastRequests = new Map();
-let vorpommernCoastLevel;
+const GERMAN_OUTLINE_SOURCE = "globus-german-outline";
+const GERMAN_OUTLINE_BOUNDS = [5.85, 47.26, 15.06, 55.11];
+const germanOutline = new Map();
+const germanOutlineRequests = new Map();
+let germanOutlineLevel;
 
-function paintVorpommernCoast(map, style) {
+function paintGermanOutline(map, style) {
   for (const [role, property, color] of [
     ["land", "fill-color", style.land],
     ["water", "fill-color", style.sea],
     ["coast", "line-color", style.outline],
   ]) {
-    const id = VORPOMMERN_COAST_SOURCE + "-" + role;
+    const id = GERMAN_OUTLINE_SOURCE + "-" + role;
     if (map.getLayer(id)) map.setPaintProperty(id, property, color);
   }
 }
@@ -4914,43 +4914,43 @@ function isCurrentVorpommernRuegen(feature) {
   return String(feature?.properties?.officialCode) === "13073" && !feature.properties.historicalDate;
 }
 
-function syncVorpommernCoast(map, zoom) {
-  const visible = doesBboxIntersectMapLibreBounds(VORPOMMERN_COAST_BOUNDS, getMapLibreExpandedBounds(0));
+function syncGermanOutline(map, zoom) {
+  const visible = doesBboxIntersectMapLibreBounds(GERMAN_OUTLINE_BOUNDS, getMapLibreExpandedBounds(0));
   const selected = [...(state.mapSearchHighlight?.selectedFeatures || []),
     ...(state.mapSearchHighlight?.focusFeatures || [])].some(isCurrentVorpommernRuegen);
   const level = visible && (zoom >= 4.4 || selected) ? (zoom >= 6 ? "detail" : "overview") : null;
-  if (level && !vorpommernCoast.has(level)) {
-    if (!vorpommernCoastRequests.has(level)) {
-      const request = fetch(`../assets/geojson/bkg/vg250/vorpommern-ruegen-${level}.json?v=2`)
+  if (level && !germanOutline.has(level)) {
+    if (!germanOutlineRequests.has(level)) {
+      const request = fetch(`../assets/geojson/bkg/vg250/deu-outline-${level}.json?v=1`)
         .then(response => {
           if (!response.ok) throw new Error("HTTP " + response.status);
           return response.json();
         }).then(data => {
-          vorpommernCoast.set(level, data);
+          germanOutline.set(level, data);
           scheduleMapLibreAdmin1ViewportSync(0);
         }).catch(error => {
-          console.warn("Küstendetails für Vorpommern-Rügen konnten nicht geladen werden.", error);
+          console.warn("Die detaillierte Umrisskarte Deutschlands konnte nicht geladen werden.", error);
         });
-      vorpommernCoastRequests.set(level, request);
+      germanOutlineRequests.set(level, request);
     }
     return;
   }
-  const source = map.getSource(VORPOMMERN_COAST_SOURCE);
+  const source = map.getSource(GERMAN_OUTLINE_SOURCE);
   if (!level && !source) return;
-  if (source && level === vorpommernCoastLevel) return;
-  const data = level ? vorpommernCoast.get(level).surface : { type: "FeatureCollection", features: [] };
+  if (source && level === germanOutlineLevel) return;
+  const data = level ? germanOutline.get(level).surface : { type: "FeatureCollection", features: [] };
   if (source) {
     source.setData(data);
   } else {
-    map.addSource(VORPOMMERN_COAST_SOURCE, { type: "geojson", data, tolerance: 0 });
+    map.addSource(GERMAN_OUTLINE_SOURCE, { type: "geojson", data, tolerance: 0 });
     for (const [role, type] of [["land", "fill"], ["water", "fill"], ["coast", "line"]]) {
-      map.addLayer({ id: VORPOMMERN_COAST_SOURCE + "-" + role, source: VORPOMMERN_COAST_SOURCE,
+      map.addLayer({ id: GERMAN_OUTLINE_SOURCE + "-" + role, source: GERMAN_OUTLINE_SOURCE,
         type, filter: ["==", ["get", "role"], role],
         paint: type === "fill" ? { "fill-antialias": false } : { "line-width": 1 } });
     }
-    paintVorpommernCoast(map, getContinentalRenderStyle());
+    paintGermanOutline(map, getContinentalRenderStyle());
   }
-  vorpommernCoastLevel = level;
+  germanOutlineLevel = level;
   syncMapLibreSearchHighlight({ syncAdmin1: false });
 }
 
@@ -4968,7 +4968,7 @@ function refreshMapLibrePilotLandPaint() {
     map.setPaintProperty?.(MAPLIBRE_COASTLINE_LAYER_ID, "line-width", coastlineWidth);
     map.setPaintProperty?.(MAPLIBRE_COASTLINE_LAYER_ID, "line-opacity", 1);
   }
-  paintVorpommernCoast(map, renderStyle);
+  paintGermanOutline(map, renderStyle);
   mapLibreEngineState.coastlineColor = renderStyle.outline;
   mapLibreEngineState.coastlineWidth = coastlineWidth;
 }
@@ -6735,15 +6735,15 @@ function orderMapLibreReadableBoundaryLayers() {
     // Flächen ohne kartografische Struktur werden. Küsten/Gewässer bleiben oben.
     raiseMapLibreLayersInOrder([
       MAPLIBRE_LAND_FILL_LAYER_ID,
-      ...(vorpommernCoastLevel ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
+      ...(germanOutlineLevel ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
       ...getEuropeDetailLayerIds("island"),
       GERMAN_MAP_DETAIL_ISLANDS,
-      VORPOMMERN_COAST_SOURCE + "-land",
+      GERMAN_OUTLINE_SOURCE + "-land",
       MAPLIBRE_SEARCH_CONTEXT_FILL_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_FILL_LAYER_ID,
       MAPLIBRE_RELIEF_LAYER_ID,
       MAPLIBRE_WATER_FILL_LAYER_ID,
-      VORPOMMERN_COAST_SOURCE + "-water",
+      GERMAN_OUTLINE_SOURCE + "-water",
       MAPLIBRE_GRATICULE_ID,
       MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_OUTLINE_LAYER_ID,
@@ -6761,11 +6761,11 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID,
       ...getEuropeDetailLayerIds("country"),
       GERMAN_MAP_DETAIL_COUNTRY,
-      ...(!vorpommernCoastLevel ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
+      ...(!germanOutlineLevel ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
       ...getEuropeDetailLayerIds("island", true),
       GERMAN_MAP_DETAIL_COAST,
       MAPLIBRE_WATER_OUTLINE_LAYER_ID,
-      VORPOMMERN_COAST_SOURCE + "-coast",
+      GERMAN_OUTLINE_SOURCE + "-coast",
     ]);
   } catch (error) {
     console.warn("EarthMap-Layerreihenfolge konnte nicht nachgeschärft werden.", error);
@@ -6854,7 +6854,7 @@ async function syncMapLibreAdmin1LayerForSearch() {
   if (!map || !mapLibreEngineState.styleLoaded || !map.getLayer(MAPLIBRE_LAND_FILL_LAYER_ID)) return;
   const zoom = map.getZoom();
   const tier = getMapAdministrativeDisplayTier(zoom);
-  syncVorpommernCoast(map, zoom);
+  syncGermanOutline(map, zoom);
   syncGermanMapDetail(tier);
   syncEuropeMapDetail(tier);
   syncEuropePilotViewport(tier);
@@ -6946,8 +6946,8 @@ function getMapLibreSearchHighlightFeatureCollection() {
       // der jeweiligen Anzeigequelle ein.
       features.push({
         ...feature,
-        ...(vorpommernCoastLevel && isCurrentVorpommernRuegen(feature)
-          ? { geometry: vorpommernCoast.get(vorpommernCoastLevel).district } : {}),
+        ...(germanOutlineLevel && isCurrentVorpommernRuegen(feature)
+          ? { geometry: germanOutline.get(germanOutlineLevel).district } : {}),
         id: `${options.source || "theme"}-${role}-${inputIndex}-${featureIndex}`,
         properties: {
           ...(feature.properties || {}),
