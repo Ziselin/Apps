@@ -112,11 +112,17 @@ const NATURAL_EARTH_ADMIN1_BOUNDARY_LAYER_ZOOM = 3.15;
 const NATURAL_EARTH_ADMIN1_BOUNDARY_LOAD_ZOOM = 2.75;
 const MAPLIBRE_ADMIN_A1_ZOOM = 2.75;
 const MAPLIBRE_ADMIN_A2_ZOOM = 5.65;
+const MAPLIBRE_ADMIN_A3_ZOOM = 6.7;
 
 // Display tiers describe what the user sees, independent of source ADM tags.
-const EARLY_DETAIL_A1_COUNTRIES = new Set(["BEL", "ESP", "FRA", "GBR", "ITA", "MKD"]);
+const EARLY_DETAIL_A1_COUNTRIES = new Set(["BEL", "ESP", "FRA", "GBR", "ITA"]);
 const SINGLE_TIER_DISTRICT_SOURCES = new Set(["AZE", "GRC", "MCO", "SVN", "XKX"]);
-const INCOMPATIBLE_LEGACY_A1_COUNTRIES = [...EARLY_DETAIL_A1_COUNTRIES, "SVN", "KOS"];
+// The country outline represents A1 here. Its stored subdivisions start at A2.
+const NATIONAL_A1_COUNTRIES = new Set(["IRL", "PRT", "CHE", "SVN", "MDA", "XKX", "NLD", "LUX", "MKD"]);
+const INCOMPATIBLE_LEGACY_A1_COUNTRIES = [
+  ...EARLY_DETAIL_A1_COUNTRIES,
+  ...[...NATIONAL_A1_COUNTRIES].map(iso3 => iso3 === "XKX" ? "KOS" : iso3),
+];
 const MAPLIBRE_ADMIN1_LOAD_BATCH_SIZE = 3;
 const MAPLIBRE_ADMIN1_WIDE_VIEW_ZOOM = 3.5;
 const MAPLIBRE_ADMIN1_WIDE_VIEW_LOAD_LIMIT = 18;
@@ -6108,6 +6114,7 @@ let germanMapDetailRetryAfter = 0;
 
 function getMapAdministrativeDisplayTier(zoom) {
   if (state.showAdmin1Boundaries !== true || isStatisticalMapActive() || zoom < MAPLIBRE_ADMIN_A1_ZOOM) return 0;
+  if (zoom >= MAPLIBRE_ADMIN_A3_ZOOM) return 3;
   return zoom >= MAPLIBRE_ADMIN_A2_ZOOM ? 2 : 1;
 }
 
@@ -6198,13 +6205,15 @@ function loadEuropeMapDetailIndex() {
     if (index) {
       const parts = [];
       for (const [iso3, country] of Object.entries(index.countries)) {
+        const firstSubdivisionTier = NATIONAL_A1_COUNTRIES.has(iso3) ? 2 : 1;
         if (country.provinces) {
           const [filename, bbox] = country.provinces;
-          parts.push({ filename, bbox, iso3, kind: "province", tier: 1 });
+          parts.push({ filename, bbox, iso3, kind: "province", tier: firstSubdivisionTier });
         }
         const topLevel = SINGLE_TIER_DISTRICT_SOURCES.has(iso3);
         for (const [filename, bbox] of country.districts) {
-          parts.push({ filename, bbox, iso3, kind: topLevel ? "province" : "district", tier: topLevel ? 1 : 2 });
+          parts.push({ filename, bbox, iso3, kind: topLevel ? "province" : "district",
+            tier: firstSubdivisionTier + (topLevel ? 0 : 1) });
         }
       }
       for (const [filename, bbox] of index.islands) parts.push({ filename, bbox, kind: "island" });
@@ -6252,7 +6261,7 @@ function requestEuropeMapDetail(part) {
 }
 
 function installEuropeMapDetailPart(map, part, data) {
-  const { layer, kind } = part;
+  const { layer, kind, tier } = part;
   map.addSource(layer, { type: "geojson", data, tolerance: 0.15 });
   if (kind === "island") {
     const land = getContinentalRenderStyle();
@@ -6263,12 +6272,12 @@ function installEuropeMapDetailPart(map, part, data) {
   const dark = isEarthMapDarkMode();
   const color = kind === "country" ? (dark ? "rgba(74,82,80,.96)" : "rgba(66,72,68,.86)")
     : "#53626a";
-  const width = kind === "country" ? 1.35 : 0.65;
+  const width = kind === "country" ? 1.35 : tier === 3 ? 0.55 : 0.65;
   map.addLayer({
     id: layer, type: "line", source: layer,
     layout: { "line-join": "round", "line-cap": "round" },
-    paint: kind === "province" ? getAdministrativeA1LinePaint()
-      : { "line-color": color, "line-width": width, "line-opacity": 0.88 },
+    paint: tier === 1 ? getAdministrativeA1LinePaint()
+      : { "line-color": color, "line-width": width, "line-opacity": tier === 3 ? 0.78 : 0.88 },
   });
 }
 
