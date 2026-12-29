@@ -4921,7 +4921,7 @@ function syncVorpommernCoast(map, zoom) {
   const level = visible && (zoom >= 4.4 || selected) ? (zoom >= 6 ? "detail" : "overview") : null;
   if (level && !vorpommernCoast.has(level)) {
     if (!vorpommernCoastRequests.has(level)) {
-      const request = fetch(`../assets/geojson/bkg/vg250/vorpommern-ruegen-${level}.json?v=1`)
+      const request = fetch(`../assets/geojson/bkg/vg250/vorpommern-ruegen-${level}.json?v=2`)
         .then(response => {
           if (!response.ok) throw new Error("HTTP " + response.status);
           return response.json();

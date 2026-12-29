@@ -23,13 +23,17 @@ def build(archive, output):
         db.deserialize(source.read("vg250_ebenen_0101/DE_VG250.gpkg"))
         district, = db.execute("SELECT geom FROM vg250_krs WHERE AGS='13073' AND GF=4").fetchone()
         country, = db.execute("SELECT geom FROM vg250_sta WHERE GF=4").fetchone()
+        maritime = [decode(blob) for blob, in db.execute("SELECT geom FROM vg250_sta WHERE GF IN (1, 2, 3)")]
 
     to_meters = Transformer.from_crs(4326, 25832, always_xy=True).transform
     to_degrees = Transformer.from_crs(25832, 4326, always_xy=True).transform
     bounds = transform(to_meters, AREA.segmentize(0.005))
     land = decode(country).intersection(bounds)
+    # The window intersects Denmark. Only the German land and waters may
+    # replace the base map. The rectangle itself is merely a processing extent.
+    german_water = union_all([area.intersection(bounds) for area in maritime]).difference(land)
     district = decode(district).intersection(land)
-    partition = [district, land.difference(district), bounds.difference(land)]
+    partition = [district, land.difference(district), german_water]
     assert coverage_is_valid(partition)
     for key, tolerance in (("overview", 65), ("detail", 8)):
         reduced = coverage_simplify(partition, tolerance, simplify_boundary=False)
@@ -43,6 +47,8 @@ def build(archive, output):
         coast = land.boundary.intersection(water.boundary, grid_size=GRID)
         coast = union_all(list(map_detail.components(coast, "LineString")))
         assert district.difference(land).is_empty
+        # Danish land near the former upper-left corner must remain on the base map.
+        assert not water.covers(Point(11.95, 54.81))
         for lon, lat in [(13.102, 54.501), (13.55, 54.19)]:
             assert water.covers(Point(lon, lat)), (key, lon, lat)
         assert land.covers(Point(13.104, 54.548)), key  # Hiddensee
