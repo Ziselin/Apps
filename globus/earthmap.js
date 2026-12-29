@@ -4997,39 +4997,44 @@ function commitMapLibrePilotLandCollection(geojson, label = "natural-earth-10m-l
   return true;
 }
 
-const BODENSEE_DETAIL_BOUNDS = [8.85, 47.47, 9.76, 47.83];
-const BODENSEE_OVERVIEW_IDS = new Set([1159114259, 1159115487]);
-let bodenseeDetail;
-let bodenseeDetailRequest;
-let bodenseeDetailRetryAt = 0;
-let bodenseeDetailActive = false;
+const WATER_DETAIL_REGIONS = [
+  { bounds: [8.85, 47.47, 9.76, 47.83], file: "bodensee-1156846.geojson",
+    replaces: [1159114259, 1159115487] },
+  { bounds: [9.25, 47.55, 14.5, 54.45], file: "german-lakes.geojson" },
+];
+let activeWaterDetailRegions = [];
 
-function wantsBodenseeDetail() {
+function getActiveWaterDetailRegions() {
   const map = mapLibreEngineState.map;
-  return map?.getZoom() >= 5.5 && doesBboxIntersectMapLibreBounds(
-    BODENSEE_DETAIL_BOUNDS, getMapLibreExpandedBounds(0),
-  );
+  if (map?.getZoom() < 5.5 || mapLibreEngineState.waterDetail !== "full") return [];
+  const bounds = getMapLibreExpandedBounds(0);
+  return WATER_DETAIL_REGIONS.filter(region => region.data && doesBboxIntersectMapLibreBounds(region.bounds, bounds));
 }
 
-function syncBodenseeDetail() {
-  const wanted = wantsBodenseeDetail();
-  if (wanted && !bodenseeDetail && !bodenseeDetailRequest && Date.now() >= bodenseeDetailRetryAt) {
-    bodenseeDetailRequest = fetch("../assets/geojson/openstreetmap/bodensee-1156846.geojson?v=1")
+function syncWaterDetails() {
+  const map = mapLibreEngineState.map;
+  const bounds = map?.getZoom() >= 5.5 ? getMapLibreExpandedBounds(0) : null;
+  for (const region of WATER_DETAIL_REGIONS) {
+    if (region.data || region.request || Date.now() < (region.retryAt || 0)
+        || !doesBboxIntersectMapLibreBounds(region.bounds, bounds)) continue;
+    region.request = fetch(`../assets/geojson/openstreetmap/${region.file}?v=1`)
       .then(response => {
         if (!response.ok) throw new Error("HTTP " + response.status);
         return response.json();
-      }).then(feature => {
-        bodenseeDetail = feature;
-        syncBodenseeDetail();
+      }).then(data => {
+        region.data = data.type === "Feature" ? [data] : data.features;
+        region.replaces = data.replaces || region.replaces;
+        syncWaterDetails();
       }).catch(error => {
-        bodenseeDetailRetryAt = Date.now() + 15000;
-        console.warn("Bodensee-Detailufer konnte nicht geladen werden.", error);
-      }).finally(() => { bodenseeDetailRequest = null; });
+        region.retryAt = Date.now() + 15000;
+        console.warn("Detaillierte Seeufer konnten nicht geladen werden.", error);
+      }).finally(() => { region.request = null; });
   }
-  const source = mapLibreEngineState.map?.getSource(MAPLIBRE_WATER_SOURCE_ID);
-  const active = Boolean(wanted && bodenseeDetail && mapLibreEngineState.waterDetail === "full");
-  if (source && active !== bodenseeDetailActive) {
-    bodenseeDetailActive = active;
+  const source = map?.getSource(MAPLIBRE_WATER_SOURCE_ID);
+  const active = getActiveWaterDetailRegions();
+  if (source && (active.length !== activeWaterDetailRegions.length
+      || active.some((region, index) => region !== activeWaterDetailRegions[index]))) {
+    activeWaterDetailRegions = active;
     source.setData(getMapLibrePilotWaterGeoJson());
   }
 }
@@ -5037,12 +5042,13 @@ function syncBodenseeDetail() {
 function getMapLibrePilotWaterGeoJson() {
   const original = mapLibreEngineState.waterGeoJson;
   if (!original?.features?.length) return null;
-  const water = bodenseeDetailActive ? {
+  if (!activeWaterDetailRegions.length) return cloneGeoJsonForMapLibre(original);
+  const replaces = new Set(activeWaterDetailRegions.flatMap(region => region.replaces));
+  const overview = original.features.filter(feature => !replaces.has(Number(feature.properties?.ne_id)));
+  return cloneGeoJsonForMapLibre({
     ...original,
-    features: [...original.features.filter(feature => !BODENSEE_OVERVIEW_IDS.has(Number(feature.properties?.ne_id))),
-      bodenseeDetail],
-  } : original;
-  return cloneGeoJsonForMapLibre(water);
+    features: [...overview, ...activeWaterDetailRegions.flatMap(region => region.data)],
+  });
 }
 
 function loadMapLibrePilotWaterGeoJson(detail = "full") {
@@ -5307,7 +5313,7 @@ function installMapLibrePilotWaterLayer() {
     renderMapEngineDiagnostics();
     return false;
   }
-  bodenseeDetailActive = Boolean(bodenseeDetail && wantsBodenseeDetail() && mapLibreEngineState.waterDetail === "full");
+  activeWaterDetailRegions = getActiveWaterDetailRegions();
   const water = getMapLibrePilotWaterGeoJson();
   if (!water?.features?.length) {
     mapLibreEngineState.waterFeatureCount = 0;
@@ -7715,7 +7721,7 @@ function syncMapLibreCamera() {
     maybeRequestMapLibrePilotFullLandLayer(zoom);
     if (zoom >= MAPLIBRE_ADMIN0_DETAIL_LOAD_ZOOM) requestMapLibrePilotAdmin0Layer();
     maybeRequestMapLibrePilotWaterLayer(zoom);
-    syncBodenseeDetail();
+    syncWaterDetails();
     syncMapLibreRelief(zoom);
     syncMapLibreGraticule();
     scheduleMapLibreAdmin1ViewportSync();
