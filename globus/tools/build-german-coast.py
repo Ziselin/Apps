@@ -1,4 +1,4 @@
-"""Build the Vorpommern-RÃ¼gen coastal pilot from BKG VG250 land-only faces."""
+"""Build the Vorpommern-RÃƒÆ’Ã‚Â¼gen coastal pilot from BKG VG250 land-only faces."""
 import argparse
 import json
 from pathlib import Path
@@ -7,7 +7,7 @@ from zipfile import ZipFile
 
 from pyproj import Transformer
 from shapely import coverage_is_valid, coverage_simplify, set_precision, union_all
-from shapely.geometry import Point, mapping
+from shapely.geometry import Point, box, mapping
 from shapely.ops import transform
 
 detail = __import__("build-german-map-detail")
@@ -26,7 +26,15 @@ def build(archive, output):
 
     to_degrees = Transformer.from_crs(25832, 4326, always_xy=True).transform
     land = decode(country)
-    german_water = union_all(maritime).difference(land)
+    # Inland lakes have their own water fill and shoreline. The German
+    # coastline source can only represent the part on the German side.
+    to_meters = Transformer.from_crs(4326, 25832, always_xy=True).transform
+    lake_constance = box(8.87, 47.44, 9.79, 47.84)
+    lake_extent = transform(to_meters, lake_constance.segmentize(0.01))
+    german_water = union_all([
+        part for area in maritime for part in map_detail.components(area, "Polygon")
+        if not part.intersects(lake_extent)
+    ]).difference(land)
     district = decode(district).intersection(land)
     partition = [district, land.difference(district), german_water]
     assert coverage_is_valid(partition)
@@ -43,13 +51,14 @@ def build(archive, output):
         assert district.difference(land).is_empty
         # Danish land near the former upper-left corner must remain on the base map.
         assert not water.covers(Point(11.95, 54.81))
+        assert not water.intersects(lake_constance)
         for lon, lat in [(13.102, 54.501), (13.55, 54.19)]:
             assert water.covers(Point(lon, lat)), (key, lon, lat)
         assert land.covers(Point(13.104, 54.548)), key  # Hiddensee
         payload = {"district": mapping(district), "surface": {"type": "FeatureCollection", "features": [
             {"type": "Feature", "properties": {"role": role}, "geometry": mapping(geometry)}
             for role, geometry in (("land", land), ("water", water), ("coast", coast))
-        ]}, "source": "BKG VG250, Â© BKG (2026), dl-de/by-2-0, Daten verÃ¤ndert"}
+        ]}, "source": "BKG VG250, Ãƒâ€šÃ‚Â© BKG (2026), dl-de/by-2-0, Daten verÃƒÆ’Ã‚Â¤ndert"}
         (output / f"deu-outline-{key}.json").write_text(
             json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8",
         )

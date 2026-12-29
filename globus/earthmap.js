@@ -4921,7 +4921,7 @@ function syncGermanOutline(map, zoom) {
   const level = visible && (zoom >= 4.4 || selected) ? (zoom >= 6 ? "detail" : "overview") : null;
   if (level && !germanOutline.has(level)) {
     if (!germanOutlineRequests.has(level)) {
-      const request = fetch(`../assets/geojson/bkg/vg250/deu-outline-${level}.json?v=1`)
+      const request = fetch(`../assets/geojson/bkg/vg250/deu-outline-${level}.json?v=2`)
         .then(response => {
           if (!response.ok) throw new Error("HTTP " + response.status);
           return response.json();
@@ -6267,7 +6267,7 @@ let europeMapDetailVisible = false;
 function loadEuropeMapDetailIndex() {
   if (europeMapDetailIndex || europeMapDetailLoading || Date.now() < europeMapDetailIndexRetryAt) return;
   europeMapDetailLoading = true;
-  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=18",
+  void loadEarthMapScriptAsset("europe-map-detail-index", "config/europe-map-detail-index.js?v=19",
     () => Boolean(window.GlobusEuropeMapDetailIndex)).then(() => {
     const index = window.GlobusEuropeMapDetailIndex;
     if (index) {
@@ -6309,7 +6309,8 @@ function loadEuropeMapDetailIndex() {
 function requestEuropeMapDetail(part) {
   const { filename } = part;
   if (europeMapDetailRequests.has(filename)) return;
-  const request = fetch(new URL(filename, EUROPE_MAP_DETAIL_URL))
+  const base = filename.startsWith("../assets/") ? document.baseURI : EUROPE_MAP_DETAIL_URL;
+  const request = fetch(new URL(filename, base))
     .then(response => {
       if (!response.ok) throw new Error(`Detailgrenzen: HTTP ${response.status}`);
       return response.json();
