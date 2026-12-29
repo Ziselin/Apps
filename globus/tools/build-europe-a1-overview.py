@@ -19,7 +19,7 @@ def display_countries(source, variable):
     return set(re.findall(r'"([A-Z]{3})"', declaration[1]))
 
 
-def build(public, repo, output):
+def build(public, repo, output, version):
     header, index = script_data(repo / "globus/config/europe-map-detail-index.js")
     runtime = (repo / "globus/earthmap.js").read_text(encoding="utf-8")
     national = display_countries(runtime, "NATIONAL_A1_COUNTRIES")
@@ -57,7 +57,7 @@ def build(public, repo, output):
     (output / "europe-a1-overview.geojson").write_bytes(detail.compact({
         "type": "FeatureCollection", "features": features,
     }))
-    index["a1Overview"] = {"filename": "../v21/europe-a1-overview.geojson",
+    index["a1Overview"] = {"filename": f"../{version}/europe-a1-overview.geojson",
                           "countries": sorted(lines_by_country)}
     (output / "index.js").write_bytes(header.encode() + b"=\n" + detail.compact(index) + b";\n")
     print(f"Overview generated from the same A1 detail sources for {len(features)} countries")
@@ -67,6 +67,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Build a consistent European A1 overview from existing detail files.")
     for name in ("public", "repo", "output"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--version", default="v21")
     args = parser.parse_args()
-    build(args.public, args.repo, args.output)
+    build(args.public, args.repo, args.output, args.version)
 
