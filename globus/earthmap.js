@@ -4997,11 +4997,52 @@ function commitMapLibrePilotLandCollection(geojson, label = "natural-earth-10m-l
   return true;
 }
 
-function getMapLibrePilotWaterGeoJson() {
-  if (mapLibreEngineState.waterGeoJson?.features?.length) {
-    return cloneGeoJsonForMapLibre(mapLibreEngineState.waterGeoJson);
+const BODENSEE_DETAIL_BOUNDS = [8.85, 47.47, 9.76, 47.83];
+const BODENSEE_OVERVIEW_IDS = new Set([1159114259, 1159115487]);
+let bodenseeDetail;
+let bodenseeDetailRequest;
+let bodenseeDetailRetryAt = 0;
+let bodenseeDetailActive = false;
+
+function wantsBodenseeDetail() {
+  const map = mapLibreEngineState.map;
+  return map?.getZoom() >= 5.5 && doesBboxIntersectMapLibreBounds(
+    BODENSEE_DETAIL_BOUNDS, getMapLibreExpandedBounds(0),
+  );
+}
+
+function syncBodenseeDetail() {
+  const wanted = wantsBodenseeDetail();
+  if (wanted && !bodenseeDetail && !bodenseeDetailRequest && Date.now() >= bodenseeDetailRetryAt) {
+    bodenseeDetailRequest = fetch("../assets/geojson/openstreetmap/bodensee-1156846.geojson?v=1")
+      .then(response => {
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        return response.json();
+      }).then(feature => {
+        bodenseeDetail = feature;
+        syncBodenseeDetail();
+      }).catch(error => {
+        bodenseeDetailRetryAt = Date.now() + 15000;
+        console.warn("Bodensee-Detailufer konnte nicht geladen werden.", error);
+      }).finally(() => { bodenseeDetailRequest = null; });
   }
-  return null;
+  const source = mapLibreEngineState.map?.getSource(MAPLIBRE_WATER_SOURCE_ID);
+  const active = Boolean(wanted && bodenseeDetail && mapLibreEngineState.waterDetail === "full");
+  if (source && active !== bodenseeDetailActive) {
+    bodenseeDetailActive = active;
+    source.setData(getMapLibrePilotWaterGeoJson());
+  }
+}
+
+function getMapLibrePilotWaterGeoJson() {
+  const original = mapLibreEngineState.waterGeoJson;
+  if (!original?.features?.length) return null;
+  const water = bodenseeDetailActive ? {
+    ...original,
+    features: [...original.features.filter(feature => !BODENSEE_OVERVIEW_IDS.has(Number(feature.properties?.ne_id))),
+      bodenseeDetail],
+  } : original;
+  return cloneGeoJsonForMapLibre(water);
 }
 
 function loadMapLibrePilotWaterGeoJson(detail = "full") {
@@ -5266,6 +5307,7 @@ function installMapLibrePilotWaterLayer() {
     renderMapEngineDiagnostics();
     return false;
   }
+  bodenseeDetailActive = Boolean(bodenseeDetail && wantsBodenseeDetail() && mapLibreEngineState.waterDetail === "full");
   const water = getMapLibrePilotWaterGeoJson();
   if (!water?.features?.length) {
     mapLibreEngineState.waterFeatureCount = 0;
@@ -7673,6 +7715,7 @@ function syncMapLibreCamera() {
     maybeRequestMapLibrePilotFullLandLayer(zoom);
     if (zoom >= MAPLIBRE_ADMIN0_DETAIL_LOAD_ZOOM) requestMapLibrePilotAdmin0Layer();
     maybeRequestMapLibrePilotWaterLayer(zoom);
+    syncBodenseeDetail();
     syncMapLibreRelief(zoom);
     syncMapLibreGraticule();
     scheduleMapLibreAdmin1ViewportSync();
