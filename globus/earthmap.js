@@ -4900,7 +4900,10 @@ const germanOutlineRequests = new Map();
 let germanOutlineLevel;
 
 const CASPIAN_COAST_SOURCE = "globus-caspian-coast";
+const BLACK_SEA_COAST_SOURCE = "globus-black-sea-coast";
 const REGIONAL_COASTS = [
+  { source: BLACK_SEA_COAST_SOURCE, bounds: [26.5, 40.3, 42.7, 48.5],
+    prefix: "black-sea-coast", minZoom: 5.5, regionalZoom: 7.5, detailZoom: 9.5 },
   { source: "globus-venice-coast", bounds: [11.98, 45.1791, 12.9073, 45.71],
     prefix: "venice-coast", detailFile: "venice-coast.geojson" },
   { source: "globus-scheldt-coast", bounds: [3.12, 51.16, 4.55, 51.94],
@@ -5028,7 +5031,7 @@ let europeCoastIndex;
 let europeCoastSignature = "";
 
 function loadEuropeCoastAsset(filename) {
-  europeCoastRequests.set(filename, fetch(EUROPE_COAST_URL + filename + "?v=5")
+  europeCoastRequests.set(filename, fetch(EUROPE_COAST_URL + filename + "?v=6")
     .then(response => {
       if (!response.ok) throw new Error("HTTP " + response.status);
       return response.json();
@@ -6922,11 +6925,16 @@ function orderMapLibreReadableBoundaryLayers() {
   try {
     orderMapLibreBaseLayers();
     const caspianActive = REGIONAL_COASTS.some(region => region.source === CASPIAN_COAST_SOURCE && region.level);
-    if (map.getLayer(MAPLIBRE_WATER_FILL_LAYER_ID)) {
-      const filter = caspianActive ? ["!=", ["get", "name"], "Caspian Sea"] : null;
-      if (JSON.stringify(map.getFilter(MAPLIBRE_WATER_FILL_LAYER_ID) || null) !== JSON.stringify(filter)) {
-        map.setFilter(MAPLIBRE_WATER_FILL_LAYER_ID, filter);
-      }
+    const blackSeaActive = REGIONAL_COASTS.some(region => region.source === BLACK_SEA_COAST_SOURCE && region.level);
+    const coastalIslandsCovered = europeCoastSignature || blackSeaActive;
+    for (const id of [MAPLIBRE_WATER_FILL_LAYER_ID, MAPLIBRE_WATER_OUTLINE_LAYER_ID]) {
+      if (!map.getLayer(id)) continue;
+      const hidden = [
+        ...(caspianActive || id === MAPLIBRE_WATER_OUTLINE_LAYER_ID ? ["Caspian Sea"] : []),
+        ...(blackSeaActive ? ["Syvash"] : []),
+      ];
+      const filter = hidden.length ? ["!", ["in", ["get", "name"], ["literal", hidden]]] : null;
+      if (JSON.stringify(map.getFilter(id) || null) !== JSON.stringify(filter)) map.setFilter(id, filter);
     }
     // Lesbarkeitsregel: MapLibre-Layer werden hier bewusst als explizite
     // Stapelung sortiert. Relative Einfügepunkte ("vor Wasser", "vor Outline")
@@ -6939,7 +6947,7 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_LAND_FILL_LAYER_ID,
       ...((germanOutlineLevel || REGIONAL_COASTS.some(region => region.level) || europeCoastSignature) ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
       ...getEuropeDetailLayerIds("island"),
-      ...(europeCoastSignature ? getEuropeDetailLayerIds("island", true) : []),
+      ...(coastalIslandsCovered ? getEuropeDetailLayerIds("island", true) : []),
       GERMAN_MAP_DETAIL_ISLANDS,
       EUROPE_COAST_SOURCE + "-land",
       GERMAN_OUTLINE_SOURCE + "-land",
@@ -6972,7 +6980,7 @@ function orderMapLibreReadableBoundaryLayers() {
       ...getEuropeDetailLayerIds("country"),
       GERMAN_MAP_DETAIL_COUNTRY,
       ...(!(germanOutlineLevel || REGIONAL_COASTS.some(region => region.level) || europeCoastSignature) ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
-      ...(!europeCoastSignature ? getEuropeDetailLayerIds("island", true) : []),
+      ...(!coastalIslandsCovered ? getEuropeDetailLayerIds("island", true) : []),
       GERMAN_MAP_DETAIL_COAST,
       MAPLIBRE_WATER_OUTLINE_LAYER_ID,
       EUROPE_COAST_SOURCE + "-coast",
