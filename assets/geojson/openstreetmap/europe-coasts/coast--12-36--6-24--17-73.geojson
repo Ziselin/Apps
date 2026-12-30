@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"role":"water"},"geometry":{"type":"Polygon","coordinates":[[[-8.00984,37.0],[-8.0,37.0],[-8.0,36.99408],[-8.00984,37.0]]]}}],"coastSource":{"source":"Direção-Geral do Território (DGT), CAOP 2025","license":"CC BY 4.0","processing":"Clipped and combined with OpenStreetMap coastline"}}

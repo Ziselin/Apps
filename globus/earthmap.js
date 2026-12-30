@@ -4996,6 +4996,68 @@ function syncVeniceCoast(map, zoom) {
   orderMapLibreReadableBoundaryLayers();
 }
 
+const EUROPE_COAST_SOURCE = "globus-europe-coast";
+const EUROPE_COAST_URL = "../assets/geojson/openstreetmap/europe-coasts/";
+const EUROPE_COAST_BOUNDS = [-32, 26.5, 68, 83];
+const europeCoastCache = new Map();
+const europeCoastRequests = new Map();
+const europeCoastRetryAt = new Map();
+let europeCoastIndex;
+let europeCoastSignature = "";
+
+function loadEuropeCoastAsset(filename) {
+  europeCoastRequests.set(filename, fetch(EUROPE_COAST_URL + filename + "?v=1")
+    .then(response => {
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      return response.json();
+    }).then(data => {
+      if (filename === "index.json") europeCoastIndex = data.tiles;
+      else europeCoastCache.set(filename, data.features);
+      europeCoastRetryAt.delete(filename);
+    }).catch(error => {
+      europeCoastRetryAt.set(filename, Date.now() + 15000);
+      console.warn("Europäische Küstendetails konnten nicht geladen werden.", error);
+    }).finally(() => {
+      europeCoastRequests.delete(filename);
+      scheduleMapLibreAdmin1ViewportSync(0);
+    }));
+}
+
+function syncEuropeCoast(map, zoom) {
+  const view = zoom >= 6.5 ? getMapLibreExpandedBounds(0) : null;
+  const canLoad = filename => !europeCoastRequests.has(filename)
+    && Date.now() >= (europeCoastRetryAt.get(filename) || 0);
+  if (!europeCoastIndex && doesBboxIntersectMapLibreBounds(EUROPE_COAST_BOUNDS, view)
+      && canLoad("index.json")) {
+    loadEuropeCoastAsset("index.json");
+  }
+  const visible = (europeCoastIndex || []).filter(([, bounds]) =>
+    doesBboxIntersectMapLibreBounds(bounds, view));
+  const paddedView = visible.length ? getMapLibreExpandedBounds(0.35) : null;
+  const padding = (europeCoastIndex || []).filter(([, bounds]) =>
+    doesBboxIntersectMapLibreBounds(bounds, paddedView));
+  const wanted = [...new Set([...visible, ...padding].map(([file]) => file))];
+  const pending = wanted.filter(file => !europeCoastCache.has(file) && canLoad(file));
+  pending.slice(0, Math.max(0, 4 - europeCoastRequests.size)).forEach(loadEuropeCoastAsset);
+  // Keep the previous coverage until every tile in the view is available.
+  // Never publish part of a newly visible set of adjoining tiles.
+  if (visible.some(([file]) => !europeCoastCache.has(file))) return;
+  const available = wanted.filter(file => europeCoastCache.has(file)).sort();
+  const signature = available.join("|");
+  const source = map.getSource(EUROPE_COAST_SOURCE);
+  if (signature === europeCoastSignature && (source || !signature)) return;
+  const data = { type: "FeatureCollection", features: available.flatMap(file => europeCoastCache.get(file)) };
+  if (source) source.setData(data);
+  else installCoastalOutline(map, EUROPE_COAST_SOURCE, data);
+  europeCoastSignature = signature;
+  const retained = new Set(wanted);
+  for (const file of europeCoastCache.keys()) {
+    if (europeCoastCache.size <= 36) break;
+    if (!retained.has(file)) europeCoastCache.delete(file);
+  }
+  orderMapLibreReadableBoundaryLayers();
+}
+
 function refreshMapLibrePilotLandPaint() {
   const map = mapLibreEngineState.map;
   if (!map) return;
@@ -5012,6 +5074,7 @@ function refreshMapLibrePilotLandPaint() {
   }
   paintCoastalOutline(map, GERMAN_OUTLINE_SOURCE, renderStyle);
   paintCoastalOutline(map, VENICE_COAST_SOURCE, renderStyle);
+  paintCoastalOutline(map, EUROPE_COAST_SOURCE, renderStyle);
   mapLibreEngineState.coastlineColor = renderStyle.outline;
   mapLibreEngineState.coastlineWidth = coastlineWidth;
 }
@@ -6844,15 +6907,18 @@ function orderMapLibreReadableBoundaryLayers() {
     // Flächen ohne kartografische Struktur werden. Küsten/Gewässer bleiben oben.
     raiseMapLibreLayersInOrder([
       MAPLIBRE_LAND_FILL_LAYER_ID,
-      ...((germanOutlineLevel || veniceCoastActive) ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
+      ...((germanOutlineLevel || veniceCoastActive || europeCoastSignature) ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
       ...getEuropeDetailLayerIds("island"),
+      ...(europeCoastSignature ? getEuropeDetailLayerIds("island", true) : []),
       GERMAN_MAP_DETAIL_ISLANDS,
+      EUROPE_COAST_SOURCE + "-land",
       GERMAN_OUTLINE_SOURCE + "-land",
       VENICE_COAST_SOURCE + "-land",
       MAPLIBRE_SEARCH_CONTEXT_FILL_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_FILL_LAYER_ID,
       MAPLIBRE_RELIEF_LAYER_ID,
       MAPLIBRE_WATER_FILL_LAYER_ID,
+      EUROPE_COAST_SOURCE + "-water",
       GERMAN_OUTLINE_SOURCE + "-water",
       VENICE_COAST_SOURCE + "-water",
       MAPLIBRE_GRATICULE_ID,
@@ -6873,10 +6939,11 @@ function orderMapLibreReadableBoundaryLayers() {
       ...getEuropeDetailLayerIds("country-overview"),
       ...getEuropeDetailLayerIds("country"),
       GERMAN_MAP_DETAIL_COUNTRY,
-      ...(!(germanOutlineLevel || veniceCoastActive) ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
-      ...getEuropeDetailLayerIds("island", true),
+      ...(!(germanOutlineLevel || veniceCoastActive || europeCoastSignature) ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
+      ...(!europeCoastSignature ? getEuropeDetailLayerIds("island", true) : []),
       GERMAN_MAP_DETAIL_COAST,
       MAPLIBRE_WATER_OUTLINE_LAYER_ID,
+      EUROPE_COAST_SOURCE + "-coast",
       GERMAN_OUTLINE_SOURCE + "-coast",
       VENICE_COAST_SOURCE + "-coast",
     ]);
@@ -6969,6 +7036,7 @@ async function syncMapLibreAdmin1LayerForSearch() {
   const tier = getMapAdministrativeDisplayTier(zoom);
   syncGermanOutline(map, zoom);
   syncVeniceCoast(map, zoom);
+  syncEuropeCoast(map, zoom);
   syncGermanMapDetail(tier);
   syncEuropeMapDetail(tier);
   syncEuropePilotViewport(tier);
