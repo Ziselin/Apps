@@ -76,6 +76,30 @@ def split_large_tiles(output, size=1.5):
         split_large_tiles(output, size / 3)
 
 
+def deduplicate_tile_edges(output):
+    index = detail.read(output / "index.json")
+    coasts = []
+    for filename, _ in index["tiles"]:
+        path = output / filename
+        document = detail.read(path)
+        for feature in document["features"]:
+            if feature["properties"]["role"] == "coast":
+                coasts.append((path, document, feature, shape(feature["geometry"])))
+    tree = STRtree([line for _, _, _, line in coasts])
+    updated = 0
+    for i, (path, document, feature, line) in enumerate(coasts):
+        # Both adjacent tiles cover a shared edge. The earlier tile owns
+        # any coincident shoreline stroke along that edge.
+        overlaps = [coasts[j][3] for j in tree.query(line, predicate="intersects")
+                    if j < i and line.intersection(coasts[j][3]).length > 1e-8]
+        if overlaps:
+            unique = line.difference(union_all(overlaps))
+            feature["geometry"] = mapping(unique)
+            path.write_bytes(detail.compact(document))
+            updated += 1
+    print(updated, "tiles with duplicate shoreline strokes removed")
+
+
 def build(repo, archive, output, resume=False):
     output.mkdir(parents=True, exist_ok=True)
     to_wgs = Transformer.from_crs(3857, 4326, always_xy=True).transform
@@ -139,6 +163,7 @@ def build(repo, archive, output, resume=False):
         "license": "ODbL 1.0", "sourceUrl": "https://osmdata.openstreetmap.de/data/land-polygons.html"}))
     print(len(tiles), "coastal tiles")
     split_large_tiles(output)
+    deduplicate_tile_edges(output)
 
 
 if __name__ == "__main__":
