@@ -5006,7 +5006,7 @@ let europeCoastIndex;
 let europeCoastSignature = "";
 
 function loadEuropeCoastAsset(filename) {
-  europeCoastRequests.set(filename, fetch(EUROPE_COAST_URL + filename + "?v=2")
+  europeCoastRequests.set(filename, fetch(EUROPE_COAST_URL + filename + "?v=3")
     .then(response => {
       if (!response.ok) throw new Error("HTTP " + response.status);
       return response.json();
