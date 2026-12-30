@@ -11,7 +11,7 @@ from shapely.ops import transform
 detail = __import__("build-europe-map-detail")
 decode = __import__("build-german-map-detail").load_geometry_helpers().decode_geometry
 CREDIT = {
-    "source": "DireÁ„o-Geral do TerritÛrio (DGT), CAOP 2025",
+    "source": "Dire√ß√£o-Geral do Territ√≥rio (DGT), CAOP 2025",
     "license": "CC BY 4.0", "processing": "Clipped and combined with OpenStreetMap coastline",
 }
 
@@ -27,7 +27,7 @@ def build(archive, directory):
         shore = union_all([decode(blob) for blob, in db.execute(
             "SELECT geom FROM cont_trocos WHERE significado_linha='Limite e Linha de Costa'")])
         maritime_limits = union_all([decode(blob) for blob, in db.execute(
-            "SELECT geom FROM cont_trocos WHERE significado_linha='Limite na ¡gua'")])
+            "SELECT geom FROM cont_trocos WHERE significado_linha='Limite na √Ågua'")])
     assert abs(shore.length - shore.intersection(land.boundary).length) < 0.1
     wgs_to_metric = Transformer.from_crs(4326, 3763, always_xy=True).transform
     metric_to_wgs = Transformer.from_crs(3763, 4326, always_xy=True).transform

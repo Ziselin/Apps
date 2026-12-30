@@ -65,9 +65,10 @@ def reconstruct(geometry, moves):
     return set_coordinates(geometry, coords)
 
 
-def align(path, countries, tree, owners, project, unproject):
+def align(path, countries, tree, owners, project, unproject, *,
+          min_shift=0.12, max_shift=MAX_SHIFT, side_probe=SIDES, allow_official=False):
     data = detail.read(path)
-    if "coastSource" in data:
+    if "coastSource" in data and not allow_official:
         return None, Counter()
     src = {f["properties"]["role"]: shape(f["geometry"]) for f in data["features"]}
     if not {"land", "water", "coast"}.issubset(src):
@@ -96,8 +97,8 @@ def align(path, countries, tree, owners, project, unproject):
         return None, Counter()
     vertices = np.array([p for _, p in candidates])
     projected_vertices = points(vertices)
-    near, distances = tree.query_nearest(projected_vertices, max_distance=MAX_SHIFT, all_matches=False, return_distance=True)
-    nonzero = distances > 0.12
+    near, distances = tree.query_nearest(projected_vertices, max_distance=max_shift, all_matches=False, return_distance=True)
+    nonzero = distances > min_shift
     origin, routes = near[:, nonzero]
     if not len(origin):
         return None, Counter()
@@ -105,7 +106,7 @@ def align(path, countries, tree, owners, project, unproject):
     measure = line_locate_point(edges, projected_vertices[origin])
     target = get_coordinates(line_interpolate_point(edges, measure))
     directions = np.array(normals)[origin]
-    dirs = directions * SIDES
+    dirs = directions * side_probe
     before = get_coordinates(line_interpolate_point(edges, np.maximum(0, measure - 10)))
     after = get_coordinates(line_interpolate_point(edges, np.minimum(length(edges), measure + 10)))
     delta = after - before
@@ -119,7 +120,7 @@ def align(path, countries, tree, owners, project, unproject):
     water_b = contains_xy(water, land_side_b)
     # A proposal on an exposed tile perimeter cannot be synchronized
     # safely. Leave the existing junction between neighboring tiles fixed.
-    too_near_edge = set(exterior.query_nearest(projected_vertices[origin], max_distance=MAX_SHIFT + 2,
+    too_near_edge = set(exterior.query_nearest(projected_vertices[origin], max_distance=max_shift + 2,
                                               all_matches=False)[0])
     moves, counts = {}, Counter()
     for country in np.unique(owners[routes]):
