@@ -4903,7 +4903,7 @@ const CASPIAN_COAST_SOURCE = "globus-caspian-coast";
 const BLACK_SEA_COAST_SOURCE = "globus-black-sea-coast";
 const REGIONAL_COASTS = [
   { source: BLACK_SEA_COAST_SOURCE, bounds: [26.5, 40.3, 42.7, 48.5],
-    prefix: "black-sea-coast", minZoom: 5.5, regionalZoom: 7.5, detailZoom: 9.5 },
+    prefix: "black-sea-coast", assetVersion: 3, minZoom: 4.4, regionalZoom: 7.5, detailZoom: 9.5 },
   { source: "globus-venice-coast", bounds: [11.98, 45.1791, 12.9073, 45.71],
     prefix: "venice-coast", detailFile: "venice-coast.geojson" },
   { source: "globus-scheldt-coast", bounds: [3.12, 51.16, 4.55, 51.94],
@@ -4988,7 +4988,7 @@ function syncRegionalCoasts(map, zoom) {
     if (level && !region.data.has(level)) {
       if (!region.requests.has(level) && Date.now() >= (region.retryAt.get(level) || 0)) {
         const name = level === "detail" && region.detailFile ? region.detailFile : `${region.prefix}-${level}.geojson`;
-        const request = fetch(`../assets/geojson/openstreetmap/${name}?v=2`)
+        const request = fetch(`../assets/geojson/openstreetmap/${name}?v=${region.assetVersion ?? 2}`)
           .then(response => {
             if (!response.ok) throw new Error("HTTP " + response.status);
             return response.json();

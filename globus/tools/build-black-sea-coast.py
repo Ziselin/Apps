@@ -15,6 +15,7 @@ AREA = Polygon([(26.5, 40.3), (28.8, 40.3), (28.95, 41.12),
 GRID = 0.000001
 LEVELS = (("overview", 0.007), ("regional", 0.0025), ("detail", 0.00065))
 CENTER = Point(33, 43)
+SYVASH_SHORE = box(33.55, 45.25, 35.6, 46.5)
 
 
 def black_sea(land):
@@ -77,11 +78,17 @@ def build(repo, archive):
     cut = AREA.boundary.buffer(5 * GRID)
     directory = repo / "assets/geojson/openstreetmap"
     previous_coordinates = 0
-    interior = AREA.buffer(-0.02)
+    # Keep one shoreline for the lagoon across all levels, and retain the
+    # original geometry at the Bosporus seam with the adjacent coast tiles.
+    simplified_area = AREA.buffer(-0.02).difference(SYVASH_SHORE)
+    fixed_water = sea.difference(simplified_area)
+    lagoon_check = SYVASH_SHORE.buffer(-0.015)
+    exact_lagoon = set_precision(sea, GRID).boundary.intersection(lagoon_check)
     for level, tolerance in LEVELS:
-        # Keep the strait mouth at the same seam as the adjacent generic tile.
-        water = set_precision(union_all([sea.simplify(tolerance, preserve_topology=True).intersection(interior),
-                                        sea.difference(interior)]), GRID).intersection(mask, grid_size=GRID)
+        simplified = sea.simplify(tolerance, preserve_topology=True)
+        water = set_precision(union_all([simplified.intersection(simplified_area), fixed_water]),
+                              GRID).intersection(mask, grid_size=GRID)
+        assert water.boundary.intersection(lagoon_check).symmetric_difference(exact_lagoon).length < 1e-8
         land = mask.difference(water, grid_size=GRID)
         coast = water.boundary.difference(cut, grid_size=GRID)
         assert water.is_valid and land.is_valid
