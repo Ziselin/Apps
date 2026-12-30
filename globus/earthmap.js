@@ -4899,15 +4899,20 @@ const germanOutline = new Map();
 const germanOutlineRequests = new Map();
 let germanOutlineLevel;
 
+const CASPIAN_COAST_SOURCE = "globus-caspian-coast";
 const REGIONAL_COASTS = [
   { source: "globus-venice-coast", bounds: [11.98, 45.1791, 12.9073, 45.71],
     prefix: "venice-coast", detailFile: "venice-coast.geojson" },
   { source: "globus-scheldt-coast", bounds: [3.12, 51.16, 4.55, 51.94],
     prefix: "scheldt-coast" },
+  { source: CASPIAN_COAST_SOURCE, bounds: [46.65, 36.5, 54.22, 47.2],
+    prefix: "caspian-coast", minZoom: 2.35, regionalZoom: Infinity, detailZoom: 6.5,
+    maskProvinceLines: true },
 ].map(region => ({ ...region, data: new Map(), requests: new Map(), retryAt: new Map(), level: null }));
 
 function regionalCoastLayers(role) {
-  return REGIONAL_COASTS.map(region => region.source + "-" + role);
+  return REGIONAL_COASTS.filter(region => role !== "water" || !region.maskProvinceLines)
+    .map(region => region.source + "-" + role);
 }
 
 function paintCoastalOutline(map, source, style) {
@@ -4970,11 +4975,12 @@ function installCoastalOutline(map, source, data) {
 }
 
 function syncRegionalCoasts(map, zoom) {
-  const view = zoom >= 5.5 ? getMapLibreExpandedBounds(0) : null;
+  const view = zoom >= 2.35 ? getMapLibreExpandedBounds(0) : null;
   let changed = false;
   for (const region of REGIONAL_COASTS) {
-    const wanted = doesBboxIntersectMapLibreBounds(region.bounds, view);
-    const level = wanted ? (zoom >= 10.5 ? "detail" : zoom >= 8.5 ? "regional" : "overview") : null;
+    const wanted = zoom >= (region.minZoom ?? 5.5) && doesBboxIntersectMapLibreBounds(region.bounds, view);
+    const level = wanted ? (zoom >= (region.detailZoom ?? 10.5) ? "detail"
+      : zoom >= (region.regionalZoom ?? 8.5) ? "regional" : "overview") : null;
     const source = map.getSource(region.source);
     if (level && !region.data.has(level)) {
       if (!region.requests.has(level) && Date.now() >= (region.retryAt.get(level) || 0)) {
@@ -5465,6 +5471,7 @@ function installMapLibrePilotWaterLayer() {
       id: MAPLIBRE_WATER_OUTLINE_LAYER_ID,
       type: "line",
       source: MAPLIBRE_WATER_SOURCE_ID,
+      filter: ["!=", ["get", "name"], "Caspian Sea"],
       paint: {
         "line-color": outline,
         "line-width": isEarthMapDarkMode() ? 1.05 : 0.85,
@@ -6914,6 +6921,13 @@ function orderMapLibreReadableBoundaryLayers() {
   if (!map?.getLayer || !map?.moveLayer) return;
   try {
     orderMapLibreBaseLayers();
+    const caspianActive = REGIONAL_COASTS.some(region => region.source === CASPIAN_COAST_SOURCE && region.level);
+    if (map.getLayer(MAPLIBRE_WATER_FILL_LAYER_ID)) {
+      const filter = caspianActive ? ["!=", ["get", "name"], "Caspian Sea"] : null;
+      if (JSON.stringify(map.getFilter(MAPLIBRE_WATER_FILL_LAYER_ID) || null) !== JSON.stringify(filter)) {
+        map.setFilter(MAPLIBRE_WATER_FILL_LAYER_ID, filter);
+      }
+    }
     // Lesbarkeitsregel: MapLibre-Layer werden hier bewusst als explizite
     // Stapelung sortiert. Relative Einfügepunkte ("vor Wasser", "vor Outline")
     // waren zu fragil, sobald Suche, Statistik und nachgeladene Admin-Layer
@@ -6937,7 +6951,7 @@ function orderMapLibreReadableBoundaryLayers() {
       EUROPE_COAST_SOURCE + "-water",
       GERMAN_OUTLINE_SOURCE + "-water",
       ...regionalCoastLayers("water"),
-      MAPLIBRE_GRATICULE_ID,
+      ...(!caspianActive ? [MAPLIBRE_GRATICULE_ID] : []),
       MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_OUTLINE_LAYER_ID,
       ...(europeBoundaryIndex?.parts || []).map(part => part.layerId),
@@ -6949,6 +6963,8 @@ function orderMapLibreReadableBoundaryLayers() {
       GERMAN_MAP_DETAIL_PROVISIONAL,
       MAPLIBRE_ADMIN1_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN1_SPECIAL_BOUNDARY_LAYER_ID,
+      CASPIAN_COAST_SOURCE + "-water",
+      ...(caspianActive ? [MAPLIBRE_GRATICULE_ID] : []),
       MAPLIBRE_ADMIN0_SPECIAL_BOUNDARY_LAYER_ID,
       MAPLIBRE_ADMIN0_BOUNDARY_LOW_LAYER_ID,
       MAPLIBRE_ADMIN0_BOUNDARY_LAYER_ID,
