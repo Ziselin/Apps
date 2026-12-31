@@ -59,6 +59,14 @@ Die Gemeindezuordnung nennt die Ausgabe und Quelle je Zeile. In Frankreich stamm
 
 Der Generator [build-gearbox-eu-statistical-keys.py](../../globus/tools/build-gearbox-eu-statistical-keys.py) verwendet den vorhandenen Globus-Suchindex, die zugehörigen Grenzdateien und amtliche Ausgaben der nationalen Statistik- und Geodatenstellen sowie von Eurostat. Er exportiert ausschließlich Schlüssel und Beziehungen. Mehrdeutige Treffer bleiben offen. Bei NUTS-Codes werden die amtliche Verwaltungsebene bzw. der Name und die beidseitige Flächenüberdeckung geprüft. Amtliche LAU-Geometrien werden nur zum Abgleich verwendet. Kann der räumliche Abgleich für dieselbe Ausgabe keinen Treffer liefern, prüft der Generator eindeutigen Namen und Flächengröße. Die CSV unterscheidet Gemeindezuordnungen eines Jahres von nachgewiesenen Beziehungen, die durch mehrere amtliche Ausgaben bestätigt wurden. Für die Slowakei werden nur Gemeindezuordnungen übernommen, die in den amtlichen Verzeichnissen von 2010 und 2024 übereinstimmen und anhand der Gemeindegeometrie von 2017 geprüft sind.
 
+### Import mit Gebietsstand
+
+`boundary_as_of` ist der Gebietsstand der Statistik im Format `JJJJ-MM-TT`. `valid_at` bleibt der Berichtszeitpunkt. Mit Gebietsstand muss der Schlüssel eine bestätigte Grenzversion treffen. GearBox wählt die passende vorhandene Fläche anhand des Landescodes, des amtlichen Schlüssels und seines Codesystems. Alternativ kann die CSV den Globus-Schlüssel angeben. Eine mitgelieferte amtliche Ausgabe oder Quellversion muss zur gewählten Fläche passen. Zeilen ohne bestätigte Version behalten ihre Daten und bekommen einen Hinweis in `boundary_match_status`.
+
+Das historische Verzeichnis enthält die bestätigten Intervalle. Der Anfang gilt einschließlich, das Ende ausschließlich. Eine bestätigte Momentaufnahme deckt ihren dokumentierten Stichtag ab. Die bestehende Zuordnung ohne Gebietsstand ist weiterhin möglich.
+
+Für Polgárdi, Bicske, Enying, Mór und Székesfehérvár ist der Stand vom 1. Januar 2013 bis zum 1. Januar 2015 belegt. Der Generator prüft die deckungsgleichen Gemeindelisten aus den amtlichen Korrespondenztabellen 2013 und 2014 und vergleicht die vorhandenen Globus-Flächen mit den vereinigten amtlichen Gemeindegeometrien von 2014. Die Gemeinde-CSV enthält die Zuordnungen für beide Jahresausgaben.
+
 ## Importprinzip für Karten
 
 Externe Formate wie GeoJSON, KML/KMZ, Shapefile oder API-Antworten werden nicht dauerhaft roh verwendet. Sie werden in ein Ziselin-Boundary-Set überführt:

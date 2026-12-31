@@ -1,0 +1,92 @@
+[
+  {
+    "boundary_key": "globus:eu-adm2:HUN:29324351B59079160651156",
+    "source_version": "hun-01.geojson",
+    "official_code": "083",
+    "official_code_system": "KSH járás",
+    "official_edition": "2014",
+    "valid_from": "2013-01-01",
+    "valid_until": "2015-01-01",
+    "source_url": "https://www.ksh.hu/docs/hun/hnk/hnk_2014.pdf",
+    "evidence": [
+      "https://njt.jog.gov.hu/jogszabaly/2012-218-20-22",
+      "https://www.ksh.hu/docs/hun/hnk/hnk_2013.pdf",
+      "https://njt.jog.gov.hu/jogszabaly/2014-308-20-22",
+      "https://gisco-services.ec.europa.eu/distribution/v2/lau/lau-2014-files.html",
+      "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2013.xlsx",
+      "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2014.xlsx"
+    ]
+  },
+  {
+    "boundary_key": "globus:eu-adm2:HUN:29324351B71845769198435",
+    "source_version": "hun-01.geojson",
+    "official_code": "082",
+    "official_code_system": "KSH járás",
+    "official_edition": "2014",
+    "valid_from": "2013-01-01",
+    "valid_until": "2015-01-01",
+    "source_url": "https://www.ksh.hu/docs/hun/hnk/hnk_2014.pdf",
+    "evidence": [
+      "https://njt.jog.gov.hu/jogszabaly/2012-218-20-22",
+      "https://www.ksh.hu/docs/hun/hnk/hnk_2013.pdf",
+      "https://njt.jog.gov.hu/jogszabaly/2014-308-20-22",
+      "https://gisco-services.ec.europa.eu/distribution/v2/lau/lau-2014-files.html",
+      "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2013.xlsx",
+      "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2014.xlsx"
+    ]
+  },
+  {
+    "boundary_key": "globus:eu-adm2:HUN:29324351B82209146768719",
+    "source_version": "hun-01.geojson",
+    "official_code": "077",
+    "official_code_system": "KSH járás",
+    "official_edition": "2014",
+    "valid_from": "2013-01-01",
+    "valid_until": "2015-01-01",
+    "source_url": "https://www.ksh.hu/docs/hun/hnk/hnk_2014.pdf",
+    "evidence": [
+      "https://njt.jog.gov.hu/jogszabaly/2012-218-20-22",
+      "https://www.ksh.hu/docs/hun/hnk/hnk_2013.pdf",
+      "https://njt.jog.gov.hu/jogszabaly/2014-308-20-22",
+      "https://gisco-services.ec.europa.eu/distribution/v2/lau/lau-2014-files.html",
+      "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2013.xlsx",
+      "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2014.xlsx"
+    ]
+  },
+  {
+    "boundary_key": "globus:eu-adm2:HUN:29324351B88573603654075",
+    "source_version": "hun-01.geojson",
+    "official_code": "079",
+    "official_code_system": "KSH járás",
+    "official_edition": "2014",
+    "valid_from": "2013-01-01",
+    "valid_until": "2015-01-01",
+    "source_url": "https://www.ksh.hu/docs/hun/hnk/hnk_2014.pdf",
+    "evidence": [
+      "https://njt.jog.gov.hu/jogszabaly/2012-218-20-22",
+      "https://www.ksh.hu/docs/hun/hnk/hnk_2013.pdf",
+      "https://njt.jog.gov.hu/jogszabaly/2014-308-20-22",
+      "https://gisco-services.ec.europa.eu/distribution/v2/lau/lau-2014-files.html",
+      "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2013.xlsx",
+      "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2014.xlsx"
+    ]
+  },
+  {
+    "boundary_key": "globus:eu-adm2:HUN:29324351B96157182813674",
+    "source_version": "hun-01.geojson",
+    "official_code": "085",
+    "official_code_system": "KSH járás",
+    "official_edition": "2014",
+    "valid_from": "2013-01-01",
+    "valid_until": "2015-01-01",
+    "source_url": "https://www.ksh.hu/docs/hun/hnk/hnk_2014.pdf",
+    "evidence": [
+      "https://njt.jog.gov.hu/jogszabaly/2012-218-20-22",
+      "https://www.ksh.hu/docs/hun/hnk/hnk_2013.pdf",
+      "https://njt.jog.gov.hu/jogszabaly/2014-308-20-22",
+      "https://gisco-services.ec.europa.eu/distribution/v2/lau/lau-2014-files.html",
+      "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2013.xlsx",
+      "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28_2014.xlsx"
+    ]
+  }
+]

@@ -6183,7 +6183,7 @@ const GEARBOX_EU_ADM2_PREFIX = "globus:eu-adm2:";
 const GEARBOX_EU_ADM2_HEADERS = [
   "boundary_key", "boundary_label", "iso3", "country", "territory_type", "source_level",
   "official_code", "official_code_system", "official_edition", "official_source_url",
-  "boundary_as_of", "source_version", "source_url",
+  "boundary_as_of", "boundary_valid_from", "boundary_valid_until", "source_version", "source_url",
 ];
 
 const GEARBOX_EU_ADM2_DATASETS = "../assets/geo-archive/datasets/";
@@ -6208,13 +6208,114 @@ function getGearBoxEuAdm2Metadata(row, officialKeys) {
   return { ...row, official_code, official_code_system, official_edition, official_source_url };
 }
 
+let gearBoxEuAdm2HistoricalPromise;
+let gearBoxEuAdm2HistoricalVersions = [];
+
+function loadGearBoxEuAdm2HistoricalVersions() {
+  gearBoxEuAdm2HistoricalPromise ??= fetch(GEARBOX_EU_ADM2_DATASETS + "gearbox-eu-adm2-historical-versions.json?v=1")
+    .then(response => {
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      return response.json();
+    }).then(versions => {
+      if (!Array.isArray(versions)) throw new Error("Ungültiges Verzeichnis historischer Grenzen");
+      gearBoxEuAdm2HistoricalVersions = versions;
+      return versions;
+    }).catch(error => {
+      gearBoxEuAdm2HistoricalPromise = null;
+      throw error;
+    });
+  return gearBoxEuAdm2HistoricalPromise;
+}
+
+function readGearBoxBoundaryDate(row) {
+  return String(getGearBoxRowValue(row, "boundary_as_of") || "").trim();
+}
+
+function isGearBoxBoundaryDate(date) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
+  const parsed = new Date(date + "T00:00:00Z");
+  return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === date;
+}
+
+function getGearBoxTemporalVersions(catalogRow) {
+  const versions = gearBoxEuAdm2HistoricalVersions.filter(version =>
+    version.boundary_key === catalogRow.boundary_key && version.source_version === catalogRow.source_version);
+  // A dated official snapshot is evidence for that day only.
+  if (!catalogRow.boundary_as_of) return versions;
+  return [...versions, { ...catalogRow, snapshot: catalogRow.boundary_as_of }];
+}
+
+function matchesGearBoxTemporalVersion(row, version, date) {
+  if (version.snapshot ? date !== version.snapshot
+    : date < version.valid_from || date >= version.valid_until) return false;
+  return ["official_code_system", "official_code", "official_edition", "source_version"].every(field => {
+    const value = String(getGearBoxRowValue(row, field) || "").trim();
+    return !value || value === version[field];
+  });
+}
+
+function getGearBoxTemporalError(row) {
+  const date = readGearBoxBoundaryDate(row);
+  return isGearBoxBoundaryDate(date)
+    ? `Keine bestätigte Grenzversion für den Gebietsstand ${date}.`
+    : `Ungültiger Gebietsstand „${date}“. Bitte JJJJ-MM-TT verwenden.`;
+}
+
+async function resolveGearBoxEuAdm2DatedRows(parsed) {
+  const rows = parsed.rows.filter(row => readGearBoxBoundaryDate(row)
+    && (isGearBoxEuAdm2Row(row) || getGearBoxRowValue(row, "official_code")));
+  if (!rows.length) return 0;
+  const [index] = await Promise.all([ensureEuropeBoundaryIndex(), loadGearBoxEuAdm2HistoricalVersions()]);
+  if (!index) throw new Error("Das EU-Gebietsverzeichnis fehlt.");
+  const byCountry = new Map();
+  for (const record of index.statisticalAdm2.values()) {
+    if (!record) continue;
+    const versions = getGearBoxTemporalVersions(record.row);
+    if (!versions.length) continue;
+    const country = record.row.iso3;
+    if (!byCountry.has(country)) byCountry.set(country, []);
+    byCountry.get(country).push(...versions);
+  }
+  const header = (name) => {
+    const existing = parsed.headers.find(value => value.toLowerCase() === name);
+    if (existing) return existing;
+    parsed.headers.push(name);
+    return name;
+  };
+  const keyHeader = header("boundary_key");
+  const versionHeader = header("source_version");
+  const statusHeader = header("boundary_match_status");
+  let missing = 0;
+  for (const row of rows) {
+    const date = readGearBoxBoundaryDate(row);
+    const inputKey = String(getGearBoxRowValue(row, "boundary_key") || "").trim();
+    const key = inputKey.startsWith(GEARBOX_EU_ADM2_PREFIX + "unresolved:") ? "" : inputKey;
+    const country = String(getGearBoxRowValue(row, "iso3") || index.statisticalAdm2.get(key)?.row.iso3 || "").trim().toUpperCase();
+    const candidates = isGearBoxBoundaryDate(date) && (key || getGearBoxRowValue(row, "official_code_system"))
+      ? (byCountry.get(country) || []).filter(version =>
+        (!key || key === version.boundary_key) && matchesGearBoxTemporalVersion(row, version, date))
+      : [];
+    if (candidates.length === 1) {
+      row[keyHeader] = candidates[0].boundary_key;
+      row[versionHeader] = candidates[0].source_version;
+      row[statusHeader] = "";
+    } else {
+      missing += 1;
+      row[keyHeader] = key || GEARBOX_EU_ADM2_PREFIX + "unresolved:" + country
+        + ":" + String(getGearBoxRowValue(row, "official_code"));
+      row[statusHeader] = getGearBoxTemporalError(row);
+    }
+  }
+  return missing;
+}
+
 function getGearBoxEuAdm2OfficialJoinKey(iso3, system, code, edition) {
   return JSON.stringify([iso3.toUpperCase(), system, code, edition].map(value => value.trim()));
 }
 
 async function resolveGearBoxEuAdm2OfficialCodes(parsed) {
-  const rows = parsed.rows.filter(row => !getGearBoxRowValue(row, "boundary_key")
-    && getGearBoxRowValue(row, "official_code"));
+  const rows = parsed.rows.filter(row => !readGearBoxBoundaryDate(row)
+    && !getGearBoxRowValue(row, "boundary_key") && getGearBoxRowValue(row, "official_code"));
   if (!rows.length) return;
   const [index, officialKeys] = await Promise.all([ensureEuropeBoundaryIndex(), loadGearBoxEuAdm2OfficialKeys()]);
   if (!index) throw new Error("Das EU-Gebietsverzeichnis fehlt.");
@@ -6268,7 +6369,9 @@ function isGearBoxEuAdm2Row(row) {
 async function resolveGearBoxEuAdm2Rows(rows, taskContext) {
   const resolved = new Map();
   if (!rows.length) return resolved;
-  const catalog = (await ensureEuropeBoundaryIndex())?.statisticalAdm2;
+  const [index] = await Promise.all([ensureEuropeBoundaryIndex(),
+    rows.some(readGearBoxBoundaryDate) ? loadGearBoxEuAdm2HistoricalVersions() : null]);
+  const catalog = index?.statisticalAdm2;
   const keys = new Set(rows.map(row => getGearBoxRowValue(row, "boundary_key")));
   const records = [...keys].map(key => catalog?.get(key)).filter(Boolean)
     .sort((a, b) => a.parts[0].filename.localeCompare(b.parts[0].filename));
@@ -6294,8 +6397,14 @@ function matchGearBoxEuAdm2Row(row, entry) {
   const version = String(getGearBoxRowValue(row, "source_version") || "").trim();
   const key = getGearBoxRowValue(row, "boundary_key");
   const catalogRow = europeBoundaryIndex?.statisticalAdm2.get(key)?.row;
-  return catalogRow && (!country || country === catalogRow.iso3)
-    && (!version || version === catalogRow.source_version) ? entry : null;
+  if (!catalogRow || (country && country !== catalogRow.iso3)
+    || (version && version !== catalogRow.source_version)) return null;
+  const date = readGearBoxBoundaryDate(row);
+  if (!date) return entry;
+  if (!isGearBoxBoundaryDate(date)) return null;
+  const matches = getGearBoxTemporalVersions(catalogRow).filter(candidate =>
+    matchesGearBoxTemporalVersion(row, candidate, date));
+  return matches.length === 1 ? entry : null;
 }
 
 function createEuropeBoundaryIndex(countries) {
@@ -15756,7 +15865,8 @@ function rebuildGearBoxDataLayerMatches(layer, catalogMatches = null) {
     missing: rows
       .filter((row) => !resolveEntry(row))
       .slice(0, 12)
-      .map((row) => getGearBoxRowValue(row, tableKey) || getGearBoxRowValue(row, "boundary_label") || getGearBoxRowValue(row, "boundary_key") || "—"),
+      .map((row) => getGearBoxRowValue(row, "boundary_match_status")
+        || getGearBoxRowValue(row, tableKey) || getGearBoxRowValue(row, "boundary_label") || getGearBoxRowValue(row, "boundary_key") || "—"),
   };
   return layer;
 }
@@ -16043,7 +16153,9 @@ async function importGearBoxCsvDraftToProject() {
     return null;
   }
   const parsed = parseDelimitedRows(draft.csvCode, draft.delimiter || ";", draft.hasHeader !== false);
+  let unconfirmedDates;
   try {
+    unconfirmedDates = await resolveGearBoxEuAdm2DatedRows(parsed);
     await resolveGearBoxEuAdm2OfficialCodes(parsed);
   } catch {
     showEarthMapFeedback("Die amtlichen EU-Gebietsschlüssel konnten nicht geladen werden.");
@@ -16107,7 +16219,12 @@ async function importGearBoxCsvDraftToProject() {
   }, 120);
   renderWorkspace();
   requestPreviewDataLayerSync();
-  showEarthMapFeedback(`${isSearchImport ? "Suchkarte" : "Statistik"} „${layer.title || "Daten"}“ wurde im Projekt „${project.title || "EarthMap"}“ gespeichert.`);
+  if (unconfirmedDates) {
+    showEarthMapFeedback(`Für ${unconfirmedDates} Zeile(n) fehlt eine bestätigte Grenzversion zum angegebenen Gebietsstand. Diese Zeilen bleiben ohne Kartenfläche.`,
+      { tone: "warning", timeout: 8000 });
+  } else {
+    showEarthMapFeedback(`${isSearchImport ? "Suchkarte" : "Statistik"} „${layer.title || "Daten"}“ wurde im Projekt „${project.title || "EarthMap"}“ gespeichert.`);
+  }
   return layer;
 }
 
@@ -16166,7 +16283,7 @@ Ziel:
 - Für alle angefragten Boundaries müssen Werte angegeben werden. Die CSV soll keine Auswahl, keine Stichprobe und keine bloße Rangliste sein.
 - Die Daten sollen auf diesem administrativen Level dargestellt werden: ${getGearBoxAdminLevelPromptHint(adminLevel)}
 - ${getGearBoxScopePromptHint(scopeText)}
-${adminLevel === "EU_ADM2" ? "- Verwende nur boundary_key und source_version aus der beigefügten CSV globus-eu-adm2-schluessel.csv. Übernimm iso3 und die Schlüsselfelder unverändert, auch führende Nullen. Das Verzeichnis bezeichnet die in Globus verfügbaren Einheiten je Land. Prüfe, ob die amtliche Einheit und der Gebietsstand der Statistik zur ausgewählten Kartengeometrie passen. Ein leeres boundary_as_of ist kein bestätigter Gebietsstand. Lass bei ungeklärter Zuordnung den Wert leer und erläutere den Grund. Für Gemeindedaten verwende zusätzlich die CSV mit Gemeindezuordnungen, soweit ihr Gebietsstand zum Datensatz passt. Eine Jahresausgabe ist kein bestätigtes Tagesdatum. Fordere keine Grenzdatei an. Füge source_version als CSV-Spalte hinzu." : ""}
+${adminLevel === "EU_ADM2" ? "- Verwende nur boundary_key und source_version aus der beigefügten CSV globus-eu-adm2-schluessel.csv. Übernimm iso3 und die Schlüsselfelder unverändert, auch führende Nullen. Das Verzeichnis bezeichnet die in Globus verfügbaren Einheiten je Land. Prüfe, ob die amtliche Einheit und der Gebietsstand der Statistik zur ausgewählten Kartengeometrie passen. Setze boundary_as_of (JJJJ-MM-TT) auf den Gebietsstand der Statistik, wenn er bekannt ist. Das Berichtsjahr gehört separat in valid_at. boundary_valid_from gilt einschließlich, boundary_valid_until ausschließlich. Ein leeres boundary_as_of ist kein bestätigter Gebietsstand. Lass bei ungeklärter Zuordnung den Wert leer und erläutere den Grund. Für Gemeindedaten verwende zusätzlich die CSV mit Gemeindezuordnungen, soweit ihr Gebietsstand zum Datensatz passt. Eine Jahresausgabe ist kein bestätigtes Tagesdatum. Fordere keine Grenzdatei an. Füge source_version als CSV-Spalte hinzu." : ""}
 - Aggregiere feinere Daten nur mit einer amtlich belegten Zuordnung zum selben Gebietsstand. Summiere additive Mengen. Berechne Quoten aus summierten Zählern und Bezugsgrößen. Nutze einen arithmetischen Mittelwert nur, wenn er für die Kennzahl fachlich vorgesehen ist. Melde fehlende Zuordnungen oder Gewichte.
 - Nutze keine journalistischen Kurzmeldungen, Ranglisten oder Extremwertmeldungen als vollständige Datengrundlage, wenn eine eigentliche Datentabelle existiert.
 - Wenn eine Quelle nur Beispiele, Minimum/Maximum oder ausgewählte Regionen nennt, gib keine scheinbar vollständige Tabelle aus. Notiere dann außerhalb des Codeblocks knapp, dass die Quelle für eine vollständige Kartierung nicht ausreicht.
@@ -16542,14 +16659,23 @@ function createGearBoxPromptPanel() {
     keys.addEventListener("click", async () => {
       keys.disabled = true;
       try {
-        const [index, officialKeys] = await Promise.all([ensureEuropeBoundaryIndex(), loadGearBoxEuAdm2OfficialKeys()]);
+        const [index, officialKeys] = await Promise.all([ensureEuropeBoundaryIndex(), loadGearBoxEuAdm2OfficialKeys(),
+          loadGearBoxEuAdm2HistoricalVersions()]);
         const catalog = index?.statisticalAdm2;
         if (!catalog?.size) {
           showEarthMapFeedback("Die EU-Gebietsschlüssel konnten nicht geladen werden.");
           return;
         }
-        const rows = [...catalog.values()].filter(Boolean)
-          .map(record => getGearBoxEuAdm2Metadata(record.row, officialKeys));
+        const rows = [...catalog.values()].filter(Boolean).flatMap(record => {
+          const base = getGearBoxEuAdm2Metadata(record.row, officialKeys);
+          const historic = getGearBoxTemporalVersions(record.row).filter(version => !version.snapshot);
+          const dated = historic.map(version => ({
+            ...base, ...version, boundary_as_of: version.valid_from,
+            boundary_valid_from: version.valid_from, boundary_valid_until: version.valid_until,
+            official_source_url: version.source_url, source_url: base.source_url,
+          }));
+          return dated.length && !base.official_code ? dated : [base, ...dated];
+        });
         const csvText = serializeDelimitedRows(GEARBOX_EU_ADM2_HEADERS, rows);
         downloadBlob(new Blob(["\uFEFF", csvText], { type: "text/csv;charset=utf-8" }), "globus-eu-adm2-schluessel.csv");
       } catch {
@@ -16560,7 +16686,7 @@ function createGearBoxPromptPanel() {
     });
     const communes = document.createElement("a");
     communes.className = "secondary-button";
-    communes.href = GEARBOX_EU_ADM2_DATASETS + "gearbox-eu-adm2-municipality-links.csv?v=2";
+    communes.href = GEARBOX_EU_ADM2_DATASETS + "gearbox-eu-adm2-municipality-links.csv?v=3";
     communes.download = "globus-eu-gemeindezuordnungen.csv";
     communes.textContent = "Gemeindezuordnungen als CSV";
     actions.append(keys, communes);

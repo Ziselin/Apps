@@ -18,6 +18,7 @@ from shapely.geometry import shape
 from shapely.geometry.polygon import orient
 
 national = import_module("gearbox-national-statistical-sources")
+historical = import_module("gearbox-historical-statistical-sources")
 
 EU = dict(zip(
     "AUT BEL BGR HRV CYP CZE DNK EST FIN FRA GRC HUN IRL ITA LVA LTU LUX MLT NLD POL PRT ROU SVK SVN ESP SWE".split(),
@@ -252,7 +253,8 @@ def build(stage, root):
                                                 for f in lau_features[EU[iso]]) for iso in LAU}
     references = {}
     versions = {}
-    for iso, country, name, key, version, year, geometry in catalog(stage, root):
+    boundary_catalog = list(catalog(stage, root))
+    for iso, country, name, key, version, year, geometry in boundary_catalog:
         if iso == "FRA":
             code, system, edition, url = departments[folded(name)], "INSEE COG DEP", "2022-01-01", INSEE
         elif iso == "ESP":
@@ -315,7 +317,11 @@ def build(stage, root):
     with (output / "gearbox-eu-adm2-statistical-keys.json").open("w", encoding="utf-8", newline="\n") as file:
         json.dump(references, file, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
         file.write("\n")
-    links = list(municipality_links(stage, versions, references))
+    historical_versions, historical_links = historical.build(stage, boundary_catalog)
+    with (output / "gearbox-eu-adm2-historical-versions.json").open("w", encoding="utf-8", newline="\n") as file:
+        json.dump(historical_versions, file, ensure_ascii=False, indent=2)
+        file.write("\n")
+    links = [*municipality_links(stage, versions, references), *historical_links]
     national_keys = {(key.split(":")[2], values[0]): key for key, values in references.items()}
     for iso, (system, edition, _, (_, source_links)) in registers.items():
         link_edition = {"CYP": "2017", "EST": "2016", "SVK": "2017"}.get(iso, edition)
