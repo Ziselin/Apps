@@ -4909,7 +4909,7 @@ const REGIONAL_COASTS = [
   { source: "globus-scheldt-coast", bounds: [3.12, 51.16, 4.55, 51.94],
     prefix: "scheldt-coast" },
   { source: CASPIAN_COAST_SOURCE, bounds: [46.65, 36.5, 54.22, 47.2],
-    prefix: "caspian-coast", minZoom: 2.35, regionalZoom: Infinity, detailZoom: 6.5,
+    prefix: "caspian-coast", minZoom: 0, regionalZoom: Infinity, detailZoom: 6.5,
     maskProvinceLines: true },
 ].map(region => ({ ...region, data: new Map(), requests: new Map(), retryAt: new Map(), level: null }));
 
@@ -4978,7 +4978,7 @@ function installCoastalOutline(map, source, data) {
 }
 
 function syncRegionalCoasts(map, zoom) {
-  const view = zoom >= 2.35 ? getMapLibreExpandedBounds(0) : null;
+  const view = getMapLibreExpandedBounds(0);
   let changed = false;
   for (const region of REGIONAL_COASTS) {
     const wanted = zoom >= (region.minZoom ?? 5.5) && doesBboxIntersectMapLibreBounds(region.bounds, view);
@@ -5425,6 +5425,7 @@ function installMapLibrePilotLandLayer(detail = "start") {
     mapLibreEngineState.error = "";
     map.resize?.();
     orderMapLibreReadableBoundaryLayers();
+    syncRegionalCoasts(map, map.getZoom());
     updateMapLibreDiagnosticsFrame();
     return true;
   } catch (error) {
