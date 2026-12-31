@@ -49,6 +49,16 @@ Die GearBox speichert nicht die Geometrie und nicht die fachliche Boundary-Wahrh
 
 So bleiben Kartenarchiv und Statistikdaten getrennt. Eine CSV darf ersetzt oder neu erzeugt werden, ohne die Boundaries zu verändern.
 
+## Amtliche Schlüssel für EU-Statistiken
+
+Das GearBox-Verzeichnis verweist auf die vorhandenen Gebietsflächen des Globus-Suchindex. Der CSV-Import akzeptiert den Globus-Schlüssel oder die eindeutige Kombination aus `iso3`, `official_code_system`, `official_code` und `official_edition`. Schlüssel bleiben Text, auch wenn sie mit Nullen beginnen.
+
+Die amtliche Ausgabe steht in `official_edition`. Sie beschreibt das Schlüsselverzeichnis. Ein exakter Gültigkeitsstichtag der Fläche steht separat in `boundary_as_of`, sofern belegt. `source_version` bezeichnet die Dateien der vorhandenen Geometrie. Bei mehrteiligen Gebieten kann ein statistischer Schlüssel auf mehrere vorhandene Suchflächen verweisen.
+
+Die Gemeindezuordnung nennt die Ausgabe und Quelle je Zeile. In Frankreich stammt das Elterngebiet direkt aus `DEP` im COG vom 1. Januar 2022. In Spanien ergibt es sich aus dem Provinzteil des amtlichen Gemeindeschlüssels im LAU-Verzeichnis von 2018. Für geprüfte NUTS-3-Gebiete stammen die Beziehungen direkt aus den Eurostat-Zuordnungstabellen für das Jahr der jeweiligen Globus-Geometrie. Bei Gebieten, die bereits Gemeinden sind, dient der amtliche LAU-Code direkt als Statistikschlüssel.
+
+Der Generator [build-gearbox-eu-statistical-keys.py](../../globus/tools/build-gearbox-eu-statistical-keys.py) verwendet den vorhandenen Globus-Suchindex, die zugehörigen Grenzdateien und amtliche Ausgaben der nationalen Statistik- und Geodatenstellen sowie von Eurostat. Er exportiert ausschließlich Schlüssel und Beziehungen. Mehrdeutige Treffer bleiben offen. Bei NUTS-Codes werden die amtliche Verwaltungsebene bzw. der Name und die beidseitige Flächenüberdeckung geprüft. Amtliche LAU-Geometrien werden nur zum Abgleich verwendet. Kann der räumliche Abgleich für dieselbe Ausgabe keinen Treffer liefern, prüft der Generator eindeutigen Namen und Flächengröße. Die CSV unterscheidet Gemeindezuordnungen eines Jahres von nachgewiesenen Beziehungen, die durch mehrere amtliche Ausgaben bestätigt wurden. Für die Slowakei werden nur Gemeindezuordnungen übernommen, die in den amtlichen Verzeichnissen von 2010 und 2024 übereinstimmen und anhand der Gemeindegeometrie von 2017 geprüft sind.
+
 ## Importprinzip für Karten
 
 Externe Formate wie GeoJSON, KML/KMZ, Shapefile oder API-Antworten werden nicht dauerhaft roh verwendet. Sie werden in ein Ziselin-Boundary-Set überführt:

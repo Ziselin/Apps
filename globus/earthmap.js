@@ -6176,14 +6176,138 @@ function getEuropeBoundaryStableId(iso3, level, id, filename) {
     : `geoboundaries:europe-pilot-v1:${iso3}:${level}:${id}`;
 }
 
+const GEARBOX_EU_ADM2_COUNTRIES = new Set(
+  "AUT BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA LVA LTU LUX MLT NLD POL PRT ROU SVK SVN ESP SWE".split(" ")
+);
+const GEARBOX_EU_ADM2_PREFIX = "globus:eu-adm2:";
+const GEARBOX_EU_ADM2_HEADERS = [
+  "boundary_key", "boundary_label", "iso3", "country", "territory_type", "source_level",
+  "official_code", "official_code_system", "official_edition", "official_source_url",
+  "boundary_as_of", "source_version", "source_url",
+];
+
+const GEARBOX_EU_ADM2_DATASETS = "../assets/geo-archive/datasets/";
+let gearBoxEuAdm2OfficialKeys;
+
+function loadGearBoxEuAdm2OfficialKeys() {
+  gearBoxEuAdm2OfficialKeys ??= fetch(GEARBOX_EU_ADM2_DATASETS + "gearbox-eu-adm2-statistical-keys.json?v=2")
+    .then(response => {
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      return response.json();
+    }).catch(error => {
+      gearBoxEuAdm2OfficialKeys = null;
+      throw error;
+    });
+  return gearBoxEuAdm2OfficialKeys;
+}
+
+function getGearBoxEuAdm2Metadata(row, officialKeys) {
+  const match = officialKeys[row.boundary_key];
+  if (!match || match[4] !== row.source_version) return row;
+  const [official_code, official_code_system, official_edition, official_source_url] = match;
+  return { ...row, official_code, official_code_system, official_edition, official_source_url };
+}
+
+function getGearBoxEuAdm2OfficialJoinKey(iso3, system, code, edition) {
+  return JSON.stringify([iso3.toUpperCase(), system, code, edition].map(value => value.trim()));
+}
+
+async function resolveGearBoxEuAdm2OfficialCodes(parsed) {
+  const rows = parsed.rows.filter(row => !getGearBoxRowValue(row, "boundary_key")
+    && getGearBoxRowValue(row, "official_code"));
+  if (!rows.length) return;
+  const [index, officialKeys] = await Promise.all([ensureEuropeBoundaryIndex(), loadGearBoxEuAdm2OfficialKeys()]);
+  if (!index) throw new Error("Das EU-Gebietsverzeichnis fehlt.");
+  const byOfficialCode = new Map();
+  for (const record of index.statisticalAdm2.values()) {
+    if (!record) continue;
+    const row = getGearBoxEuAdm2Metadata(record.row, officialKeys);
+    if (!row.official_code) continue;
+    const joinKey = getGearBoxEuAdm2OfficialJoinKey(row.iso3, row.official_code_system,
+      row.official_code, row.official_edition);
+    byOfficialCode.set(joinKey, byOfficialCode.has(joinKey) ? null : row.boundary_key);
+  }
+  const boundaryHeader = parsed.headers.find(header => header.toLowerCase() === "boundary_key") || "boundary_key";
+  if (!parsed.headers.includes(boundaryHeader)) parsed.headers.unshift(boundaryHeader);
+  for (const row of rows) {
+    const fields = ["iso3", "official_code_system", "official_code", "official_edition"]
+      .map(field => String(getGearBoxRowValue(row, field) || ""));
+    const joinKey = getGearBoxEuAdm2OfficialJoinKey(...fields);
+    row[boundaryHeader] = byOfficialCode.get(joinKey)
+      || GEARBOX_EU_ADM2_PREFIX + "unresolved:" + fields.join(":");
+  }
+}
+
+function createGearBoxEuAdm2Record(entry, dataset, aliases, parts = [entry]) {
+  // For the German BKG index, the first alias is the verified five-digit SKZ.
+  const officialCode = entry.iso3 === "DEU" && /^\d{5}$/.test(aliases[0]) ? aliases[0] : "";
+  return {
+    parts,
+    row: {
+      boundary_key: GEARBOX_EU_ADM2_PREFIX + entry.iso3 + ":" + (officialCode || entry.ids[0]),
+      boundary_label: entry.label,
+      iso3: entry.iso3,
+      country: dataset.country,
+      territory_type: dataset.subdivision,
+      source_level: dataset.level,
+      official_code: officialCode,
+      official_code_system: officialCode ? "BKG SKZ" : "",
+      official_edition: officialCode ? "2026-01-01" : "",
+      official_source_url: officialCode ? "https://gdz.bkg.bund.de/" : "",
+      boundary_as_of: entry.filename === "../v3/deu-bkg-2026.geojson" ? "2026-01-01" : "",
+      source_version: [...new Set(parts.map(part => part.filename))].join("|"),
+      source_url: [...new Set(parts.map(part => new URL(part.filename, EUROPE_PILOT_URL).href))].join(" | "),
+    },
+  };
+}
+
+function isGearBoxEuAdm2Row(row) {
+  return String(getGearBoxRowValue(row, "boundary_key")).startsWith(GEARBOX_EU_ADM2_PREFIX);
+}
+
+async function resolveGearBoxEuAdm2Rows(rows, taskContext) {
+  const resolved = new Map();
+  if (!rows.length) return resolved;
+  const catalog = (await ensureEuropeBoundaryIndex())?.statisticalAdm2;
+  const keys = new Set(rows.map(row => getGearBoxRowValue(row, "boundary_key")));
+  const records = [...keys].map(key => catalog?.get(key)).filter(Boolean)
+    .sort((a, b) => a.parts[0].filename.localeCompare(b.parts[0].filename));
+  for (const record of records) {
+    if (taskContext.shouldPause?.()) break;
+    const key = record.row.boundary_key;
+    const parts = await Promise.all(record.parts.map(part => resolveEuropePilotSearchRecord(part)));
+    if (parts.every(part => hasDrawableBoundaryFeature(part?.feature))) {
+      const first = parts[0];
+      if (parts.length === 1) resolved.set(key, first);
+      else {
+        const coordinates = parts.flatMap(part => getFeaturePolygonCoordinates(part.feature));
+        resolved.set(key, { ...first, feature: { ...first.feature, geometry: { type: "MultiPolygon", coordinates } } });
+      }
+    }
+    await taskContext.yield?.();
+  }
+  return resolved;
+}
+
+function matchGearBoxEuAdm2Row(row, entry) {
+  const country = String(getGearBoxRowValue(row, "iso3") || "").trim().toUpperCase();
+  const version = String(getGearBoxRowValue(row, "source_version") || "").trim();
+  const key = getGearBoxRowValue(row, "boundary_key");
+  const catalogRow = europeBoundaryIndex?.statisticalAdm2.get(key)?.row;
+  return catalogRow && (!country || country === catalogRow.iso3)
+    && (!version || version === catalogRow.source_version) ? entry : null;
+}
+
 function createEuropeBoundaryIndex(countries) {
   const entries = [];
   const parts = [];
   const lookup = new Map();
   const stableIds = new Map();
   const countryNames = new Set();
+  const statisticalAdm2 = new Map();
   for (const [iso3, dataset] of Object.entries(countries)) {
     countryNames.add(normalizeEuropeBoundaryName(dataset.country));
+    const statisticalEntries = new Map();
     for (const [filename, bbox] of Object.entries(dataset.parts)) {
       const key = filename.startsWith("../") ? iso3.toLowerCase() : filename.replace(/\.geojson$/, "");
       parts.push({ iso3, filename, bbox, layerId: EUROPE_BOUNDARY_LAYER_PREFIX + key });
@@ -6211,24 +6335,35 @@ function createEuropeBoundaryIndex(countries) {
       const entry = { iso3, ids, filename, label, tokens, stableId };
       entries.push(entry);
       stableIds.set(normalizeSearchText(stableId), entry);
+      if (GEARBOX_EU_ADM2_COUNTRIES.has(iso3)) statisticalEntries.set(ids[0], { entry, sourceAliases });
       for (const token of tokens) {
         const matches = lookup.get(token) || [];
         matches.push(entry);
         lookup.set(token, matches);
       }
     }
+    const groups = new Map((dataset.statisticalGroups || []).map(([id, ...members]) => [id, members]));
+    const joined = new Set([...groups.values()].flat());
+    for (const [id, { entry, sourceAliases }] of statisticalEntries) {
+      if (joined.has(id)) continue;
+      const parts = [entry, ...(groups.get(id) || []).map(member => statisticalEntries.get(member)?.entry)];
+      if (parts.some(part => !part)) continue;
+      const record = createGearBoxEuAdm2Record(entry, dataset, sourceAliases, parts);
+      const key = record.row.boundary_key;
+      statisticalAdm2.set(key, statisticalAdm2.has(key) ? null : record);
+    }
   }
   for (const alias of [...MAP_SEARCH_COUNTRY_ALIASES, ...MAP_SEARCH_UNION_ALIASES]) {
     for (const name of alias.names) countryNames.add(normalizeEuropeBoundaryName(name));
   }
-  return { countries, entries, parts, lookup, stableIds, countryNames };
+  return { countries, entries, parts, lookup, stableIds, countryNames, statisticalAdm2 };
 }
 
 function ensureEuropeBoundaryIndex() {
   if (!europeBoundaryIndexPromise) {
     europeBoundaryIndexPromise = loadEarthMapScriptAsset(
       "europe-boundary-search-index",
-      "config/europe-pilot-index.js?v=4",
+      "config/europe-pilot-index.js?v=5",
       () => Boolean(window.EarthMapEuropePilotIndex),
     ).then(() => {
       if (!window.EarthMapEuropePilotIndex) {
@@ -10146,7 +10281,10 @@ function scheduleGearBoxLayerGeometryHydration(layer, options = {}) {
       return;
     }
     try {
-      const completed = await ensureGearBoxBoundaryChunksForRowsInBatches(rows, taskContext);
+      const catalogRows = rows.filter(isGearBoxEuAdm2Row);
+      const otherRows = catalogRows.length ? rows.filter(row => !isGearBoxEuAdm2Row(row)) : rows;
+      const completed = !otherRows.length || await ensureGearBoxBoundaryChunksForRowsInBatches(otherRows, taskContext);
+      const catalogMatches = completed ? await resolveGearBoxEuAdm2Rows(catalogRows, taskContext) : null;
       if (reloadSerial && layer._projectDataLayerReloadSerial !== reloadSerial) return;
       if (layer._gearBoxHydrationRevision !== hydrationRevision) return;
       if (!completed || taskContext.shouldPause?.()) {
@@ -10161,7 +10299,7 @@ function scheduleGearBoxLayerGeometryHydration(layer, options = {}) {
       await taskContext.yield?.();
       if (reloadSerial && layer._projectDataLayerReloadSerial !== reloadSerial) return;
       if (layer._gearBoxHydrationRevision !== hydrationRevision) return;
-      rebuildGearBoxDataLayerMatches(layer);
+      rebuildGearBoxDataLayerMatches(layer, catalogMatches);
       persistProjects();
       syncMapLibreSearchHighlight({ syncAdmin1: false });
       if (!taskContext.shouldPause?.()) {
@@ -15464,6 +15602,7 @@ function findEarthMapBoundaryEntryByKeys(keys, boundaryIndex, options = {}) {
 }
 
 function findGearBoxBoundaryEntryForRow(row, boundaryIndex, preferredTableKey = "", options = {}) {
+  if (isGearBoxEuAdm2Row(row)) return null;
   const indexedEntry = findEarthMapBoundaryEntryByKeys(getGearBoxRowMatchKeys(row, preferredTableKey), boundaryIndex, options);
   if (indexedEntry) return indexedEntry;
   const loadedAdmin1Entry = findLoadedAdmin1ChunkEntryForRow(row, preferredTableKey);
@@ -15563,7 +15702,7 @@ function getDataLayerMatchDisplayStyle(layer, match) {
   };
 }
 
-function rebuildGearBoxDataLayerMatches(layer) {
+function rebuildGearBoxDataLayerMatches(layer, catalogMatches = null) {
   if (!layer?.table) return layer;
   const rows = Array.isArray(layer.table.rows) ? layer.table.rows : [];
   const headers = Array.isArray(layer.table.headers) ? layer.table.headers : [];
@@ -15573,8 +15712,14 @@ function rebuildGearBoxDataLayerMatches(layer) {
   const valueKey = getActiveGearBoxValueKey(layer) || getPreferredGearBoxValueKey(headers, tableKey);
   const classes = getGearBoxLayerClasses(layer);
   const boundaryIndex = createGearBoxBoundaryIndex(getBoundaryFeatureCandidatesForGearBox(), boundaryKey);
+  const priorCatalogMatches = catalogMatches ?? new Map((layer.valueMatches || [])
+    .filter(match => String(match.boundaryKey).startsWith(GEARBOX_EU_ADM2_PREFIX))
+    .map(match => [match.boundaryKey, { feature: match.feature }]));
+  const resolveEntry = row => isGearBoxEuAdm2Row(row)
+    ? matchGearBoxEuAdm2Row(row, priorCatalogMatches.get(getGearBoxRowValue(row, "boundary_key")))
+    : findGearBoxBoundaryEntryForRow(row, boundaryIndex, tableKey, { requireDrawable: true });
   layer.valueMatches = rows.flatMap((row) => {
-    const entry = findGearBoxBoundaryEntryForRow(row, boundaryIndex, tableKey, { requireDrawable: true });
+    const entry = resolveEntry(row);
     const value = getGearBoxRowValue(row, valueKey);
     const role = getGearBoxRowValue(row, "role") || "focus";
     const valueIsBlank = isGearBoxValueBlank(value);
@@ -15584,7 +15729,8 @@ function rebuildGearBoxDataLayerMatches(layer) {
       ? getSearchLikeDisplayStyleForRole(layer, role)
       : { fill: normalizeGearBoxClassFill(classEntry.fill), outline: getMapSearchSpecialOutlineColor() };
     return [{
-      boundaryKey: getGearBoxRowValue(row, tableKey) || getGearBoxRowValue(row, "boundary_key") || "",
+      boundaryKey: isGearBoxEuAdm2Row(row) ? getGearBoxRowValue(row, "boundary_key")
+        : getGearBoxRowValue(row, tableKey) || getGearBoxRowValue(row, "boundary_key") || "",
       featureId: entry.feature.id || entry.feature.stable_id || entry.feature.properties?.iso_3166_2 || entry.feature.properties?.adm1_code || "",
       stable_id: entry.feature.stable_id || entry.feature.properties?.iso_3166_2 || entry.feature.properties?.adm1_code || "",
       value,
@@ -15608,7 +15754,7 @@ function rebuildGearBoxDataLayerMatches(layer) {
     boundaryCount: getBoundaryFeatureCandidatesForGearBox().length,
     matched: layer.valueMatches.length,
     missing: rows
-      .filter((row) => !findGearBoxBoundaryEntryForRow(row, boundaryIndex, tableKey, { requireDrawable: true }))
+      .filter((row) => !resolveEntry(row))
       .slice(0, 12)
       .map((row) => getGearBoxRowValue(row, tableKey) || getGearBoxRowValue(row, "boundary_label") || getGearBoxRowValue(row, "boundary_key") || "—"),
   };
@@ -15896,16 +16042,26 @@ async function importGearBoxCsvDraftToProject() {
     window.alert("Bitte zuerst CSV-Code einfügen oder eine CSV/TSV-Datei laden.");
     return null;
   }
-  const project = ensureActiveProjectForDataImport();
   const parsed = parseDelimitedRows(draft.csvCode, draft.delimiter || ";", draft.hasHeader !== false);
-  const isSearchImport = isSearchResultCsvTable(parsed.headers, parsed.rows);
+  try {
+    await resolveGearBoxEuAdm2OfficialCodes(parsed);
+  } catch {
+    showEarthMapFeedback("Die amtlichen EU-Gebietsschlüssel konnten nicht geladen werden.");
+    return null;
+  }
+  const project = ensureActiveProjectForDataImport();
+  const isCatalogImport = parsed.rows.some(isGearBoxEuAdm2Row);
+  const isSearchImport = !isCatalogImport && isSearchResultCsvTable(parsed.headers, parsed.rows);
+  const layerDraft = isCatalogImport && draft.hasHeader !== false
+    ? { ...draft, csvCode: serializeDelimitedRows(parsed.headers, parsed.rows, draft.delimiter || ";") }
+    : draft;
   // Importregel: Der CSV-Code ist die führende Arbeitsquelle. Ein Klick auf
   // „Änderungen übernehmen“ muss deshalb bereits das Projektobjekt erzeugen
   // oder den zugehörigen Layer aktualisieren; der Werte-Tab ist danach nur noch
   // eine bequeme Tabellenansicht auf denselben Datenbestand.
   const nextLayer = isSearchImport
     ? createSearchResultDataLayerFromCsvDraft(draft, parsed)
-    : createGearBoxDataLayerFromDraft(draft, { skipInitialMatching: true });
+    : createGearBoxDataLayerFromDraft(layerDraft, { skipInitialMatching: true });
   project.dataLayers = Array.isArray(project.dataLayers) ? project.dataLayers : [];
   const existingLayer = draft.importedLayerId
     ? project.dataLayers.find((candidate) => candidate.id === draft.importedLayerId)
@@ -15961,6 +16117,7 @@ function getGearBoxAdminLevelChoices() {
     { value: "ADM1", label: "ADM1 · Gliedstaaten / Provinzen", description: "Geeignet für Bundesländer, Provinzen, Kantone oder States, z. B. ISO-3166-2." },
     { value: "ADM2", label: "ADM2 · Kreise / Bezirke", description: "Geeignet für Kreise, Départements, Bezirke oder Counties; oft mit amtlichen Regionalschlüsseln." },
     { value: "ADM3", label: "ADM3 · Gemeinden / lokale Ebene", description: "Geeignet für Gemeinden oder kleinteilige lokale Verwaltungseinheiten." },
+    { value: "EU_ADM2", label: "EU · ADM2-Statistikgebiete", description: "Verwendet die vorhandenen Gebietsflächen der 27 EU-Staaten. Die nationale Gebietsebene steht im Schlüsselverzeichnis." },
     { value: "electoral_district", label: "Wahlkreise", description: "Geeignet für Wahlkreis- oder Stimmbezirksdaten." },
     { value: "custom", label: "Benutzerdefiniert", description: "Für historische, thematische oder selbst definierte Boundary-Sets." },
   ];
@@ -16009,7 +16166,8 @@ Ziel:
 - Für alle angefragten Boundaries müssen Werte angegeben werden. Die CSV soll keine Auswahl, keine Stichprobe und keine bloße Rangliste sein.
 - Die Daten sollen auf diesem administrativen Level dargestellt werden: ${getGearBoxAdminLevelPromptHint(adminLevel)}
 - ${getGearBoxScopePromptHint(scopeText)}
-- Wenn die Quelle Werte auf einer feineren Ebene enthält als im EarthMap-Projekt Kartenmaterial vorhanden ist, aggregiere diese feineren Werte auf die verfügbare Ebene. Nutze dafür zunächst den arithmetischen Durchschnitt aller betroffenen Werte und dokumentiere diese Verdichtung unter aggregation.
+${adminLevel === "EU_ADM2" ? "- Verwende nur boundary_key und source_version aus der beigefügten CSV globus-eu-adm2-schluessel.csv. Übernimm iso3 und die Schlüsselfelder unverändert, auch führende Nullen. Das Verzeichnis bezeichnet die in Globus verfügbaren Einheiten je Land. Prüfe, ob die amtliche Einheit und der Gebietsstand der Statistik zur ausgewählten Kartengeometrie passen. Ein leeres boundary_as_of ist kein bestätigter Gebietsstand. Lass bei ungeklärter Zuordnung den Wert leer und erläutere den Grund. Für Gemeindedaten verwende zusätzlich die CSV mit Gemeindezuordnungen, soweit ihr Gebietsstand zum Datensatz passt. Eine Jahresausgabe ist kein bestätigtes Tagesdatum. Fordere keine Grenzdatei an. Füge source_version als CSV-Spalte hinzu." : ""}
+- Aggregiere feinere Daten nur mit einer amtlich belegten Zuordnung zum selben Gebietsstand. Summiere additive Mengen. Berechne Quoten aus summierten Zählern und Bezugsgrößen. Nutze einen arithmetischen Mittelwert nur, wenn er für die Kennzahl fachlich vorgesehen ist. Melde fehlende Zuordnungen oder Gewichte.
 - Nutze keine journalistischen Kurzmeldungen, Ranglisten oder Extremwertmeldungen als vollständige Datengrundlage, wenn eine eigentliche Datentabelle existiert.
 - Wenn eine Quelle nur Beispiele, Minimum/Maximum oder ausgewählte Regionen nennt, gib keine scheinbar vollständige Tabelle aus. Notiere dann außerhalb des Codeblocks knapp, dass die Quelle für eine vollständige Kartierung nicht ausreicht.
 - Verwende für ADM0 bevorzugt ISO-3, ADM0_A3, stable_id oder Wikidata-ID.
@@ -16034,7 +16192,7 @@ CSV-Regeln:
 - Verwende Semikolon als Trennzeichen.
 - Verwende eine Kopfzeile.
 - Werte müssen maschinenlesbar sein: Dezimalzahlen mit Punkt oder Komma, aber ohne Prozentzeichen im Wertefeld.
-- Wenn du aggregierst, kennzeichne die Zeile mit aggregation_method=arithmetic_mean und erkläre knapp, welche feineren Werte einbezogen wurden.
+- Wenn du aggregierst, trage die tatsächlich verwendete Methode in aggregation_method ein und dokumentiere die Zuordnungsquelle, den Stichtag und die Bezugsgröße in source_note.
 - Erzeuge für jede angefragte Boundary genau eine Datenzeile, sofern nicht ausdrücklich mehrere Werte/Zeitpunkte angefordert wurden.
 - Lasse keine angefragte Boundary aus. Wenn ein Wert in der belastbarsten Quelle fehlt, recherchiere eine alternative belastbare Quelle statt die Boundary zu überspringen.
 - Wenn mehrere Messwerte pro Boundary sinnvoll sind, nutze value1/unit1, value2/unit2, value3/unit3 usw.
@@ -16069,9 +16227,9 @@ Empfohlene Zusatzspalten:
 
 Beispielstruktur:
 \`\`\`csv
-boundary_key;boundary_label;role;value1;unit1;source_label;source_url;source_accessed_at;source_note;wikidata_id;iso3;iso_3166_2;parent_key;valid_at;aggregation_method
+${adminLevel === "EU_ADM2" ? "boundary_key;boundary_label;iso3;source_version;role;value1;unit1;source_label;source_url;source_accessed_at;source_note;valid_at;aggregation_method" : `boundary_key;boundary_label;role;value1;unit1;source_label;source_url;source_accessed_at;source_note;wikidata_id;iso3;iso_3166_2;parent_key;valid_at;aggregation_method
 DEU;Deutschland;focus;42.1;%;Beispielquelle;https://example.org/table;2026-07-18;Wert direkt aus Tabelle 1;Q183;DEU;;EU;2024;
-DE-BW;Baden-Württemberg;focus;4.2;%;Beispielquelle;https://example.org/table;2026-07-18;Wert direkt aus Tabelle 2;Q985;DEU;DE-BW;DEU;2024;
+DE-BW;Baden-Württemberg;focus;4.2;%;Beispielquelle;https://example.org/table;2026-07-18;Wert direkt aus Tabelle 2;Q985;DEU;DE-BW;DEU;2024;`}
 \`\`\`
 
 Qualitätskontrolle vor Ausgabe:
@@ -16376,6 +16534,37 @@ function createGearBoxPromptPanel() {
     updateEditorModeView();
   });
   actions.append(generate, copy, csv);
+  if (state.gearBoxPromptAdminLevel === "EU_ADM2") {
+    const keys = document.createElement("button");
+    keys.type = "button";
+    keys.className = "secondary-button";
+    keys.textContent = "EU-Gebietsschlüssel als CSV";
+    keys.addEventListener("click", async () => {
+      keys.disabled = true;
+      try {
+        const [index, officialKeys] = await Promise.all([ensureEuropeBoundaryIndex(), loadGearBoxEuAdm2OfficialKeys()]);
+        const catalog = index?.statisticalAdm2;
+        if (!catalog?.size) {
+          showEarthMapFeedback("Die EU-Gebietsschlüssel konnten nicht geladen werden.");
+          return;
+        }
+        const rows = [...catalog.values()].filter(Boolean)
+          .map(record => getGearBoxEuAdm2Metadata(record.row, officialKeys));
+        const csvText = serializeDelimitedRows(GEARBOX_EU_ADM2_HEADERS, rows);
+        downloadBlob(new Blob(["\uFEFF", csvText], { type: "text/csv;charset=utf-8" }), "globus-eu-adm2-schluessel.csv");
+      } catch {
+        showEarthMapFeedback("Die amtlichen EU-Gebietsschlüssel konnten nicht geladen werden.");
+      } finally {
+        keys.disabled = false;
+      }
+    });
+    const communes = document.createElement("a");
+    communes.className = "secondary-button";
+    communes.href = GEARBOX_EU_ADM2_DATASETS + "gearbox-eu-adm2-municipality-links.csv?v=2";
+    communes.download = "globus-eu-gemeindezuordnungen.csv";
+    communes.textContent = "Gemeindezuordnungen als CSV";
+    actions.append(keys, communes);
+  }
   panel.append(title, request, adminLevel, scope, prompt, actions);
   return panel;
 }
