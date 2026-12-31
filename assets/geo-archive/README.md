@@ -59,6 +59,20 @@ Die Gemeindezuordnung nennt die Ausgabe und Quelle je Zeile. In Frankreich stamm
 
 Der Generator [build-gearbox-eu-statistical-keys.py](../../globus/tools/build-gearbox-eu-statistical-keys.py) verwendet den vorhandenen Globus-Suchindex, die zugehörigen Grenzdateien und amtliche Ausgaben der nationalen Statistik- und Geodatenstellen sowie von Eurostat. Er exportiert ausschließlich Schlüssel und Beziehungen. Mehrdeutige Treffer bleiben offen. Bei NUTS-Codes werden die amtliche Verwaltungsebene bzw. der Name und die beidseitige Flächenüberdeckung geprüft. Amtliche LAU-Geometrien werden nur zum Abgleich verwendet. Kann der räumliche Abgleich für dieselbe Ausgabe keinen Treffer liefern, prüft der Generator eindeutigen Namen und Flächengröße. Die CSV unterscheidet Gemeindezuordnungen eines Jahres von nachgewiesenen Beziehungen, die durch mehrere amtliche Ausgaben bestätigt wurden. Für die Slowakei werden nur Gemeindezuordnungen übernommen, die in den amtlichen Verzeichnissen von 2010 und 2024 übereinstimmen und anhand der Gemeindegeometrie von 2017 geprüft sind.
 
+### Öffentliche Gebietsreferenz
+
+Die [GearBox-Gebietsreferenz](../../globus/gearbox/index.html) enthält die Importregeln, ein maschinenlesbares Länderverzeichnis sowie das vollständige und die länderspezifischen Schlüsselverzeichnisse. Bestätigte NUTS-Zuordnungen tragen explizit Code, Ebene und Ausgabe. Die Länder-CSV nennt auch den Gebietstyp und das landesspezifische Codesystem.
+
+Der [Exportgenerator](../../globus/tools/build-gearbox-public-reference.py) baut alle öffentlichen Schlüsseldateien aus dem Globus-Suchindex und den amtlichen Zuordnungen. Er läuft beim Neuaufbau der EU-Schlüssel automatisch. Die Dateien können auch mit `python globus/tools/build-gearbox-public-reference.py .` aktualisiert werden.
+
+### Gebietsformen ergänzen
+
+Ein neuer Grenzverlauf erhält einen neuen Globus-Schlüssel und eine eigene versionierte Quelldatei. Bestehende Quelldateien und IDs bleiben abrufbar. Zusätzliche historische Flächen können unter statisticalOnlyEntries im Länderindex aufgenommen werden. Sie stehen dann für GearBox bereit. Die bestätigten Zeiten und amtlichen Codes kommen ins historische Verzeichnis.
+
+Der Referenzgenerator vergleicht den neuen Stand mit globus/config/gearbox-boundary-bindings.json. Er bricht bei entfernten oder umgebogenen Flächenverweisen, verlorenen amtlichen Importschlüsseln, verkürzter bestätigter Gültigkeit und überlappenden Zeitintervallen ab. Neue geprüfte Einträge ergänzt er im Bestand.
+
+Die Felder boundary_valid_from und boundary_valid_until beziehen sich auf die konkrete Gebietsform. boundary_confirmed_through gibt den letzten belegten Tag an, wenn das rechtliche Ende offen ist. Ein bloßes Ausgabejahr belegt weder Beginn noch Ende.
+
 ### Import mit Gebietsstand
 
 `boundary_as_of` ist der Gebietsstand der Statistik im Format `JJJJ-MM-TT`. `valid_at` bleibt der Berichtszeitpunkt. Mit Gebietsstand muss der Schlüssel eine bestätigte Grenzversion treffen. GearBox wählt die passende vorhandene Fläche anhand des Landescodes, des amtlichen Schlüssels und seines Codesystems. Alternativ kann die CSV den Globus-Schlüssel angeben. Eine mitgelieferte amtliche Ausgabe oder Quellversion muss zur gewählten Fläche passen. Zeilen ohne bestätigte Version behalten ihre Daten und bekommen einen Hinweis in `boundary_match_status`.

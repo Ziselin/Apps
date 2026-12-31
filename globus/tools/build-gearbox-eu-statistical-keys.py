@@ -318,6 +318,14 @@ def build(stage, root):
         json.dump(references, file, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
         file.write("\n")
     historical_versions, historical_links = historical.build(stage, boundary_catalog)
+    temporal = output / "gearbox-eu-adm2-historical-versions.json"
+    existing = read(temporal) if temporal.exists() else []
+    by_version = {(row["boundary_key"], row["valid_from"]): row for row in existing}
+    for row in historical_versions + historical.bkg_current_validity(stage / "public/v2" / historical.BKG_FILENAME):
+        key = (row["boundary_key"], row["valid_from"])
+        assert key not in by_version or by_version[key] == row, key
+        by_version[key] = row
+    historical_versions = [by_version[key] for key in sorted(by_version)]
     with (output / "gearbox-eu-adm2-historical-versions.json").open("w", encoding="utf-8", newline="\n") as file:
         json.dump(historical_versions, file, ensure_ascii=False, indent=2)
         file.write("\n")
@@ -374,6 +382,7 @@ def build(stage, root):
         writer.writerow(["iso3", "mapping_edition", "municipality_code", "municipality_code_system",
                          "official_parent_code", "official_parent_code_system", "boundary_key", "mapping_source_url"])
         writer.writerows(sorted(links))
+    import_module("build-gearbox-public-reference").build(root)
     print(dict(sorted(Counter(row[0] for row in links).items())))
     print(dict(sorted(Counter(key.split(":")[2] for key in references).items())))
 

@@ -6180,12 +6180,7 @@ const GEARBOX_EU_ADM2_COUNTRIES = new Set(
   "AUT BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA LVA LTU LUX MLT NLD POL PRT ROU SVK SVN ESP SWE".split(" ")
 );
 const GEARBOX_EU_ADM2_PREFIX = "globus:eu-adm2:";
-const GEARBOX_EU_ADM2_HEADERS = [
-  "boundary_key", "boundary_label", "iso3", "country", "territory_type", "source_level",
-  "official_code", "official_code_system", "official_edition", "official_source_url",
-  "boundary_as_of", "boundary_valid_from", "boundary_valid_until", "source_version", "source_url",
-];
-
+const GEARBOX_PUBLIC_REFERENCE = "https://ziselin.com/globus/gearbox/";
 const GEARBOX_EU_ADM2_DATASETS = "../assets/geo-archive/datasets/";
 let gearBoxEuAdm2OfficialKeys;
 
@@ -6209,17 +6204,22 @@ function getGearBoxEuAdm2Metadata(row, officialKeys) {
 }
 
 let gearBoxEuAdm2HistoricalPromise;
-let gearBoxEuAdm2HistoricalVersions = [];
+let gearBoxEuAdm2HistoricalVersions = new Map();
 
 function loadGearBoxEuAdm2HistoricalVersions() {
-  gearBoxEuAdm2HistoricalPromise ??= fetch(GEARBOX_EU_ADM2_DATASETS + "gearbox-eu-adm2-historical-versions.json?v=1")
+  gearBoxEuAdm2HistoricalPromise ??= fetch(GEARBOX_EU_ADM2_DATASETS + "gearbox-eu-adm2-historical-versions.json?v=2")
     .then(response => {
       if (!response.ok) throw new Error("HTTP " + response.status);
       return response.json();
     }).then(versions => {
       if (!Array.isArray(versions)) throw new Error("Ungültiges Verzeichnis historischer Grenzen");
-      gearBoxEuAdm2HistoricalVersions = versions;
-      return versions;
+      const byKey = new Map();
+      for (const version of versions) {
+        if (!byKey.has(version.boundary_key)) byKey.set(version.boundary_key, []);
+        byKey.get(version.boundary_key).push(version);
+      }
+      gearBoxEuAdm2HistoricalVersions = byKey;
+      return byKey;
     }).catch(error => {
       gearBoxEuAdm2HistoricalPromise = null;
       throw error;
@@ -6238,16 +6238,18 @@ function isGearBoxBoundaryDate(date) {
 }
 
 function getGearBoxTemporalVersions(catalogRow) {
-  const versions = gearBoxEuAdm2HistoricalVersions.filter(version =>
-    version.boundary_key === catalogRow.boundary_key && version.source_version === catalogRow.source_version);
-  // A dated official snapshot is evidence for that day only.
-  if (!catalogRow.boundary_as_of) return versions;
+  const versions = (gearBoxEuAdm2HistoricalVersions.get(catalogRow.boundary_key) || [])
+    .filter(version => version.source_version === catalogRow.source_version);
+  // Use the documented interval instead of duplicating its snapshot.
+  if (!catalogRow.boundary_as_of || versions.some(version =>
+    version.official_code === catalogRow.official_code && version.confirmed_through === catalogRow.boundary_as_of)) return versions;
   return [...versions, { ...catalogRow, snapshot: catalogRow.boundary_as_of }];
 }
 
 function matchesGearBoxTemporalVersion(row, version, date) {
   if (version.snapshot ? date !== version.snapshot
-    : date < version.valid_from || date >= version.valid_until) return false;
+    : date < version.valid_from || (version.valid_until ? date >= version.valid_until
+      : date > version.confirmed_through || !version.confirmed_through)) return false;
   return ["official_code_system", "official_code", "official_edition", "source_version"].every(field => {
     const value = String(getGearBoxRowValue(row, field) || "").trim();
     return !value || value === version[field];
@@ -6451,6 +6453,11 @@ function createEuropeBoundaryIndex(countries) {
         lookup.set(token, matches);
       }
     }
+    if (GEARBOX_EU_ADM2_COUNTRIES.has(iso3)) {
+      for (const [name, ids, filename] of dataset.statisticalOnlyEntries || []) {
+        statisticalEntries.set(ids[0], { entry: { iso3, ids, filename, label: name }, sourceAliases: [] });
+      }
+    }
     const groups = new Map((dataset.statisticalGroups || []).map(([id, ...members]) => [id, members]));
     const joined = new Set([...groups.values()].flat());
     for (const [id, { entry, sourceAliases }] of statisticalEntries) {
@@ -6472,7 +6479,7 @@ function ensureEuropeBoundaryIndex() {
   if (!europeBoundaryIndexPromise) {
     europeBoundaryIndexPromise = loadEarthMapScriptAsset(
       "europe-boundary-search-index",
-      "config/europe-pilot-index.js?v=5",
+      "config/europe-pilot-index.js?v=6",
       () => Boolean(window.EarthMapEuropePilotIndex),
     ).then(() => {
       if (!window.EarthMapEuropePilotIndex) {
@@ -16283,13 +16290,15 @@ Ziel:
 - Für alle angefragten Boundaries müssen Werte angegeben werden. Die CSV soll keine Auswahl, keine Stichprobe und keine bloße Rangliste sein.
 - Die Daten sollen auf diesem administrativen Level dargestellt werden: ${getGearBoxAdminLevelPromptHint(adminLevel)}
 - ${getGearBoxScopePromptHint(scopeText)}
-${adminLevel === "EU_ADM2" ? "- Verwende nur boundary_key und source_version aus der beigefügten CSV globus-eu-adm2-schluessel.csv. Übernimm iso3 und die Schlüsselfelder unverändert, auch führende Nullen. Das Verzeichnis bezeichnet die in Globus verfügbaren Einheiten je Land. Prüfe, ob die amtliche Einheit und der Gebietsstand der Statistik zur ausgewählten Kartengeometrie passen. Setze boundary_as_of (JJJJ-MM-TT) auf den Gebietsstand der Statistik, wenn er bekannt ist. Das Berichtsjahr gehört separat in valid_at. boundary_valid_from gilt einschließlich, boundary_valid_until ausschließlich. Ein leeres boundary_as_of ist kein bestätigter Gebietsstand. Lass bei ungeklärter Zuordnung den Wert leer und erläutere den Grund. Für Gemeindedaten verwende zusätzlich die CSV mit Gemeindezuordnungen, soweit ihr Gebietsstand zum Datensatz passt. Eine Jahresausgabe ist kein bestätigtes Tagesdatum. Fordere keine Grenzdatei an. Füge source_version als CSV-Spalte hinzu." : ""}
+${adminLevel === "EU_ADM2" ? `- Öffne die öffentliche Globus-Gebietsreferenz ${GEARBOX_PUBLIC_REFERENCE} und das maschinenlesbare Länderverzeichnis ${GEARBOX_PUBLIC_REFERENCE}catalog.json. Öffne daraus die CSV der gewünschten Länder. Alternativ ist das Gesamtverzeichnis unter ${GEARBOX_PUBLIC_REFERENCE}gebiete.csv verfügbar.
+- Wähle die Gebiete anhand des Codesystems, der amtlichen Ausgabe und des Gebietsstands des Statistikdatensatzes. EU · ADM2 ist eine länderspezifische Auswahl. Prüfe bei Eurostat-NUTS-Daten explizit nuts_code, nuts_level und nuts_edition. Leere NUTS-Felder erlauben keine direkte NUTS-Zuordnung. Verwende dann nur eine separat belegte amtliche Zuordnung derselben Ausgabe.
+- Übernimm boundary_key, iso3 und source_version exakt aus dem Verzeichnis. Setze boundary_as_of (JJJJ-MM-TT) auf den Gebietsstand der Statistik, wenn er bekannt ist. Das Berichtsjahr gehört separat in valid_at. boundary_valid_from gilt einschließlich, boundary_valid_until ausschließlich. Lass bei ungeklärter Zuordnung den Wert leer und erläutere den Grund. Verwende für Gemeindedaten die im Länderverzeichnis verlinkte Gemeindezuordnung mit passender Ausgabe. Falls die öffentlichen Dateien nicht abrufbar sind, bitte um die passende Schlüssel-CSV, ohne eine Geometriedatei anzufordern.` : ""}
 - Aggregiere feinere Daten nur mit einer amtlich belegten Zuordnung zum selben Gebietsstand. Summiere additive Mengen. Berechne Quoten aus summierten Zählern und Bezugsgrößen. Nutze einen arithmetischen Mittelwert nur, wenn er für die Kennzahl fachlich vorgesehen ist. Melde fehlende Zuordnungen oder Gewichte.
 - Nutze keine journalistischen Kurzmeldungen, Ranglisten oder Extremwertmeldungen als vollständige Datengrundlage, wenn eine eigentliche Datentabelle existiert.
 - Wenn eine Quelle nur Beispiele, Minimum/Maximum oder ausgewählte Regionen nennt, gib keine scheinbar vollständige Tabelle aus. Notiere dann außerhalb des Codeblocks knapp, dass die Quelle für eine vollständige Kartierung nicht ausreicht.
 - Verwende für ADM0 bevorzugt ISO-3, ADM0_A3, stable_id oder Wikidata-ID.
 - Verwende für ADM1 bevorzugt ISO-3166-2, stable_id, Wikidata-ID oder den exakten Namen der Natural-Earth-ADM1-Einheit.
-- Verwende NUTS-Codes nur, wenn ausdrücklich ein NUTS-Boundary-Set vorhanden oder angefordert ist. NUTS-1/2/3 ist nicht automatisch identisch mit ADM1.
+- Verwende NUTS-Codes nur bei einer bestätigten Zuordnung für Ebene und Ausgabe. Die kartografischen Zoomstufen A1/A2/A3 stehen unabhängig von NUTS.
 - Wenn du Eurostat-Daten nutzt, greife nach Möglichkeit auf die vollständige Eurostat-Datentabelle/API zu, nicht nur auf einen Eurostat-Newsartikel.
 - Erfinde keine Zuordnung zwischen NUTS-Regionen und ADM1-Grenzen. Aggregiere oder mappe nur, wenn die Zuordnung aus einer belastbaren Quelle eindeutig hervorgeht.
 
@@ -16322,7 +16331,7 @@ CSV-Regeln:
   - source_note: knapper Hinweis zur konkreten Herleitung, Aggregation oder Tabellenspalte
 
 Pflichtspalten der CSV:
-- boundary_key: eindeutiger, stabiler und möglichst kurzer Schlüssel. ADM0: ISO-3. ADM1: ISO-3166-2. Andere Ebenen: amtlicher Schlüssel oder stable_id. Nicht NUTS verwenden, sofern kein NUTS-Boundary-Set vorliegt.
+- boundary_key: eindeutiger, stabiler und möglichst kurzer Schlüssel. ADM0: ISO-3. ADM1: ISO-3166-2. EU · ADM2: boundary_key aus dem öffentlichen Globus-Verzeichnis. Weitere Ebenen: amtlicher Schlüssel oder stable_id.
 - boundary_label: menschlich lesbarer Name der Gebietseinheit
 - role: focus oder context; bei Statistikdaten in der Regel focus
 - value1: darzustellender numerischer Wert der ersten Wertereihe; darf bei reinen Markierungskarten leer bleiben
@@ -16344,7 +16353,7 @@ Empfohlene Zusatzspalten:
 
 Beispielstruktur:
 \`\`\`csv
-${adminLevel === "EU_ADM2" ? "boundary_key;boundary_label;iso3;source_version;role;value1;unit1;source_label;source_url;source_accessed_at;source_note;valid_at;aggregation_method" : `boundary_key;boundary_label;role;value1;unit1;source_label;source_url;source_accessed_at;source_note;wikidata_id;iso3;iso_3166_2;parent_key;valid_at;aggregation_method
+${adminLevel === "EU_ADM2" ? "boundary_key;boundary_label;iso3;source_version;boundary_as_of;role;value1;unit1;source_label;source_url;source_accessed_at;source_note;valid_at;aggregation_method" : `boundary_key;boundary_label;role;value1;unit1;source_label;source_url;source_accessed_at;source_note;wikidata_id;iso3;iso_3166_2;parent_key;valid_at;aggregation_method
 DEU;Deutschland;focus;42.1;%;Beispielquelle;https://example.org/table;2026-07-18;Wert direkt aus Tabelle 1;Q183;DEU;;EU;2024;
 DE-BW;Baden-Württemberg;focus;4.2;%;Beispielquelle;https://example.org/table;2026-07-18;Wert direkt aus Tabelle 2;Q985;DEU;DE-BW;DEU;2024;`}
 \`\`\`
@@ -16652,44 +16661,21 @@ function createGearBoxPromptPanel() {
   });
   actions.append(generate, copy, csv);
   if (state.gearBoxPromptAdminLevel === "EU_ADM2") {
-    const keys = document.createElement("button");
-    keys.type = "button";
+    const reference = document.createElement("a");
+    reference.className = "secondary-button";
+    reference.href = "gearbox/";
+    reference.textContent = "Öffentliche Gebietsreferenz";
+    const keys = document.createElement("a");
     keys.className = "secondary-button";
+    keys.href = "gearbox/gebiete.csv";
+    keys.download = "globus-eu-adm2-schluessel.csv";
     keys.textContent = "EU-Gebietsschlüssel als CSV";
-    keys.addEventListener("click", async () => {
-      keys.disabled = true;
-      try {
-        const [index, officialKeys] = await Promise.all([ensureEuropeBoundaryIndex(), loadGearBoxEuAdm2OfficialKeys(),
-          loadGearBoxEuAdm2HistoricalVersions()]);
-        const catalog = index?.statisticalAdm2;
-        if (!catalog?.size) {
-          showEarthMapFeedback("Die EU-Gebietsschlüssel konnten nicht geladen werden.");
-          return;
-        }
-        const rows = [...catalog.values()].filter(Boolean).flatMap(record => {
-          const base = getGearBoxEuAdm2Metadata(record.row, officialKeys);
-          const historic = getGearBoxTemporalVersions(record.row).filter(version => !version.snapshot);
-          const dated = historic.map(version => ({
-            ...base, ...version, boundary_as_of: version.valid_from,
-            boundary_valid_from: version.valid_from, boundary_valid_until: version.valid_until,
-            official_source_url: version.source_url, source_url: base.source_url,
-          }));
-          return dated.length && !base.official_code ? dated : [base, ...dated];
-        });
-        const csvText = serializeDelimitedRows(GEARBOX_EU_ADM2_HEADERS, rows);
-        downloadBlob(new Blob(["\uFEFF", csvText], { type: "text/csv;charset=utf-8" }), "globus-eu-adm2-schluessel.csv");
-      } catch {
-        showEarthMapFeedback("Die amtlichen EU-Gebietsschlüssel konnten nicht geladen werden.");
-      } finally {
-        keys.disabled = false;
-      }
-    });
     const communes = document.createElement("a");
     communes.className = "secondary-button";
     communes.href = GEARBOX_EU_ADM2_DATASETS + "gearbox-eu-adm2-municipality-links.csv?v=3";
     communes.download = "globus-eu-gemeindezuordnungen.csv";
     communes.textContent = "Gemeindezuordnungen als CSV";
-    actions.append(keys, communes);
+    actions.append(reference, keys, communes);
   }
   panel.append(title, request, adminLevel, scope, prompt, actions);
   return panel;

@@ -32,6 +32,24 @@ def read_members(stage, year):
     return members
 
 
+BKG = "https://gdz.bkg.bund.de/"
+BKG_FILENAME = "../v3/deu-bkg-2026.geojson"
+
+
+def bkg_current_validity(path):
+    features = national.read_features(path)
+    assert len(features) == 401
+    result = []
+    for feature in features:
+        props = feature["properties"]
+        code, start, snapshot = (props[k] for k in ("officialCode", "validFrom", "boundaryAsOf"))
+        assert re.fullmatch(r"[0-9]{5}", code) and start <= snapshot == "2026-01-01"
+        result.append(dict(boundary_key=f"globus:eu-adm2:DEU:{code}", source_version=BKG_FILENAME,
+                           official_code=code, official_code_system="BKG SKZ", official_edition=snapshot,
+                           valid_from=start, valid_until=None, confirmed_through=snapshot, source_url=BKG))
+    return sorted(result, key=lambda row: row["boundary_key"])
+
+
 def build(stage, boundary_catalog):
     members = read_members(stage, 2014)
     assert read_members(stage, 2013) == members, "The two gazetteer years have different municipal memberships."

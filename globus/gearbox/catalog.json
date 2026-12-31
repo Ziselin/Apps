@@ -1,0 +1,487 @@
+{
+  "schema": "globus-gearbox-geography-v1",
+  "documentation": "./",
+  "boundary_catalog": "gebiete.csv",
+  "municipality_links": "https://ziselin.com/assets/geo-archive/datasets/gearbox-eu-adm2-municipality-links.csv",
+  "csv_format": {
+    "delimiter": ";",
+    "encoding": "UTF-8 with BOM"
+  },
+  "join": {
+    "globus_key": [
+      "boundary_key",
+      "source_version"
+    ],
+    "official_key": [
+      "iso3",
+      "official_code_system",
+      "official_edition",
+      "official_code"
+    ],
+    "nuts_key": [
+      "iso3",
+      "nuts_level",
+      "nuts_edition",
+      "nuts_code"
+    ],
+    "reference_date_field": "boundary_as_of",
+    "reporting_period_field": "valid_at",
+    "valid_from_inclusive": true,
+    "valid_until_inclusive": false,
+    "confirmed_through_inclusive": true
+  },
+  "coverage": {
+    "countries": 27,
+    "catalog_rows": 3184,
+    "unverified_rows": 8
+  },
+  "countries": [
+    {
+      "iso3": "AUT",
+      "country": "Österreich",
+      "territory_type": "Bezirk",
+      "source_level": "ADM2",
+      "catalog_rows": 94,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "Statistik Austria PBK",
+          "edition": "2017",
+          "rows": 94
+        }
+      ],
+      "csv": "countries/AUT.csv"
+    },
+    {
+      "iso3": "BEL",
+      "country": "Belgien",
+      "territory_type": "Arrondissement",
+      "source_level": "ADM3",
+      "catalog_rows": 43,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "NUTS 3",
+          "edition": "2013",
+          "rows": 42
+        },
+        {
+          "system": "Statbel REFNIS",
+          "edition": "2014",
+          "rows": 1
+        }
+      ],
+      "csv": "countries/BEL.csv"
+    },
+    {
+      "iso3": "BGR",
+      "country": "Bulgarien",
+      "territory_type": "Oblast",
+      "source_level": "ADM1",
+      "catalog_rows": 28,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "NUTS 3",
+          "edition": "2016",
+          "rows": 28
+        }
+      ],
+      "csv": "countries/BGR.csv"
+    },
+    {
+      "iso3": "CYP",
+      "country": "Zypern",
+      "territory_type": "Bezirk",
+      "source_level": "ADM1",
+      "catalog_rows": 6,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "CYSTAT district",
+          "edition": "2007",
+          "rows": 6
+        }
+      ],
+      "csv": "countries/CYP.csv"
+    },
+    {
+      "iso3": "CZE",
+      "country": "Tschechien",
+      "territory_type": "Okres",
+      "source_level": "ADM2",
+      "catalog_rows": 77,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "CZ LAU1",
+          "edition": "2010-01-01",
+          "rows": 77
+        }
+      ],
+      "csv": "countries/CZE.csv"
+    },
+    {
+      "iso3": "DEU",
+      "country": "Deutschland",
+      "territory_type": "Kreis",
+      "source_level": "ADM3",
+      "catalog_rows": 401,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "BKG SKZ",
+          "edition": "2026-01-01",
+          "rows": 401
+        }
+      ],
+      "csv": "countries/DEU.csv"
+    },
+    {
+      "iso3": "DNK",
+      "country": "Dänemark",
+      "territory_type": "Kommune",
+      "source_level": "ADM2",
+      "catalog_rows": 98,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "LAU",
+          "edition": "2018",
+          "rows": 98
+        }
+      ],
+      "csv": "countries/DNK.csv"
+    },
+    {
+      "iso3": "ESP",
+      "country": "Spanien",
+      "territory_type": "Provinz",
+      "source_level": "ADM2",
+      "catalog_rows": 52,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "INE CPRO",
+          "edition": "2018",
+          "rows": 52
+        }
+      ],
+      "csv": "countries/ESP.csv"
+    },
+    {
+      "iso3": "EST",
+      "country": "Estland",
+      "territory_type": "Maakond",
+      "source_level": "ADM1",
+      "catalog_rows": 15,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "EPS maakond",
+          "edition": "2016",
+          "rows": 15
+        }
+      ],
+      "csv": "countries/EST.csv"
+    },
+    {
+      "iso3": "FIN",
+      "country": "Finnland",
+      "territory_type": "Seutukunta",
+      "source_level": "ADM2",
+      "catalog_rows": 70,
+      "unverified_rows": 2,
+      "systems": [
+        {
+          "system": "Statistics Finland Seutukunta",
+          "edition": "2016",
+          "rows": 68
+        }
+      ],
+      "csv": "countries/FIN.csv"
+    },
+    {
+      "iso3": "FRA",
+      "country": "Frankreich",
+      "territory_type": "Département",
+      "source_level": "ADM2",
+      "catalog_rows": 96,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "INSEE COG DEP",
+          "edition": "2022-01-01",
+          "rows": 96
+        }
+      ],
+      "csv": "countries/FRA.csv"
+    },
+    {
+      "iso3": "GRC",
+      "country": "Griechenland",
+      "territory_type": "Region",
+      "source_level": "ADM2",
+      "catalog_rows": 14,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "ELSTAT Kallikratis",
+          "edition": "2011",
+          "rows": 1
+        },
+        {
+          "system": "NUTS 2",
+          "edition": "2016",
+          "rows": 13
+        }
+      ],
+      "csv": "countries/GRC.csv"
+    },
+    {
+      "iso3": "HRV",
+      "country": "Kroatien",
+      "territory_type": "Gespanschaft",
+      "source_level": "ADM1",
+      "catalog_rows": 21,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "NUTS 3",
+          "edition": "2016",
+          "rows": 21
+        }
+      ],
+      "csv": "countries/HRV.csv"
+    },
+    {
+      "iso3": "HUN",
+      "country": "Ungarn",
+      "territory_type": "Járás",
+      "source_level": "ADM2",
+      "catalog_rows": 198,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "KSH járás",
+          "edition": "2014",
+          "rows": 5
+        },
+        {
+          "system": "KSH járás",
+          "edition": "2017",
+          "rows": 193
+        }
+      ],
+      "csv": "countries/HUN.csv"
+    },
+    {
+      "iso3": "IRL",
+      "country": "Irland",
+      "territory_type": "County",
+      "source_level": "ADM1",
+      "catalog_rows": 26,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "CSO geographic county",
+          "edition": "CSO NUTS and County",
+          "rows": 26
+        }
+      ],
+      "csv": "countries/IRL.csv"
+    },
+    {
+      "iso3": "ITA",
+      "country": "Italien",
+      "territory_type": "Provinz oder Metropolitanstadt",
+      "source_level": "ADM3",
+      "catalog_rows": 107,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "NUTS 3",
+          "edition": "2021",
+          "rows": 107
+        }
+      ],
+      "csv": "countries/ITA.csv"
+    },
+    {
+      "iso3": "LTU",
+      "country": "Litauen",
+      "territory_type": "Selbstverwaltungsgemeinde",
+      "source_level": "ADM2",
+      "catalog_rows": 60,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "LAU",
+          "edition": "2017",
+          "rows": 60
+        }
+      ],
+      "csv": "countries/LTU.csv"
+    },
+    {
+      "iso3": "LUX",
+      "country": "Luxemburg",
+      "territory_type": "Kanton",
+      "source_level": "ADM1",
+      "catalog_rows": 12,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "STATEC canton",
+          "edition": "2017",
+          "rows": 12
+        }
+      ],
+      "csv": "countries/LUX.csv"
+    },
+    {
+      "iso3": "LVA",
+      "country": "Lettland",
+      "territory_type": "Novads oder Stadt",
+      "source_level": "ADM1",
+      "catalog_rows": 43,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "LAU",
+          "edition": "2022",
+          "rows": 43
+        }
+      ],
+      "csv": "countries/LVA.csv"
+    },
+    {
+      "iso3": "MLT",
+      "country": "Malta",
+      "territory_type": "Local Council",
+      "source_level": "ADM1",
+      "catalog_rows": 68,
+      "unverified_rows": 6,
+      "systems": [
+        {
+          "system": "LAU",
+          "edition": "2022",
+          "rows": 62
+        }
+      ],
+      "csv": "countries/MLT.csv"
+    },
+    {
+      "iso3": "NLD",
+      "country": "Niederlande",
+      "territory_type": "Gemeente",
+      "source_level": "ADM2",
+      "catalog_rows": 344,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "CBS GemeentecodeGM",
+          "edition": "2022-01-01",
+          "rows": 344
+        }
+      ],
+      "csv": "countries/NLD.csv"
+    },
+    {
+      "iso3": "POL",
+      "country": "Polen",
+      "territory_type": "Powiat oder kreisfreie Stadt",
+      "source_level": "ADM2",
+      "catalog_rows": 380,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "TERYT TERC powiat",
+          "edition": "2017-01-01",
+          "rows": 380
+        }
+      ],
+      "csv": "countries/POL.csv"
+    },
+    {
+      "iso3": "PRT",
+      "country": "Portugal",
+      "territory_type": "Município",
+      "source_level": "ADM2",
+      "catalog_rows": 308,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "CAOP DICO",
+          "edition": "2020",
+          "rows": 308
+        }
+      ],
+      "csv": "countries/PRT.csv"
+    },
+    {
+      "iso3": "ROU",
+      "country": "Rumänien",
+      "territory_type": "Județ",
+      "source_level": "ADM1",
+      "catalog_rows": 42,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "NUTS 3",
+          "edition": "2016",
+          "rows": 42
+        }
+      ],
+      "csv": "countries/ROU.csv"
+    },
+    {
+      "iso3": "SVK",
+      "country": "Slowakei",
+      "territory_type": "Okres",
+      "source_level": "ADM2",
+      "catalog_rows": 79,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "SK district IDN3",
+          "edition": "ZBGIS 2024-12-31",
+          "rows": 79
+        }
+      ],
+      "csv": "countries/SVK.csv"
+    },
+    {
+      "iso3": "SVN",
+      "country": "Slowenien",
+      "territory_type": "Občina",
+      "source_level": "ADM2",
+      "catalog_rows": 212,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "LAU",
+          "edition": "2017",
+          "rows": 212
+        }
+      ],
+      "csv": "countries/SVN.csv"
+    },
+    {
+      "iso3": "SWE",
+      "country": "Schweden",
+      "territory_type": "Kommun",
+      "source_level": "ADM2",
+      "catalog_rows": 290,
+      "unverified_rows": 0,
+      "systems": [
+        {
+          "system": "LAU",
+          "edition": "2017",
+          "rows": 290
+        }
+      ],
+      "csv": "countries/SWE.csv"
+    }
+  ]
+}

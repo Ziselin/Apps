@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Öffentliche Gebietsreferenz für EU-Statistiken in Globus GearBox mit amtlichen Codes, Gebietssystemen, Grenzständen und CSV-Importregeln.">
+  <title>GearBox-Gebietsreferenz · Globus</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.6; }
+    body { max-width: 48rem; margin: 3rem auto; padding: 0 1.25rem 3rem; }
+    h1, h2, h3 { line-height: 1.2; }
+    h2 { margin-top: 2rem; }
+    code { overflow-wrap: anywhere; }
+    pre { overflow-x: auto; padding: .8rem; background: color-mix(in srgb, CanvasText 8%, Canvas); }
+    dt { font-weight: 650; }
+    dd { margin: 0 0 .75rem; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Globus"><a href="../">Zurück zu Globus</a></nav>
+  <main>
+    <h1>GearBox-Gebietsreferenz</h1>
+    <p>Dieses Verzeichnis definiert die EU-Gebiete, die Globus im Statistikmodus <strong>EU · ADM2-Statistikgebiete</strong> ansprechen kann. Für jedes Gebiet enthält es den Globus-Schlüssel, den nachgewiesenen amtlichen Code und Angaben zum Grenzstand. Die Referenz enthält keine Geometrien und keine statistischen Werte.</p>
+    <ul>
+      <li><a href="catalog.json">Länderverzeichnis als JSON</a> mit Gebietstypen, Codesystemen, Ausgaben und Links zur CSV pro Land</li>
+      <li><a href="gebiete.csv" download="globus-eu-adm2-schluessel.csv">Gesamtes EU-Gebietsverzeichnis als CSV</a></li>
+      <li><a href="../../assets/geo-archive/datasets/gearbox-eu-adm2-municipality-links.csv" download="globus-eu-gemeindezuordnungen.csv">Amtliche Gemeindezuordnungen als CSV</a></li>
+    </ul>
+
+    <h2>Welche Gebiete sind gemeint?</h2>
+    <p>Die Auswahl „EU · ADM2-Statistikgebiete“ steht für eine länderspezifische Gebietsauswahl. Deutschland verwendet Kreise und kreisfreie Städte mit BKG-Kreisschlüsseln, Frankreich die vorhandenen Départements mit INSEE-Codes und Polen Powiate mit TERYT-Schlüsseln. Andere Länder verwenden etwa Eurostat-LAU-Codes oder nachgewiesene NUTS-Codes. Die Ebenen A1 bis A3 aus der Zoomsteuerung gelten für die kartografische Darstellung.</p>
+    <p>Bei einem Datensatz mit <strong>NUTS-Codes</strong> müssen <code>nuts_code</code>, <code>nuts_level</code> und <code>nuts_edition</code> zur Quelle passen. Leere NUTS-Felder bedeuten, dass das Verzeichnis für diese Fläche keine NUTS-Zuordnung bestätigt. Für einen amtlich dokumentierten Wechsel zwischen Gebietssystemen braucht die Statistik eine separate Zuordnungstabelle für die passende Ausgabe. Ähnliche Namen reichen dafür nicht aus.</p>
+
+    <h2>Schlüssel und Gebietsstand</h2>
+    <dl>
+      <dt><code>boundary_key</code> und <code>source_version</code></dt>
+      <dd>Globus-Schlüssel und Fassung der verwendeten Grenzfläche. Beide aus dem Verzeichnis übernehmen. Der Schlüssel bleibt Text, auch bei führenden Nullen.</dd>
+      <dt><code>official_code_system</code>, <code>official_edition</code> und <code>official_code</code></dt>
+      <dd>Amtliches Codesystem, Ausgabe und Code. Angaben immer zusammen mit <code>iso3</code> lesen. <code>source_level</code> beschreibt die Ebene des Globus-Kartenbestands, <code>territory_type</code> den dort verwendeten Gebietstyp.</dd>
+      <dt><code>boundary_as_of</code>, <code>boundary_valid_from</code> und <code>boundary_valid_until</code></dt>
+      <dd>Belegter Stichtag und Gültigkeit dieser konkreten Gebietsform. Der Anfang des Intervalls zählt mit, das Enddatum gehört zur folgenden Periode. Beim Import bezeichnet <code>boundary_as_of</code> den Gebietsstand der Statistik im Format JJJJ-MM-TT. Das Berichtsjahr oder der Messzeitpunkt gehört separat in <code>valid_at</code>. GearBox meldet fehlende bestätigte Grenzversionen.</dd>
+      <dt><code>boundary_confirmed_through</code> und <code>validity_status</code></dt>
+      <dd><code>closed_interval</code> hat einen belegten Anfang und ein belegtes Ende. <code>confirmed_through</code> belegt die Form bis einschließlich des angegebenen Tages. Das rechtliche Enddatum bleibt dabei offen. <code>snapshot_only</code> belegt nur den Stichtag. <code>unknown</code> kennzeichnet eine fehlende Zeitangabe.</dd>
+      <dt><code>code_status</code></dt>
+      <dd><code>confirmed</code> kennzeichnet eine amtliche Zuordnung für die angegebene Ausgabe, <code>historical</code> eine belegte historische Zuordnung. <code>unverified</code> steht für eine Globus-Fläche ohne hinreichend belegte amtliche Zuordnung.</dd>
+    </dl>
+
+    <h2>Statistikdatei erstellen</h2>
+    <ol>
+      <li>Das Land im JSON-Verzeichnis auswählen und die verlinkte Landes-CSV öffnen, etwa <a href="countries/FRA.csv">FRA.csv für Frankreich</a>.</li>
+      <li>Gebietssystem, Ausgabe und Gebietsstand des Statistikdatensatzes ermitteln. Die passenden Zeilen anhand der amtlichen Codes auswählen und den Globus-Schlüssel und die Quellversion übernehmen.</li>
+      <li>Bei Gemeindedaten nur belegte Gemeindezuordnungen derselben Ausgabe verwenden. Additive Werte summieren und Quoten aus summierten Zählern und Bezugsgrößen berechnen. Ungeklärte Zuordnungen oder fehlende Bezugsgrößen in der Ausgabe nennen.</li>
+    </ol>
+    <p>CSV-Kopfzeile für den Import</p>
+    <pre><code>boundary_key;boundary_label;iso3;source_version;boundary_as_of;valid_at;role;value1;unit1;source_label;source_url;source_accessed_at;source_note</code></pre>
+  </main>
+</body>
+</html>
