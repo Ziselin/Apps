@@ -623,6 +623,10 @@ body.earthmap-theme-dark .earthmap-value-label {
   font-size: .73rem;
 }
 
+#reliefAttribution:not([hidden]) + .globus-river-attribution {
+  top: calc(var(--earthmap-topbar-height) + 35px);
+}
+
 .globus-boundary-attribution {
   top: auto;
   right: auto;

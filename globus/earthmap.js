@@ -5,7 +5,7 @@ const ui = Object.fromEntries([
   "mapSearchInput", "mapSearchOptions", "mapSearchInfoButton", "mapSearchInfoPopup",
   "openWorkspaceButton", "returnPreviewButton", "globe", "mapLibreContainer", "globeCanvas", "mapDiagnosticsStack", "mapEngineDiagnostics", "mapHarmonyDiagnostics",
   "viewToolsDrawer", "viewToolsDrawerTab", "viewToolsDrawerPanel", "projectionToggle", "graticuleToggle", "admin1Toggle",
-  "reliefToggle", "reliefAttribution", "europePilotAttribution", "germanBoundaryDate", "germanBoundaryCredit", "germanMapDetailCredit", "europeMapDetailCredit",
+  "reliefToggle", "reliefAttribution", "riverAttribution", "europePilotAttribution", "germanBoundaryDate", "germanBoundaryCredit", "germanMapDetailCredit", "europeMapDetailCredit",
   "browserActionsMenuButton", "browserActionsMenu",
   "editorBackButton",
   "newProjectButton", "importBoundarySetButton", "importBoundarySetFromFolderButton", "boundarySetImportInput", "projectBrowserList", "libraryBrowserList",
@@ -4964,12 +4964,65 @@ function requestCoastalDetail(url, level, data, requests, retryAt) {
 
 const MAPLIBRE_RIVER_SOURCE_ID = "globus-natural-earth-rivers";
 const MAPLIBRE_RIVER_LAYER_ID = "globus-natural-earth-river-lines";
+const MAPLIBRE_RIVER_TILE_SOURCE_ID = "globus-river-tiles";
+const MAPLIBRE_DETAIL_RIVER_LINE_ID = "globus-detail-river-lines";
+const MAPLIBRE_RIVER_SURFACE_ID = "globus-river-surfaces";
+const MAPLIBRE_RIVER_SURFACE_MIN_ZOOM = 9;
+const MAPLIBRE_RIVER_TILE_URL = "https://tiles.openfreemap.org/planet";
+
 const riverData = new Map();
 const riverRequests = new Map();
 const riverRetryAt = new Map();
 let displayedRiverLevel;
 
+function syncMapLibreRiverFallback(map) {
+  const highZoom = map.getZoom() >= MAPLIBRE_RIVER_SURFACE_MIN_ZOOM;
+  const hasTiles = highZoom && map.getSource(MAPLIBRE_RIVER_TILE_SOURCE_ID)
+    && map.isSourceLoaded(MAPLIBRE_RIVER_TILE_SOURCE_ID);
+  const showingDetail = Boolean(hasTiles && map.queryRenderedFeatures({
+    layers: [MAPLIBRE_DETAIL_RIVER_LINE_ID, MAPLIBRE_RIVER_SURFACE_ID],
+  }).length);
+  if (ui.riverAttribution) ui.riverAttribution.hidden = !showingDetail;
+  if (map.getLayer(MAPLIBRE_RIVER_LAYER_ID)) {
+    const visibility = showingDetail ? "none" : "visible";
+    if (map.getLayoutProperty(MAPLIBRE_RIVER_LAYER_ID, "visibility") !== visibility) {
+      map.setLayoutProperty(MAPLIBRE_RIVER_LAYER_ID, "visibility", visibility);
+    }
+  }
+}
+
+function installMapLibreRiverSurfaces(map) {
+  if (map.getSource(MAPLIBRE_RIVER_TILE_SOURCE_ID)) return;
+  const minzoom = MAPLIBRE_RIVER_SURFACE_MIN_ZOOM;
+  map.addSource(MAPLIBRE_RIVER_TILE_SOURCE_ID, { type: "vector", url: MAPLIBRE_RIVER_TILE_URL });
+  map.addLayer({
+    id: MAPLIBRE_DETAIL_RIVER_LINE_ID,
+    source: MAPLIBRE_RIVER_TILE_SOURCE_ID,
+    "source-layer": "waterway",
+    type: "line",
+    minzoom,
+    filter: ["all", ["in", ["get", "class"], ["literal", ["river", "stream"]]],
+      ["!=", ["get", "brunnel"], "tunnel"]],
+    paint: {
+      "line-color": isEarthMapDarkMode() ? "#72b7e5" : "#4386b5",
+      "line-width": ["interpolate", ["linear"], ["zoom"], minzoom, 0.8, 14, 1.4],
+    },
+  });
+  map.addLayer({
+    id: MAPLIBRE_RIVER_SURFACE_ID,
+    source: MAPLIBRE_RIVER_TILE_SOURCE_ID,
+    "source-layer": "water",
+    type: "fill",
+    minzoom,
+    filter: ["==", ["get", "class"], "river"],
+    paint: { "fill-color": getContinentalRenderStyle().sea, "fill-antialias": false },
+  });
+  orderMapLibreReadableBoundaryLayers();
+}
+
 function syncMapLibreRivers(map, zoom) {
+  if (zoom >= MAPLIBRE_RIVER_SURFACE_MIN_ZOOM) installMapLibreRiverSurfaces(map);
+  if (zoom < MAPLIBRE_RIVER_SURFACE_MIN_ZOOM) syncMapLibreRiverFallback(map);
   if (zoom < MAPLIBRE_ADMIN_A2_ZOOM) return;
   const wanted = zoom >= MAPLIBRE_ADMIN_A3_ZOOM ? "detail" : "overview";
   const request = level => {
@@ -5144,6 +5197,9 @@ function refreshMapLibrePilotLandPaint() {
     map.setPaintProperty?.(MAPLIBRE_COASTLINE_LAYER_ID, "line-color", renderStyle.outline);
     map.setPaintProperty?.(MAPLIBRE_COASTLINE_LAYER_ID, "line-width", coastlineWidth);
     map.setPaintProperty?.(MAPLIBRE_COASTLINE_LAYER_ID, "line-opacity", 1);
+  }
+  if (map.getLayer(MAPLIBRE_RIVER_SURFACE_ID)) {
+    map.setPaintProperty(MAPLIBRE_RIVER_SURFACE_ID, "fill-color", renderStyle.sea);
   }
   paintCoastalOutline(map, GERMAN_OUTLINE_SOURCE, renderStyle);
   for (const region of REGIONAL_COASTS) paintCoastalOutline(map, region.source, renderStyle);
@@ -7276,6 +7332,8 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_SEARCH_FOCUS_FILL_LAYER_ID,
       MAPLIBRE_RELIEF_LAYER_ID,
       MAPLIBRE_RIVER_LAYER_ID,
+      MAPLIBRE_DETAIL_RIVER_LINE_ID,
+      MAPLIBRE_RIVER_SURFACE_ID,
       MAPLIBRE_WATER_FILL_LAYER_ID,
       EUROPE_COAST_SOURCE + "-water",
       GERMAN_OUTLINE_SOURCE + "-water",
@@ -8524,6 +8582,7 @@ function initializeMapLibreEnginePilot() {
       mapLibreEngineState.error = event?.error?.message || "MapLibre-Fehler";
       renderMapEngineDiagnostics();
     });
+    mapLibreEngineState.map.on("idle", () => syncMapLibreRiverFallback(mapLibreEngineState.map));
     mapLibreEngineState.map.on("render", () => updateMapLibreValueLabelOverlay());
     mapLibreEngineState.map.on("resize", () => updateMapLibreValueLabelOverlay());
   } catch (error) {
