@@ -17918,5 +17918,392 @@
     "official_edition": "2017",
     "snapshot": "2024-01-01",
     "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:AUT:14549572B120046562569",
+    "source_version": "aut-01.geojson",
+    "official_code": "201",
+    "official_code_system": "Statistik Austria PBK",
+    "official_edition": "2017",
+    "snapshot": "2017-01-01",
+    "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGDEXT_POLBEZ_1"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:AUT:14549572B22426676215566",
+    "source_version": "aut-01.geojson",
+    "official_code": "303",
+    "official_code_system": "Statistik Austria PBK",
+    "official_edition": "2017",
+    "snapshot": "2017-01-01",
+    "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGDEXT_POLBEZ_1"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:AUT:14549572B30005967940450",
+    "source_version": "aut-01.geojson",
+    "official_code": "317",
+    "official_code_system": "Statistik Austria PBK",
+    "official_edition": "2017",
+    "snapshot": "2017-01-01",
+    "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGDEXT_POLBEZ_1"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:AUT:14549572B62018826292176",
+    "source_version": "aut-01.geojson",
+    "official_code": "601",
+    "official_code_system": "Statistik Austria PBK",
+    "official_edition": "2017",
+    "snapshot": "2017-01-01",
+    "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGDEXT_POLBEZ_1"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:AUT:14549572B66440199286019",
+    "source_version": "aut-01.geojson",
+    "official_code": "701",
+    "official_code_system": "Statistik Austria PBK",
+    "official_edition": "2017",
+    "snapshot": "2017-01-01",
+    "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGDEXT_POLBEZ_1"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:AUT:14549572B81751018593131",
+    "source_version": "aut-01.geojson",
+    "official_code": "802",
+    "official_code_system": "Statistik Austria PBK",
+    "official_edition": "2017",
+    "snapshot": "2017-01-01",
+    "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGDEXT_POLBEZ_1"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:AUT:14549572B91657793065449",
+    "source_version": "aut-01.geojson",
+    "official_code": "202",
+    "official_code_system": "Statistik Austria PBK",
+    "official_edition": "2017",
+    "snapshot": "2017-01-01",
+    "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGDEXT_POLBEZ_1"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:NLD:6326949B10155979142139",
+    "source_version": "nld-03.geojson",
+    "official_code": "GM0402",
+    "official_code_system": "CBS GemeentecodeGM",
+    "official_edition": "2022-01-01",
+    "snapshot": "2021-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:NLD:6326949B1305766701073",
+    "source_version": "nld-01.geojson",
+    "official_code": "GM0216",
+    "official_code_system": "CBS GemeentecodeGM",
+    "official_edition": "2022-01-01",
+    "snapshot": "2016-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:NLD:6326949B31690191590270",
+    "source_version": "nld-02.geojson",
+    "official_code": "GM0858",
+    "official_code_system": "CBS GemeentecodeGM",
+    "official_edition": "2022-01-01",
+    "snapshot": "2020-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:NLD:6326949B47672258677140",
+    "source_version": "nld-02.geojson",
+    "official_code": "GM0299",
+    "official_code_system": "CBS GemeentecodeGM",
+    "official_edition": "2022-01-01",
+    "snapshot": "2021-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:NLD:6326949B75136097066874",
+    "source_version": "nld-03.geojson",
+    "official_code": "GM0406",
+    "official_code_system": "CBS GemeentecodeGM",
+    "official_edition": "2022-01-01",
+    "snapshot": "2021-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:NLD:6326949B97280521048387",
+    "source_version": "nld-03.geojson",
+    "official_code": "GM1525",
+    "official_code_system": "CBS GemeentecodeGM",
+    "official_edition": "2022-01-01",
+    "snapshot": "2021-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B22803518802899",
+    "source_version": "svn-04.geojson",
+    "official_code": "033",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2019-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B4491351811803",
+    "source_version": "svn-03.geojson",
+    "official_code": "120",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2021-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B51584758650333",
+    "source_version": "svn-03.geojson",
+    "official_code": "133",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2021-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B57675423448535",
+    "source_version": "svn-01.geojson",
+    "official_code": "075",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2021-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B10705062384084",
+    "source_version": "irl-01.geojson",
+    "official_code": "LMC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B11372068019285",
+    "source_version": "irl-01.geojson",
+    "official_code": "KEC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B12316596311622",
+    "source_version": "irl-01.geojson",
+    "official_code": "MOC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B16046355306968",
+    "source_version": "irl-01.geojson",
+    "official_code": "GYC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B19888319452113",
+    "source_version": "irl-01.geojson",
+    "official_code": "CWC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B2057747502256",
+    "source_version": "irl-01.geojson",
+    "official_code": "LDC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B29573808693232",
+    "source_version": "irl-01.geojson",
+    "official_code": "WMC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B31366233660607",
+    "source_version": "irl-01.geojson",
+    "official_code": "MNC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B33688528499605",
+    "source_version": "irl-01.geojson",
+    "official_code": "LKC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B35296644297317",
+    "source_version": "irl-01.geojson",
+    "official_code": "KKC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B39874190429821",
+    "source_version": "irl-01.geojson",
+    "official_code": "RNC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B41208379215771",
+    "source_version": "irl-01.geojson",
+    "official_code": "SOC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B46812675439656",
+    "source_version": "irl-01.geojson",
+    "official_code": "KYC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B50516739494385",
+    "source_version": "irl-01.geojson",
+    "official_code": "CNC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B57179731625731",
+    "source_version": "irl-01.geojson",
+    "official_code": "DLC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B5823407014135",
+    "source_version": "irl-01.geojson",
+    "official_code": "WXC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B613620074031",
+    "source_version": "irl-01.geojson",
+    "official_code": "WKC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B64755850172643",
+    "source_version": "irl-01.geojson",
+    "official_code": "WDC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B67647542701524",
+    "source_version": "irl-01.geojson",
+    "official_code": "LSC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B71592405515140",
+    "source_version": "irl-01.geojson",
+    "official_code": "TYC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B73800219610743",
+    "source_version": "irl-01.geojson",
+    "official_code": "CEC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B80776495006776",
+    "source_version": "irl-01.geojson",
+    "official_code": "MHC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B83019492362996",
+    "source_version": "irl-01.geojson",
+    "official_code": "LHC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B85881395640835",
+    "source_version": "irl-01.geojson",
+    "official_code": "CKC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B94288488476766",
+    "source_version": "irl-01.geojson",
+    "official_code": "DNC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:IRL:98446701B95644477290449",
+    "source_version": "irl-01.geojson",
+    "official_code": "OYC",
+    "official_code_system": "CSO geographic county",
+    "official_edition": "CSO NUTS and County",
+    "snapshot": "2026-04-01",
+    "source_url": "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261"
   }
 ]

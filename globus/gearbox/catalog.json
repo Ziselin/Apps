@@ -37,8 +37,8 @@
     "validity": {
       "closed_interval": 5,
       "confirmed_through": 401,
-      "snapshot_only": 1491,
-      "unknown": 1287
+      "snapshot_only": 1534,
+      "unknown": 1244
     }
   },
   "countries": [
@@ -57,8 +57,8 @@
         }
       ],
       "validity": {
-        "snapshot_only": 78,
-        "unknown": 16
+        "snapshot_only": 85,
+        "unknown": 9
       },
       "csv": "countries/AUT.csv"
     },
@@ -347,7 +347,7 @@
         }
       ],
       "validity": {
-        "unknown": 26
+        "snapshot_only": 26
       },
       "csv": "countries/IRL.csv"
     },
@@ -464,8 +464,8 @@
         }
       ],
       "validity": {
-        "snapshot_only": 220,
-        "unknown": 124
+        "snapshot_only": 226,
+        "unknown": 118
       },
       "csv": "countries/NLD.csv"
     },
@@ -562,8 +562,8 @@
         }
       ],
       "validity": {
-        "snapshot_only": 87,
-        "unknown": 125
+        "snapshot_only": 91,
+        "unknown": 121
       },
       "csv": "countries/SVN.csv"
     },

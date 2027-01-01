@@ -161,7 +161,35 @@ def follow_up_references(stage):
                 add("MLT", record.record["LAU"], geometry, "2023-10-30",
                     "https://riu.gov.mt/malta-local-and-regional-lau2/")
 
-    for year in (2024, 2023):
+    ireland = catalog_builder.read(stage / "irl-complete-2026.geojson")
+    revision = ireland["editingInfo"]["dataLastEditDate"]
+    snapshot = datetime.fromtimestamp(revision / 1000, tz=timezone.utc).date().isoformat()
+    assert snapshot == "2026-04-01" and len(ireland["features"]) == 9261
+    match_county, _ = national.irish_counties(stage)
+    by_county = defaultdict(list)
+    for feature in ireland["features"]:
+        properties = feature["properties"]
+        assert (properties["POLY_GEOM_VALID_DATE"] or 0) <= revision
+        code = match_county(properties["ENG_NAME_VALUE"], None)
+        if not code:
+            raise ValueError(f'Unrecognised Irish county: {properties["ENG_NAME_VALUE"]}')
+        by_county[code].append(make_valid(shape(feature["geometry"])))
+    assert len(by_county) == 26
+    for code, parts in by_county.items():
+        add("IRL", code, union_all(parts), snapshot,
+            "https://data.gov.ie/dataset/counties-national-statutory-boundaries-ungeneralised-20261")
+
+    for year in (2017, 2016, 2015, 2018, 2026):
+        with ZipFile(stage / f"aut-pb{year}.zip") as archive:
+            reader, transformer = national.prg_layer(archive, f"statistik_austria_polbez_{year}0101",
+                                                     encoding="iso-8859-1")
+            with reader:
+                for record in reader.iterShapeRecords():
+                    geometry = transform(transformer.transform, shape(record.shape.__geo_interface__))
+                    add("AUT", record.record["g_id"], geometry, f"{year}-01-01",
+                        "https://data.statistik.gv.at/web/meta.jsp?dataset=OGDEXT_POLBEZ_1")
+
+    for year in (2024, 2023, 2021, 2020, 2019, 2016):
         targets = {"DK": "DNK", "LT": "LTU", "LV": "LVA", "MT": "MLT", "NL": "NLD", "SE": "SWE", "SI": "SVN"}
         parts = defaultdict(list)
         for feature in national.read_features(stage / f"lau{year}.geojson"):
