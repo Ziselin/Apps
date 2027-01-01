@@ -4967,7 +4967,7 @@ const MAPLIBRE_RIVER_LAYER_ID = "globus-natural-earth-river-lines";
 const MAPLIBRE_RIVER_TILE_SOURCE_ID = "globus-river-tiles";
 const MAPLIBRE_DETAIL_RIVER_LINE_ID = "globus-detail-river-lines";
 const MAPLIBRE_RIVER_SURFACE_ID = "globus-river-surfaces";
-const MAPLIBRE_RIVER_SURFACE_MIN_ZOOM = 9;
+const MAPLIBRE_RIVER_SURFACE_MIN_ZOOM = MAPLIBRE_ADMIN_A2_ZOOM;
 const MAPLIBRE_RIVER_TILE_URL = "https://tiles.openfreemap.org/planet";
 
 const riverData = new Map();
@@ -4979,12 +4979,13 @@ function syncMapLibreRiverFallback(map) {
   const highZoom = map.getZoom() >= MAPLIBRE_RIVER_SURFACE_MIN_ZOOM;
   const hasTiles = highZoom && map.getSource(MAPLIBRE_RIVER_TILE_SOURCE_ID)
     && map.isSourceLoaded(MAPLIBRE_RIVER_TILE_SOURCE_ID);
-  const showingDetail = Boolean(hasTiles && map.queryRenderedFeatures({
+  const detail = hasTiles ? map.queryRenderedFeatures({
     layers: [MAPLIBRE_DETAIL_RIVER_LINE_ID, MAPLIBRE_RIVER_SURFACE_ID],
-  }).length);
-  if (ui.riverAttribution) ui.riverAttribution.hidden = !showingDetail;
+  }) : [];
+  if (ui.riverAttribution) ui.riverAttribution.hidden = !detail.length;
   if (map.getLayer(MAPLIBRE_RIVER_LAYER_ID)) {
-    const visibility = showingDetail ? "none" : "visible";
+    const hasDetailedLines = detail.some(feature => feature.layer.id === MAPLIBRE_DETAIL_RIVER_LINE_ID);
+    const visibility = hasDetailedLines ? "none" : "visible";
     if (map.getLayoutProperty(MAPLIBRE_RIVER_LAYER_ID, "visibility") !== visibility) {
       map.setLayoutProperty(MAPLIBRE_RIVER_LAYER_ID, "visibility", visibility);
     }
@@ -4995,6 +4996,8 @@ function installMapLibreRiverSurfaces(map) {
   if (map.getSource(MAPLIBRE_RIVER_TILE_SOURCE_ID)) return;
   const minzoom = MAPLIBRE_RIVER_SURFACE_MIN_ZOOM;
   map.addSource(MAPLIBRE_RIVER_TILE_SOURCE_ID, { type: "vector", url: MAPLIBRE_RIVER_TILE_URL });
+  // At A2 (5.65), use zoom-6 tiles: the zoom-5 tiles omit river polygons.
+  map.getSource(MAPLIBRE_RIVER_TILE_SOURCE_ID).roundZoom = true;
   map.addLayer({
     id: MAPLIBRE_DETAIL_RIVER_LINE_ID,
     source: MAPLIBRE_RIVER_TILE_SOURCE_ID,
