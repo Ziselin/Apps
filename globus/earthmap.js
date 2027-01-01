@@ -3102,6 +3102,11 @@ function normalizeProjectIconName(value) {
 
 function getIconifyPreviewUrl(iconName, color = "#9a6419", size = 24) {
   const normalizedName = normalizeProjectIconName(iconName);
+  if (normalizedName === "mdi:folder") {
+    const fill = normalizeColorValue(color, "#9a6419") || "#9a6419";
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${Number(size)}" height="${Number(size)}" viewBox="0 0 24 24"><path fill="${fill}" d="M10 4H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>`;
+    return `data:image/svg+xml,${encodeURIComponent(svg)}`;
+  }
   const [prefix, ...nameParts] = normalizedName.split(":");
   const iconPath = nameParts.join(":");
   const normalizedColor = encodeURIComponent(normalizeColorValue(color, "#9a6419") || "#9a6419");
@@ -3735,13 +3740,13 @@ function setTheme(theme, persist = true, { render = true } = {}) {
   ui.themeToggleButton?.setAttribute("aria-label", isDark ? "Hellen Modus aktivieren" : "Dunklen Modus aktivieren");
   if (ui.themeToggleIcon) {
     ui.themeToggleIcon.src = isDark
-      ? "https://api.iconify.design/boxicons/sun-bright.svg?color=%23ffb347"
-      : "https://api.iconify.design/material-symbols-light/dark-mode-rounded.svg?color=%23213633";
+      ? "../assets/icons/globus/boxicons/sun-bright-ffb347.svg"
+      : "../assets/icons/globus/material-symbols-light/dark-mode-rounded-213633.svg";
   }
   if (ui.menuButtonIcon) {
     ui.menuButtonIcon.src = isDark
-      ? "https://api.iconify.design/material-symbols/menu.svg?color=%23ffb347"
-      : "https://api.iconify.design/material-symbols/menu.svg?color=%23213633";
+      ? "../assets/icons/globus/material-symbols/menu-ffb347.svg"
+      : "../assets/icons/globus/material-symbols/menu-213633.svg";
   }
   syncMapLibreTheme();
   if (mapLibreEngineState.map) {
@@ -4897,6 +4902,7 @@ const GERMAN_OUTLINE_SOURCE = "globus-german-outline";
 const GERMAN_OUTLINE_BOUNDS = [5.85, 47.26, 15.06, 55.11];
 const germanOutline = new Map();
 const germanOutlineRequests = new Map();
+const germanOutlineRetryAt = new Map();
 let germanOutlineLevel;
 
 const CASPIAN_COAST_SOURCE = "globus-caspian-coast";
@@ -4933,25 +4939,37 @@ function isCurrentVorpommernRuegen(feature) {
   return String(feature?.properties?.officialCode) === "13073" && !feature.properties.historicalDate;
 }
 
+const COASTAL_DETAIL_RETRY_MS = 15000;
+
+function requestCoastalDetail(url, level, data, requests, retryAt) {
+  if (requests.has(level) || Date.now() < (retryAt.get(level) || 0)) return;
+  const request = fetch(url)
+    .then(response => {
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    })
+    .then(detail => {
+      data.set(level, detail);
+      retryAt.delete(level);
+      scheduleMapLibreAdmin1ViewportSync(0);
+    })
+    .catch(error => {
+      retryAt.set(level, Date.now() + COASTAL_DETAIL_RETRY_MS);
+      console.warn("Kartendetails konnten nicht geladen werden.", url, error);
+      window.setTimeout(() => scheduleMapLibreAdmin1ViewportSync(0), COASTAL_DETAIL_RETRY_MS);
+    })
+    .finally(() => requests.delete(level));
+  requests.set(level, request);
+}
+
 function syncGermanOutline(map, zoom) {
   const visible = doesBboxIntersectMapLibreBounds(GERMAN_OUTLINE_BOUNDS, getMapLibreExpandedBounds(0));
   const selected = [...(state.mapSearchHighlight?.selectedFeatures || []),
     ...(state.mapSearchHighlight?.focusFeatures || [])].some(isCurrentVorpommernRuegen);
   const level = visible && (zoom >= 4.4 || selected) ? (zoom >= 6 ? "detail" : "overview") : null;
   if (level && !germanOutline.has(level)) {
-    if (!germanOutlineRequests.has(level)) {
-      const request = fetch(`../assets/geojson/bkg/vg250/deu-outline-${level}.json?v=2`)
-        .then(response => {
-          if (!response.ok) throw new Error("HTTP " + response.status);
-          return response.json();
-        }).then(data => {
-          germanOutline.set(level, data);
-          scheduleMapLibreAdmin1ViewportSync(0);
-        }).catch(error => {
-          console.warn("Die detaillierte Umrisskarte Deutschlands konnte nicht geladen werden.", error);
-        });
-      germanOutlineRequests.set(level, request);
-    }
+    requestCoastalDetail(`../assets/geojson/bkg/vg250/deu-outline-${level}.json?v=2`,
+      level, germanOutline, germanOutlineRequests, germanOutlineRetryAt);
     return;
   }
   const source = map.getSource(GERMAN_OUTLINE_SOURCE);
@@ -4986,24 +5004,9 @@ function syncRegionalCoasts(map, zoom) {
       : zoom >= (region.regionalZoom ?? 8.5) ? "regional" : "overview") : null;
     const source = map.getSource(region.source);
     if (level && !region.data.has(level)) {
-      if (!region.requests.has(level) && Date.now() >= (region.retryAt.get(level) || 0)) {
-        const name = level === "detail" && region.detailFile ? region.detailFile : `${region.prefix}-${level}.geojson`;
-        const request = fetch(`../assets/geojson/openstreetmap/${name}?v=${region.assetVersion ?? 2}`)
-          .then(response => {
-            if (!response.ok) throw new Error("HTTP " + response.status);
-            return response.json();
-          }).then(data => {
-            region.data.set(level, data);
-            region.retryAt.delete(level);
-          }).catch(error => {
-            region.retryAt.set(level, Date.now() + 15000);
-            console.warn("Regionale Küstendetails konnten nicht geladen werden.", error);
-          }).finally(() => {
-            region.requests.delete(level);
-            scheduleMapLibreAdmin1ViewportSync(0);
-          });
-        region.requests.set(level, request);
-      }
+      const name = level === "detail" && region.detailFile ? region.detailFile : `${region.prefix}-${level}.geojson`;
+      requestCoastalDetail(`../assets/geojson/openstreetmap/${name}?v=${region.assetVersion ?? 2}`,
+        level, region.data, region.requests, region.retryAt);
       continue;
     }
     if ((source && level === region.level) || (!source && !level)) continue;
@@ -13569,7 +13572,7 @@ function createEditorSection(title, description = "", options = {}) {
 
   const icon = document.createElement("span");
   icon.className = "structured-editor-section-icon";
-  icon.style.setProperty("--section-icon", `url("${options.icon || "https://api.iconify.design/mdi/form-select.svg"}")`);
+  icon.style.setProperty("--section-icon", `url("${new URL(options.icon || "../assets/icons/globus/mdi/form-select.svg", document.baseURI).href}")`);
   icon.setAttribute("aria-hidden", "true");
 
   const copy = document.createElement("span");
@@ -13674,7 +13677,7 @@ function createProjectIconField(project) {
 function createProjectEditorSections(project) {
   const general = createEditorSection("Allgemein", "Diese Angaben beschreiben den Projektordner im Browser. Einfache und komplexe Karten bleiben davon getrennte Datenebenen.", {
     key: "general",
-    icon: "https://api.iconify.design/mdi/folder-outline.svg",
+    icon: "../assets/icons/globus/mdi/folder-outline.svg",
   });
   general.append(
     createTextInputField("Bezeichnung", project.title || "", (value) => {
@@ -13686,7 +13689,7 @@ function createProjectEditorSections(project) {
 
   const background = createEditorSection("Hintergrund", "Hintergrundkarten bestimmen die geografische Grunddarstellung des Projekts. Sie sind Projekt-Eigenschaften und keine verschiebbaren Browserobjekte.", {
     key: "background",
-    icon: "https://api.iconify.design/mdi/earth.svg",
+    icon: "../assets/icons/globus/mdi/earth.svg",
   });
   const selectedOption = getSelectedContinentalMapOption(project);
   const optionNote = document.createElement("p");
@@ -13708,7 +13711,7 @@ function createProjectEditorSections(project) {
 
   const display = createEditorSection("Darstellung", "Diese Werte steuern die Liniengestaltung der Kartenebenen im aktiven Projekt. Bibliografie, Quelle und Boundary-Metadaten bleiben davon getrennt.", {
     key: "display",
-    icon: "https://api.iconify.design/mdi/map-legend.svg",
+    icon: "../assets/icons/globus/mdi/map-legend.svg",
   });
   const rankStyleList = document.createElement("div");
   rankStyleList.className = "project-rank-style-list";
@@ -13765,7 +13768,7 @@ function createProjectEditorSections(project) {
 function createSubfolderEditorSections(project, folder, subfolder) {
   const general = createEditorSection("Allgemein", "Diese Angaben beschreiben nur diesen Unterordner. Der Hauptordner und die enthaltenen Karten bleiben eigene Objekte.", {
     key: "general",
-    icon: "https://api.iconify.design/mdi/folder-outline.svg",
+    icon: "../assets/icons/globus/mdi/folder-outline.svg",
   });
   general.append(
     createTextInputField("Ordnername", subfolder.title || "", (value) => {
@@ -14050,7 +14053,7 @@ function createLayerEditorSections(item) {
 
   const display = createEditorSection("Anzeige", "Diese Werte steuern, wie die Karte im aktiven Projekt erscheint.", {
     key: "display",
-    icon: "https://api.iconify.design/mdi/eye-outline.svg",
+    icon: "../assets/icons/globus/mdi/eye-outline.svg",
   });
   display.append(
     createColorPickerField("Anzeigefarbe", item.display && Object.prototype.hasOwnProperty.call(item.display, "color") ? item.display.color : DEFAULT_LAYER_FILL_COLOR, (value) => {
@@ -14078,7 +14081,7 @@ function createLayerEditorSections(item) {
 
   const identity = createEditorSection("Identität", "Stabile IDs, Typen und Codes. Diese Werte sind wichtig für spätere Tabellenzuordnung.", {
     key: "identity",
-    icon: "https://api.iconify.design/mdi/identifier.svg",
+    icon: "../assets/icons/globus/mdi/identifier.svg",
   });
   if (boundarySet) {
     identity.append(
@@ -14165,7 +14168,7 @@ function createLayerEditorSections(item) {
 
   const classification = createEditorSection("Kategorisierung", "Diese Werte beschreiben die Rolle der Geometrie im politischen, rechtlichen oder historischen Ordnungsmodell. Sie helfen später bei Suche, Filterung, Tabellenzuordnung und Darstellung.", {
     key: "classification",
-    icon: "https://api.iconify.design/mdi/shape-outline.svg",
+    icon: "../assets/icons/globus/mdi/shape-outline.svg",
   });
   const classificationAssistantHint = document.createElement("p");
   classificationAssistantHint.className = "structured-editor-field-help structured-editor-assistant-hint";
@@ -14212,7 +14215,7 @@ function createLayerEditorSections(item) {
 
   const source = createEditorSection("Quelle und Lizenz", "Diese Felder entscheiden später, ob eine Karte nur intern nutzbar oder veröffentlichungsfähig ist.", {
     key: "source",
-    icon: "https://api.iconify.design/material-symbols/source-notes-outline.svg",
+    icon: "../assets/icons/globus/material-symbols/source-notes-outline.svg",
   });
   if (boundarySet) {
     source.append(
@@ -14277,7 +14280,7 @@ function createLayerEditorSections(item) {
 
   const time = createEditorSection("Zeit und Gültigkeit", "Gültigkeiten helfen später, historische oder politische Boundary-Sets korrekt zu wählen.", {
     key: "time",
-    icon: "https://api.iconify.design/mdi/calendar-clock-outline.svg",
+    icon: "../assets/icons/globus/mdi/calendar-clock-outline.svg",
   });
   if (boundarySet) {
     time.append(
@@ -14331,7 +14334,7 @@ function createLayerEditorSections(item) {
   if (boundarySet) {
     const content = createEditorSection("Einzelflächen", "Die Geometrien bleiben erhalten; hier prüfen wir zunächst Identität, Namen und Wikidata-Bezüge.", {
       key: "features",
-      icon: "https://api.iconify.design/mdi/vector-polygon.svg",
+      icon: "../assets/icons/globus/mdi/vector-polygon.svg",
     });
     const unitList = document.createElement("div");
     unitList.className = "boundary-feature-list";
@@ -14497,7 +14500,7 @@ function createStatisticPropertySections(target, mode = "draft") {
 
   const general = createEditorSection("Allgemein", `Diese ${objectLabel} ist ein eigenes Browserobjekt. Sie speichert Werte, Quellen, Join-Regeln und Darstellung, aber keine eigene Geometriewahrheit.`, {
     key: "statistic-general",
-    icon: "https://api.iconify.design/mdi/chart-box-outline.svg",
+    icon: "../assets/icons/globus/mdi/chart-box-outline.svg",
   });
   general.append(
     createTextInputField("Titel im Browser", isLayer ? (target.title || target.name || "") : target.title, (value) => {
@@ -14533,7 +14536,7 @@ function createStatisticPropertySections(target, mode = "draft") {
 
   const matching = createEditorSection("Matching", "Diese Angaben erklären EarthMap, wie CSV-Zeilen an Boundaries andocken.", {
     key: "statistic-matching",
-    icon: "https://api.iconify.design/mdi/link-variant.svg",
+    icon: "../assets/icons/globus/mdi/link-variant.svg",
   });
   const matchingActions = document.createElement("div");
   matchingActions.className = "gearbox-actions";
@@ -14585,7 +14588,7 @@ function createStatisticPropertySections(target, mode = "draft") {
 
   const display = createEditorSection("Darstellung", "Diese Werte steuern, wie Focus- und Context-Elemente auf der Karte eingefärbt werden.", {
     key: "statistic-display",
-    icon: "https://api.iconify.design/mdi/palette-outline.svg",
+    icon: "../assets/icons/globus/mdi/palette-outline.svg",
   });
   display.append(createGearBoxStyleEditor(draft, isLayer ? {
     allowSearchResultMode: target.origin === "search",
@@ -14638,7 +14641,7 @@ function createButtonIconElement(iconUrl) {
   const icon = document.createElement("span");
   icon.className = "z-button-icon";
   icon.setAttribute("aria-hidden", "true");
-  icon.style.setProperty("--z-button-icon-mask", `url("${iconUrl}")`);
+  icon.style.setProperty("--z-button-icon-mask", `url("${new URL(iconUrl, document.baseURI).href}")`);
   return icon;
 }
 
@@ -14674,7 +14677,7 @@ function getTemplateButtonLabel(button) {
 function createStatisticApplyButton(label = "Änderungen übernehmen") {
   return createTemplateButton(label, {
     className: "secondary-button csv-apply-button statistic-apply-button",
-    icon: "https://api.iconify.design/material-symbols/save-outline.svg",
+    icon: "../assets/icons/globus/material-symbols/save-outline.svg",
   });
 }
 
@@ -14795,7 +14798,7 @@ function createStatisticApplyActions(onApply) {
 function createStatisticLayerCsvEditor(layer) {
   const section = createEditorSection("CSV-Code", "Hier liegt der Rohcode der importierten Statistik. Änderungen werden in die Wertetabelle übernommen und neu gematcht.", {
     key: "statistic-csv",
-    icon: "https://api.iconify.design/mdi/code-json.svg",
+    icon: "../assets/icons/globus/mdi/code-json.svg",
   });
   const actions = document.createElement("div");
   actions.className = "gearbox-actions";

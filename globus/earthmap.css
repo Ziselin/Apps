@@ -215,8 +215,8 @@ button { font: inherit; color: inherit; touch-action: manipulation; }
   transform: translateY(-50%);
   background: var(--muted);
   opacity: .82;
-  mask: url("https://api.iconify.design/material-symbols/search-rounded.svg") center / contain no-repeat;
-  -webkit-mask: url("https://api.iconify.design/material-symbols/search-rounded.svg") center / contain no-repeat;
+  mask: url("../assets/icons/globus/material-symbols/search-rounded.svg") center / contain no-repeat;
+  -webkit-mask: url("../assets/icons/globus/material-symbols/search-rounded.svg") center / contain no-repeat;
   pointer-events: auto;
 }
 .map-search-info-button {
@@ -241,8 +241,8 @@ button { font: inherit; color: inherit; touch-action: manipulation; }
   height: 18px;
   display: block;
   background: currentColor;
-  mask: url("https://api.iconify.design/ion/information.svg") center / contain no-repeat;
-  -webkit-mask: url("https://api.iconify.design/ion/information.svg") center / contain no-repeat;
+  mask: url("../assets/icons/globus/ion/information.svg") center / contain no-repeat;
+  -webkit-mask: url("../assets/icons/globus/ion/information.svg") center / contain no-repeat;
 }
 .map-search-info-button:hover,
 .map-search-info-button[aria-expanded="true"] {
@@ -393,12 +393,12 @@ body.earthmap-theme-dark .menu-button {
   -webkit-mask-size: contain;
 }
 .topbar-export-icon {
-  mask-image: url("https://api.iconify.design/uil/export.svg");
-  -webkit-mask-image: url("https://api.iconify.design/uil/export.svg");
+  mask-image: url("../assets/icons/globus/uil/export.svg");
+  -webkit-mask-image: url("../assets/icons/globus/uil/export.svg");
 }
 .topbar-save-search-icon {
-  mask-image: url("https://api.iconify.design/material-symbols/save-outline.svg");
-  -webkit-mask-image: url("https://api.iconify.design/material-symbols/save-outline.svg");
+  mask-image: url("../assets/icons/globus/material-symbols/save-outline.svg");
+  -webkit-mask-image: url("../assets/icons/globus/material-symbols/save-outline.svg");
 }
 .export-control { position: relative; }
 .export-menu {
@@ -481,12 +481,12 @@ body.earthmap-theme-dark .earthmap-feedback-toast {
   -webkit-mask-size: contain;
 }
 .file-format-icon-html {
-  mask-image: url("https://api.iconify.design/mdi/language-html5.svg");
-  -webkit-mask-image: url("https://api.iconify.design/mdi/language-html5.svg");
+  mask-image: url("../assets/icons/globus/mdi/language-html5.svg");
+  -webkit-mask-image: url("../assets/icons/globus/mdi/language-html5.svg");
 }
 .file-format-icon-png {
-  mask-image: url("https://api.iconify.design/mdi/file-image-outline.svg");
-  -webkit-mask-image: url("https://api.iconify.design/mdi/file-image-outline.svg");
+  mask-image: url("../assets/icons/globus/mdi/file-image-outline.svg");
+  -webkit-mask-image: url("../assets/icons/globus/mdi/file-image-outline.svg");
 }
 .menu-lines,
 .menu-lines::before,
@@ -926,8 +926,8 @@ body.earthmap-theme-dark .editor-back-button:hover {
   height: 18px;
   display: block;
   background: currentColor;
-  -webkit-mask: url("https://api.iconify.design/mdi/arrow-left.svg") center / contain no-repeat;
-  mask: url("https://api.iconify.design/mdi/arrow-left.svg") center / contain no-repeat;
+  -webkit-mask: url("../assets/icons/globus/mdi/arrow-left.svg") center / contain no-repeat;
+  mask: url("../assets/icons/globus/mdi/arrow-left.svg") center / contain no-repeat;
 }
 .browser-actions-menu-dots {
   display: block;
@@ -979,26 +979,30 @@ body.earthmap-theme-dark .export-menu {
   cursor: pointer;
 }
 .browser-actions-menu button:hover { background: rgba(33,54,51,.06); }
+.editor-tab[data-editor-tab]::before {
+  -webkit-mask: var(--editor-tab-icon, var(--z-editor-tab-icon)) center / contain no-repeat;
+  mask: var(--editor-tab-icon, var(--z-editor-tab-icon)) center / contain no-repeat;
+}
 .editor-tab[data-editor-tab="background"] {
-  --editor-tab-icon: url("https://api.iconify.design/mdi/earth.svg");
+  --editor-tab-icon: url("../assets/icons/globus/mdi/earth.svg");
 }
 .editor-tab[data-editor-tab="gearbox"] {
-  --editor-tab-icon: url("https://api.iconify.design/mdi/chart-bar.svg");
+  --editor-tab-icon: url("../assets/icons/globus/mdi/chart-bar.svg");
 }
 .editor-tab[data-editor-tab="collections"] {
-  --editor-tab-icon: url("https://api.iconify.design/mdi/file-import-outline.svg");
+  --editor-tab-icon: url("../assets/icons/globus/mdi/file-import-outline.svg");
 }
 .editor-tab[data-editor-tab="properties"] {
-  --editor-tab-icon: url("https://api.iconify.design/mdi/form-select.svg");
+  --editor-tab-icon: url("../assets/icons/globus/mdi/form-select.svg");
 }
 .editor-tab[data-editor-tab="statistic-editor"] {
-  --editor-tab-icon: url("https://api.iconify.design/mdi/tune-variant.svg");
+  --editor-tab-icon: url("../assets/icons/globus/mdi/tune-variant.svg");
 }
 .editor-tab[data-editor-tab="statistic-values"] {
-  --editor-tab-icon: url("https://api.iconify.design/mdi/table.svg");
+  --editor-tab-icon: url("../assets/icons/globus/mdi/table.svg");
 }
 .editor-tab[data-editor-tab="statistic-csv"] {
-  --editor-tab-icon: url("https://api.iconify.design/mdi/code-json.svg");
+  --editor-tab-icon: url("../assets/icons/globus/mdi/code-json.svg");
 }
 .editor-tab-panel { min-width: 0; }
 .secondary-button {
@@ -1116,43 +1120,43 @@ body.earthmap-theme-dark .project-card.is-active > .project-card-main strong { c
   mask-size: contain;
 }
 .browser-row-icon-project::before {
-  -webkit-mask-image: var(--browser-row-icon-url, url("https://api.iconify.design/mdi/folder.svg"));
-  mask-image: var(--browser-row-icon-url, url("https://api.iconify.design/mdi/folder.svg"));
+  -webkit-mask-image: var(--browser-row-icon-url, url("../assets/icons/globus/mdi/folder.svg"));
+  mask-image: var(--browser-row-icon-url, url("../assets/icons/globus/mdi/folder.svg"));
 }
 .browser-row-icon-layers { color: #6f9fca; }
 .browser-row-icon-layers::before {
-  -webkit-mask-image: url("https://api.iconify.design/ri/treasure-map-line.svg");
-  mask-image: url("https://api.iconify.design/ri/treasure-map-line.svg");
+  -webkit-mask-image: url("../assets/icons/globus/ri/treasure-map-line.svg");
+  mask-image: url("../assets/icons/globus/ri/treasure-map-line.svg");
 }
 .browser-row-icon-continental { color: #8d918c; }
 .browser-row-icon-continental::before {
-  -webkit-mask-image: url("https://api.iconify.design/mdi/earth.svg");
-  mask-image: url("https://api.iconify.design/mdi/earth.svg");
+  -webkit-mask-image: url("../assets/icons/globus/mdi/earth.svg");
+  mask-image: url("../assets/icons/globus/mdi/earth.svg");
 }
 .browser-row-icon-collections { color: #9f8fc8; }
 .browser-row-icon-collections::before {
-  -webkit-mask-image: url("https://api.iconify.design/fa-solid/atlas.svg");
-  mask-image: url("https://api.iconify.design/fa-solid/atlas.svg");
+  -webkit-mask-image: url("../assets/icons/globus/fa-solid/atlas.svg");
+  mask-image: url("../assets/icons/globus/fa-solid/atlas.svg");
 }
 .browser-row-icon-statistics { color: #8cae9a; }
 .browser-row-icon-statistics::before {
-  -webkit-mask-image: url("https://api.iconify.design/mdi/chart-box-outline.svg");
-  mask-image: url("https://api.iconify.design/mdi/chart-box-outline.svg");
+  -webkit-mask-image: url("../assets/icons/globus/mdi/chart-box-outline.svg");
+  mask-image: url("../assets/icons/globus/mdi/chart-box-outline.svg");
 }
 .browser-row-icon-archive { color: #8f8d83; }
 .browser-row-icon-archive::before {
-  -webkit-mask-image: url("https://api.iconify.design/mdi/archive-outline.svg");
-  mask-image: url("https://api.iconify.design/mdi/archive-outline.svg");
+  -webkit-mask-image: url("../assets/icons/globus/mdi/archive-outline.svg");
+  mask-image: url("../assets/icons/globus/mdi/archive-outline.svg");
 }
 .browser-row-icon-dataset { color: #8d918c; }
 .browser-row-icon-dataset::before {
-  -webkit-mask-image: url("https://api.iconify.design/mdi/database-outline.svg");
-  mask-image: url("https://api.iconify.design/mdi/database-outline.svg");
+  -webkit-mask-image: url("../assets/icons/globus/mdi/database-outline.svg");
+  mask-image: url("../assets/icons/globus/mdi/database-outline.svg");
 }
 .browser-row-icon-trash { color: #9f6f68; }
 .browser-row-icon-trash::before {
-  -webkit-mask-image: url("https://api.iconify.design/mdi/trash-can-outline.svg");
-  mask-image: url("https://api.iconify.design/mdi/trash-can-outline.svg");
+  -webkit-mask-image: url("../assets/icons/globus/mdi/trash-can-outline.svg");
+  mask-image: url("../assets/icons/globus/mdi/trash-can-outline.svg");
 }
 .browser-visibility-spacer {
   visibility: hidden;
@@ -1318,8 +1322,8 @@ body.earthmap-theme-dark .library-subfolder-row {
 .browser-row-icon-subfolder { color: #9a6419; }
 body.earthmap-theme-dark .browser-row-icon-subfolder { color: var(--amber); }
 .browser-row-icon-subfolder::before {
-  -webkit-mask-image: url("https://api.iconify.design/mdi/folder-outline.svg");
-  mask-image: url("https://api.iconify.design/mdi/folder-outline.svg");
+  -webkit-mask-image: url("../assets/icons/globus/mdi/folder-outline.svg");
+  mask-image: url("../assets/icons/globus/mdi/folder-outline.svg");
 }
 .library-subfolder-items {
   display: grid;
@@ -1818,8 +1822,8 @@ body.earthmap-theme-dark .gearbox-class-swatch {
   width: 19px;
   height: 19px;
   background: currentColor;
-  mask: url("https://api.iconify.design/mdi/details.svg") center / contain no-repeat;
-  -webkit-mask: url("https://api.iconify.design/mdi/details.svg") center / contain no-repeat;
+  mask: url("../assets/icons/globus/mdi/details.svg") center / contain no-repeat;
+  -webkit-mask: url("../assets/icons/globus/mdi/details.svg") center / contain no-repeat;
 }
 .boundary-key-details-dialog {
   width: min(560px, calc(100vw - 34px));

@@ -124,12 +124,12 @@
 }
 
 .z-color-choice-custom-button .z-color-choice-button-icon {
-  --z-color-choice-icon: url("https://api.iconify.design/ion/color-fill.svg");
+  --z-color-choice-icon: url("../icons/globus/ion/color-fill.svg");
   background: var(--z-color-current, currentColor);
 }
 
 .z-color-choice-reset-button .z-color-choice-button-icon {
-  --z-color-choice-icon: url("https://api.iconify.design/material-symbols/format-color-reset.svg");
+  --z-color-choice-icon: url("../icons/globus/material-symbols/format-color-reset.svg");
 }
 
 .z-color-choice-reset-button.is-active {
@@ -142,7 +142,7 @@
 }
 
 .z-color-choice-palette-button .z-color-choice-button-icon {
-  --z-color-choice-icon: url("https://api.iconify.design/mdi/color.svg");
+  --z-color-choice-icon: url("../icons/globus/mdi/color.svg");
 }
 
 .z-color-choice-palette {

@@ -206,8 +206,8 @@
 
 .z-browser-scope :where(.z-browser-row-action.is-add-folder, .browser-row-action.is-add-folder)
   :where(.z-browser-row-action-glyph, .browser-row-action-glyph) {
-  -webkit-mask-image: url("https://api.iconify.design/mdi/folder-add-outline.svg");
-  mask-image: url("https://api.iconify.design/mdi/folder-add-outline.svg");
+  -webkit-mask-image: url("../icons/globus/mdi/folder-add-outline.svg");
+  mask-image: url("../icons/globus/mdi/folder-add-outline.svg");
 }
 
 .z-browser-scope :where(.z-browser-menu-trigger, .project-card-menu-trigger, .layer-row-menu-trigger) {
