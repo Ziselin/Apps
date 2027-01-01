@@ -147,12 +147,12 @@ def luxembourg_cantons(stage):
     return lambda name, _: next(iter(names[folded(name.removeprefix("Canton "))]), None), links
 
 
-def prg_layer(archive, name):
+def prg_layer(archive, name, encoding=None):
     stem, = [f.removesuffix(".shp") for f in archive.namelist()
              if f.lower().endswith(name + ".shp")]
     data = {field: BytesIO(archive.read(stem + "." + field)) for field in ("shp", "shx", "dbf")}
     crs = CRS.from_wkt(archive.read(stem + ".prj").decode("ascii"))
-    return shapefile.Reader(**data, encoding="utf-8" if name.endswith("_3") else "cp1250"), Transformer.from_crs(crs, 4326, always_xy=True)
+    return shapefile.Reader(**data, encoding=encoding or ("utf-8" if name.endswith("_3") else "cp1250")), Transformer.from_crs(crs, 4326, always_xy=True)
 
 EST = "https://transpordiamet.ee/sites/default/files/documents/2021-11/4ma2010_15aruanne_l11_15.pdf#page=9"
 HUN = "https://magyarkozlony.hu/dokumentumok/8755d8cf754e010b38782ddfde0f112cf148f468/letoltes"

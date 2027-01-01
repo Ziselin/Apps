@@ -17342,5 +17342,581 @@
     "official_edition": "2016",
     "snapshot": "2024-01-01",
     "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B10518941973120",
+    "source_version": "esp-02.geojson",
+    "official_code": "03",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B12389879423062",
+    "source_version": "esp-01.geojson",
+    "official_code": "14",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B12743856325627",
+    "source_version": "esp-03.geojson",
+    "official_code": "17",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B16607484586717",
+    "source_version": "esp-03.geojson",
+    "official_code": "47",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B1735947308012",
+    "source_version": "esp-03.geojson",
+    "official_code": "19",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B23466456183864",
+    "source_version": "esp-03.geojson",
+    "official_code": "34",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B25565777220884",
+    "source_version": "esp-02.geojson",
+    "official_code": "07",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B32314821802104",
+    "source_version": "esp-03.geojson",
+    "official_code": "32",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B3412943625053",
+    "source_version": "esp-02.geojson",
+    "official_code": "12",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B35096300622019",
+    "source_version": "esp-01.geojson",
+    "official_code": "11",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B3621351927787",
+    "source_version": "esp-03.geojson",
+    "official_code": "33",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B36696750331962",
+    "source_version": "esp-01.geojson",
+    "official_code": "29",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B37232824113658",
+    "source_version": "esp-03.geojson",
+    "official_code": "37",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B38817874256440",
+    "source_version": "esp-03.geojson",
+    "official_code": "08",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B39621848146831",
+    "source_version": "esp-02.geojson",
+    "official_code": "04",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B42344641928582",
+    "source_version": "esp-03.geojson",
+    "official_code": "40",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B43695015348250",
+    "source_version": "esp-03.geojson",
+    "official_code": "36",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B43945081388394",
+    "source_version": "esp-03.geojson",
+    "official_code": "48",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B48824658388314",
+    "source_version": "esp-01.geojson",
+    "official_code": "45",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B51090048381722",
+    "source_version": "esp-02.geojson",
+    "official_code": "16",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B51396366921995",
+    "source_version": "esp-03.geojson",
+    "official_code": "15",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B51523306154914",
+    "source_version": "esp-01.geojson",
+    "official_code": "06",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B52060503612479",
+    "source_version": "esp-03.geojson",
+    "official_code": "24",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B52305087283901",
+    "source_version": "esp-02.geojson",
+    "official_code": "44",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B54089872197538",
+    "source_version": "esp-01.geojson",
+    "official_code": "35",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B60002663510944",
+    "source_version": "esp-02.geojson",
+    "official_code": "46",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B61104224606423",
+    "source_version": "esp-03.geojson",
+    "official_code": "42",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B63381236244230",
+    "source_version": "esp-01.geojson",
+    "official_code": "21",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B63633419505726",
+    "source_version": "esp-03.geojson",
+    "official_code": "26",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B64882863235857",
+    "source_version": "esp-03.geojson",
+    "official_code": "49",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B65036692111554",
+    "source_version": "esp-01.geojson",
+    "official_code": "13",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B65631550750635",
+    "source_version": "esp-03.geojson",
+    "official_code": "31",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B67737622455841",
+    "source_version": "esp-03.geojson",
+    "official_code": "39",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B69719065969001",
+    "source_version": "esp-02.geojson",
+    "official_code": "23",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B72129419312860",
+    "source_version": "esp-01.geojson",
+    "official_code": "41",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B74788274568796",
+    "source_version": "esp-03.geojson",
+    "official_code": "50",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B76527566643208",
+    "source_version": "esp-03.geojson",
+    "official_code": "20",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B77569616952792",
+    "source_version": "esp-02.geojson",
+    "official_code": "28",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B77878961012946",
+    "source_version": "esp-03.geojson",
+    "official_code": "25",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B7928865067192",
+    "source_version": "esp-01.geojson",
+    "official_code": "10",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B81853390501709",
+    "source_version": "esp-03.geojson",
+    "official_code": "27",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B8477859939200",
+    "source_version": "esp-02.geojson",
+    "official_code": "30",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B87022961233437",
+    "source_version": "esp-03.geojson",
+    "official_code": "09",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B89945777125881",
+    "source_version": "esp-01.geojson",
+    "official_code": "38",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B92677822901232",
+    "source_version": "esp-02.geojson",
+    "official_code": "02",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B93269883088590",
+    "source_version": "esp-03.geojson",
+    "official_code": "43",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B93286542911772",
+    "source_version": "esp-01.geojson",
+    "official_code": "05",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B94336309497842",
+    "source_version": "esp-03.geojson",
+    "official_code": "22",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:ESP:93216281B95730866813440",
+    "source_version": "esp-02.geojson",
+    "official_code": "18",
+    "official_code_system": "INE CPRO",
+    "official_edition": "2018",
+    "snapshot": "2026-07-10",
+    "source_url": "https://www.arcgis.com/home/item.html?id=503ef1cb832f4e8bb4be7fc024ad9aa2"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:LTU:59024439B55752354541696",
+    "source_version": "ltu-01.geojson",
+    "official_code": "43",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:LTU:59024439B6876723760209",
+    "source_version": "ltu-01.geojson",
+    "official_code": "52",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:LTU:59024439B93357348793773",
+    "source_version": "ltu-01.geojson",
+    "official_code": "12",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:NLD:6326949B60940309425177",
+    "source_version": "nld-01.geojson",
+    "official_code": "GM0826",
+    "official_code_system": "CBS GemeentecodeGM",
+    "official_edition": "2022-01-01",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:NLD:6326949B62006643577312",
+    "source_version": "nld-02.geojson",
+    "official_code": "GM0935",
+    "official_code_system": "CBS GemeentecodeGM",
+    "official_edition": "2022-01-01",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B51302363560812",
+    "source_version": "svn-02.geojson",
+    "official_code": "163",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B5263161053697",
+    "source_version": "svn-03.geojson",
+    "official_code": "199",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B6442933378541",
+    "source_version": "svn-01.geojson",
+    "official_code": "049",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B6737679693048",
+    "source_version": "svn-03.geojson",
+    "official_code": "069",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B37217694614402",
+    "source_version": "svn-03.geojson",
+    "official_code": "106",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2023-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B37768336296363",
+    "source_version": "svn-02.geojson",
+    "official_code": "012",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B39921979367682",
+    "source_version": "svn-01.geojson",
+    "official_code": "021",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B51703506835671",
+    "source_version": "svn-02.geojson",
+    "official_code": "023",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2023-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B94212371594312",
+    "source_version": "svn-03.geojson",
+    "official_code": "107",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
+  },
+  {
+    "boundary_key": "globus:eu-adm2:SVN:79292919B95549890377821",
+    "source_version": "svn-02.geojson",
+    "official_code": "122",
+    "official_code_system": "LAU",
+    "official_edition": "2017",
+    "snapshot": "2024-01-01",
+    "source_url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/download/"
   }
 ]
