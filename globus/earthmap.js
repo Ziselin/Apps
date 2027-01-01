@@ -6290,7 +6290,7 @@ async function resolveGearBoxEuAdm2DatedRows(parsed) {
   let missing = 0;
   for (const row of rows) {
     const date = readGearBoxBoundaryDate(row);
-    const inputKey = String(getGearBoxRowValue(row, "boundary_key") || "").trim();
+    const inputKey = getGearBoxEuAdm2RowKey(row);
     const key = inputKey.startsWith(GEARBOX_EU_ADM2_PREFIX + "unresolved:") ? "" : inputKey;
     const country = String(getGearBoxRowValue(row, "iso3") || index.statisticalAdm2.get(key)?.row.iso3 || "").trim().toUpperCase();
     const candidates = isGearBoxBoundaryDate(date) && (key || getGearBoxRowValue(row, "official_code_system"))
@@ -6364,8 +6364,24 @@ function createGearBoxEuAdm2Record(entry, dataset, aliases, parts = [entry]) {
   };
 }
 
+const GEARBOX_GERMAN_DISTRICT_PARENTS = [
+  "DE-SH", "DE-HH", "DE-NI", "DE-HB", "DE-NW", "DE-HE", "DE-RP", "DE-BW",
+  "DE-BY", "DE-SL", "DE-BE", "DE-BB", "DE-MV", "DE-SN", "DE-ST", "DE-TH",
+];
+
+function getGearBoxEuAdm2RowKey(row) {
+  const key = String(getGearBoxRowValue(row, "boundary_key") || "").trim();
+  if (key.startsWith(GEARBOX_EU_ADM2_PREFIX)) return key;
+  if (!/^\d{5}$/.test(key)) return "";
+  const parent = String(getGearBoxRowValue(row, "parent_key") || "").trim().toUpperCase();
+  const country = String(getGearBoxRowValue(row, "iso3") || "").trim().toUpperCase();
+  return parent && parent === GEARBOX_GERMAN_DISTRICT_PARENTS[Number(key.slice(0, 2)) - 1]
+    && (!country || country === "DEU")
+    ? GEARBOX_EU_ADM2_PREFIX + "DEU:" + key : "";
+}
+
 function isGearBoxEuAdm2Row(row) {
-  return String(getGearBoxRowValue(row, "boundary_key")).startsWith(GEARBOX_EU_ADM2_PREFIX);
+  return Boolean(getGearBoxEuAdm2RowKey(row));
 }
 
 async function resolveGearBoxEuAdm2Rows(rows, taskContext) {
@@ -6374,9 +6390,10 @@ async function resolveGearBoxEuAdm2Rows(rows, taskContext) {
   const [index] = await Promise.all([ensureEuropeBoundaryIndex(),
     rows.some(readGearBoxBoundaryDate) ? loadGearBoxEuAdm2HistoricalVersions() : null]);
   const catalog = index?.statisticalAdm2;
-  const keys = new Set(rows.map(row => getGearBoxRowValue(row, "boundary_key")));
+  const keys = new Set(rows.map(getGearBoxEuAdm2RowKey));
   const records = [...keys].map(key => catalog?.get(key)).filter(Boolean)
     .sort((a, b) => a.parts[0].filename.localeCompare(b.parts[0].filename));
+  let batchStarted = performance.now();
   for (const record of records) {
     if (taskContext.shouldPause?.()) break;
     const key = record.row.boundary_key;
@@ -6389,7 +6406,10 @@ async function resolveGearBoxEuAdm2Rows(rows, taskContext) {
         resolved.set(key, { ...first, feature: { ...first.feature, geometry: { type: "MultiPolygon", coordinates } } });
       }
     }
-    await taskContext.yield?.();
+    if (performance.now() - batchStarted >= 8) {
+      await taskContext.yield?.();
+      batchStarted = performance.now();
+    }
   }
   return resolved;
 }
@@ -6397,7 +6417,7 @@ async function resolveGearBoxEuAdm2Rows(rows, taskContext) {
 function matchGearBoxEuAdm2Row(row, entry) {
   const country = String(getGearBoxRowValue(row, "iso3") || "").trim().toUpperCase();
   const version = String(getGearBoxRowValue(row, "source_version") || "").trim();
-  const key = getGearBoxRowValue(row, "boundary_key");
+  const key = getGearBoxEuAdm2RowKey(row);
   const catalogRow = europeBoundaryIndex?.statisticalAdm2.get(key)?.row;
   if (!catalogRow || (country && country !== catalogRow.iso3)
     || (version && version !== catalogRow.source_version)) return null;
@@ -15827,12 +15847,13 @@ function rebuildGearBoxDataLayerMatches(layer, catalogMatches = null) {
   const boundaryKey = gearBox.join?.boundary_key || "stable_id";
   const valueKey = getActiveGearBoxValueKey(layer) || getPreferredGearBoxValueKey(headers, tableKey);
   const classes = getGearBoxLayerClasses(layer);
-  const boundaryIndex = createGearBoxBoundaryIndex(getBoundaryFeatureCandidatesForGearBox(), boundaryKey);
+  const candidateFeatures = rows.some(row => !isGearBoxEuAdm2Row(row)) ? getBoundaryFeatureCandidatesForGearBox() : [];
+  const boundaryIndex = createGearBoxBoundaryIndex(candidateFeatures, boundaryKey);
   const priorCatalogMatches = catalogMatches ?? new Map((layer.valueMatches || [])
     .filter(match => String(match.boundaryKey).startsWith(GEARBOX_EU_ADM2_PREFIX))
     .map(match => [match.boundaryKey, { feature: match.feature }]));
   const resolveEntry = row => isGearBoxEuAdm2Row(row)
-    ? matchGearBoxEuAdm2Row(row, priorCatalogMatches.get(getGearBoxRowValue(row, "boundary_key")))
+    ? matchGearBoxEuAdm2Row(row, priorCatalogMatches.get(getGearBoxEuAdm2RowKey(row)))
     : findGearBoxBoundaryEntryForRow(row, boundaryIndex, tableKey, { requireDrawable: true });
   layer.valueMatches = rows.flatMap((row) => {
     const entry = resolveEntry(row);
@@ -15845,7 +15866,7 @@ function rebuildGearBoxDataLayerMatches(layer, catalogMatches = null) {
       ? getSearchLikeDisplayStyleForRole(layer, role)
       : { fill: normalizeGearBoxClassFill(classEntry.fill), outline: getMapSearchSpecialOutlineColor() };
     return [{
-      boundaryKey: isGearBoxEuAdm2Row(row) ? getGearBoxRowValue(row, "boundary_key")
+      boundaryKey: isGearBoxEuAdm2Row(row) ? getGearBoxEuAdm2RowKey(row)
         : getGearBoxRowValue(row, tableKey) || getGearBoxRowValue(row, "boundary_key") || "",
       featureId: entry.feature.id || entry.feature.stable_id || entry.feature.properties?.iso_3166_2 || entry.feature.properties?.adm1_code || "",
       stable_id: entry.feature.stable_id || entry.feature.properties?.iso_3166_2 || entry.feature.properties?.adm1_code || "",
@@ -15867,7 +15888,7 @@ function rebuildGearBoxDataLayerMatches(layer, catalogMatches = null) {
     ...(layer.matchPreview || {}),
     headers,
     rowCount: rows.length,
-    boundaryCount: getBoundaryFeatureCandidatesForGearBox().length,
+    boundaryCount: candidateFeatures.length + priorCatalogMatches.size,
     matched: layer.valueMatches.length,
     missing: rows
       .filter((row) => !resolveEntry(row))
@@ -15882,7 +15903,7 @@ function evaluateGearBoxDraft(draft = ensureGearBoxDraft()) {
   const parsed = parseDelimitedRows(draft.csvCode, draft.delimiter || ";", draft.hasHeader !== false);
   const tableKey = draft.tableKey || getPreferredGearBoxTableKey(parsed.headers);
   const boundaryKey = draft.boundaryKey || "stable_id";
-  const boundaryFeatures = getBoundaryFeatureCandidatesForGearBox();
+  const boundaryFeatures = parsed.rows.some(row => !isGearBoxEuAdm2Row(row)) ? getBoundaryFeatureCandidatesForGearBox() : [];
   const boundaryIndex = createGearBoxBoundaryIndex(boundaryFeatures, boundaryKey);
   let matched = 0;
   const missing = [];
@@ -16889,6 +16910,40 @@ function syncGearBoxLayerValueDefinitions(layer) {
   }
 }
 
+const gearBoxValuesPageOffsets = new WeakMap();
+const GEARBOX_VALUE_PAGE_SIZE = 50;
+
+function getGearBoxValuesPage(owner, rowCount, createPanel) {
+  const size = GEARBOX_VALUE_PAGE_SIZE;
+  const last = Math.max(0, Math.ceil(rowCount / size) - 1);
+  const page = Math.min(gearBoxValuesPageOffsets.get(owner) || 0, last);
+  const start = page * size;
+  const end = Math.min(rowCount, start + size);
+  const controls = document.createElement("div");
+  controls.className = "gearbox-actions gearbox-values-page";
+  if (last > 0) {
+    for (const [label, target] of [["Zurück", page - 1], ["Weiter", page + 1]]) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "secondary-button";
+      button.textContent = label;
+      button.disabled = target < 0 || target > last;
+      button.addEventListener("click", () => {
+        gearBoxValuesPageOffsets.set(owner, target);
+        const nextPanel = createPanel(owner);
+        controls.closest(".gearbox-values-table-panel").replaceWith(nextPanel);
+        const buttons = nextPanel.querySelectorAll(".gearbox-values-page button:not(:disabled)");
+        (target > page ? buttons[buttons.length - 1] : buttons[0])?.focus();
+      });
+      controls.append(button);
+    }
+    const indicator = document.createElement("span");
+    indicator.textContent = `${start + 1}–${end} von ${rowCount} Zeilen`;
+    controls.append(indicator);
+  }
+  return { start, end, controls };
+}
+
 function createGearBoxValuesTable(layer) {
   const panel = document.createElement("div");
   panel.className = "gearbox-values-table-panel";
@@ -16941,7 +16996,9 @@ function createGearBoxValuesTable(layer) {
   thead.append(headRow);
 
   const tbody = document.createElement("tbody");
-  rows.forEach((rowData, rowIndex) => {
+  const page = getGearBoxValuesPage(layer, rows.length, createGearBoxValuesTable);
+  rows.slice(page.start, page.end).forEach((rowData, index) => {
+    const rowIndex = page.start + index;
     const tr = document.createElement("tr");
     visibleHeaders.forEach((header) => {
       const td = document.createElement("td");
@@ -17033,7 +17090,7 @@ function createGearBoxValuesTable(layer) {
   });
   actions.append(addRow);
 
-  panel.append(title, hint, applyActions, tableWrap, actions);
+  panel.append(title, hint, applyActions, tableWrap, page.controls, actions);
   return panel;
 }
 
@@ -17113,7 +17170,9 @@ function createGearBoxDraftValuesTable(draft = ensureGearBoxDraft()) {
   thead.append(headRow);
 
   const tbody = document.createElement("tbody");
-  rows.forEach((rowData, rowIndex) => {
+  const page = getGearBoxValuesPage(draft, rows.length, createGearBoxDraftValuesTable);
+  rows.slice(page.start, page.end).forEach((rowData, index) => {
+    const rowIndex = page.start + index;
     const tr = document.createElement("tr");
     visibleHeaders.forEach((header) => {
       const td = document.createElement("td");
@@ -17201,7 +17260,7 @@ function createGearBoxDraftValuesTable(draft = ensureGearBoxDraft()) {
     });
   });
   actions.append(addRow);
-  panel.append(title, applyActions, tableWrap, actions);
+  panel.append(title, applyActions, tableWrap, page.controls, actions);
   return panel;
 }
 
