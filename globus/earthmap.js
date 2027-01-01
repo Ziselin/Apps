@@ -4912,6 +4912,8 @@ const REGIONAL_COASTS = [
     prefix: "black-sea-coast", assetVersion: 3, minZoom: 4.4, regionalZoom: 7.5, detailZoom: 9.5 },
   { source: "globus-venice-coast", bounds: [11.98, 45.1791, 12.9073, 45.71],
     prefix: "venice-coast", detailFile: "venice-coast.geojson" },
+  { source: "globus-thames-estuary", bounds: [0.35, 50.85, 1.94, 52.15],
+    prefix: "thames-estuary", minZoom: MAPLIBRE_ADMIN_A2_ZOOM, regionalZoom: Infinity, detailZoom: Infinity },
   { source: "globus-scheldt-coast", bounds: [3.12, 51.16, 4.55, 51.94],
     prefix: "scheldt-coast" },
   { source: CASPIAN_COAST_SOURCE, bounds: [46.65, 36.5, 54.22, 47.2],
@@ -4967,6 +4969,7 @@ const MAPLIBRE_RIVER_LAYER_ID = "globus-natural-earth-river-lines";
 const MAPLIBRE_RIVER_TILE_SOURCE_ID = "globus-river-tiles";
 const MAPLIBRE_DETAIL_RIVER_LINE_ID = "globus-detail-river-lines";
 const MAPLIBRE_RIVER_SURFACE_ID = "globus-river-surfaces";
+const MAPLIBRE_RIVER_BANKS_ID = "globus-river-banks";
 const MAPLIBRE_RIVER_SURFACE_MIN_ZOOM = MAPLIBRE_ADMIN_A2_ZOOM;
 const MAPLIBRE_RIVER_TILE_URL = "https://tiles.openfreemap.org/planet";
 
@@ -4974,6 +4977,7 @@ const riverData = new Map();
 const riverRequests = new Map();
 const riverRetryAt = new Map();
 let displayedRiverLevel;
+let riverSurfaceOrderActive = false;
 
 function syncMapLibreRiverFallback(map) {
   const highZoom = map.getZoom() >= MAPLIBRE_RIVER_SURFACE_MIN_ZOOM;
@@ -5020,11 +5024,27 @@ function installMapLibreRiverSurfaces(map) {
     filter: ["==", ["get", "class"], "river"],
     paint: { "fill-color": getContinentalRenderStyle().sea, "fill-antialias": false },
   });
+  map.addLayer({
+    id: MAPLIBRE_RIVER_BANKS_ID,
+    source: MAPLIBRE_RIVER_TILE_SOURCE_ID,
+    "source-layer": "water",
+    type: "line",
+    minzoom,
+    filter: ["==", ["get", "class"], "river"],
+    paint: {
+      "line-color": getContinentalRenderStyle().outline,
+      "line-width": isEarthMapDarkMode() ? 1.25 : 1,
+    },
+  });
   orderMapLibreReadableBoundaryLayers();
 }
 
 function syncMapLibreRivers(map, zoom) {
   if (zoom >= MAPLIBRE_RIVER_SURFACE_MIN_ZOOM) installMapLibreRiverSurfaces(map);
+  if (riverSurfaceOrderActive !== (zoom >= MAPLIBRE_RIVER_SURFACE_MIN_ZOOM
+    && Boolean(map.getLayer(MAPLIBRE_RIVER_SURFACE_ID)))) {
+    orderMapLibreReadableBoundaryLayers();
+  }
   if (zoom < MAPLIBRE_RIVER_SURFACE_MIN_ZOOM) syncMapLibreRiverFallback(map);
   if (zoom < MAPLIBRE_ADMIN_A2_ZOOM) return;
   const wanted = zoom >= MAPLIBRE_ADMIN_A3_ZOOM ? "detail" : "overview";
@@ -5203,6 +5223,10 @@ function refreshMapLibrePilotLandPaint() {
   }
   if (map.getLayer(MAPLIBRE_RIVER_SURFACE_ID)) {
     map.setPaintProperty(MAPLIBRE_RIVER_SURFACE_ID, "fill-color", renderStyle.sea);
+  }
+  if (map.getLayer(MAPLIBRE_RIVER_BANKS_ID)) {
+    map.setPaintProperty(MAPLIBRE_RIVER_BANKS_ID, "line-color", renderStyle.outline);
+    map.setPaintProperty(MAPLIBRE_RIVER_BANKS_ID, "line-width", coastlineWidth);
   }
   paintCoastalOutline(map, GERMAN_OUTLINE_SOURCE, renderStyle);
   for (const region of REGIONAL_COASTS) paintCoastalOutline(map, region.source, renderStyle);
@@ -7306,6 +7330,18 @@ function orderMapLibreReadableBoundaryLayers() {
     const caspianActive = REGIONAL_COASTS.some(region => region.source === CASPIAN_COAST_SOURCE && region.level);
     const blackSeaActive = REGIONAL_COASTS.some(region => region.source === BLACK_SEA_COAST_SOURCE && region.level);
     const coastalIslandsCovered = europeCoastSignature || blackSeaActive;
+    const refinedCoast = germanOutlineLevel || REGIONAL_COASTS.some(region => region.level) || europeCoastSignature;
+    const shorelines = [
+      ...(!refinedCoast ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
+      ...(!coastalIslandsCovered ? getEuropeDetailLayerIds("island", true) : []),
+      GERMAN_MAP_DETAIL_COAST,
+      MAPLIBRE_WATER_OUTLINE_LAYER_ID,
+      EUROPE_COAST_SOURCE + "-coast",
+      GERMAN_OUTLINE_SOURCE + "-coast",
+      ...regionalCoastLayers("coast"),
+    ];
+    riverSurfaceOrderActive = map.getZoom() >= MAPLIBRE_RIVER_SURFACE_MIN_ZOOM
+      && Boolean(map.getLayer(MAPLIBRE_RIVER_SURFACE_ID));
     for (const id of [MAPLIBRE_WATER_FILL_LAYER_ID, MAPLIBRE_WATER_OUTLINE_LAYER_ID]) {
       if (!map.getLayer(id)) continue;
       const hidden = [
@@ -7324,7 +7360,7 @@ function orderMapLibreReadableBoundaryLayers() {
     // Flächen ohne kartografische Struktur werden. Küsten/Gewässer bleiben oben.
     raiseMapLibreLayersInOrder([
       MAPLIBRE_LAND_FILL_LAYER_ID,
-      ...((germanOutlineLevel || REGIONAL_COASTS.some(region => region.level) || europeCoastSignature) ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
+      ...(refinedCoast ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
       ...getEuropeDetailLayerIds("island"),
       ...(coastalIslandsCovered ? getEuropeDetailLayerIds("island", true) : []),
       GERMAN_MAP_DETAIL_ISLANDS,
@@ -7336,11 +7372,14 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_RELIEF_LAYER_ID,
       MAPLIBRE_RIVER_LAYER_ID,
       MAPLIBRE_DETAIL_RIVER_LINE_ID,
-      MAPLIBRE_RIVER_SURFACE_ID,
+      // River polygons cover obsolete coastline segments inside their mapped
+      // water. Water masks cover the joins into lakes and coastal water.
+      ...(riverSurfaceOrderActive ? [...shorelines.filter(id => id !== MAPLIBRE_WATER_OUTLINE_LAYER_ID), MAPLIBRE_RIVER_BANKS_ID, MAPLIBRE_RIVER_SURFACE_ID] : []),
       MAPLIBRE_WATER_FILL_LAYER_ID,
       EUROPE_COAST_SOURCE + "-water",
       GERMAN_OUTLINE_SOURCE + "-water",
       ...regionalCoastLayers("water"),
+      ...(riverSurfaceOrderActive ? [MAPLIBRE_WATER_OUTLINE_LAYER_ID] : []),
       ...(!caspianActive ? [MAPLIBRE_GRATICULE_ID] : []),
       MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_OUTLINE_LAYER_ID,
@@ -7361,13 +7400,7 @@ function orderMapLibreReadableBoundaryLayers() {
       ...getEuropeDetailLayerIds("country-overview"),
       ...getEuropeDetailLayerIds("country"),
       GERMAN_MAP_DETAIL_COUNTRY,
-      ...(!(germanOutlineLevel || REGIONAL_COASTS.some(region => region.level) || europeCoastSignature) ? [MAPLIBRE_COASTLINE_LAYER_ID] : []),
-      ...(!coastalIslandsCovered ? getEuropeDetailLayerIds("island", true) : []),
-      GERMAN_MAP_DETAIL_COAST,
-      MAPLIBRE_WATER_OUTLINE_LAYER_ID,
-      EUROPE_COAST_SOURCE + "-coast",
-      GERMAN_OUTLINE_SOURCE + "-coast",
-      ...regionalCoastLayers("coast"),
+      ...(!riverSurfaceOrderActive ? shorelines : []),
     ]);
   } catch (error) {
     console.warn("EarthMap-Layerreihenfolge konnte nicht nachgeschärft werden.", error);
