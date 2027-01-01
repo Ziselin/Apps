@@ -37,8 +37,8 @@
     "validity": {
       "closed_interval": 5,
       "confirmed_through": 401,
-      "snapshot_only": 757,
-      "unknown": 2021
+      "snapshot_only": 1427,
+      "unknown": 1351
     }
   },
   "countries": [
@@ -82,7 +82,8 @@
         }
       ],
       "validity": {
-        "unknown": 43
+        "snapshot_only": 34,
+        "unknown": 9
       },
       "csv": "countries/BEL.csv"
     },
@@ -139,7 +140,8 @@
         }
       ],
       "validity": {
-        "unknown": 77
+        "snapshot_only": 3,
+        "unknown": 74
       },
       "csv": "countries/CZE.csv"
     },
@@ -254,7 +256,7 @@
         }
       ],
       "validity": {
-        "unknown": 96
+        "snapshot_only": 96
       },
       "csv": "countries/FRA.csv"
     },
@@ -278,7 +280,8 @@
         }
       ],
       "validity": {
-        "unknown": 14
+        "snapshot_only": 11,
+        "unknown": 3
       },
       "csv": "countries/GRC.csv"
     },
@@ -297,7 +300,8 @@
         }
       ],
       "validity": {
-        "unknown": 21
+        "snapshot_only": 4,
+        "unknown": 17
       },
       "csv": "countries/HRV.csv"
     },
@@ -322,7 +326,8 @@
       ],
       "validity": {
         "closed_interval": 5,
-        "unknown": 193
+        "snapshot_only": 162,
+        "unknown": 31
       },
       "csv": "countries/HUN.csv"
     },
@@ -360,7 +365,8 @@
         }
       ],
       "validity": {
-        "unknown": 107
+        "snapshot_only": 101,
+        "unknown": 6
       },
       "csv": "countries/ITA.csv"
     },
@@ -457,7 +463,8 @@
         }
       ],
       "validity": {
-        "unknown": 344
+        "snapshot_only": 218,
+        "unknown": 126
       },
       "csv": "countries/NLD.csv"
     },
@@ -515,7 +522,8 @@
         }
       ],
       "validity": {
-        "unknown": 42
+        "snapshot_only": 41,
+        "unknown": 1
       },
       "csv": "countries/ROU.csv"
     },
