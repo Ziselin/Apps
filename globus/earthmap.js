@@ -4962,6 +4962,51 @@ function requestCoastalDetail(url, level, data, requests, retryAt) {
   requests.set(level, request);
 }
 
+const MAPLIBRE_RIVER_SOURCE_ID = "globus-natural-earth-rivers";
+const MAPLIBRE_RIVER_LAYER_ID = "globus-natural-earth-river-lines";
+const riverData = new Map();
+const riverRequests = new Map();
+const riverRetryAt = new Map();
+let displayedRiverLevel;
+
+function syncMapLibreRivers(map, zoom) {
+  if (zoom < MAPLIBRE_ADMIN_A2_ZOOM) return;
+  const wanted = zoom >= MAPLIBRE_ADMIN_A3_ZOOM ? "detail" : "overview";
+  const request = level => {
+    if (!riverData.has(level)) {
+      requestCoastalDetail(`../assets/geojson/natural-earth/rivers/rivers-${level}.geojson?v=1`,
+        level, riverData, riverRequests, riverRetryAt);
+    }
+  };
+  request(wanted);
+  if (!riverData.has(wanted)) request("overview");
+  const level = riverData.has(wanted) ? wanted : "overview";
+  const data = riverData.get(level);
+  if (!data) return;
+  const source = map.getSource(MAPLIBRE_RIVER_SOURCE_ID);
+  if (source) {
+    if (displayedRiverLevel !== level) source.setData(data);
+  } else {
+    map.addSource(MAPLIBRE_RIVER_SOURCE_ID, { type: "geojson", data });
+    map.addLayer({
+      id: MAPLIBRE_RIVER_LAYER_ID,
+      type: "line",
+      source: MAPLIBRE_RIVER_SOURCE_ID,
+      minzoom: MAPLIBRE_ADMIN_A2_ZOOM,
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: {
+        "line-color": isEarthMapDarkMode() ? "#72b7e5" : "#4386b5",
+        "line-opacity": 0.88,
+        "line-width": ["interpolate", ["linear"], ["zoom"],
+          MAPLIBRE_ADMIN_A2_ZOOM, ["case", ["<=", ["get", "rank"], 3], 1.05, 0.65],
+          10, ["case", ["<=", ["get", "rank"], 3], 1.85, 1.0]],
+      },
+    });
+    orderMapLibreReadableBoundaryLayers();
+  }
+  displayedRiverLevel = level;
+}
+
 function syncGermanOutline(map, zoom) {
   const visible = doesBboxIntersectMapLibreBounds(GERMAN_OUTLINE_BOUNDS, getMapLibreExpandedBounds(0));
   const selected = [...(state.mapSearchHighlight?.selectedFeatures || []),
@@ -7230,6 +7275,7 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_SEARCH_CONTEXT_FILL_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_FILL_LAYER_ID,
       MAPLIBRE_RELIEF_LAYER_ID,
+      MAPLIBRE_RIVER_LAYER_ID,
       MAPLIBRE_WATER_FILL_LAYER_ID,
       EUROPE_COAST_SOURCE + "-water",
       GERMAN_OUTLINE_SOURCE + "-water",
@@ -7352,6 +7398,7 @@ async function syncMapLibreAdmin1LayerForSearch() {
   syncGermanOutline(map, zoom);
   syncRegionalCoasts(map, zoom);
   syncEuropeCoast(map, zoom);
+  syncMapLibreRivers(map, zoom);
   syncGermanMapDetail(tier);
   syncEuropeMapDetail(tier);
   syncEuropePilotViewport(tier);
