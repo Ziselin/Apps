@@ -18,7 +18,7 @@ HEADERS = (
     "boundary_key", "boundary_label", "iso3", "country", "territory_type", "source_level",
     "official_code", "official_code_system", "official_edition", "official_source_url",
     "boundary_as_of", "boundary_valid_from", "boundary_valid_until", "boundary_confirmed_through",
-    "validity_status", "source_version", "source_url",
+    "validity_status", "validity_source_url", "source_version", "source_url",
     "code_status", "nuts_code", "nuts_level", "nuts_edition"
 )
 
@@ -87,18 +87,38 @@ def reference_rows(iso, dataset, official, historic, bindings):
             version, = base_versions
             row.update(boundary_valid_from=version["valid_from"],
                        boundary_confirmed_through=version["confirmed_through"],
-                       validity_status="confirmed_through")
+                       validity_status="confirmed_through", validity_source_url=version["source_url"])
+        if not base_versions and not row["boundary_as_of"] and code:
+            snapshots = [version for version in historical_versions if version.get("snapshot")
+                         and (version["official_code"], version["official_code_system"], version["official_edition"],
+                              version["source_version"]) == (code, system, edition, source_version)]
+            if snapshots:
+                snapshot = min(snapshots, key=lambda version: version["snapshot"])
+                row.update(boundary_as_of=snapshot["snapshot"], validity_status="snapshot_only",
+                           validity_source_url=snapshot["source_url"])
+                base_versions.append(snapshot)
         if code or not historical_versions:
             yield row
         for version in historical_versions:
             if version in base_versions:
                 continue
             assert version["source_version"] == source_version, key
+            if version.get("snapshot"):
+                same_system = version["official_code_system"] == system and version["official_edition"] == edition
+                yield {**row, **{field: version[field] for field in ("official_code", "official_code_system", "official_edition")},
+                       "code_status": "historical", "boundary_as_of": version["snapshot"],
+                       "boundary_valid_from": "", "boundary_valid_until": "", "boundary_confirmed_through": "",
+                       "validity_status": "snapshot_only", "validity_source_url": version["source_url"],
+                       "nuts_code": version["official_code"] if same_system and row.get("nuts_level") else "",
+                       "nuts_level": row.get("nuts_level", "") if same_system else "",
+                       "nuts_edition": row.get("nuts_edition", "") if same_system else ""}
+                continue
             yield {**row, **{field: version[field] for field in ("official_code", "official_code_system", "official_edition")},
                    "official_source_url": version["source_url"], "boundary_as_of": version["valid_from"],
                    "boundary_valid_from": version["valid_from"], "boundary_valid_until": version["valid_until"],
                    "boundary_confirmed_through": version.get("confirmed_through", ""),
                    "validity_status": "closed_interval" if version["valid_until"] else "confirmed_through",
+                   "validity_source_url": version["source_url"],
                    "code_status": "historical", "nuts_code": "", "nuts_level": "", "nuts_edition": ""}
 
 
@@ -180,6 +200,7 @@ def build(root):
             iso3=iso, country=dataset["country"], territory_type=dataset["subdivision"], source_level=dataset["level"],
             catalog_rows=len(rows), unverified_rows=sum(row["code_status"] == "unverified" for row in rows),
             systems=[dict(system=system, edition=edition, rows=count) for (system, edition), count in sorted(systems.items())],
+            validity=dict(sorted(Counter(row["validity_status"] for row in rows).items())),
             csv=path,
         ))
     assert (official.keys() | historic.keys()) <= {row["boundary_key"] for row in all_rows}
@@ -201,7 +222,8 @@ def build(root):
             valid_from_inclusive=True, valid_until_inclusive=False, confirmed_through_inclusive=True,
         ),
         coverage=dict(countries=len(countries), catalog_rows=len(all_rows),
-                      unverified_rows=sum(row["code_status"] == "unverified" for row in all_rows)),
+                      unverified_rows=sum(row["code_status"] == "unverified" for row in all_rows),
+                      validity=dict(sorted(Counter(row["validity_status"] for row in all_rows).items()))),
         countries=countries,
     )
     (destination / "catalog.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

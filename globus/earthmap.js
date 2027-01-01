@@ -6207,7 +6207,7 @@ let gearBoxEuAdm2HistoricalPromise;
 let gearBoxEuAdm2HistoricalVersions = new Map();
 
 function loadGearBoxEuAdm2HistoricalVersions() {
-  gearBoxEuAdm2HistoricalPromise ??= fetch(GEARBOX_EU_ADM2_DATASETS + "gearbox-eu-adm2-historical-versions.json?v=2")
+  gearBoxEuAdm2HistoricalPromise ??= fetch(GEARBOX_EU_ADM2_DATASETS + "gearbox-eu-adm2-historical-versions.json?v=3")
     .then(response => {
       if (!response.ok) throw new Error("HTTP " + response.status);
       return response.json();

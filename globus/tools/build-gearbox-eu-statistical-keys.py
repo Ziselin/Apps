@@ -320,9 +320,9 @@ def build(stage, root):
     historical_versions, historical_links = historical.build(stage, boundary_catalog)
     temporal = output / "gearbox-eu-adm2-historical-versions.json"
     existing = read(temporal) if temporal.exists() else []
-    by_version = {(row["boundary_key"], row["valid_from"]): row for row in existing}
+    by_version = {(row["boundary_key"], row.get("snapshot") or row["valid_from"]): row for row in existing}
     for row in historical_versions + historical.bkg_current_validity(stage / "public/v2" / historical.BKG_FILENAME):
-        key = (row["boundary_key"], row["valid_from"])
+        key = (row["boundary_key"], row.get("snapshot") or row["valid_from"])
         assert key not in by_version or by_version[key] == row, key
         by_version[key] = row
     historical_versions = [by_version[key] for key in sorted(by_version)]

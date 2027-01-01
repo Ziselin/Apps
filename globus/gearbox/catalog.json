@@ -33,7 +33,13 @@
   "coverage": {
     "countries": 27,
     "catalog_rows": 3184,
-    "unverified_rows": 8
+    "unverified_rows": 8,
+    "validity": {
+      "closed_interval": 5,
+      "confirmed_through": 401,
+      "snapshot_only": 757,
+      "unknown": 2021
+    }
   },
   "countries": [
     {
@@ -50,6 +56,10 @@
           "rows": 94
         }
       ],
+      "validity": {
+        "snapshot_only": 78,
+        "unknown": 16
+      },
       "csv": "countries/AUT.csv"
     },
     {
@@ -71,6 +81,9 @@
           "rows": 1
         }
       ],
+      "validity": {
+        "unknown": 43
+      },
       "csv": "countries/BEL.csv"
     },
     {
@@ -87,6 +100,9 @@
           "rows": 28
         }
       ],
+      "validity": {
+        "unknown": 28
+      },
       "csv": "countries/BGR.csv"
     },
     {
@@ -103,6 +119,9 @@
           "rows": 6
         }
       ],
+      "validity": {
+        "unknown": 6
+      },
       "csv": "countries/CYP.csv"
     },
     {
@@ -119,6 +138,9 @@
           "rows": 77
         }
       ],
+      "validity": {
+        "unknown": 77
+      },
       "csv": "countries/CZE.csv"
     },
     {
@@ -135,6 +157,9 @@
           "rows": 401
         }
       ],
+      "validity": {
+        "confirmed_through": 401
+      },
       "csv": "countries/DEU.csv"
     },
     {
@@ -151,6 +176,9 @@
           "rows": 98
         }
       ],
+      "validity": {
+        "unknown": 98
+      },
       "csv": "countries/DNK.csv"
     },
     {
@@ -167,6 +195,9 @@
           "rows": 52
         }
       ],
+      "validity": {
+        "unknown": 52
+      },
       "csv": "countries/ESP.csv"
     },
     {
@@ -183,6 +214,9 @@
           "rows": 15
         }
       ],
+      "validity": {
+        "unknown": 15
+      },
       "csv": "countries/EST.csv"
     },
     {
@@ -199,6 +233,10 @@
           "rows": 68
         }
       ],
+      "validity": {
+        "snapshot_only": 59,
+        "unknown": 11
+      },
       "csv": "countries/FIN.csv"
     },
     {
@@ -215,6 +253,9 @@
           "rows": 96
         }
       ],
+      "validity": {
+        "unknown": 96
+      },
       "csv": "countries/FRA.csv"
     },
     {
@@ -236,6 +277,9 @@
           "rows": 13
         }
       ],
+      "validity": {
+        "unknown": 14
+      },
       "csv": "countries/GRC.csv"
     },
     {
@@ -252,6 +296,9 @@
           "rows": 21
         }
       ],
+      "validity": {
+        "unknown": 21
+      },
       "csv": "countries/HRV.csv"
     },
     {
@@ -273,6 +320,10 @@
           "rows": 193
         }
       ],
+      "validity": {
+        "closed_interval": 5,
+        "unknown": 193
+      },
       "csv": "countries/HUN.csv"
     },
     {
@@ -289,6 +340,9 @@
           "rows": 26
         }
       ],
+      "validity": {
+        "unknown": 26
+      },
       "csv": "countries/IRL.csv"
     },
     {
@@ -305,6 +359,9 @@
           "rows": 107
         }
       ],
+      "validity": {
+        "unknown": 107
+      },
       "csv": "countries/ITA.csv"
     },
     {
@@ -321,6 +378,10 @@
           "rows": 60
         }
       ],
+      "validity": {
+        "snapshot_only": 51,
+        "unknown": 9
+      },
       "csv": "countries/LTU.csv"
     },
     {
@@ -337,6 +398,9 @@
           "rows": 12
         }
       ],
+      "validity": {
+        "unknown": 12
+      },
       "csv": "countries/LUX.csv"
     },
     {
@@ -353,6 +417,10 @@
           "rows": 43
         }
       ],
+      "validity": {
+        "snapshot_only": 35,
+        "unknown": 8
+      },
       "csv": "countries/LVA.csv"
     },
     {
@@ -369,6 +437,9 @@
           "rows": 62
         }
       ],
+      "validity": {
+        "unknown": 68
+      },
       "csv": "countries/MLT.csv"
     },
     {
@@ -385,6 +456,9 @@
           "rows": 344
         }
       ],
+      "validity": {
+        "unknown": 344
+      },
       "csv": "countries/NLD.csv"
     },
     {
@@ -401,6 +475,10 @@
           "rows": 380
         }
       ],
+      "validity": {
+        "snapshot_only": 372,
+        "unknown": 8
+      },
       "csv": "countries/POL.csv"
     },
     {
@@ -417,6 +495,9 @@
           "rows": 308
         }
       ],
+      "validity": {
+        "unknown": 308
+      },
       "csv": "countries/PRT.csv"
     },
     {
@@ -433,6 +514,9 @@
           "rows": 42
         }
       ],
+      "validity": {
+        "unknown": 42
+      },
       "csv": "countries/ROU.csv"
     },
     {
@@ -449,6 +533,9 @@
           "rows": 79
         }
       ],
+      "validity": {
+        "snapshot_only": 79
+      },
       "csv": "countries/SVK.csv"
     },
     {
@@ -465,6 +552,10 @@
           "rows": 212
         }
       ],
+      "validity": {
+        "snapshot_only": 77,
+        "unknown": 135
+      },
       "csv": "countries/SVN.csv"
     },
     {
@@ -481,6 +572,10 @@
           "rows": 290
         }
       ],
+      "validity": {
+        "snapshot_only": 6,
+        "unknown": 284
+      },
       "csv": "countries/SWE.csv"
     }
   ]
