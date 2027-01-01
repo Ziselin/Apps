@@ -4935,6 +4935,10 @@ function paintCoastalOutline(map, source, style) {
     const id = source + "-" + role;
     if (map.getLayer(id)) map.setPaintProperty(id, property, color);
   }
+  const coastline = source + "-coast";
+  if (map.getLayer(coastline)) {
+    map.setPaintProperty(coastline, "line-width", isEarthMapDarkMode() ? 1.25 : 1);
+  }
 }
 
 function isCurrentVorpommernRuegen(feature) {
@@ -7372,14 +7376,15 @@ function orderMapLibreReadableBoundaryLayers() {
       MAPLIBRE_RELIEF_LAYER_ID,
       MAPLIBRE_RIVER_LAYER_ID,
       MAPLIBRE_DETAIL_RIVER_LINE_ID,
-      // River polygons cover obsolete coastline segments inside their mapped
-      // water. Water masks cover the joins into lakes and coastal water.
-      ...(riverSurfaceOrderActive ? [...shorelines.filter(id => id !== MAPLIBRE_WATER_OUTLINE_LAYER_ID), MAPLIBRE_RIVER_BANKS_ID, MAPLIBRE_RIVER_SURFACE_ID] : []),
+      // Water masks cover river-bank joins. Draw the coast above those masks
+      // so they cannot cut its stroke in half, then cover obsolete coastline
+      // crossings with the mapped river surface.
+      ...(riverSurfaceOrderActive ? [MAPLIBRE_RIVER_BANKS_ID] : []),
       MAPLIBRE_WATER_FILL_LAYER_ID,
       EUROPE_COAST_SOURCE + "-water",
       GERMAN_OUTLINE_SOURCE + "-water",
       ...regionalCoastLayers("water"),
-      ...(riverSurfaceOrderActive ? [MAPLIBRE_WATER_OUTLINE_LAYER_ID] : []),
+      ...(riverSurfaceOrderActive ? [...shorelines, MAPLIBRE_RIVER_SURFACE_ID] : []),
       ...(!caspianActive ? [MAPLIBRE_GRATICULE_ID] : []),
       MAPLIBRE_SEARCH_CONTEXT_OUTLINE_LAYER_ID,
       MAPLIBRE_SEARCH_FOCUS_OUTLINE_LAYER_ID,
